@@ -97,6 +97,14 @@ craft_terms:
     match: '\bcorrectors?\b'
     label: "corrector"
     gloss: "A tiny recessed button on the side of a calendar watch, pressed with a pin to set the date or month by hand."
+  gauge:
+    match: '\bgauges?\b'
+    label: "gauge"
+    gloss: "The exact thickness of a wire. For a repeater's gong, a tiny change in thickness changes the note."
+  wire_drawing:
+    match: '\b(?:draw|draws|drew|drawn|drawing) (?:that |the )?wire\b'
+    label: "drawing wire"
+    gloss: "Making wire by pulling metal through smaller and smaller holes until it is exactly the thickness you want."
 
 foreign_phrases:
   atelier:
