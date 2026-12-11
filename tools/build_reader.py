@@ -162,9 +162,6 @@ def main():
     with open(a.out, "w", encoding="utf-8") as f:
         f.write(page)
     print(f"Wrote {a.out}: {len(used)} glossary terms tappable.")
-    craft = sum(1 for k in used if terms[k]["craft"])
-    if len(a.chapters) == 1 and craft > 12:
-        print(f"NOTE: {craft} distinct craft terms in one chapter (style-guide target is ~12 or fewer).")
 
 
 if __name__ == "__main__":

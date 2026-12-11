@@ -22,7 +22,6 @@
   - Don't stop the scene to define a term or translate a phrase. Explain only when it is natural in the narrator's voice or in banter (Camille explaining something to Henri is fine; Camille explaining it to the reader is not).
   - Prefer plain words ("the screw heads") over a technical term that would appear only once.
   - Keep foreign phrases rare and recurring, so the reader meets a small set again and again rather than new ones every chapter.
-  - Keep the technical bar low: aim for **no more than ~12 distinct craft terms per chapter** (French phrases don't count), and introduce new ones gradually (a few per chapter) rather than in clusters. `build_reader.py` prints the count. Reuse terms the reader already knows before reaching for a new one.
 
 ## 2. Scene-by-Scene Prose Rules
 
