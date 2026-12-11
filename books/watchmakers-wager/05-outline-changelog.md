@@ -43,4 +43,4 @@ Gate result on v2: `python tools/check_outline.py books/watchmakers-wager/03-out
 
 ## Open decisions for T
 1. ~~Heat~~ resolved: Level 2.5.
-2. **Philippe vs. Philip:** her last book had *Philip* Mercer. Rename the father (e.g. *Gérard*) or keep it? It's a soft flag, and either way is fine.
+2. ~~Philippe vs. Philip~~ resolved: keep Philippe. her last book had *Philip* Mercer. Rename the father (e.g. *Gérard*) or keep it? It's a soft flag, and either way is fine.)

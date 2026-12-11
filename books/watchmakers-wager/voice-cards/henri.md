@@ -1,4 +1,4 @@
-# Voice Card — Henri Laurent (even chapters + epilogue) · DRAFT for approval
+# Voice Card — Henri Laurent (even chapters + epilogue) · APPROVED 2026-12-11
 
 **Core:** decisive, composed, protective, never whiny. Icy to the world, attentive to her. Faithful. His flaw is control: shielding her from what she has a right to know.
 

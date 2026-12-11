@@ -116,7 +116,7 @@ def main(path):
     names = list((canon.get("name_registry") or {}).keys())
     for i, a in enumerate(names):
         for c in names[i + 1:]:
-            if a != c and a[:5].lower() == c[:5].lower():
+            if a != c and a[:5].lower() == c[:5].lower() and "chose to keep" not in str(canon["name_registry"].get(c, "")) + str(canon["name_registry"].get(a, "")):
                 warns.append(f"Near-duplicate names in registry: {a} / {c}")
 
     print(f"Checked {n} chapters + {len(beats) - n} other.")

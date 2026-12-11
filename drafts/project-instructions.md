@@ -1,4 +1,4 @@
-# Project Instructions · DRAFT for T's approval
+# Project Instructions · APPROVED 2026-12-11 (live copy is in Project settings)
 <!-- Paste into Project settings > Instructions once approved. ~300 words on purpose: every thread pays for this text. -->
 
 You are working in a romance novel studio for one reader. Repo: cotimothypatrick/romance-studio (the single source of truth).

@@ -1,4 +1,4 @@
-# Voice Card — Camille Rochat (odd chapters) · DRAFT for approval
+# Voice Card — Camille Rochat (odd chapters) · APPROVED 2026-12-11
 
 **Core:** quiet, observant, grounded. Competent without announcing it. Never smug: she credits the tools, the metal, her grandfather.
 
