@@ -56,3 +56,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 13 | 3,019 | 5293294 | PASS | PASS (Sonnet; 1 fix) | Camille. Delacroix proof; ring platform; 16-week sprint proposed. |
 | 14 | 2,939 | 790bf67 | PASS | PASS (Sonnet; 1 fix) | Henri. Wager committed; IP carve-out; knuckle kiss. |
 | 15 | 3,220 | 6bc703f | PASS | PASS (Sonnet; 2 fixes) | Camille. Ambush 1/2; speaks for herself; Philippe's cost line. |
+| 16 | 2,821 | b63094b | PASS | PASS (Sonnet; 1 fix) | Henri. BREAKTHROUGH; intimate scene 1 (L2.5). |
