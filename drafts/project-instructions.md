@@ -26,5 +26,5 @@ style-guide · craft-guardrails · both voice cards · this chapter's outline bl
 - Change canon first, in its own commit, before a chapter that depends on it.
 - Stop at the end of each Part (Ch.12, Ch.24, Ch.35+epilogue) for the structural audit and POV blind test, and wait for T's go.
 - Escalate to T only when a gate fails twice.
-- Heat: Level 2 unless T says otherwise.
+- Heat: Level 2.5 for The Watchmaker's Wager (see reader-profile). Fade before explicit anatomy, always.
 - Don't create files outside the repo layout in `README.md`.

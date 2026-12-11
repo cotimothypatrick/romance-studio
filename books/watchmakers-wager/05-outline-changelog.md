@@ -1,7 +1,7 @@
 # Outline Audit & Changelog (v1 → v2)
 
 Audit date: 2026-12-11. v1 = `02-outline-original.md` (T's approved outline). v2 = `03-outline.md`.
-Gate result on v2: `python tools/check_outline.py books/watchmakers-wager/03-outline.md` → **PASS** (warnings: heat open ×4, Philip/Philippe near-duplicate).
+Gate result on v2: `python tools/check_outline.py books/watchmakers-wager/03-outline.md` → **PASS** (warning: Philip/Philippe near-duplicate).
 
 ## Verdict on the three flags raised before lock
 
@@ -9,7 +9,7 @@ Gate result on v2: `python tools/check_outline.py books/watchmakers-wager/03-out
 |---|---|---|
 | Ambush cap (max 2) | Counted properly, v1 has **two** ambush sequences: Ch.15 and the Ch.31–33 salon (one sequence). Ch.20 has no smug antagonist and Henri *loses* the round, so it isn't one. Ch.22 is a procedural firing. | **Cap kept at 2, no loosening needed.** Tagged Ch.20/22 as non-ambush, gave Ch.15 a cost, and made the Ch.32 win come from the sound, not a data drop. |
 | Ch.21 vs Ch.25 repeat | They share a root flaw (shielding) but are different grievances: Ch.21 = he spoke over her in public; Ch.25 = he withheld facts in private, breaking the explicit Ch.17 honesty pact, with higher stakes. | Wrote that distinction into both beat headers (`distinct_from`) so the gate and the drafter keep them apart. `repeats_prior_argument_from` stays null. |
-| Heat 2 vs 2.5 | Unresolved. | **Open decision for T.** 4 scenes and placement unchanged; gates enforce Level 2 meanwhile. |
+| Heat 2 vs 2.5 | T chose **Level 2.5** (2026-12-11). | Defined in reader-profile; outline headers set to L2.5; placement unchanged. To be validated in her debrief. |
 
 ## Changes (each with reason)
 
@@ -42,5 +42,5 @@ Gate result on v2: `python tools/check_outline.py books/watchmakers-wager/03-out
 - **Knowledge chain:** who knows what and when is in `universe/canon.yaml` → `knowledge_ledger`.
 
 ## Open decisions for T
-1. **Heat:** Level 2 (profile) or 2.5 (outline)? Gates default to 2.
+1. ~~Heat~~ resolved: Level 2.5.
 2. **Philippe vs. Philip:** her last book had *Philip* Mercer. Rename the father (e.g. *Gérard*) or keep it? It's a soft flag, and either way is fine.

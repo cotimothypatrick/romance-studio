@@ -2,7 +2,7 @@
 
 > Source: `02-outline-original.md` (approved by T, 2026-12-11). This v2 applies the audit fixes listed in `05-outline-changelog.md`. Every chapter has a machine-readable beat header checked by `tools/check_outline.py` before drafting.
 >
-> **Heat: OPEN DECISION.** The original says Level 2.5; the reader profile says strictly Level 2. Until T decides, gates enforce **Level 2** for all four intimate scenes. Placement is unchanged.
+> **Heat: Level 2.5** (T decided 2026-12-11). Definition in `studio/reader-profile.md`. Placement of the four scenes is unchanged.
 
 - **Scope & Voice:** 35 chapters + short epilogue. Alternating first-person present tense. Camille = odd chapters, Henri = even chapters and epilogue. 50/50 glossy European luxury and grounded craft / deadpan warmth.
 - **Target length:** 35 × ~3,000 words + ~1,500-word epilogue ≈ 106,500 words.
@@ -234,7 +234,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: [breakthrough, intimate_scene]
 intimate_scene: 1
-heat: OPEN_DEFAULT_L2
+heat: L2.5
 ```
 The estate goes quiet after Philippe's car clears the gate. Camille walks into the study and confronts her own boundary: watching Henri risk his inheritance while stepping aside so *she* could make the decisive point proved he treats her as an equal, and she refuses to let Geneva's old boys' club run her life ("Let them talk; the watch will shut them up"). Both walls come down in an unhurried, consent-charged scene from Henri's POV.
 
@@ -306,7 +306,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: [intimate_scene]
 intimate_scene: 2
-heat: OPEN_DEFAULT_L2
+heat: L2.5
 ```
 Back in their adjoining Paris rooms, Camille calls him out cleanly ("You spoke for me"). The grievance is specific: **he took her voice in a room where her voice was the job.** Henri owns it without excuses, and the sharp adult friction turns into a deeply charged reconciliation. Next morning Lukas's advance sweep photographs Olivier at breakfast across the street with Bastien Ferrand, Maison Delacroix's director—the link Lukas needs to match the purge timestamp to Olivier's keycard, terminal and expenses in Geneva.
 
@@ -350,7 +350,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: [intimate_scene, loses_round]
 intimate_scene: 3
-heat: OPEN_DEFAULT_L2
+heat: L2.5
 ```
 That night after Édouard leaves, relief and triumph break into an urgent, celebratory scene from Henri's POV—even as his Act 1 wound flickers (now the watch works, her reason to stay behind his gate is nearly over). The next morning (Monday, Week 30), after five weeks of quietly lobbying independent directors on Olivier's tip, Philippe triggers a formal vote to remove Henri as CEO for fiduciary recklessness (cancelled 1984 order, unapproved redesign, family shares at risk). Company rules require an outside review, setting the meeting for the day after Paris. Henri dares Philippe to come to Paris and hear the watch first, then drives home and decides not to tell Camille yet.
 
@@ -423,7 +423,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: [intimate_scene]
 intimate_scene: 4
-heat: OPEN_DEFAULT_L2
+heat: L2.5
 ```
 A candlelit lakeside farewell dinner with Mireille and Lukas on the terrace. By the water afterward, Henri hands her the signed debt release and tells her plainly that after Paris, whichever way it goes, the gate opens—she owes him nothing. Catching the fear behind his armor, Camille answers it completely on her own terms in a deeply chosen night from her POV.
 
