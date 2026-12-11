@@ -24,8 +24,9 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
 | phrase | chapters |
 |---|---|
-| five years (Camille's hidden finishing) | 1 |
+| five years (Camille's hidden finishing) | 1, 2 |
 | Camille tell: sets something down before a true line (max 3) | 1 |
+| Henri tell: squares something already square (max 3) | 2 |
 
 ## locked_chapters
 | ch | words | commit (save point) | lint | continuity | notes |

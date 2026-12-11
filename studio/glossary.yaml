@@ -77,6 +77,10 @@ craft_terms:
     match: '\bblack[- ]polish'
     label: "black polish"
     gloss: "A polish so perfectly flat that the steel looks black from one angle and like a mirror from another."
+  case_blank:
+    match: '\bcase blanks?\b'
+    label: "case blank"
+    gloss: "A rough, unfinished watch case, shaped from metal but not yet polished or fitted to the watch inside."
 
 foreign_phrases:
   atelier:
