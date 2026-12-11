@@ -4,10 +4,10 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 
 ## used_intimacy_beats
 <!-- one line per physical beat, with chapter: e.g. "Ch.7 shoulder steady + brass dust off collarbone" -->
-- Ch.4 fingers brush over tool case (planned)
-- Ch.7 hand steadies shoulder; brushes brass dust from collarbone (planned)
-- Ch.9 hand at small of back at suite door (planned)
-- Ch.11 hand over hers on tuning fork to stop its ring (planned)
+- Ch.4 fingers brush over tool-case clasp (USED)
+- Ch.7 hand steadies shoulder; brushes brass dust from collarbone (USED)
+- Ch.9 hand at small of back at suite door, lingers to waist, one thumb stroke (USED, near-miss 1/2)
+- Ch.11 hand closes over hers on tuning-fork stem to stop its ring; mouth a breath away; she stops it (USED, near-miss 2/2)
 - Ch.14 kisses her knuckles (planned)
 - Ch.18 kiss against doorframe, broken by banter (planned)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
@@ -15,19 +15,38 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## prop_mentions  (full description once, then max 2 more)
 | prop | intro ch | later mentions |
 |---|---|---|
-| ring prototype (bronze stand-in, three wires, 11 s) | 1 | |
+| ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7 |
 | jam-jar balance wheel "Pay attention" | 1 | |
 | Henri's own loupe | 1 | |
 | Henri's steel watch (unidentified) | 1 | |
-| 31 mm minute repeater, short hour note | 1 | |
+| 31 mm minute repeater, short hour note | 1 | 3 |
 
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
 | phrase | chapters |
 |---|---|
-| five years (Camille's hidden finishing) | 1 |
-| Camille tell: sets something down before a true line (max 3) | 1 |
+| five years (Camille's hidden finishing) | 1, 2 |
+| Camille tell: sets something down before a true line (max 3) | 1, 3, 11 (EXHAUSTED) |
+| Henri tell: squares something already square (max 3) | 2, 4, 12 (EXHAUSTED) |
 
 ## locked_chapters
-| ch | words | git tag | lint | continuity | notes |
+| ch | words | commit (save point) | lint | continuity | notes |
 |---|---|---|---|---|---|
-| 1 | 3,424 | watchmakers-wager-ch01-locked | PASS | PASS (Sonnet; 4 fixes) | Voice pilot. No intimacy beat. Terms tap-to-define via tools/build_reader.py. |
+| 1 | 3,424 | b96f89d (main) | PASS | PASS (Sonnet; 4 fixes) | Voice pilot. No intimacy beat. Terms tap-to-define via tools/build_reader.py. |
+| 2 | 2,856 | 3bb0a82 | PASS | PASS (Sonnet; 0 fixes) | Henri. Guarantee and advance. No intimacy beat. |
+| 3 | 3,039 | f6823f8 | PASS | PASS (Sonnet; 1 fix) | Camille. Signing; Lead Watchmaker. No intimacy beat. |
+| 4 | 3,101 | 46d5cb5 | PASS | PASS (Sonnet; 4 fixes) | Henri. Case blanks; insurer report. Tool-case beat. |
+| 5 | 3,012 | 960b882 | PASS | PASS (Sonnet; 0 fixes) | Camille. Breach; footage wiped; her terms. No intimacy beat. |
+| 6 | 2,870 | 14a9a55 | PASS | PASS (Sonnet; 1 nit fixed) | Henri. Estate over HQ; clean logs. No touch. |
+| 7 | 3,188 | 82ab49d | PASS | PASS (Sonnet; 1 nit fixed) | Camille. Espresso; shoulder/collarbone beat; note-for-note. |
+| 8 | 3,025 | dbe43cc | PASS | PASS (Sonnet; 0 fixes) | Henri. Monaco; smooths her answer (flaw seeded); Delacroix hook. |
+| 9 | 2,940 | 3f247d7 | PASS | PASS (Sonnet; 1 nit fixed) | Camille. Vault; Philippe question; suite-door near-miss 1/2. |
+| 10 | 2,975 | 1320520 | PASS | PASS (Sonnet; 4 fixes) | Henri. Domestic warmth; Gerber's call; Zurich booked. No touch. |
+| 11 | 3,008 | cbd71a5 | PASS | PASS (Sonnet; 1 fix) | Camille. 2 a.m. tuning fork; boundary named. Near-miss 2/2. |
+| 12 | 2,887 | 437fb2e | PASS | PASS (Sonnet; 6 fixes + canon fix) | Henri. Zurich order; specs leaked Wk 8; Delacroix launch Wk 30. Part 1 end. |
+
+## part_1_audit (after Ch.12)
+- Structural audit (Sonnet, state files + log only): no hard cap breached. Ambush 1 of 2 used. Near-miss 2 of 2 used: the Ch.16 breakthrough is due, no further deferrals.
+- Both narrator tells EXHAUSTED (Camille Ch.1/3/11; Henri Ch.2/4/12). Part 2 needs no tell; do not invent replacements without T.
+- POV blind test (Haiku, 12 x 500-word excerpts, names stripped): 12/12 attributed correctly. Confidence below 90 on Ch.6 (85), Ch.8 (85), Ch.9 (80), Ch.10 (75).
+- Carry into Part 2: Camille still doesn't know about Henri's trust/shares and advance; reopen the ring wire gap and hour note, Viktor's "number four", Édouard (off-page since Ch.7); Olivier stays unsuspected until Ch.15.
+- Later-mention props to track: shop bell a quarter tone low (Ch.5, 7), grandfather's tuning fork (Ch.11), four-year calendar wheel (Ch.10).

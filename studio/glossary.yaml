@@ -77,6 +77,47 @@ craft_terms:
     match: '\bblack[- ]polish'
     label: "black polish"
     gloss: "A polish so perfectly flat that the steel looks black from one angle and like a mirror from another."
+  case_blank:
+    match: '\bcase blanks?\b'
+    label: "case blank"
+    gloss: "A rough, unfinished watch case, shaped from metal but not yet polished or fitted to the watch inside."
+  governor:
+    match: '\bgovernors?\b'
+    label: "governor"
+    gloss: "A tiny spinning brake inside a repeater. It sets how fast the hammers strike, so the chime never rushes."
+  four_year_wheel:
+    match: '\bfour-year wheel\b'
+    label: "four-year wheel"
+    gloss: "The wheel in a perpetual calendar that turns once every four years. Notches of different depths tell the watch how long each month is, leap years included."
+  going_train:
+    match: '\bgoing train\b'
+    label: "going train"
+    gloss: "The chain of wheels that carries power from the mainspring to the hands. It is what keeps the watch running."
+  corrector:
+    match: '\bcorrectors?\b'
+    label: "corrector"
+    gloss: "A tiny recessed button on the side of a calendar watch, pressed with a pin to set the date or month by hand."
+  gauge:
+    match: '\bgauges?\b'
+    label: "gauge"
+    gloss: "The exact thickness of a wire. For a repeater's gong, a tiny change in thickness changes the note."
+  wire_drawing:
+    match: '\b(?:draw|draws|drew|drawn|drawing) (?:that |the )?wire\b'
+    label: "drawing wire"
+    gloss: "Making wire by pulling metal through smaller and smaller holes until it is exactly the thickness you want."
+  tuning_fork:
+    match: '\btuning forks?\b'
+    label: "tuning fork"
+    gloss: "A small two-pronged steel fork that rings one exact, steady note when struck. Watchmakers use it as a fixed reference when tuning a repeater's gongs."
+
+  draw_plate:
+    match: '\bdraw (?:plates?|bench(?:es)?)\b'
+    label: "draw plate"
+    gloss: "A hard steel plate pierced with a row of ever-smaller holes. Wire is pulled through them one after another, on a long draw bench, to make it thinner."
+  taper:
+    match: '\btaper(?:s|ed)?\b'
+    label: "taper"
+    gloss: "Wire drawn so it gets gradually thinner from one end to the other, instead of staying the same thickness all along."
 
 foreign_phrases:
   atelier:
