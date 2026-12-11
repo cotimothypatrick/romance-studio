@@ -126,6 +126,10 @@ craft_terms:
     match: '\bregulation\b'
     label: "regulation"
     gloss: "The last, slow job on a finished watch: adjusting it over days until it keeps time accurately in every position."
+  carve_out:
+    match: '\bcarve-outs?\b'
+    label: "carve-out"
+    gloss: "A legal document that sets one thing aside from a larger deal. Here, it confirms that Camille's ring design belongs only to her, not to Laurent or Viktor."
 
 foreign_phrases:
   atelier:
