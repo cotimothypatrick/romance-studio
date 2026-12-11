@@ -2,7 +2,7 @@
 """
 Zero-token deterministic prose linter for the Slow-Burn Romance Studio.
 Enforces Rule 1 (Hard Bans + Per-Chapter & Per-Book Frequency Caps) from lessons-learned.md,
-plus Reader Clarity (glossary terms explained on first use; no unregistered foreign phrases).
+plus Reader Clarity (no foreign word or phrase missing from studio/glossary.yaml).
 
 Usage:
     python3 scripts/lint_prose.py books/book-01/chapters/ch05.md
@@ -104,59 +104,17 @@ def find_matches_with_lines(text: str, pattern: str) -> List[Tuple[int, str]]:
     return matches
 
 
-def _paragraphs(text: str) -> List[Tuple[int, str]]:
-    """Split on blank lines; return (start_line, paragraph) pairs."""
-    out: List[Tuple[int, str]] = []
-    line = 1
-    for block in re.split(r"(\n\s*\n)", text):
-        if block.strip() and not re.fullmatch(r"\n\s*\n", block):
-            out.append((line + len(block) - len(block.lstrip("\n")) and line, block))
-        line += block.count("\n")
-    return out
-
-
 def check_reader_clarity(chapter_path: str, text: str, book_dir: str) -> List[str]:
-    """Craft terms and foreign phrases must be explained on first use in the book."""
+    """Every foreign word/phrase must be registered in glossary.yaml (so the reader page can define it)."""
     if yaml is None or not os.path.isfile(GLOSSARY_PATH):
         return ["[READER CLARITY] glossary.yaml or PyYAML missing; check not run."]
     with open(GLOSSARY_PATH, "r", encoding="utf-8") as gf:
         glossary = yaml.safe_load(gf) or {}
-    entries: Dict[str, Dict[str, object]] = {}
-    entries.update(glossary.get("craft_terms") or {})
     foreign = glossary.get("foreign_phrases") or {}
-    entries.update(foreign)
 
-    # Book order: earlier chapters first. A term first used in an earlier chapter is already explained.
-    earlier: List[str] = []
-    if book_dir and os.path.isdir(book_dir):
-        target_abs = os.path.abspath(chapter_path)
-        for path in sorted(glob.glob(os.path.join(book_dir, "ch*.md"))):
-            if os.path.abspath(path) == target_abs:
-                break
-            with open(path, "r", encoding="utf-8") as bf:
-                earlier.append(bf.read())
-    earlier_text = "\n".join(earlier)
-
+    # Craft terms no longer need an inline explanation: the reader page defines them on tap
+    # (tools/build_reader.py). Only unregistered foreign words/phrases fail the lint.
     failures: List[str] = []
-    paras = _paragraphs(text)
-    for key, cfg in entries.items():
-        pattern = re.compile(str(cfg["match"]), re.IGNORECASE)
-        if pattern.search(earlier_text):
-            continue
-        for i, (line_num, para) in enumerate(paras):
-            if para.lstrip().startswith("#"):
-                continue
-            if not pattern.search(para):
-                continue
-            # Same paragraph or the next 4 (dialogue paragraphs are short; banter can carry it).
-            window = "\n".join(p for _, p in paras[i : i + 5])
-            cues = [str(c).lower() for c in (cfg.get("cues") or [])]
-            if not any(c in window.lower() for c in cues):
-                failures.append(
-                    f"[READER CLARITY: unexplained first use] '{key}' near line {line_num}: "
-                    f"show what it means here (gloss: {cfg.get('gloss')})."
-                )
-            break
 
     # Foreign words/phrases not registered in the glossary.
     allow = {w.lower() for w in (glossary.get("allow") or [])}

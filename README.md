@@ -10,13 +10,14 @@ books/<slug>/
   01-premise.md  02-outline-original.md  03-outline.md (audited, YAML beat headers)
   04-chapter-log.md  05-outline-changelog.md
   voice-cards/  state/ (≤300-word state per chapter)  chapters/ (chNN.md)
-tools/         check_outline.py (zero-token outline gate)
+tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page)
 drafts/        text awaiting T's approval (e.g. Project Instructions)
 ```
 
 ## Gates
 - `python tools/check_outline.py books/<slug>/03-outline.md` — POV alternation, timeline vs calendar, null repeats, active decisions, ambush ≤2, near-miss ≤2, post-climax budget, chapter count, name near-duplicates.
-- `python studio/lint_prose.py books/<slug>/chapters/chNN.md --book-dir books/<slug>/chapters` — hard bans + frequency caps + first-use explanation of glossary terms and foreign phrases.
+- `python studio/lint_prose.py books/<slug>/chapters/chNN.md --book-dir books/<slug>/chapters` — hard bans + frequency caps + no unregistered foreign phrases (glossary terms are defined on tap in the reader page).
+- `python tools/build_reader.py books/<slug>/chapters/chNN.md -o <out>.html` — reader page with tap-to-define glossary words.
 
 Path note: the guardrails text says `canon/canon.yaml` and `scripts/lint_prose.py`; in this repo they live at `universe/canon.yaml` and `studio/lint_prose.py`.
 

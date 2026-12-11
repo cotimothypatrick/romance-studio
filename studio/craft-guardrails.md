@@ -36,7 +36,7 @@
 
 - **Physical Plausibility:** Verify prop size, weight, color, and character knowledge against canon/canon.yaml (e.g., no heavy wool coats pulled from canvas totes; no "just learned" amnesia on facts already known).
 
-- **Reader Clarity:** Explain every craft term and foreign phrase on its first use in the book, in the narrator's voice (see style-guide "Reader Clarity"). Keep foreign phrases rare and recurring. Register each in `studio/glossary.yaml`; `lint_prose.py` fails a chapter that introduces one without its explanation or uses an unregistered foreign phrase.
+- **Reader Clarity:** Register every craft term and foreign phrase in `studio/glossary.yaml`; the reader page (`tools/build_reader.py`) makes them tap-to-define. Don't define or translate inline unless it is natural in voice. Keep foreign phrases rare and recurring. `lint_prose.py` fails a chapter with an unregistered foreign word or phrase.
 
 ## 5. Voice Differentiation & Anti-Melodrama
 

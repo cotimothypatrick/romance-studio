@@ -1,105 +1,101 @@
-# Studio glossary: craft terms and foreign phrases the reader must be shown on first use.
-# Checked by studio/lint_prose.py (zero tokens).
+# Studio glossary: every craft term and foreign phrase the reader may not know.
+# tools/build_reader.py makes each match tappable in the reader page, with `gloss` as the pop-up.
+# studio/lint_prose.py fails a chapter that uses a foreign word/phrase not registered here.
 #
-# For each entry, the linter finds the FIRST use in the book (chapters in file order).
-# If that first use is in the chapter being linted, the same paragraph
-# (or one of the next 4 short paragraphs, so dialogue can carry it) must contain at least one of the `cues` (case-insensitive). The cues are words that
-# the explanation will naturally use; add a cue if a good explanation trips the check.
-#
-#   match: regex (case-insensitive) for the term
-#   gloss: what the reader needs to understand (for writers, never pasted into prose)
-#   cues:  words that show the explanation is on the page
+#   match: regex (case-insensitive, Python syntax) for the term in the prose
+#   label: name shown at the top of the pop-up (defaults to the key)
+#   gloss: the pop-up text, written for the reader (one or two plain sentences)
 #
 # Rule of thumb: if a term will appear only once, use plain words instead of adding it here.
 
 craft_terms:
   movement:
     match: '\bmovements?\b'
-    gloss: "the working insides of a watch, without its case"
-    cues: ["insides", "engine", "works", "without its case", "out of its case"]
+    label: "movement"
+    gloss: "The working insides of a watch: all the wheels and springs, before it goes into its case."
   minute_repeater:
     match: '\b(?:minute )?repeaters?\b'
-    gloss: "a watch that chimes the time aloud on tiny hammers and wires when you slide a lever"
-    cues: ["chime", "strikes the time", "out loud", "aloud"]
+    label: "minute repeater"
+    gloss: "A watch that chimes the time out loud on tiny hammers when you slide a lever: hours, then quarter hours, then minutes."
   gong:
     match: '\bgongs?\b'
-    gloss: "the coiled steel wire a repeater's hammer strikes to make its note"
-    cues: ["wire", "coil"]
+    label: "gong"
+    gloss: "The thin coil of steel wire inside a repeater. A tiny hammer strikes it to make each note."
   pegwood:
     match: '\bpegwood\b'
-    gloss: "a sharpened stick of soft wood watchmakers use to clean and nudge parts"
-    cues: ["stick", "wood"]
+    label: "pegwood"
+    gloss: "A sharpened stick of soft wood. Watchmakers use it to nudge and clean tiny parts without scratching them."
   regulator_clock:
     match: '\bregulator\b'
-    gloss: "a tall, precise pendulum clock a workshop sets its time by"
-    cues: ["pendulum", "clock"]
+    label: "regulator"
+    gloss: "A tall, very accurate pendulum clock. A workshop sets all its other clocks by it."
   loupe:
     match: '\bloupes?\b'
-    gloss: "a small magnifying lens worn in the eye socket"
-    cues: ["magnif", "lens", "in the eye", "eyepiece"]
+    label: "loupe"
+    gloss: "A small magnifying lens that watchmakers hold in one eye."
   lathe:
     match: '\blathes?\b'
-    gloss: "a tabletop machine that spins a part so it can be cut and shaped"
-    cues: ["spin", "cutter", "shave"]
+    label: "lathe"
+    gloss: "A tabletop machine that spins a part very fast so it can be cut and shaped by hand."
   ultrasonic_cleaner:
     match: '\bultrasonic\b'
-    gloss: "a bath that shakes dirt off parts with sound waves"
-    cues: ["bath", "sound", "shake", "dirt"]
+    label: "ultrasonic cleaner"
+    gloss: "A small steel bath that shakes dirt off watch parts using sound waves."
   out_of_true:
     match: '\b(?:out of true|runs? true|running true)\b'
-    gloss: "watchmaker's word for wobbling or off when it should be straight and exact"
-    cues: ["wobble", "straight", "exact", "off"]
+    label: "out of true"
+    gloss: "Watchmaker's talk. 'True' means perfectly straight and exact; 'out of true' means it wobbles or is slightly off."
   perpetual_calendar:
-    match: '\bperpetual\b'
-    gloss: "a watch that keeps the right date by itself, leap years included"
-    cues: ["leap", "date by itself", "keeps the date", "the right date"]
+    match: '\bperpetual(?: calendar)?\b'
+    label: "perpetual calendar"
+    gloss: "A watch that shows the right date by itself, even in short months and leap years."
   date_wheel:
     match: '\bdate wheel\b'
-    gloss: "the toothed wheel that turns the date over at midnight"
-    cues: ["tooth", "turns the date", "midnight"]
+    label: "date wheel"
+    gloss: "The toothed wheel that moves the date forward at midnight."
   balance_wheel:
     match: '\bbalance wheels?\b'
-    gloss: "the tiny wheel that swings back and forth to keep time; the watch's heartbeat"
-    cues: ["swing", "heartbeat", "tick", "keeps time"]
+    label: "balance wheel"
+    gloss: "The tiny wheel that swings back and forth inside a watch to keep time. The watch's heartbeat."
   hairspring:
     match: '\bhairsprings?\b'
-    gloss: "the coil of spring, finer than a hair, that makes the balance wheel swing"
-    cues: ["coil", "finer than a hair"]
+    label: "hairspring"
+    gloss: "A spiral spring finer than a hair. It makes the balance wheel swing back and forth."
   bridge:
     match: '\bbridges?\b(?! of (?:his|her|my|your|their) nose)'
-    gloss: "the shaped metal plates that hold the wheels in place on the movement"
-    cues: ["plate", "hold", "hold the wheels"]
+    label: "bridge"
+    gloss: "The small shaped metal plates that hold a watch's wheels in place."
   bevel:
     match: '\bbevel(?:s|ed|led|ing)?\b'
-    gloss: "a polished slanted edge filed by hand"
-    cues: ["edge", "slant", "angle"]
+    label: "bevel"
+    gloss: "A smooth, slanted edge polished by hand onto a part. It catches the light."
   rack:
     match: '\bracks?\b'
-    gloss: "the toothed lever in a repeater that counts out the hours as it strikes"
-    cues: ["toothed lever", "counts out"]
+    label: "rack"
+    gloss: "The small toothed lever in a repeater that counts out how many times the hammer should strike."
   black_polish:
     match: '\bblack[- ]polish'
-    gloss: "a polish so flat the steel looks black or like a mirror depending on the light"
-    cues: ["mirror", "looks black", "flat"]
+    label: "black polish"
+    gloss: "A polish so perfectly flat that the steel looks black from one angle and like a mirror from another."
 
 foreign_phrases:
   atelier:
     match: '\batelier\b'
-    gloss: "workshop"
-    cues: ["workshop", "shop"]
+    label: "atelier"
+    gloss: "French for workshop."
   grand_pere:
     match: 'grand-p[èe]re'
-    gloss: "Grandpa"
-    cues: ["grandfather", "grandpa"]
+    label: "Grand-père"
+    gloss: "French for Grandpa."
   ma_puce:
     match: '\bma puce\b'
-    gloss: "literally 'my flea'; a French pet name"
-    cues: ["flea"]
+    label: "ma puce"
+    gloss: "French pet name, a bit like 'sweetie'. Literally 'my flea'."
   monsieur:
     match: '\bmonsieur\b'
-    gloss: "Mr. / sir"
-    cues: ["mr", "sir", "monsieur"]   # widely understood; registered so the foreign check knows it
+    label: "Monsieur"
+    gloss: "French for Mr. or sir."
 
 # Words the foreign-phrase check should never flag (accented or French-looking but fine).
 # Character names come from universe/canon.yaml name_registry automatically.
-allow: ["Genève", "Rochat", "Laurent", "Vendôme", "Lémanique", "Delacroix", "von", "Berg", "tock"]
+allow: [Genève, Rochat, Laurent, Vendôme, Lémanique, Delacroix, von, Berg, tock]

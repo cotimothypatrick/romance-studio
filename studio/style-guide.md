@@ -18,9 +18,10 @@
 
 - **Behavioral Realism & Attentiveness (Round 5 Rule):** Never sacrifice believable, thoughtful character behavior for a cute beat. If a practical problem comes up (e.g., an umbrella in the trunk during a downpour), a romantic lead must react with genuine care and common sense—passivity or obliviousness breaks immersion immediately.
 
-- **Reader Clarity: Craft Terms (T's reader, 2026-12-11):** The reader is not a watchmaker. The first time a craft term appears in the book (lathe, movement, loupe, hairspring, etc.), show what it is or does in the narrator's own voice, in a clause or a line of banter: "the lathe, a tabletop spinning cutter that shaves brass thinner than a hair." After that first use, use it freely. Henri is a useful outsider: Camille can explain things to him without it feeling like a lecture. Prefer plain words ("the little toothed lever") over a term that will only appear once. Every recurring term goes in `studio/glossary.yaml`.
-
-- **Reader Clarity: Foreign Phrases:** Make the meaning of any French (or other) phrase clear on first use, either from the reply or action around it, or with a dry inline translation in the narrator's voice ("*Ma puce.* My flea. Grand-père's idea of affection."). Keep foreign phrases rare and recurring, so the reader learns a small set instead of meeting new ones every chapter. Every phrase goes in `studio/glossary.yaml`.
+- **Reader Clarity: Tap-to-Define (T's reader, revised 2026-12-11):** The reader is not a watchmaker and doesn't speak French, but she found inline explanations heavy-handed. So the prose stays clean and the **reader page** explains: every craft term and foreign phrase must be registered in `studio/glossary.yaml`, and `tools/build_reader.py` turns each one into a tappable word with a pop-up definition. In the prose itself:
+  - Don't stop the scene to define a term or translate a phrase. Explain only when it is natural in the narrator's voice or in banter (Camille explaining something to Henri is fine; Camille explaining it to the reader is not).
+  - Prefer plain words ("the screw heads") over a technical term that would appear only once.
+  - Keep foreign phrases rare and recurring, so the reader meets a small set again and again rather than new ones every chapter.
 
 ## 2. Scene-by-Scene Prose Rules
 
