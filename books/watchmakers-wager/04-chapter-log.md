@@ -19,13 +19,13 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | jam-jar balance wheel "Pay attention" | 1 | |
 | Henri's own loupe | 1 | |
 | Henri's steel watch (unidentified) | 1 | |
-| 31 mm minute repeater, short hour note | 1 | |
+| 31 mm minute repeater, short hour note | 1 | 3 |
 
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
 | phrase | chapters |
 |---|---|
 | five years (Camille's hidden finishing) | 1, 2 |
-| Camille tell: sets something down before a true line (max 3) | 1 |
+| Camille tell: sets something down before a true line (max 3) | 1, 3 |
 | Henri tell: squares something already square (max 3) | 2 |
 
 ## locked_chapters

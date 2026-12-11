@@ -81,6 +81,10 @@ craft_terms:
     match: '\bcase blanks?\b'
     label: "case blank"
     gloss: "A rough, unfinished watch case, shaped from metal but not yet polished or fitted to the watch inside."
+  governor:
+    match: '\bgovernors?\b'
+    label: "governor"
+    gloss: "A tiny spinning brake inside a repeater. It sets how fast the hammers strike, so the chime never rushes."
 
 foreign_phrases:
   atelier:
