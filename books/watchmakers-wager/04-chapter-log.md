@@ -34,3 +34,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 1 | 3,424 | b96f89d (main) | PASS | PASS (Sonnet; 4 fixes) | Voice pilot. No intimacy beat. Terms tap-to-define via tools/build_reader.py. |
 | 2 | 2,856 | 3bb0a82 | PASS | PASS (Sonnet; 0 fixes) | Henri. Guarantee and advance. No intimacy beat. |
 | 3 | 3,039 | f6823f8 | PASS | PASS (Sonnet; 1 fix) | Camille. Signing; Lead Watchmaker. No intimacy beat. |
+| 4 | 3,101 | 46d5cb5 | PASS | PASS (Sonnet; 4 fixes) | Henri. Case blanks; insurer report. Tool-case beat. |
