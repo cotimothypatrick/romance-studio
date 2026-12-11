@@ -130,6 +130,10 @@ craft_terms:
     match: '\bcarve-outs?\b'
     label: "carve-out"
     gloss: "A legal document that sets one thing aside from a larger deal. Here, it confirms that Camille's ring design belongs only to her, not to Laurent or Viktor."
+  key_person_clause:
+    match: '\bkey-person clause\b'
+    label: "key-person clause"
+    gloss: "A line in a contract that names one person as essential. Here, it names Camille as lead watchmaker: if she is taken off the job, Viktor may cancel the whole commission the same day."
 
 foreign_phrases:
   atelier:
@@ -148,6 +152,10 @@ foreign_phrases:
     match: '\bmonsieur\b'
     label: "Monsieur"
     gloss: "French for Mr. or sir."
+  mademoiselle:
+    match: '\bmademoiselle\b'
+    label: "Mademoiselle"
+    gloss: "French for Miss. A polite, slightly formal way to address a young woman."
 
 # Words the foreign-phrase check should never flag (accented or French-looking but fine).
 # Character names come from universe/canon.yaml name_registry automatically.
