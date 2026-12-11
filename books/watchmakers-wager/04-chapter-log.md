@@ -42,3 +42,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 9 | 2,940 | 3f247d7 | PASS | PASS (Sonnet; 1 nit fixed) | Camille. Vault; Philippe question; suite-door near-miss 1/2. |
 | 10 | 2,975 | 1320520 | PASS | PASS (Sonnet; 4 fixes) | Henri. Domestic warmth; Gerber's call; Zurich booked. No touch. |
 | 11 | 3,008 | cbd71a5 | PASS | PASS (Sonnet; 1 fix) | Camille. 2 a.m. tuning fork; boundary named. Near-miss 2/2. |
+| 12 | 2,887 | 437fb2e | PASS | PASS (Sonnet; 6 fixes + canon fix) | Henri. Zurich order; specs leaked Wk 8; Delacroix launch Wk 30. Part 1 end. |
