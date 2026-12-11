@@ -6,7 +6,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 <!-- one line per physical beat, with chapter: e.g. "Ch.7 shoulder steady + brass dust off collarbone" -->
 - Ch.4 fingers brush over tool-case clasp (USED)
 - Ch.7 hand steadies shoulder; brushes brass dust from collarbone (USED)
-- Ch.9 hand at small of back at suite door (planned)
+- Ch.9 hand at small of back at suite door, lingers to waist, one thumb stroke (USED, near-miss 1/2)
 - Ch.11 hand over hers on tuning fork to stop its ring (planned)
 - Ch.14 kisses her knuckles (planned)
 - Ch.18 kiss against doorframe, broken by banter (planned)
