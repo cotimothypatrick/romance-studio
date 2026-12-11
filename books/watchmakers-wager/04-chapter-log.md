@@ -36,3 +36,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 3 | 3,039 | f6823f8 | PASS | PASS (Sonnet; 1 fix) | Camille. Signing; Lead Watchmaker. No intimacy beat. |
 | 4 | 3,101 | 46d5cb5 | PASS | PASS (Sonnet; 4 fixes) | Henri. Case blanks; insurer report. Tool-case beat. |
 | 5 | 3,012 | 960b882 | PASS | PASS (Sonnet; 0 fixes) | Camille. Breach; footage wiped; her terms. No intimacy beat. |
+| 6 | 2,870 | 14a9a55 | PASS | PASS (Sonnet; 1 nit fixed) | Henri. Estate over HQ; clean logs. No touch. |
