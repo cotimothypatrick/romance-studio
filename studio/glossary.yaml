@@ -118,6 +118,14 @@ craft_terms:
     match: '\btaper(?:s|ed)?\b'
     label: "taper"
     gloss: "Wire drawn so it gets gradually thinner from one end to the other, instead of staying the same thickness all along."
+  suspended_ring:
+    match: '\bsuspended(?: inner)?(?: acoustic)? rings?\b'
+    label: "suspended ring"
+    gloss: "Camille's own design: a small metal ring that floats inside the case on three tiny posts, with the gongs fixed to it. Because the case barely touches it, the chime rings clearer and longer and the case can be made thin."
+  regulation:
+    match: '\bregulation\b'
+    label: "regulation"
+    gloss: "The last, slow job on a finished watch: adjusting it over days until it keeps time accurately in every position."
 
 foreign_phrases:
   atelier:
