@@ -4,7 +4,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 
 ## used_intimacy_beats
 <!-- one line per physical beat, with chapter: e.g. "Ch.7 shoulder steady + brass dust off collarbone" -->
-- Ch.4 fingers brush over tool case (planned)
+- Ch.4 fingers brush over tool-case clasp (USED)
 - Ch.7 hand steadies shoulder; brushes brass dust from collarbone (planned)
 - Ch.9 hand at small of back at suite door (planned)
 - Ch.11 hand over hers on tuning fork to stop its ring (planned)
@@ -26,7 +26,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 |---|---|
 | five years (Camille's hidden finishing) | 1, 2 |
 | Camille tell: sets something down before a true line (max 3) | 1, 3 |
-| Henri tell: squares something already square (max 3) | 2 |
+| Henri tell: squares something already square (max 3) | 2, 4 |
 
 ## locked_chapters
 | ch | words | commit (save point) | lint | continuity | notes |
