@@ -129,7 +129,7 @@ def check_reader_clarity(chapter_path: str, text: str, book_dir: str) -> List[st
 
     seen = set()
     for m in ACCENT_WORD.finditer(text):
-        word = m.group(0)
+        word = re.sub(r"['’]s$", "", m.group(0))  # possessive of an allowed name is fine
         if len(word) < 2 or word.lower() in allow or registered(word) or word.lower() in seen:
             continue
         seen.add(word.lower())
