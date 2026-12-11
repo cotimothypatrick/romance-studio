@@ -7,7 +7,7 @@
 - Bank letter: one figure, June deadline, unresolved. Shop months from closing.
 
 ## Characters: emotional state and active goal
-- Camille: hands steady, voice not. Goal: find the hour-note and ring gaps. Calls Henri glacial-seeming; doesn't yet know he knew her work.
+- Camille: hands steady, voice not. Goal: find the hour-note and ring gaps. Finds Henri glacial; unaware he knew her work.
 - Henri: composed, unreadable. Goal: assess a possible Chime for a collector. Needs one to two weeks at Laurent.
 - Édouard: wry, deflecting, handing the work to Camille. Eyes finished.
 
