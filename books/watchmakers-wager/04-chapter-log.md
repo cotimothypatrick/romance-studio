@@ -7,7 +7,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.4 fingers brush over tool-case clasp (USED)
 - Ch.7 hand steadies shoulder; brushes brass dust from collarbone (USED)
 - Ch.9 hand at small of back at suite door, lingers to waist, one thumb stroke (USED, near-miss 1/2)
-- Ch.11 hand over hers on tuning fork to stop its ring (planned)
+- Ch.11 hand closes over hers on tuning-fork stem to stop its ring; mouth a breath away; she stops it (USED, near-miss 2/2)
 - Ch.14 kisses her knuckles (planned)
 - Ch.18 kiss against doorframe, broken by banter (planned)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
@@ -25,7 +25,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | phrase | chapters |
 |---|---|
 | five years (Camille's hidden finishing) | 1, 2 |
-| Camille tell: sets something down before a true line (max 3) | 1, 3 |
+| Camille tell: sets something down before a true line (max 3) | 1, 3, 11 (EXHAUSTED) |
 | Henri tell: squares something already square (max 3) | 2, 4 |
 
 ## locked_chapters

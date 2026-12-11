@@ -105,6 +105,10 @@ craft_terms:
     match: '\b(?:draw|draws|drew|drawn|drawing) (?:that |the )?wire\b'
     label: "drawing wire"
     gloss: "Making wire by pulling metal through smaller and smaller holes until it is exactly the thickness you want."
+  tuning_fork:
+    match: '\btuning forks?\b'
+    label: "tuning fork"
+    gloss: "A small two-pronged steel fork that rings one exact, steady note when struck. Watchmakers use it as a fixed reference when tuning a repeater's gongs."
 
 foreign_phrases:
   atelier:
