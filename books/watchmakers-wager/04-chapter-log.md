@@ -5,7 +5,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## used_intimacy_beats
 <!-- one line per physical beat, with chapter: e.g. "Ch.7 shoulder steady + brass dust off collarbone" -->
 - Ch.4 fingers brush over tool-case clasp (USED)
-- Ch.7 hand steadies shoulder; brushes brass dust from collarbone (planned)
+- Ch.7 hand steadies shoulder; brushes brass dust from collarbone (USED)
 - Ch.9 hand at small of back at suite door (planned)
 - Ch.11 hand over hers on tuning fork to stop its ring (planned)
 - Ch.14 kisses her knuckles (planned)
@@ -15,7 +15,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## prop_mentions  (full description once, then max 2 more)
 | prop | intro ch | later mentions |
 |---|---|---|
-| ring prototype (bronze stand-in, three wires, 11 s) | 1 | |
+| ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7 |
 | jam-jar balance wheel "Pay attention" | 1 | |
 | Henri's own loupe | 1 | |
 | Henri's steel watch (unidentified) | 1 | |
