@@ -22,4 +22,4 @@ drafts/        text awaiting T's approval (e.g. Project Instructions)
 Path note: the guardrails text says `canon/canon.yaml` and `scripts/lint_prose.py`; in this repo they live at `universe/canon.yaml` and `studio/lint_prose.py`.
 
 ## Versioning
-One commit per locked chapter, tagged `<slug>-chNN-locked`. Revisions branch from the tag. Canon changes get their own commit.
+One commit per locked chapter; its SHA is recorded in `04-chapter-log.md` as the save point (no tags). Revisions branch from that commit. Canon changes get their own commit. The drafting thread merges its own work to main at each Part boundary.

@@ -28,6 +28,6 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | Camille tell: sets something down before a true line (max 3) | 1 |
 
 ## locked_chapters
-| ch | words | git tag | lint | continuity | notes |
+| ch | words | commit (save point) | lint | continuity | notes |
 |---|---|---|---|---|---|
-| 1 | 3,424 | watchmakers-wager-ch01-locked | PASS | PASS (Sonnet; 4 fixes) | Voice pilot. No intimacy beat. Terms tap-to-define via tools/build_reader.py. |
+| 1 | 3,424 | b96f89d (main) | PASS | PASS (Sonnet; 4 fixes) | Voice pilot. No intimacy beat. Terms tap-to-define via tools/build_reader.py. |
