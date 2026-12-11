@@ -53,3 +53,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Voice pass (Opus, narration only) on Ch.6, 8, 9, 10: commit accac9e. Retest: 11/12 correct. Ch.8 95, Ch.6 88, Ch.10 85; Ch.9 misattributed (Henri, 65; its middle window is mostly Henri's dialogue). Ch.5 dropped to 80 on a reshuffle. Escalated to T (gate failed twice).
 - Ch.9 second pass: commit 2b9e637. Retest (Ch.5, 6, 9, 10 shuffled): 4/4 correct; Ch.6 92, Ch.10 94, Ch.5 92, Ch.9 85. T chose to continue to Part 2.
 | 13 | 3,019 | 5293294 | PASS | PASS (Sonnet; 1 fix) | Camille. Delacroix proof; ring platform; 16-week sprint proposed. |
+| 14 | 2,939 | 790bf67 | PASS | PASS (Sonnet; 1 fix) | Henri. Wager committed; IP carve-out; knuckle kiss. |
