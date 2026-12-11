@@ -1,0 +1,148 @@
+# Studio canon bible. Checked by the pre-draft gate before EVERY chapter.
+# Rule: a chapter may never contradict this file. If the story needs a change,
+# change canon first (its own commit), then draft.
+# Field status: locked = from the approved outline; proposed = added in setup, editable.
+
+studio_rules:
+  name_uniqueness: studio_wide   # stricter than the guardrail: no reused first names across ANY book she reads
+  near_duplicate_check: true     # flag first names sharing 5+ leading letters (Philip/Philippe)
+
+# --------------------------------------------------------------------------
+# Universe 1: prior NYC books (read-only; seeded from lessons-learned.md)
+# --------------------------------------------------------------------------
+universes:
+  nyc_sterling:
+    books: [unnoticed, after_hours_v2]
+    status: archived_reference
+    known_contradictions: "See studio/reference/lessons-learned.md section 3. Do not write spinoffs here until reconciled."
+    timeline:
+      - {event: "Grant's father dies", grant_age: 14}
+      - {event: "Grant meets Theo at college", grant_age: 18}
+      - {event: "Grant & Kate wedding", date: "May 17"}
+    locations:
+      ashworth_tower: {neighborhood: "Hudson Yards (West 30s)", exec_floor: 74, company_type: "hospitality, no trading floor"}
+
+  geneva_horology:
+    books: [watchmakers_wager]
+    status: active
+
+# --------------------------------------------------------------------------
+# Book: The Watchmaker's Wager
+# --------------------------------------------------------------------------
+watchmakers_wager:
+  calendar:
+    status: proposed
+    story_year: 2027
+    week_1_starts: "2027-03-01"        # Monday. Week N starts week_1 + 7*(N-1) days.
+    month_rule: "Month M = Weeks 4M-3 .. 4M (36-week contract calendar, not real months)"
+    key_dates:
+      signing_week_3: "2027-03-15"
+      breach_week_8_night: "2027-04-21"       # Wed night; alarm trips
+      olivier_log_wipe: "2027-04-19"          # two days before the breach
+      monaco_week_12: "2027-05-17"            # late May: harbor season, warm evenings
+      zurich_trip_week_17: "2027-06-21"
+      paris_checkin_week_24: "2027-08-09"     # August Paris: half-empty city, hot
+      delacroix_launch_week_30: "2027-09-20"
+      board_vote_triggered: "2027-09-20"
+      pavilion_inspection_week_32: "2027-10-04"
+      vendome_unveiling_week_36: "2027-11-04"   # Thursday evening
+      board_meeting: "2027-11-05"               # day after Paris, Geneva
+      resolution_ch35: "early December 2027"
+      epilogue: "November 2028, Geneva horology prize night"
+    seasons: {weeks_1_4: "early spring, cold", weeks_12: "late spring", weeks_17_26: "summer", weeks_30_36: "autumn, short days by Week 36"}
+
+  characters:
+    camille_rochat: {age: 29, role: "Lead Watchmaker, Rochat Atelier", pov: odd_chapters, bench_years_secret: 5, ring_sketch_years: 3, status: locked}
+    henri_laurent: {age: 36, role: "CEO, Laurent Group", pov: even_chapters_and_epilogue, status: locked}
+    edouard_rochat: {age: 78, born: 1949, role: "Camille's grandfather; built the twelve Rochat Chimes c. 1984", eyesight: failing, status: locked}
+    philippe_laurent: {age: 67, role: "Henri's father; chairman, controls the family block", status: "age proposed"}
+    olivier_marchand: {age: 51, role: "VP Operations & Risk, Laurent Group (hence risk-server access)", status: "title proposed"}
+    viktor_von_berg: {age: 71, role: "billionaire collector, commissioner", status: "age proposed"}
+    eleonore_von_berg: {age: 38, role: "Viktor's daughter; runs his collection office", status: "age proposed"}
+    lukas: {surname: Brandt, role: "Henri's PERSONAL security chief (paid by Henri, ex-Laurent head of security; audits Laurent systems under CEO authority)", status: "surname proposed"}
+    mireille: {surname: Favre, role: "Henri's longtime housekeeper, Lake Geneva estate", status: "surname proposed"}
+    # Minor roles named in setup (proposed; rename freely before Ch.1):
+    anselm_gerber: {role: "Zurich chime-wire drawer, Rochat's supplier for 30 years; only artisan who draws the gauge"}
+    ruth_imboden: {role: "Basel metallurgist who cuts the inner alloy ring off-ledger"}
+    bastien_ferrand: {role: "Director, Maison Delacroix"}
+    sabine_kessler: {role: "Laurent board ethics chair (receives Henri's disclosure, Ch.22)"}
+
+  entities:
+    laurent_group: {type: "Geneva luxury watch group", family_stake: "52% combined; Henri's personal block is the swing block", relationship_to_rochat: "has outsourced high-complication servicing to Rochat for 15+ years (source of the repair logs)"}
+    rochat_atelier: {type: "small Geneva repair atelier", state_at_open: "months from closing", never_closes: true}
+    maison_delacroix: {type: "rival Geneva house", launch_week: 30}
+    insurer: {name: "Lémanique Assurances (fictional)", report_contents: "lock/alarm audit AND insured-asset inventory naming Édouard's 1984 notebook and its drawer"}
+
+  contract:
+    value_chf: 15000000
+    commissioned_design: "13th Rochat Chime, built to Édouard's 1984 chime architecture"   # makes the switch a real breach risk
+    key_person_clause: "Camille named Lead Watchmaker; removing her lets Viktor cancel same day"
+    cancellation_rider: "zero tolerance; Viktor may cancel for any material deviation from commissioned design"
+    milestones: {monaco: 12, paris_checkin: 24, delivery_unveiling: 36}
+    payment: "full on delivery"
+    guarantee: "Henri's personal shares held in trust; forfeited to Viktor on Laurent-side default"
+    ip: "Camille's private platform remains solely hers (reconfirmed by Henri's carve-out license, Ch.14)"
+    split_on_delivery: "proposed: Rochat receives a fixed bench fee large enough to clear all Rochat creditors"
+
+  props:
+    notebook_1984: {owner: Édouard, location_until_wk8: "workshop drawer", location_from_wk8: "bank vault", key_fact: "margin revision for an unbuilt 13th watch exists ONLY here"}
+    drawings_1984_basic: {given_to: Laurent, week: 3, purpose: "rough outer case blanks only; contains no chime spec"}
+    case_blanks: {delivered_week: 6, by: Henri}
+    alloy_ring: {cut_week: 21, by: ruth_imboden, paid_by: "Henri, by trading a vintage watch from his vault"}
+    bare_test_movement: {first_struck: "Ch.23, Week 29", fate: "hand-cased in plain brushed steel for Henri (epilogue)"}
+    masters_punch: {from: Édouard, to: Camille, chapter: 23}
+    debt_release: {signed: "Ch.28", handed_over: "Ch.29"}
+
+  knowledge_ledger:   # who knows what, from when (prevents "just learned" amnesia)
+    - {fact: "Camille is the real master", henri_knows_from: "before Ch.1", viktor_from: "Ch.3"}
+    - {fact: "Delacroix has the notebook specs", henri_from: "Ch.12", camille_from: "Ch.13"}
+    - {fact: "Olivier is the leak", henri_suspects: "Ch.15", proven: "Ch.22"}
+    - {fact: "design switch", eleonore_from: "Ch.27", viktor_from: "Ch.32", olivier_infers: "Ch.18 (Basel trace)", delacroix_from: "via Olivier, after Ch.22"}
+    - {fact: "board vote", henri_from: "Ch.24", camille_from: "Ch.25 (Henri tells her)"}
+
+# --------------------------------------------------------------------------
+# Studio-wide name registry (first names). Check before naming ANYONE.
+# --------------------------------------------------------------------------
+name_registry:
+  # nyc_sterling
+  Grant: unnoticed
+  Kate: unnoticed
+  Theo: after_hours
+  Chloe: after_hours
+  Arthur: after_hours (Arthur Lawson)
+  Sal: "deli owner (Unnoticed) AND doorman (After Hours) - existing collision"
+  Marcus: "nurse Marcus Webb AND driver (After Hours) - existing collision"
+  Julian: after_hours (Julian Vance)
+  Martin: after_hours (Dr. Martin Halvorsen)
+  Simon: after_hours (Simon Whitmore)
+  Richard: after_hours (Dr. Richard Park)
+  Philip: after_hours (Philip Mercer)
+  Evelyn: after_hours (Evelyn Marsh)
+  Graham: after_hours (Graham Hollis)
+  Margaret: after_hours (Margaret Sterling)
+  Tessa: after_hours
+  Gus: after_hours
+  Bernadette: after_hours
+  Vivienne: unnoticed
+  Helena: unnoticed
+  Grace: unnoticed
+  Daniel: unnoticed
+  Charles: unnoticed
+  Rafael: unnoticed (Avelar)
+  Nora: unnoticed
+  Owen: unnoticed
+  Sam: after_hours
+  # watchmakers_wager
+  Camille: watchmakers_wager
+  Henri: watchmakers_wager
+  Édouard: watchmakers_wager
+  Philippe: "watchmakers_wager - NEAR-DUPLICATE of Philip (After Hours). Open decision."
+  Olivier: watchmakers_wager
+  Viktor: watchmakers_wager
+  Eléonore: watchmakers_wager
+  Lukas: watchmakers_wager
+  Mireille: watchmakers_wager
+  Anselm: watchmakers_wager
+  Ruth: watchmakers_wager
+  Bastien: watchmakers_wager
+  Sabine: watchmakers_wager

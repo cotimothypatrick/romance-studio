@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""
+Zero-token deterministic prose linter for the Slow-Burn Romance Studio.
+Enforces Rule 1 (Hard Bans + Per-Chapter & Per-Book Frequency Caps) from lessons-learned.md.
+
+Usage:
+    python3 scripts/lint_prose.py books/book-01/chapters/ch05.md
+    python3 scripts/lint_prose.py books/book-01/chapters/ch05.md --book-dir books/book-01/chapters
+
+Exit codes:
+    0 -> STATUS: PASS
+    1 -> STATUS: FAIL (prints exact line numbers, matches, and cap violations)
+"""
+
+import argparse
+import glob
+import os
+import re
+import sys
+from typing import Dict, List, Tuple
+
+HARD_BANS: List[Tuple[str, str]] = [
+    ("breath_holding", r"(?i)breath (?:i|she|he) didn'?t (?:realize|know) (?:i|she|he) (?:was|'ve been) holding"),
+    ("temperature_drop", r"(?i)(?:temperature|air) drops? (?:ten|twenty|\d+) degrees"),
+    ("silence_stone", r"(?i)silence (?:drops|slams down) like a stone"),
+    ("without_raising_voice", r"(?i)without raising (?:my|his|her) voice"),
+    ("melodrama_cliche", r"(?i)burned down to ash|shattered my breath"),
+    ("intimacy_cliche", r"(?i)straight over the edge"),
+    ("razor_modifier", r"(?i)\brazor-(?:sharp|dry|clean|thin|smooth|polite)\b"),
+    ("shiver_spine", r"(?i)shiver down (?:my|her|his) spine"),
+    ("electricity_coursed", r"(?i)electricity coursed through"),
+]
+
+CAP_RULES: Dict[str, Dict[str, object]] = {
+    "rib_sternum_emotion": {
+        "pattern": r"(?i)(?:behind|under) (?:my|his|her) (?:ribs|sternum)",
+        "max_per_chapter": 1,
+        "max_per_book": 3,
+    },
+    "jaw_tell": {
+        "pattern": r"(?i)jaw tightens|muscle (?:jumps|ticks) (?:along|in) (?:his|her) jaw",
+        "max_per_chapter": 1,
+        "max_per_book": 4,
+    },
+    "mouth_corner_smile": {
+        "pattern": r"(?i)corner of (?:his|her|my) mouth (?:curves|moves|twitches|kicks)",
+        "max_per_chapter": 1,
+        "max_per_book": 4,
+    },
+    "pulse_vitals": {
+        "pattern": r"(?i)pulse (?:jumps|kicks|hammers|races)|beats (?:a|per) minute",
+        "max_per_chapter": 1,
+        "max_per_book": 4,
+    },
+    "exact_second_counts": {
+        "pattern": r"(?i)\b(?:two|three|four|five|six) full seconds\b",
+        "max_per_chapter": 1,
+        "max_per_book": 3,
+    },
+    "throat_works": {
+        "pattern": r"(?i)throat works once",
+        "max_per_chapter": 1,
+        "max_per_book": 2,
+    },
+    "triadic_negation": {
+        "pattern": r"(?i)(?:^|[.!?]\s+)(?:No|Zero) [^.!?]{2,35}\.\s+(?:No|Zero) [^.!?]{2,35}\.\s+(?:No|Zero) ",
+        "max_per_chapter": 1,
+        "max_per_book": 2,
+    },
+    "dialogue_crutches": {
+        "pattern": r'(?i)"(?:For the record|Fair enough|Let me guess|Understood|Lead the way)[,.]',
+        "max_per_chapter": 1,
+        "max_per_book": 5,
+    },
+}
+
+
+def find_matches_with_lines(text: str, pattern: str) -> List[Tuple[int, str]]:
+    matches: List[Tuple[int, str]] = []
+    regex = re.compile(pattern)
+    for match in regex.finditer(text):
+        line_num = text.count("\n", 0, match.start()) + 1
+        matches.append((line_num, match.group(0).strip()))
+    return matches
+
+
+def lint_chapter(chapter_path: str, book_dir: str = "") -> int:
+    if not os.path.isfile(chapter_path):
+        print(f"ERROR: File not found: {chapter_path}", file=sys.stderr)
+        return 2
+
+    with open(chapter_path, "r", encoding="utf-8") as f:
+        text = f.read()
+
+    failures: List[str] = []
+
+    # 1. Check Hard Bans
+    for name, pattern in HARD_BANS:
+        hits = find_matches_with_lines(text, pattern)
+        for line_num, snippet in hits:
+            failures.append(f"[HARD BAN: {name}] Line {line_num}: \"{snippet}\"")
+
+    # 2. Check Per-Chapter Caps
+    chapter_counts: Dict[str, int] = {}
+    for name, cfg in CAP_RULES.items():
+        pattern = str(cfg["pattern"])
+        max_ch = int(cfg["max_per_chapter"])
+        hits = find_matches_with_lines(text, pattern)
+        chapter_counts[name] = len(hits)
+        if len(hits) > max_ch:
+            details = ", ".join(f"L{ln}: \"{snip}\"" for ln, snip in hits)
+            failures.append(
+                f"[CHAPTER CAP EXCEEDED: {name}] Found {len(hits)} (max {max_ch}/ch) -> {details}"
+            )
+
+    # 3. Check Per-Book Caps (if --book-dir provided)
+    if book_dir and os.path.isdir(book_dir):
+        chapter_files = sorted(glob.glob(os.path.join(book_dir, "ch*.md")))
+        target_abs = os.path.abspath(chapter_path)
+        if target_abs not in [os.path.abspath(p) for p in chapter_files]:
+            chapter_files.append(chapter_path)
+
+        for name, cfg in CAP_RULES.items():
+            if chapter_counts.get(name, 0) == 0:
+                continue  # Only fail this chapter if it actually adds to the count
+            pattern = str(cfg["pattern"])
+            max_book = int(cfg["max_per_book"])
+            total = 0
+            for path in chapter_files:
+                with open(path, "r", encoding="utf-8") as bf:
+                    total += len(re.findall(pattern, bf.read()))
+            if total > max_book:
+                failures.append(
+                    f"[BOOK CAP EXCEEDED: {name}] Cumulative book total is {total} (max {max_book}/book); replace instance in {os.path.basename(chapter_path)}."
+                )
+
+    if failures:
+        print("STATUS: FAIL")
+        for item in failures:
+            print(f"- {item}")
+        return 1
+
+    print("STATUS: PASS")
+    return 0
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Zero-token regex prose linter for Slow-Burn Romance Studio.")
+    parser.add_argument("chapter_file", help="Path to the chapter markdown file to lint.")
+    parser.add_argument(
+        "--book-dir",
+        default="",
+        help="Optional path to the book's chapters/ directory to enforce cumulative per-book caps.",
+    )
+    args = parser.parse_args()
+    sys.exit(lint_chapter(args.chapter_file, args.book_dir))
+
+
+if __name__ == "__main__":
+    main()

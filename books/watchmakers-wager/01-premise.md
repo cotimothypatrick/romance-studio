@@ -1,0 +1,7 @@
+# The Watchmaker's Wager — Premise (locked)
+
+Four decades ago, Édouard Rochat (78) built twelve legendary chiming watches famous across Geneva for their pure, lingering sound—before failing eyesight stopped him from making new pieces, leaving Rochat Atelier a quiet, cash-strapped repair shop. Nobody outside the shop knows his soft-spoken granddaughter, Camille (29), has been doing the real masterwork behind his bench for five years—or that she has spent three years quietly sketching and bench-prototyping a suspended inner acoustic ring that makes a thin watch chime clearer and longer than anyone thought possible. When billionaire collector Viktor von Berg commissions a CHF 15M one-of-a-kind Laurent × Rochat "13th Rochat Chime," Édouard refuses to lend his name unless Camille leads the bench—and Henri Laurent (36, glacial CEO of Laurent Group) backs the deal because he already knows she is the real genius. When his conservative father (Philippe) refuses to risk company money on an unknown granddaughter, Henri locks his personal shares (the swing block of the Laurent family's 52% controlling majority) in trust as a CHF 15M guarantee to Viktor and advances Rochat repayable operating funds out of his own pocket.
+
+**Tropes:** workplace / high-stakes career, forced proximity (security relocation), grumpy-stoic protector × quiet observant heroine, public territorial defense.
+
+**Heroine archetype for this book:** quiet, observant, grounded (the Kate lane, not the Chloe lane).
