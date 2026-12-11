@@ -10,6 +10,7 @@ books/<slug>/
   01-premise.md  02-outline-original.md  03-outline.md (audited, YAML beat headers)
   04-chapter-log.md  05-outline-changelog.md
   voice-cards/  state/ (≤300-word state per chapter)  chapters/ (chNN.md)
+  beats/        partN.md: scene beats per chapter (one Sonnet pass per Part, canon/timeline pre-checked); goes in the drafting packet
 tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page)
 drafts/        text awaiting T's approval (e.g. Project Instructions)
 ```
