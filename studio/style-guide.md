@@ -18,6 +18,11 @@
 
 - **Behavioral Realism & Attentiveness (Round 5 Rule):** Never sacrifice believable, thoughtful character behavior for a cute beat. If a practical problem comes up (e.g., an umbrella in the trunk during a downpour), a romantic lead must react with genuine care and common sense—passivity or obliviousness breaks immersion immediately.
 
+- **Reader Clarity: Tap-to-Define (T's reader, revised 2026-12-11):** The reader is not a watchmaker and doesn't speak French, but she found inline explanations heavy-handed. So the prose stays clean and the **reader page** explains: every craft term and foreign phrase must be registered in `studio/glossary.yaml`, and `tools/build_reader.py` turns each one into a tappable word with a pop-up definition. In the prose itself:
+  - Don't stop the scene to define a term or translate a phrase. Explain only when it is natural in the narrator's voice or in banter (Camille explaining something to Henri is fine; Camille explaining it to the reader is not).
+  - Prefer plain words ("the screw heads") over a technical term that would appear only once.
+  - Keep foreign phrases rare and recurring, so the reader meets a small set again and again rather than new ones every chapter.
+
 ## 2. Scene-by-Scene Prose Rules
 
 ### Everyday Banter & Friction

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Zero-token deterministic prose linter for the Slow-Burn Romance Studio.
-Enforces Rule 1 (Hard Bans + Per-Chapter & Per-Book Frequency Caps) from lessons-learned.md.
+Enforces Rule 1 (Hard Bans + Per-Chapter & Per-Book Frequency Caps) from lessons-learned.md,
+plus Reader Clarity (no foreign word or phrase missing from studio/glossary.yaml).
 
 Usage:
     python3 scripts/lint_prose.py books/book-01/chapters/ch05.md
@@ -18,6 +19,25 @@ import os
 import re
 import sys
 from typing import Dict, List, Tuple
+
+try:
+    import yaml  # PyYAML; only needed for the reader-clarity check
+except ImportError:  # pragma: no cover
+    yaml = None
+
+STUDIO_DIR = os.path.dirname(os.path.abspath(__file__))
+GLOSSARY_PATH = os.path.join(STUDIO_DIR, "glossary.yaml")
+CANON_PATH = os.path.join(os.path.dirname(STUDIO_DIR), "universe", "canon.yaml")
+
+# Words that mark an italic span as French even without accents.
+FRENCH_MARKERS = {
+    "ma", "mon", "mes", "le", "la", "les", "du", "des", "une", "et", "est", "c'est", "je", "tu",
+    "il", "elle", "nous", "vous", "oui", "non", "merci", "bonjour", "bonsoir", "monsieur",
+    "madame", "mademoiselle", "chérie", "cheri", "mais", "pas", "très", "bien", "alors", "voilà",
+    "puce", "mignonne", "petit", "petite", "quoi", "comme", "avec", "sans", "pour",
+}
+ACCENT_WORD = re.compile(r"\b[\w'-]*[àâäçéèêëîïôöûùüÿœæÀÂÄÇÉÈÊËÎÏÔÖÛÙÜŸŒÆ][\w'-]*\b")
+ITALIC_SPAN = re.compile(r"(?<![*\w])\*([^*\n]+?)\*(?![*\w])")
 
 HARD_BANS: List[Tuple[str, str]] = [
     ("breath_holding", r"(?i)breath (?:i|she|he) didn'?t (?:realize|know) (?:i|she|he) (?:was|'ve been) holding"),
@@ -84,6 +104,46 @@ def find_matches_with_lines(text: str, pattern: str) -> List[Tuple[int, str]]:
     return matches
 
 
+def check_reader_clarity(chapter_path: str, text: str, book_dir: str) -> List[str]:
+    """Every foreign word/phrase must be registered in glossary.yaml (so the reader page can define it)."""
+    if yaml is None or not os.path.isfile(GLOSSARY_PATH):
+        return ["[READER CLARITY] glossary.yaml or PyYAML missing; check not run."]
+    with open(GLOSSARY_PATH, "r", encoding="utf-8") as gf:
+        glossary = yaml.safe_load(gf) or {}
+    foreign = glossary.get("foreign_phrases") or {}
+
+    # Craft terms no longer need an inline explanation: the reader page defines them on tap
+    # (tools/build_reader.py). Only unregistered foreign words/phrases fail the lint.
+    failures: List[str] = []
+
+    # Foreign words/phrases not registered in the glossary.
+    allow = {w.lower() for w in (glossary.get("allow") or [])}
+    if os.path.isfile(CANON_PATH):
+        with open(CANON_PATH, "r", encoding="utf-8") as cf:
+            canon = yaml.safe_load(cf) or {}
+        allow |= {str(n).lower() for n in (canon.get("name_registry") or {})}
+    foreign_patterns = [re.compile(str(c["match"]), re.IGNORECASE) for c in foreign.values()]
+
+    def registered(snippet: str) -> bool:
+        return any(fp.search(snippet) for fp in foreign_patterns)
+
+    seen = set()
+    for m in ACCENT_WORD.finditer(text):
+        word = m.group(0)
+        if len(word) < 2 or word.lower() in allow or registered(word) or word.lower() in seen:
+            continue
+        seen.add(word.lower())
+        line_num = text.count("\n", 0, m.start()) + 1
+        failures.append(f"[READER CLARITY: unregistered foreign word] Line {line_num}: \"{word}\" (add to glossary.yaml with an explanation, or allow it).")
+    for m in ITALIC_SPAN.finditer(text):
+        span = m.group(1)
+        words = {w.lower().strip(".,!?;:") for w in span.split()}
+        if words & FRENCH_MARKERS and not registered(span):
+            line_num = text.count("\n", 0, m.start()) + 1
+            failures.append(f"[READER CLARITY: unregistered foreign phrase] Line {line_num}: \"*{span}*\" (add to glossary.yaml and explain it on first use).")
+    return failures
+
+
 def lint_chapter(chapter_path: str, book_dir: str = "") -> int:
     if not os.path.isfile(chapter_path):
         print(f"ERROR: File not found: {chapter_path}", file=sys.stderr)
@@ -112,6 +172,9 @@ def lint_chapter(chapter_path: str, book_dir: str = "") -> int:
             failures.append(
                 f"[CHAPTER CAP EXCEEDED: {name}] Found {len(hits)} (max {max_ch}/ch) -> {details}"
             )
+
+    # 2b. Reader clarity: glossary first-use explanations + unregistered foreign phrases
+    failures.extend(check_reader_clarity(chapter_path, text, book_dir))
 
     # 3. Check Per-Book Caps (if --book-dir provided)
     if book_dir and os.path.isdir(book_dir):

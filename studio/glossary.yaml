@@ -1,0 +1,101 @@
+# Studio glossary: every craft term and foreign phrase the reader may not know.
+# tools/build_reader.py makes each match tappable in the reader page, with `gloss` as the pop-up.
+# studio/lint_prose.py fails a chapter that uses a foreign word/phrase not registered here.
+#
+#   match: regex (case-insensitive, Python syntax) for the term in the prose
+#   label: name shown at the top of the pop-up (defaults to the key)
+#   gloss: the pop-up text, written for the reader (one or two plain sentences)
+#
+# Rule of thumb: if a term will appear only once, use plain words instead of adding it here.
+
+craft_terms:
+  movement:
+    match: '\bmovements?\b'
+    label: "movement"
+    gloss: "The working insides of a watch: all the wheels and springs, before it goes into its case."
+  minute_repeater:
+    match: '\b(?:minute )?repeaters?\b'
+    label: "minute repeater"
+    gloss: "A watch that chimes the time out loud on tiny hammers when you slide a lever: hours, then quarter hours, then minutes."
+  gong:
+    match: '\bgongs?\b'
+    label: "gong"
+    gloss: "The thin coil of steel wire inside a repeater. A tiny hammer strikes it to make each note."
+  pegwood:
+    match: '\bpegwood\b'
+    label: "pegwood"
+    gloss: "A sharpened stick of soft wood. Watchmakers use it to nudge and clean tiny parts without scratching them."
+  regulator_clock:
+    match: '\bregulator\b'
+    label: "regulator"
+    gloss: "A tall, very accurate pendulum clock. A workshop sets all its other clocks by it."
+  loupe:
+    match: '\bloupes?\b'
+    label: "loupe"
+    gloss: "A small magnifying lens that watchmakers hold in one eye."
+  lathe:
+    match: '\blathes?\b'
+    label: "lathe"
+    gloss: "A tabletop machine that spins a part very fast so it can be cut and shaped by hand."
+  ultrasonic_cleaner:
+    match: '\bultrasonic\b'
+    label: "ultrasonic cleaner"
+    gloss: "A small steel bath that shakes dirt off watch parts using sound waves."
+  out_of_true:
+    match: '\b(?:out of true|runs? true|running true)\b'
+    label: "out of true"
+    gloss: "Watchmaker's talk. 'True' means perfectly straight and exact; 'out of true' means it wobbles or is slightly off."
+  perpetual_calendar:
+    match: '\bperpetual(?: calendar)?\b'
+    label: "perpetual calendar"
+    gloss: "A watch that shows the right date by itself, even in short months and leap years."
+  date_wheel:
+    match: '\bdate wheel\b'
+    label: "date wheel"
+    gloss: "The toothed wheel that moves the date forward at midnight."
+  balance_wheel:
+    match: '\bbalance wheels?\b'
+    label: "balance wheel"
+    gloss: "The tiny wheel that swings back and forth inside a watch to keep time. The watch's heartbeat."
+  hairspring:
+    match: '\bhairsprings?\b'
+    label: "hairspring"
+    gloss: "A spiral spring finer than a hair. It makes the balance wheel swing back and forth."
+  bridge:
+    match: '\bbridges?\b(?! of (?:his|her|my|your|their) nose)'
+    label: "bridge"
+    gloss: "The small shaped metal plates that hold a watch's wheels in place."
+  bevel:
+    match: '\bbevel(?:s|ed|led|ing)?\b'
+    label: "bevel"
+    gloss: "A smooth, slanted edge polished by hand onto a part. It catches the light."
+  rack:
+    match: '\bracks?\b'
+    label: "rack"
+    gloss: "The small toothed lever in a repeater that counts out how many times the hammer should strike."
+  black_polish:
+    match: '\bblack[- ]polish'
+    label: "black polish"
+    gloss: "A polish so perfectly flat that the steel looks black from one angle and like a mirror from another."
+
+foreign_phrases:
+  atelier:
+    match: '\batelier\b'
+    label: "atelier"
+    gloss: "French for workshop."
+  grand_pere:
+    match: 'grand-p[èe]re'
+    label: "Grand-père"
+    gloss: "French for Grandpa."
+  ma_puce:
+    match: '\bma puce\b'
+    label: "ma puce"
+    gloss: "French pet name, a bit like 'sweetie'. Literally 'my flea'."
+  monsieur:
+    match: '\bmonsieur\b'
+    label: "Monsieur"
+    gloss: "French for Mr. or sir."
+
+# Words the foreign-phrase check should never flag (accented or French-looking but fine).
+# Character names come from universe/canon.yaml name_registry automatically.
+allow: [Genève, Rochat, Laurent, Vendôme, Lémanique, Delacroix, von, Berg, tock]

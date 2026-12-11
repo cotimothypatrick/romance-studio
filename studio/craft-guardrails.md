@@ -36,6 +36,8 @@
 
 - **Physical Plausibility:** Verify prop size, weight, color, and character knowledge against canon/canon.yaml (e.g., no heavy wool coats pulled from canvas totes; no "just learned" amnesia on facts already known).
 
+- **Reader Clarity:** Register every craft term and foreign phrase in `studio/glossary.yaml`; the reader page (`tools/build_reader.py`) makes them tap-to-define. Don't define or translate inline unless it is natural in voice. Keep foreign phrases rare and recurring. `lint_prose.py` fails a chapter with an unregistered foreign word or phrase.
+
 ## 5. Voice Differentiation & Anti-Melodrama
 
 - **POV Blind Test (Silent QA Checkpoints at Ch. 12 & Ch. 24):** Strip chapter headers and names from 500-word excerpts of POV A and POV B; an LLM judge must identify the narrator with **>90% confidence** from syntax, cadence, and metaphor domain alone, or rewrite.
