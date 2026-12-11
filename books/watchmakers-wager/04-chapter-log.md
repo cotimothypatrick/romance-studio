@@ -26,7 +26,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 |---|---|
 | five years (Camille's hidden finishing) | 1, 2 |
 | Camille tell: sets something down before a true line (max 3) | 1, 3, 11 (EXHAUSTED) |
-| Henri tell: squares something already square (max 3) | 2, 4 |
+| Henri tell: squares something already square (max 3) | 2, 4, 12 (EXHAUSTED) |
 
 ## locked_chapters
 | ch | words | commit (save point) | lint | continuity | notes |

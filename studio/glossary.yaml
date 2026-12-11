@@ -110,6 +110,15 @@ craft_terms:
     label: "tuning fork"
     gloss: "A small two-pronged steel fork that rings one exact, steady note when struck. Watchmakers use it as a fixed reference when tuning a repeater's gongs."
 
+  draw_plate:
+    match: '\bdraw (?:plates?|bench(?:es)?)\b'
+    label: "draw plate"
+    gloss: "A hard steel plate pierced with a row of ever-smaller holes. Wire is pulled through them one after another, on a long draw bench, to make it thinner."
+  taper:
+    match: '\btaper(?:s|ed)?\b'
+    label: "taper"
+    gloss: "Wire drawn so it gets gradually thinner from one end to the other, instead of staying the same thickness all along."
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
