@@ -43,3 +43,10 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 10 | 2,975 | 1320520 | PASS | PASS (Sonnet; 4 fixes) | Henri. Domestic warmth; Gerber's call; Zurich booked. No touch. |
 | 11 | 3,008 | cbd71a5 | PASS | PASS (Sonnet; 1 fix) | Camille. 2 a.m. tuning fork; boundary named. Near-miss 2/2. |
 | 12 | 2,887 | 437fb2e | PASS | PASS (Sonnet; 6 fixes + canon fix) | Henri. Zurich order; specs leaked Wk 8; Delacroix launch Wk 30. Part 1 end. |
+
+## part_1_audit (after Ch.12)
+- Structural audit (Sonnet, state files + log only): no hard cap breached. Ambush 1 of 2 used. Near-miss 2 of 2 used: the Ch.16 breakthrough is due, no further deferrals.
+- Both narrator tells EXHAUSTED (Camille Ch.1/3/11; Henri Ch.2/4/12). Part 2 needs no tell; do not invent replacements without T.
+- POV blind test (Haiku, 12 x 500-word excerpts, names stripped): 12/12 attributed correctly. Confidence below 90 on Ch.6 (85), Ch.8 (85), Ch.9 (80), Ch.10 (75).
+- Carry into Part 2: Camille still doesn't know about Henri's trust/shares and advance; reopen the ring wire gap and hour note, Viktor's "number four", Édouard (off-page since Ch.7); Olivier stays unsuspected until Ch.15.
+- Later-mention props to track: shop bell a quarter tone low (Ch.5, 7), grandfather's tuning fork (Ch.11), four-year calendar wheel (Ch.10).
