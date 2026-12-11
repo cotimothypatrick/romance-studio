@@ -38,3 +38,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 5 | 3,012 | 960b882 | PASS | PASS (Sonnet; 0 fixes) | Camille. Breach; footage wiped; her terms. No intimacy beat. |
 | 6 | 2,870 | 14a9a55 | PASS | PASS (Sonnet; 1 nit fixed) | Henri. Estate over HQ; clean logs. No touch. |
 | 7 | 3,188 | 82ab49d | PASS | PASS (Sonnet; 1 nit fixed) | Camille. Espresso; shoulder/collarbone beat; note-for-note. |
+| 8 | 3,025 | dbe43cc | PASS | PASS (Sonnet; 0 fixes) | Henri. Monaco; smooths her answer (flaw seeded); Delacroix hook. |
