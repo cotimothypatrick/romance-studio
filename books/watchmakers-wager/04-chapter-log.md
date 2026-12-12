@@ -10,6 +10,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.11 hand closes over hers on tuning-fork stem to stop its ring; mouth a breath away; she stops it (USED, near-miss 2/2)
 - Ch.14 kisses her knuckles (the nick and the two beside it), lowers her hand, lets go (USED)
 - Ch.16 INTIMATE SCENE 1: she takes the folder from his hands, lays it on the desk; cufflinks, buttons in turns; kiss on the study rug; fade at skin; after, his shirt, shoulder to shoulder under a throw (USED)
+- Ch.17 bare foot on his shoe under the lunch table; tweezers a brass splinter from his finger, his hand palm up in hers (USED)
 - Ch.18 kiss against doorframe, broken by banter (planned)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 

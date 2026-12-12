@@ -135,6 +135,19 @@ craft_terms:
     label: "key-person clause"
     gloss: "A line in a contract that names one person as essential. Here, it names Camille as lead watchmaker: if she is taken off the job, Viktor may cancel the whole commission the same day."
 
+  suspension frame:
+    match: \bsuspension frames?\b
+    label: suspension frame
+    gloss: The small holder that cradles a sounding ring so it can vibrate freely. Every point where it touches the ring can deaden the note.
+  node:
+    match: \bnodes?\b
+    label: node
+    gloss: A spot on a vibrating part that stays almost still while the rest of it sounds. Holding a part only at its nodes lets it ring longest.
+  chime wire:
+    match: \bchime[- ]wire\b
+    label: chime wire
+    gloss: Hardened steel wire drawn to an exact thickness for the sounding parts of a chiming watch. Its thickness and stiffness decide the note.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
