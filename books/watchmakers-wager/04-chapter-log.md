@@ -12,6 +12,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.16 INTIMATE SCENE 1: she takes the folder from his hands, lays it on the desk; cufflinks, buttons in turns; kiss on the study rug; fade at skin; after, his shirt, shoulder to shoulder under a throw (USED)
 - Ch.17 bare foot on his shoe under the lunch table; tweezers a brass splinter from his finger, his hand palm up in hers (USED)
 - Ch.18 doorframe kiss: her hand at his second button, his hand flat on the frame above her shoulder; broken by banter, his real laugh (USED)
+- Ch.21 INTIMATE SCENE 2 (Paris): shutters opened to the hot street; she unknots his tie; zip; walks him back onto the bed; buttons; palm flat on his chest; asked aloud each step; fade on "Minuted" (USED)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 
 ## prop_mentions  (full description once, then max 2 more)
