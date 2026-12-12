@@ -87,3 +87,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 28 | 3,022 | 094b5e8 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Henri. Regulation, casing, C. Rochat engraved; release signed unconditionally; wound at full force. No touch. |
 | 29 | 2,847 | 45547dc | PASS | PASS (Sonnet; 2 fixes + 1 nit; bible checked) | Camille. Release handed over; answers his fear; intimate scene 4 (L2.5), boathouse. |
 | 30 | 2,881 | 6c2a7d8 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Vendôme check-in; Eléonore's warning passed on within the minute; bracelet signal agreed. |
+| 31 | 2,847 | 85ff760 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. Salon; Philippe corners her; Ferrand goes first, copy claim + mistress smear; she steps forward to open the box. Ambush 2 begins, loses round. |
