@@ -168,7 +168,7 @@ watchmakers_wager:
       sketchbook: "cracked green spine; paper bag of 43 failures (Ch.13)"
       masters_punch: "steel, finger length, shank worn bright, face worn, wrapped in tissue (Ch.23)"
       notebook: "black, elastic band, 1984 (Ch.5)"
-      brass_stand: "holds bare test movement, ring in three-point frame, 26 seconds (Ch.23,24)"
+      brass_stand: "holds bare test movement, ring in three-point frame, 26 seconds (Ch.23)"
     going_forward:   # contradictions found in Ch.1-24 were reconciled on revision branches (2026-12-12); these are the fixed values
       mireille_tenure: "twenty years (Ch.4, 6, 10)"
       gerber_tenure: "45 years in the trade (Ch.12); Rochat's wire for 43 years, since 1984 (Ch.10, 17)"
