@@ -18,6 +18,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.29 INTIMATE SCENE 4 (boathouse): he unwinds her scarf, leads slowly; her hummed A as consent; sailcloth on the planks, rolled coat; fade at the water on the pilings; lantern left burning (USED)
 - Ch.30 he fastens her bracelet by the chain ends only, never her wrist (USED)
 - Ch.33 PUBLIC: on her bracelet signal she laces her fingers into his; his thumb moves once over her finger (USED)
+- Ch.34 she rests her forehead against his sleeve above the cuff, once, sitting on a low step (USED)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 
 ## prop_mentions  (full description once, then max 2 more)
@@ -26,7 +27,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7, 13 (now a plot object: cap lifted from Ch.13) |
 | jam-jar balance wheel "Pay attention" | 1 | |
 | Henri's own loupe | 1 | 28 |
-| Henri's steel watch (unidentified) | 1 | 13 |
+| Henri's steel watch (unidentified) | 1 | 13, 34 (CAP REACHED) |
 | 31 mm minute repeater, short hour note | 1 | 3 |
 
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
