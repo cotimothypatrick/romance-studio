@@ -383,7 +383,8 @@ distinct_from: {chapter: 21, why: "Ch.21 = he spoke over her in public. Ch.25 = 
 tags: []
 scenes:
   - type: boundary_argument
-    pattern: [private_grievance, withheld_vote, counsel_interview, credibility_with_viktor_team, working_boundary_set, she_stays, no_heat_after]
+    drafted: true
+    pattern: [private_grievance, bench_between, four_word_question, grievance_on_credibility, counsel_interview, she_lists_rules, she_stays, no_heat_after]
 ```
 Weeks 30–31 (six to five weeks before delivery). Maison Delacroix launches its factory-built 1984 chiming watch to big Geneva press praise. Édouard listens to a launch clip, scoffs at how heavy and dull it sounds, and signs a notarized verification letter for his 1984 notebook with fierce pride. Viktor's office goes silent for two agonizing weeks while Delacroix's PR whispers that Laurent's build is failing and Camille is Henri's mistress. Near the end of Week 31, **Henri tells her himself** about Philippe's vote—two weeks after it was filed. The conversation happens on-page, as adults: Camille names exactly what broke (the Ch.17 honesty pact, not his protectiveness) and sets a cold, clear working boundary—she'll face Viktor's team strictly as Lead Watchmaker until he stops deciding what she gets to know. She stays; this is not a breakup.
 
@@ -444,7 +445,8 @@ intimate_scene: 4
 heat: L2.5
 scenes:
   - type: intimate_scene
-    pattern: [boathouse_dock, release_handed_over_first, he_leads_slowly, hummed_note_as_consent, sailcloth, lantern_left_burning]
+    drafted: true
+    pattern: [boathouse_dock, release_handed_over_first, scarf_unwound_first, he_leads_slowly, hummed_note_as_consent, sailcloth, fade_on_pilings, lantern_left_burning]
 ```
 A candlelit lakeside farewell dinner with Mireille and Lukas on the terrace. By the water afterward, Henri hands her the signed debt release and tells her plainly that after Paris, whichever way it goes, the gate opens—she owes him nothing. Catching the fear behind his armor, Camille answers it completely on her own terms in a deeply chosen night from her POV.
 
@@ -476,7 +478,8 @@ tags: [ambush, loses_round, climax_setup]
 ambush_number: 2
 scenes:
   - type: ambush
-    pattern: [private_salon, rival_goes_first, mistress_smear, hand_on_rider, won_by_sound, ally_stakes_herself, evidence_after_sound]
+    drafted: true
+    pattern: [private_salon, rival_goes_first, mistress_smear, hand_on_rider, won_by_sound, void_contract_pivot, ally_stakes_herself, evidence_after_sound]
 ```
 The candlelit private salon: Viktor, Eléonore, Philippe, collectors, Ferrand. Philippe corners Camille with icy skepticism before Viktor calls the room to order. **Ferrand goes first**, triggering his factory watch to impressed murmurs, then springs a trap before Camille can open her box: Rochat is scrambling to copy *Delacroix's* already-launched watch—and he drops the mistress smear loudly enough that Viktor's hand hovers over the cancellation rider. **Cliffhanger:** the room is turning as Camille steps forward to open the lacquer box.
 
@@ -509,7 +512,8 @@ tags: [ambush, climax, public_defense]
 ambush_number: 2
 scenes:
   - type: public_defense
-    pattern: [deadpan_line_first, her_signal, she_laces_fingers, two_sentence_claim, doors_closed_to_rival]
+    drafted: true
+    pattern: [deadpan_line_first, her_signal, she_laces_fingers, three_sentence_claim, doors_closed_to_rival, viktor_laughs_signs]
 ```
 Before Viktor signs, Ferrand swings at credibility one last time: "Why believe a CEO sleeping with his watchmaker?" Camille draws blood first with one ice-cold deadpan line about a rival house needing to rob an old man's notebook to stay relevant—then gives Henri their signal. Risking his shares before Viktor's pen touches paper, Henri steps to her side, takes her hand, and says it in two clipped sentences: "You're right about one thing: I'm hers. And she built the only watch in this room worth CHF 15 million. As long as I run Laurent Group, our doors are closed to Maison Delacroix." Viktor bursts out laughing, signs the acceptance on the spot, and tells Henri he's finally showing a pulse.
 

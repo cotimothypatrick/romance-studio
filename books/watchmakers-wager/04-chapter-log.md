@@ -97,3 +97,12 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 34 | 2,883 | aef32ce | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Courtyard; board meeting on-page; refuses to trade; Philippe withdraws his motion; stiff nod. |
 | 35 | 2,983 | 4ce8b3f | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. New brass plate; Henri by his car, no security; she chooses him with nothing owed; she drives. |
 | epilogue | 1,462 | 8f77af7 | PASS | PASS (Sonnet; 3 fixes; bible checked) | Henri. Prize night Nov 2028; her sibling piece wins; steel-cased test movement on his wrist. Names Édouard and Viktor only. |
+
+## part_3_audit (after the epilogue)
+- Structural audit (Sonnet, full prose of Ch.25-35 + epilogue): outline delivered; no hard cap breached. Ambush 2 (Ch.31-33) won by sound, evidence after. No narrator tell; no shop bell, knuckle nick, bronze stand-in or "five years". Ch.29 intimate scene shares no blocking with Ch.16/21/24. Henri's steel watch cap reached (Ch.1, 13, 34).
+- Fixed (22 minor slips: Delacroix 6 s, morning-vs-hour times, steel days, "leave at nine", chair/phone on the dock, page numbers in Viktor's file, engraving date, Philippe seated, car not train, trim-list leftovers, three repeats of the locked-door image, two nose-breaths). Dropped thread closed: Ch.34 Sabine corridor line on the confidential complaint against Olivier. Left open on purpose: Viktor's "Who told you about Basel?", Gerber, Henri's steel watch. Epilogue names Édouard and Viktor only (outline's Mireille/Lukas back row dropped as roll call; they close in Ch.35).
+- POV blind test (Haiku, 12 x 500 words, names stripped): 11/12. Ch.29 misattributed (Henri, 60). Below 90: Ch.35 (60), Ch.28 (65), Ch.33 (75), Ch.30 (80), epilogue (80), Ch.25 (88).
+- Voice pass (Opus, narration only) together with the audit fixes, each on a revision branch from the chapter's logged save point, merged into the drafting branch. New save points: Ch.25 0a996a7, Ch.26 5f3f1dd, Ch.27 2928766, Ch.28 3638dcd, Ch.29 8a5ae47, Ch.30 d1e28a2, Ch.33 45fee0b, Ch.34 01326d7, Ch.35 1d390e0, Epilogue 8819548.
+- Retest (7 chapters, reshuffled): 6/7. Ch.25 93, epilogue 90, Ch.28 88, Ch.30 88, Ch.35 84, Ch.33 78; Ch.29 misattributed again (Henri, 60: its middle window is Henri's boathouse story). Escalated to T (gate failed twice).
+- Scene patterns updated to what was drafted (Ch.25, 29, 31, 33); gate PASS.
+
