@@ -2,7 +2,8 @@
 
 <!--
 Write beats for ALL Parts before drafting Ch.1: one Sonnet pass per Part, inputs = 03-outline.md
-(this Part's headers + text), universe/canon.yaml, both voice cards. Never chapter text.
+(this Part's headers + text), universe/canon.yaml (with the universe's character and
+setting bible), both voice cards. Never chapter text.
 Each pass ends with a ## Conflicts list; resolve every item (canon change first, own commit)
 before the Part's first chapter is drafted. Gate: python tools/check_outline.py books/<slug>/03-outline.md --beats
 The drafting packet carries only this chapter's block.
@@ -17,6 +18,7 @@ The drafting packet carries only this chapter's block.
 **Touch:** <planned beat, or "none">. Avoid: <every earlier blocking from 04-chapter-log.md used_intimacy_beats that this could echo>.
 **Heat:** <level, intimate chapters only>. Avoid: <earlier intimate scenes' blocking, settings and lines>.
 **Canon check:** <who knows what at this point; dates; props; what must NOT happen yet>.
+**Bible:** <recurring characters and places on page, by bible key; their entries go in the drafting packet>.
 
 ## Conflicts
 - <Outline vs canon/timeline/state contradiction found while beating>. Resolution: <fix>.

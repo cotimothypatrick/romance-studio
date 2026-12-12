@@ -2,11 +2,14 @@
 """
 Zero-token deterministic prose linter for the Slow-Burn Romance Studio.
 Enforces Rule 1 (Hard Bans + Per-Chapter & Per-Book Frequency Caps) from lessons-learned.md,
-plus Reader Clarity (no foreign word or phrase missing from studio/glossary.yaml).
+plus Reader Clarity (no foreign word or phrase missing from studio/glossary.yaml),
+plus Bible Consistency (eye/hair colour that contradicts a character's entry in
+universe/canon.yaml -> universes.<u>.characters; skipped when no bible exists).
 
 Usage:
     python3 scripts/lint_prose.py books/book-01/chapters/ch05.md
     python3 scripts/lint_prose.py books/book-01/chapters/ch05.md --book-dir books/book-01/chapters
+    python3 studio/lint_prose.py <chapter> --book-dir <chapters dir> --narrator Camille   # also checks "my eyes"
 
 Exit codes:
     0 -> STATUS: PASS
@@ -144,7 +147,94 @@ def check_reader_clarity(chapter_path: str, text: str, book_dir: str) -> List[st
     return failures
 
 
-def lint_chapter(chapter_path: str, book_dir: str = "") -> int:
+# ---- Bible consistency: colour words that contradict canon ---------------------------
+TRAIT_NOUNS = {
+    "eyes": r"eyes?|irises|gaze",
+    "hair": r"hair|curls|braid|ponytail",
+}
+COLOURS = {
+    "eyes": {"blue", "green", "grey", "brown", "hazel", "amber", "black", "dark", "violet", "gold"},
+    "hair": {"black", "blond", "brown", "auburn", "red", "ginger", "grey", "silver", "white",
+             "chestnut", "copper", "dark", "fair", "sandy", "gold"},
+}
+COLOUR_SYNONYMS = {"gray": "grey", "blonde": "blond", "golden": "gold", "silvered": "silver",
+                   "greying": "grey", "graying": "grey", "red-gold": "red"}
+SENTENCE = re.compile(r"[^.!?\n]+[.!?]?")
+
+
+def _colour_words(text: str, trait: str) -> set:
+    out = set()
+    for w in re.split(r"[^a-z]+", text.lower()):
+        w = COLOUR_SYNONYMS.get(w, w)
+        if w in COLOURS[trait]:
+            out.add(w)
+    return out
+
+
+def load_bible_characters() -> List[Dict[str, object]]:
+    """Every character with names + eyes/hair from universes.<u>.characters in canon.yaml."""
+    if yaml is None or not os.path.isfile(CANON_PATH):
+        return []
+    with open(CANON_PATH, "r", encoding="utf-8") as f:
+        canon = yaml.safe_load(f) or {}
+    chars = []
+    for uni in (canon.get("universes") or {}).values():
+        for key, entry in ((uni or {}).get("characters") or {}).items():
+            if not isinstance(entry, dict):
+                continue
+            allowed = {}
+            for trait in TRAIT_NOUNS:
+                if entry.get(trait):
+                    ok = _colour_words(str(entry[trait]), trait)
+                    ok |= _colour_words(" ".join((entry.get("also_ok") or {}).get(trait, [])), trait)
+                    allowed[trait] = (ok, str(entry[trait]))
+            names = [str(n) for n in (entry.get("names") or [key])]
+            if allowed:
+                chars.append({"key": key, "names": names, "allowed": allowed})
+    return chars
+
+
+def check_bible(text: str, narrator: str = "") -> List[str]:
+    chars = load_bible_characters()
+    if not chars:
+        return []
+    failures = []
+    name_re = {c["key"]: re.compile(r"\b(?:" + "|".join(re.escape(n) for n in c["names"]) + r")\b") for c in chars}
+    narr = next((c for c in chars if narrator and (narrator == c["key"] or narrator in c["names"])), None)
+    for m in SENTENCE.finditer(text):
+        sent = m.group(0)
+        named = [c for c in chars if name_re[c["key"]].search(sent)]
+        for trait, nouns in TRAIT_NOUNS.items():
+            for nm in re.finditer(r"(?i)\b(?:" + nouns + r")\b", sent):
+                before = sent[max(0, nm.start() - 40):nm.start()]
+                after = sent[nm.end():nm.end() + 30]
+                found = _colour_words(" ".join(before.split()[-4:]), trait)
+                tail = re.match(r"(?i)\s*(?:,|is|are|was|were|gone|turning|turned|the colou?r of)?\s*([\w -]{0,25})", after)
+                if tail:
+                    found |= _colour_words(" ".join(tail.group(1).split()[:3]), trait)
+                if not found:
+                    continue
+                owner = None
+                poss = re.search(r"(\b[\w ]+?)'s\s+(?:[\w-]+\s+){0,3}$", before)
+                if poss:
+                    owner = next((c for c in named if name_re[c["key"]].search(poss.group(1))), None)
+                elif re.search(r"(?i)\bmy\s+(?:[\w-]+\s+){0,3}$", before):
+                    owner = narr
+                elif len(named) == 1:
+                    owner = named[0]
+                if not owner or trait not in owner["allowed"]:
+                    continue
+                ok, canon_val = owner["allowed"][trait]
+                bad = found - ok
+                if bad:
+                    line_num = text.count("\n", 0, m.start() + nm.start()) + 1
+                    failures.append(
+                        f"[BIBLE: {owner['key']} {trait}] Line {line_num}: \"{sent.strip()[:90]}\" says {sorted(bad)}; canon says \"{canon_val}\"."
+                    )
+    return failures
+
+
+def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "") -> int:
     if not os.path.isfile(chapter_path):
         print(f"ERROR: File not found: {chapter_path}", file=sys.stderr)
         return 2
@@ -175,6 +265,9 @@ def lint_chapter(chapter_path: str, book_dir: str = "") -> int:
 
     # 2b. Reader clarity: glossary first-use explanations + unregistered foreign phrases
     failures.extend(check_reader_clarity(chapter_path, text, book_dir))
+
+    # 2c. Bible consistency: eye/hair colour vs universes.<u>.characters in canon.yaml
+    failures.extend(check_bible(text, narrator))
 
     # 3. Check Per-Book Caps (if --book-dir provided)
     if book_dir and os.path.isdir(book_dir):
@@ -215,8 +308,13 @@ def main() -> None:
         default="",
         help="Optional path to the book's chapters/ directory to enforce cumulative per-book caps.",
     )
+    parser.add_argument(
+        "--narrator",
+        default="",
+        help="This chapter's narrator (a bible name), so 'my eyes' is checked against their entry.",
+    )
     args = parser.parse_args()
-    sys.exit(lint_chapter(args.chapter_file, args.book_dir))
+    sys.exit(lint_chapter(args.chapter_file, args.book_dir, args.narrator))
 
 
 if __name__ == "__main__":

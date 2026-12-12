@@ -1,0 +1,40 @@
+# Character & setting bible: paste under universes.<universe>: in universe/canon.yaml
+# (NOT under the book block), so every book and spinoff in that universe shares it.
+# One entry per RECURRING character (appears in 2+ chapters) and recurring place.
+# Locked once the outline passes: a change is a canon change (own commit, before the
+# chapter that needs it). Each field is one short fixed fact, not prose to paste in.
+#
+# Used by:
+#   - the drafting packet: only the entries for the characters and places in that chapter
+#   - chapter-checker: every physical description is checked against these entries
+#   - studio/lint_prose.py (zero tokens): FAILS an eye or hair colour that contradicts
+#     `eyes` / `hair` when the sentence ties it to the character (name's eyes, or the only
+#     name in the sentence; "my eyes" with --narrator <name>)
+# Prop-decay rule still applies: describe a trait in full once, then sparingly.
+
+characters:
+  Firstname_Lastname:
+    names: [Firstname, Lastname, "Mademoiselle Lastname"]   # every way the prose names them
+    role: "heroine, narrator (odd chapters) in <slug>"
+    age: {<slug>: 29}                 # per book, so spinoffs age correctly
+    eyes: "grey"                      # colour words here are what the lint allows
+    hair: "dark brown, shoulder length, pinned up at the bench"
+    also_ok: {hair: [black]}          # optional: other colour words you accept (e.g. in lamplight)
+    height: "165 cm; a head shorter than <other lead>"
+    build: "slight, strong hands"
+    marks: ["thin white scar across the left thumb pad (lathe, age 16)"]
+    voice: "low, unhurried; hoarse when tired"
+    hands: "short nails, brass-stained cuticles"
+    signature: ["grandfather's steel loupe on a cord"]   # props: full description once, max 2 more
+    never: ["glasses", "perfume"]     # things the drafter must not give them
+
+places:
+  place_key:
+    names: ["Rochat Atelier", "the atelier", "the shop"]
+    where: "ground floor, Rue <x>, Geneva old town"
+    layout: "street door with bell -> counter -> two benches under the north window -> back room with safe"
+    fixed_objects: ["regulator clock on the east wall", "jam jar of balance wheels on her bench"]
+    light: "north light by day; one green-shaded lamp per bench"
+    smell: "clock oil, brass dust, coffee"
+    sound: "the regulator's tick; the bell a quarter tone low"
+    never: ["a window onto the lake"]

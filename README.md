@@ -5,8 +5,8 @@ Private, repeatable pipeline for slow-burn romance novels written for one reader
 ```
 studio/        reader profile, style guide, craft guardrails, glossary.yaml, lint_prose.py
   reference/   lessons-learned + debrief (reference only, never in chapter prompts)
-  new-book/    starter kit: setup checklist + templates (voice card, beats, chapter log, project instructions)
-universe/      canon.yaml  (timelines, contracts, props, who-knows-what, studio-wide name registry)
+  new-book/    starter kit: setup checklist + templates (character & setting bible, voice card, beats, chapter log, project instructions)
+universe/      canon.yaml  (timelines, contracts, props, who-knows-what, studio-wide name registry; per-universe character & setting bible)
 books/<slug>/
   01-premise.md  02-outline-original.md  03-outline.md (audited, YAML beat headers)
   04-chapter-log.md  05-outline-changelog.md
@@ -20,7 +20,7 @@ drafts/        text awaiting T's approval (e.g. Project Instructions)
 
 ## Gates
 - `python tools/check_outline.py books/<slug>/03-outline.md [--beats]` — POV alternation, timeline vs calendar, null repeats, active decisions, ambush ≤2, near-miss ≤2, post-climax budget, chapter count, name near-duplicates, scene variety (per-type caps, back-to-back repeats, converging `scenes.pattern` choreography); `--beats` also checks every chapter has a beats block with a narrator Lead and a Canon check.
-- `python studio/lint_prose.py books/<slug>/chapters/chNN.md --book-dir books/<slug>/chapters` — hard bans + frequency caps + no unregistered foreign phrases (glossary terms are defined on tap in the reader page).
+- `python studio/lint_prose.py books/<slug>/chapters/chNN.md --book-dir books/<slug>/chapters` — hard bans + frequency caps + no unregistered foreign phrases (glossary terms are defined on tap in the reader page) + eye/hair colour that contradicts the character bible (`universes.<u>.characters` in canon; add `--narrator <name>` to check "my eyes").
 - `python tools/build_reader.py books/<slug>/chapters/chNN.md -o <out>.html` — reader page with tap-to-define glossary words.
 
 Path note: the guardrails text says `canon/canon.yaml` and `scripts/lint_prose.py`; in this repo they live at `universe/canon.yaml` and `studio/lint_prose.py`.
