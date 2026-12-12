@@ -94,3 +94,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 32 | 2,852 | 78424d3 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Full chime wins by sound; Ferrand's void-contract attack; Camille's two sentences; Eléonore stakes herself; folder to Viktor after. Ambush 2. |
 | 33 | 2,906 | 50e7f08 | PASS | PASS (Sonnet; 4 fixes; bible checked) | Camille. Deadpan line first; bracelet signal; 'I'm hers'; Viktor laughs and signs. Ambush 2 won. |
 | 34 | 2,883 | aef32ce | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Courtyard; board meeting on-page; refuses to trade; Philippe withdraws his motion; stiff nod. |
+| 35 | 2,983 | 4ce8b3f | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. New brass plate; Henri by his car, no security; she chooses him with nothing owed; she drives. |
