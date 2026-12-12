@@ -124,3 +124,7 @@ New save points: Ch.1 eb4c963 · Ch.3 a95cfee · Ch.7 cde42af · Ch.8 0615dbf ·
 ### Pass 3: repetition trims (2026-12-12)
 "Henri prices her" beat cut in Ch.4, 6, 10, 12, 14, 24 (kept Ch.2, 18; Ch.8, 16, 22 done in Pass 2). Henri's business metaphor halved in Ch.6, 10, 14, 18, 28. Ch.24 strike reprise cut to one line and the withholding reasoning shortened, with Henri naming that he's breaking the "Nothing kept back" card (timeline unchanged). Tics trimmed: "breathes out through his nose", "no decay", "I file it", "quarter tone low". Canon commit first (brass stand cites Ch.23). Lint PASS on all; Sonnet continuity check, 4 fixes applied.
 New save points: Ch.3 55e32d8 · Ch.4 99d4b21 · Ch.5 f14c4fd · Ch.6 5ed5da4 · Ch.10 b2f5fb0 · Ch.11 84d9f87 · Ch.12 513428f · Ch.14 05b9a4b · Ch.15 0bdb8ad · Ch.18 57ed8b0 · Ch.19 ceb0807 · Ch.21 9fbec01 · Ch.23 5895bbc · Ch.24 596bb3e · Ch.28 49a2f08 · Ch.31 bf5dd4c · Ch.33 5805218 · Ch.35 9c53559
+
+### Reader note: Henri's stake in Ch.2 (2026-12-12)
+Two short paragraphs after "back her yourself": the von Berg deal is Henri's own and dies without a guarantee, his father has waited for him to fail, and five years of zero returns is more than he has backed men on. No canon or outline change. Lint PASS.
+New save point: Ch.2 5ea54c1
