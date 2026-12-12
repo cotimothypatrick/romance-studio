@@ -197,6 +197,15 @@ craft_terms:
     label: oiler
     gloss: A tiny needle-like tool used to place a single drop of oil on a watch part.
 
+  rider:
+    match: \brider\b
+    label: rider
+    gloss: An extra clause attached to a contract. Viktor's lets him cancel the commission for any real departure from the design he ordered.
+  checksum:
+    match: \bchecksums?\b
+    label: checksum
+    gloss: A short code calculated from a computer file. If the file is changed or deleted, the code no longer matches, which shows that someone tampered with it.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
