@@ -13,6 +13,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.17 bare foot on his shoe under the lunch table; tweezers a brass splinter from his finger, his hand palm up in hers (USED)
 - Ch.18 doorframe kiss: her hand at his second button, his hand flat on the frame above her shoulder; broken by banter, his real laugh (USED)
 - Ch.21 INTIMATE SCENE 2 (Paris): shutters opened to the hot street; she unknots his tie; zip; walks him back onto the bed; buttons; palm flat on his chest; asked aloud each step; fade on "Minuted" (USED)
+- Ch.24 INTIMATE SCENE 3: terrace in his coat; kiss level on the stairs; sweater stuck over his head; her cold hands on his back; she sets the pace; lamp out (USED)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 
 ## prop_mentions  (full description once, then max 2 more)
@@ -27,7 +28,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
 | phrase | chapters |
 |---|---|
-| five years (Camille's hidden finishing) | 1, 2 |
+| five years (Camille's hidden finishing) | 1, 2, 24 (CAP REACHED) |
 | Camille tell: sets something down before a true line (max 3) | 1, 3, 11 (EXHAUSTED) |
 | Henri tell: squares something already square (max 3) | 2, 4, 12 (EXHAUSTED) |
 
