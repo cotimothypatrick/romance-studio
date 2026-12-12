@@ -39,7 +39,7 @@ watchmakers_wager:
       signing_week_3: "2027-03-15"
       breach_week_8_night: "2027-04-21"       # Wed night; alarm trips
       olivier_log_wipe: "2027-04-19"          # two days before the breach
-      monaco_week_12: "2027-05-17"            # late May: harbor season, warm evenings
+      monaco_week_12: "2027-05-18"  # Tue; matches Ch.8            # late May: harbor season, warm evenings
       zurich_trip_week_17: "2027-06-21"
       paris_checkin_week_24: "2027-08-09"     # August Paris: half-empty city, hot
       delacroix_launch_week_30: "2027-09-20"
@@ -134,7 +134,7 @@ watchmakers_wager:
       lukas:
         look: "collar up (Ch.2); inclines head 4 degrees (Ch.4); reads paperback (Ch.8); paid by Henri, 4 yrs (Ch.2); drives, checks mirrors (Ch.2); rarely smiles (Ch.10); says goodbye by hanging up (Ch.18,20). Build final, not yet on page: early 50s, broad, cropped grey hair"
       mireille:
-        look: "age/looks never stated; square handwriting (Ch.24); sniffs (Ch.6); radio in kitchen (Ch.6); starches Henri's collars (Ch.16); with Henri 19 or 20 yrs (see contradictions); lays terrace for two (Ch.10). Proposed, not yet on page: early 60s, short, grey hair pinned up"
+        look: "age/looks never stated; square handwriting (Ch.24); sniffs (Ch.6); radio in kitchen (Ch.6); starches Henri's collars (Ch.16); with Henri 20 yrs (Ch.4, 6, 10); lays terrace for two (Ch.10). Proposed, not yet on page: early 60s, short, grey hair pinned up"
       gerber:
         look: "narrow, gray work coat, reading glasses on a cord, knuckles stained (Ch.12); answers phone with surname only (Ch.17); hates telephones, speaks sparingly (Ch.10); 45 yrs in trade, never late (Ch.12); one apprentice, a dog (Ch.10); shop closed Sundays (Ch.10)"
       imboden:
@@ -145,7 +145,7 @@ watchmakers_wager:
         henri_staff: "female assistant (Ch.12); lawyer since law school, 12 yrs (Ch.2); aunt on board (Ch.16)"
     places:
       rochat_atelier:
-        site: "rue des Granges, Old Town hill, lanes 'built for carts' (Ch.1,2); gold-leaf hours on door, opens at 8 (Ch.4); bell over door (see contradictions); window onto street (Ch.2)"
+        site: "rue des Granges, Old Town hill, lanes 'built for carts' (Ch.1,2); gold-leaf hours on door, opens at 8 (Ch.4); bell over door, a quarter tone low (Ch.3, 15); window onto street (Ch.2)"
         interior: "eleven clocks; cuckoo by door (2 min slow); pendulum/regulator over Édouard's front desk, beats heavy on left (Ch.1,3); lathe 1971, cleaning bath 2008 (Ch.1); water stain over back window (Ch.1); Camille's bench at back under window (Ch.4), height 94 cm (Ch.5,6); long drawing table in back (Ch.3); counter with flap and cash drawer (Ch.5); safe for client pieces (Ch.4); camera recorder in cupboard by sink (Ch.5); beige alarm panel by back door (Ch.4); mortise lock replaced after Ch.5; back room (Ch.4); radiator knocks, bakery-oven pipe knocks at 7 (Ch.1,5)"
         drawers: "Camille's bottom drawer, small brass key on hook under bench or in apron (Ch.1,13), lock clicks twice, second late (Ch.15); Édouard's notebook drawer now has a steel plate (Ch.7)"
       estate:
@@ -169,14 +169,16 @@ watchmakers_wager:
       masters_punch: "steel, finger length, shank worn bright, face worn, wrapped in tissue (Ch.23)"
       notebook: "black, elastic band, 1984 (Ch.5)"
       brass_stand: "holds bare test movement, ring in three-point frame, 26 seconds (Ch.23,24)"
-    going_forward:   # locked chapters disagree on these; later chapters use this value or stay silent (T to rule on any reconciliation)
-      mireille_tenure: "twenty years (Ch.6, 10; Ch.4 says nineteen)"
-      gerber_tenure: "45 years in the trade, Rochat's wire since 1984 (canon; Ch.10 says thirty, Ch.17 forty-three)"
-      shop_bell: "past its mention cap; do not describe again (Ch.3 'quarter-tone low' vs Ch.15 'cracked since I was nine')"
-      notebook_drawer: "do not name the drawer again (Ch.3 second drawer vs Ch.4 top drawer)"
-      stand_in_decay: "eleven seconds (Ch.1, 13, 23; Ch.15 says ten and a half); past cap anyway"
-      south_wing_view: "workshop windows: say only 'the lake side' if needed (Ch.6 yew hedge vs Ch.7, 10, 11 lake)"
-      camille_bench: "from Ch.17 on, her working bench is the estate workshop/cleanroom; the Rochat shop is Édouard's front room; from Ch.35 (after the contract) she works again at her own bench under the shop's back window"
+    going_forward:   # contradictions found in Ch.1-24 were reconciled on revision branches (2026-12-12); these are the fixed values
+      mireille_tenure: "twenty years (Ch.4, 6, 10)"
+      gerber_tenure: "45 years in the trade (Ch.12); Rochat's wire for 43 years, since 1984 (Ch.10, 17)"
+      shop_bell: "a quarter tone low since before Camille was born (Ch.3, 15); past its mention cap"
+      notebook_drawer: "top drawer of Édouard's bench, left side, under the dividers; it sticks (Ch.3, 4); found closed after the breach (Ch.5, 13)"
+      stand_in_decay: "eleven seconds (Ch.1, 13, 23); Ch.15 'ten and a half' is a bench count, not a contradiction; past cap"
+      south_wing_view: "the workshop's three tall north windows face a yew hedge and gravel (Ch.6); the lake lies on the south side of the wing, below the bedroom window (Ch.7) and the pavilion (Ch.26)"
+      camille_bench: "from Ch.17 to Ch.34 her working bench is the estate workshop/cleanroom; the Rochat shop is Édouard's front room; from Ch.35 she works again at her own bench under the shop's back window. (Ch.12-15 scenes at the shop bench are unexplained but stand.)"
+      alarm_night: "Henri reached the shop at 3:41, before the police (5:20) (Ch.5, 12)"
+
 
 # --------------------------------------------------------------------------
 # Studio-wide name registry (first names). Check before naming ANYONE.
