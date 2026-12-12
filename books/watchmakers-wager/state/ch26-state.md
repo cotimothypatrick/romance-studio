@@ -6,7 +6,7 @@
 - Mon 20 Sep: Philippe and six independent directors filed a motion to remove Henri as CEO for cause. Article fourteen review; meeting Fri 5 Nov, 9 a.m., day after Paris.
 - Thu 23 Sep: Édouard's notarized letter verifies the 1984 notebook (in bank vault).
 - Boundary (Ch.25): with Viktor's team and counsel Camille is Lead Watchmaker only, answers in her own words; Henri does not coach or ask what she said.
-- Mon 4 Oct: Lukas proved Olivier's risk office changed the progress-report form on 26 July (his login, deputy second approver, Henri's sign-off blank), so unowned lines print the named lead's initials: C.R. on cancelled line forty-one. Henri told Camille on the dock; it goes in the criminal-complaint supplement. Lunch log (Philippe) kept out.
+- Mon 4 Oct: Lukas proved Olivier's risk office changed the progress-report form on 26 July (his login, deputy second approver, Henri's sign-off blank), so the client's copy prints the approver's initials: C.R. on cancelled line forty-one. Henri told Camille on the dock; it goes in the criminal-complaint supplement. Lunch log (Philippe) kept out.
 - Inspection day: Henri left the pavilion under Sabine's condition three, sat on the dock, phone face down, fists in pockets, three calls unanswered. Camille took Eléonore into the cleanroom without the lawyers; Eléonore's pen stopped mid-line. Henri does not know what she will say.
 - Article 14 counsel interviews Camille Wed 6 Oct. She sees the filing Mon after inspection.
 
