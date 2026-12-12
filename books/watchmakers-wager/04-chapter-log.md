@@ -132,3 +132,7 @@ New save point: Ch.2 5ea54c1
 ### Reader note: seed Henri's stake in Ch.1 (2026-12-12)
 Two light seeds for the Ch.2 motive: Henri says the collector "asked me", not just the Group, and that a no sends him to someone who'll do it badly; and Camille sees a folded Laurent-blue return form in his coat. No canon or outline change. Lint PASS.
 New save point: Ch.1 d2e6aae
+
+### Post-change checks (2026-12-12)
+Sonnet continuity check of the Ch.1/Ch.2 setup: 3 fixes (von Berg approached Henri; "his money"; return-form glimpse softened so the Ch.3 reveal stands). Revision-bleed scan (duplicate words, repeated sentences, artifacts, quote balance) clean; negation constructions introduced by revisions trimmed in Ch.1, 2, 14, 26. Full-book lint PASS.
+New save points: Ch.1 d1a0f8b · Ch.2 51d47e3 · Ch.14 7c93f61 · Ch.26 56c0b13
