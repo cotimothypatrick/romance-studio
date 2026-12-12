@@ -206,6 +206,11 @@ craft_terms:
     label: checksum
     gloss: A short code calculated from a computer file. If the file is changed or deleted, the code no longer matches, which shows that someone tampered with it.
 
+  burnisher:
+    match: \bburnishers?\b
+    label: burnisher
+    gloss: A hard, polished steel tool rubbed against metal to smooth and harden it rather than cut it. Watchmakers use it to finish pivots and edges to a shine.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'

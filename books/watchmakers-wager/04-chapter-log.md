@@ -19,6 +19,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.30 he fastens her bracelet by the chain ends only, never her wrist (USED)
 - Ch.33 PUBLIC: on her bracelet signal she laces her fingers into his; his thumb moves once over her finger (USED)
 - Ch.34 she rests her forehead against his sleeve above the cuff, once, sitting on a low step (USED)
+- Ch.35 after 'May I?' she puts his hand with hers in her right coat pocket as they walk (USED)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 
 ## prop_mentions  (full description once, then max 2 more)
