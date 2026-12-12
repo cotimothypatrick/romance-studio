@@ -78,3 +78,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Close dropped threads early in Part 3: Sabine's recusal conditions (promised "by Friday" in Ch.22); Lukas's "line 41 / who changed the form" question.
 - Trim in Part 3 (recurring 3+ times): Henri "priced/pricing"; "good at waiting / doesn't fill the gap"; Mireille as food enforcer; hanging up without goodbye; hands behind back like a museum; "load-bearing"; counting seconds out loud.
 - Props past cap: shop bell, knuckle nick, bronze stand-in. "five years" credential cap reached (Ch.1, 2, 24). Ring runs 26 s uncased; plain steel case planned.
+| 25 | 2,989 | c178045 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Camille. Henri tells her (Sun 3 Oct); Lead Watchmaker boundary; notarized letter. No touch. |
