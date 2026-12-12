@@ -6,6 +6,9 @@ and checks them against studio rules and universe/canon.yaml.
 Usage:
     python tools/check_outline.py books/<slug>/03-outline.md
     python tools/check_outline.py books/<slug>/03-outline.md --beats   # also check beats/ coverage
+    python tools/check_outline.py books/<slug>/03-outline.md --beats --from=25   # beats only from Ch.25 (+ epilogue)
+A scene with `drafted: true` is already in a locked chapter: a pattern repeat between two
+drafted scenes is a WARN (logged in the Part audit), never a FAIL.
 
 The book's canon block is universe/canon.yaml -> <slug with _ for ->. Narrators come
 from that block's `narrators: {odd: A, even: B}`, else from the POV of Ch.1 and Ch.2.
@@ -68,7 +71,10 @@ def chapter_scenes(b, known):
         if not t:
             continue
         seq = sc.get("sequence") or b.get(f"{t}_number") or ch
-        out.append((t, set(sc.get("pattern") or []), seq))
+        pat = set(sc.get("pattern") or [])
+        if sc.get("drafted"):
+            pat = {("drafted",)} | pat   # marker: scene already in a locked chapter
+        out.append((t, pat, seq))
         seen.add(t)
     for t in b.get("tags") or []:
         if t in known and t not in seen:
@@ -108,15 +114,19 @@ def check_scene_variety(beats, caps, fails, warns):
         pats = [(c, p) for c, p, _ in occ if p]
         for i, (c1, p1) in enumerate(pats):
             for c2, p2 in pats[i + 1:]:
-                shared = sorted(p1 & p2)
-                if len(shared) >= PATTERN_FAIL_SHARED:
+                shared = sorted(e for e in p1 & p2 if not isinstance(e, tuple))
+                both_locked = ("drafted",) in p1 and ("drafted",) in p2
+                if len(shared) >= PATTERN_FAIL_SHARED and both_locked:
+                    warns.append(f"{t}: Ch.{c2} repeats Ch.{c1}'s pattern {shared} (both already drafted; see audit)")
+                elif len(shared) >= PATTERN_FAIL_SHARED:
                     fails.append(f"{t}: Ch.{c2} repeats Ch.{c1}'s pattern {shared}")
                 elif len(shared) == 2:
                     warns.append(f"{t}: Ch.{c2} shares {shared} with Ch.{c1}")
         counts = {}
         for c, p in pats:
             for el in p:
-                counts.setdefault(el, []).append(c)
+                if not isinstance(el, tuple):
+                    counts.setdefault(el, []).append(c)
         for el, cs in sorted(counts.items()):
             if len(cs) >= PATTERN_STREAK:
                 warns.append(f"{t}: '{el}' recurs in chapters {cs} (pattern converging)")
@@ -125,12 +135,14 @@ def check_scene_variety(beats, caps, fails, warns):
     return tally
 
 
-def check_beats(outline_path, chapters, fails, warns):
+def check_beats(outline_path, chapters, fails, warns, start=1):
     """Every outline chapter has a scene-beats block in beats/part*.md with a narrator lead."""
     beats_dir = Path(outline_path).parent / "beats"
     text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(beats_dir.glob("part*.md")))
     blocks = dict(re.findall(r"^## Ch\.?\s*(\d+|epilogue)\s*\n(.*?)(?=^## |\Z)", text, re.S | re.M | re.I))
     for b in chapters:
+        if isinstance(b["chapter"], int) and b["chapter"] < start:
+            continue
         ch = str(b["chapter"])
         blk = blocks.get(ch)
         if blk is None:
@@ -145,7 +157,7 @@ def check_beats(outline_path, chapters, fails, warns):
     return len(blocks)
 
 
-def main(path, want_beats=False):
+def main(path, want_beats=False, start=1):
     canon = yaml.safe_load((ROOT / "universe/canon.yaml").read_text(encoding="utf-8"))
     key = Path(path).resolve().parent.name.replace("-", "_")
     if key not in canon:
@@ -243,7 +255,7 @@ def main(path, want_beats=False):
     caps = {**SCENE_CAPS, **(book.get("scene_caps") or {})}
     tally = check_scene_variety(beats, caps, fails, warns)
 
-    nb = check_beats(path, chapters, fails, warns) if want_beats else None
+    nb = check_beats(path, beats if start > 1 else chapters, fails, warns, start) if want_beats else None
 
     print(f"Checked {n} chapters + {len(beats) - n} other.")
     print(f"Scene types: {tally or 'none declared'}")
@@ -261,4 +273,5 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1:
         sys.exit(__doc__)
-    sys.exit(main(args[0], want_beats="--beats" in sys.argv))
+    start = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--from=")), 1)
+    sys.exit(main(args[0], want_beats="--beats" in sys.argv, start=start))

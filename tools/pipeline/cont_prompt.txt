@@ -2,7 +2,7 @@ Continuity check AND state file for Chapter {N} of The Watchmaker's Wager. Start
 1. /tmp/wk/packets/ch{NN}.md (the drafting packet: outline block, scene beats, previous state, canon, chapter-log caps, voice cards, heat setting)
 2. /home/user/romance-studio/books/watchmakers-wager/chapters/ch{NN}.md (the chapter)
 
-A) Check the chapter for: contradictions with canon (props, who did what, dates), the previous state, the knowledge ledger (who knows what, from when), calendar/season/weekday vs timeline_anchor and beats; outline beats present (active decision on page, relationship delta, hook/cost/tags); nothing from later chapters; names vs registry; narrator tells (both exhausted: any use is an error); recycled intimacy blocking; voice-card off-limits words and metaphor-domain leaks (including in dialogue); ambiguous dialogue attribution; heat (Level 2.5 and fade before anatomy if intimate_scene, otherwise only planned touch beats).
+A) Check the chapter for: contradictions with canon (props, who did what, dates), the previous state, the knowledge ledger (who knows what, from when), calendar/season/weekday vs timeline_anchor and beats; outline beats present (active decision on page, relationship delta, hook/cost/tags); nothing from later chapters; names vs registry; every physical and place detail vs the canon `bible:` section (eyes, hair, height, clothing, rooms, views, distances, tenures; going_forward rulings; a 'proposed' trait used on page must match exactly); narrator tells (both exhausted: any use is an error); recycled intimacy blocking; voice-card off-limits words and metaphor-domain leaks (including in dialogue); ambiguous dialogue attribution; heat (Level 2.5 and fade before anatomy if intimate_scene, otherwise only planned touch beats).
 
 B) Write /home/user/romance-studio/books/watchmakers-wager/state/ch{NN}-state.md with one Write call: the cumulative story state after Ch.{N}, same headings as the previous state in the packet, title "# State after Ch.{N} ({POV}, <week and date>)". HARD LIMIT 300 words. Keep still-relevant facts, add Ch.{N}'s, drop resolved ones. Keep the line that both narrator tells are exhausted and the running list of intimacy beats used. Write it as if your fixes below are applied.
 
@@ -10,4 +10,5 @@ Reply in this exact form, under 200 words:
 VERDICT: PASS or FIX
 FIXES: (only real errors) each as: line N | "exact current text" -> "replacement text"
 LOG: one line per new entry for the chapter log (intimacy beat used, prop re-mention, credential phrase), or none.
+BIBLE: each 'proposed' trait that now appears on page (it becomes fixed), or none.
 STATE: word count
