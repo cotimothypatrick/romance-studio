@@ -44,3 +44,11 @@ Gate result on v2: `python tools/check_outline.py books/watchmakers-wager/03-out
 ## Open decisions for T
 1. ~~Heat~~ resolved: Level 2.5.
 2. ~~Philippe vs. Philip~~ resolved: keep Philippe. her last book had *Philip* Mercer. Rename the father (e.g. *Gérard*) or keep it? It's a soft flag, and either way is fine.)
+
+## Part 3 beats pass (2026-12-12)
+- Added `scenes:` patterns to Ch.16, 21, 24 (as drafted, `drafted: true`) and to Ch.25, 29, 31, 33 (planned). Ch.16/21/24 converge (she leads, undresses him, consent asked aloud, flat hands), as the Part 2 audit found; Ch.29 shares no element with them (boathouse dock, he leads slowly, hummed note as consent). `check_outline.py` now downgrades repeats between two already-drafted scenes to WARN and takes `--from=N` for beats coverage.
+- Ch.25: Sabine's conditions (promised "by Friday" in Ch.22) arrived Fri 20 Aug off-page; Ch.25 names them. Henri tells Camille on Sun 3 Oct because Article 14 counsel will interview her and Viktor's lawyers arrive Monday.
+- Ch.26: Lukas answers Ch.20's "line forty-one / who changed the form": Olivier's risk office changed the progress-report template in July without Henri's sign-off.
+- Ch.27: Delacroix readings come from a studio-grade press capture of the launch (she has no Delacroix watch). Ch.27 fingertip hold vs Ch.33 laced fingers on her signal.
+- Ch.28 notice moves the Ch.34 board meeting from 9 a.m. to 3 p.m. Fri 5 Nov (outline says "the next afternoon"; both principals are in Paris Thursday night).
+- Epilogue: names Édouard and at most one other, per "no full-cast recap".

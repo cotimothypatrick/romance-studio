@@ -34,6 +34,8 @@
 
 - **Unique Names:** Check canon/canon.yaml name_registry before naming any minor character (doorman, driver, nurse, lawyer); zero duplicate first names in the same universe.
 
+- **Character & Setting Bible (canon `bible:`):** Every physical and place detail of a recurring person or place must match the book's bible. The bible guides the model, not the page: never list traits or introduce someone with a physical rundown. Show a detail only when the scene naturally calls for it (light on her hair at the bench, his height in a low doorway), one at a time, in the narrator's own voice.
+
 - **Physical Plausibility:** Verify prop size, weight, color, and character knowledge against canon/canon.yaml (e.g., no heavy wool coats pulled from canvas totes; no "just learned" amnesia on facts already known).
 
 - **Reader Clarity:** Register every craft term and foreign phrase in `studio/glossary.yaml`; the reader page (`tools/build_reader.py`) makes them tap-to-define. Don't define or translate inline unless it is natural in voice. Keep foreign phrases rare and recurring. `lint_prose.py` fails a chapter with an unregistered foreign word or phrase.

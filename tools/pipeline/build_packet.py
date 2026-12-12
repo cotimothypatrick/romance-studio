@@ -2,15 +2,17 @@
 """Assemble the drafting packet for chapter N (only the files the Project Instructions allow)."""
 import re, sys, os
 R='/home/user/romance-studio'; B=R+'/books/watchmakers-wager'
-n=int(sys.argv[1])
+EPI=sys.argv[1]=='epilogue'
+n=36 if EPI else int(sys.argv[1])   # epilogue follows the last chapter (35)
 def rd(p): return open(p,encoding='utf-8').read().strip()
 outline=rd(B+'/03-outline.md')
 blocks=re.split(r'(?=```yaml\nchapter: )',outline)
-blk=[b for b in blocks if re.match(r'```yaml\nchapter: %d\n'%n,b)][0].strip()
+key='epilogue' if EPI else str(n)
+blk=[b for b in blocks if re.match(r'```yaml\nchapter: %s\n'%key,b)][0].strip()
 def beats(n):
     import glob
     for f in sorted(glob.glob(B+'/beats/part*.md')):
-        t=open(f).read(); m=re.search(r'^## Ch\.%d\b.*?(?=^## Ch\.|\Z)'%n,t,re.M|re.S)
+        t=open(f).read(); m=re.search(r'^## Ch\.%s\b.*?(?=^## |\Z)'%('epilogue' if EPI else n),t,re.M|re.S)
         if m: return m.group(0).strip()
     return '(none: draft from the outline block)'
 def gloss(text):
@@ -41,5 +43,5 @@ parts=[
 ]
 out='\n\n'.join('=== %s ===\n%s'%(h,t) for h,t in parts)
 os.makedirs('/tmp/wk/packets',exist_ok=True)
-open('/tmp/wk/packets/ch%02d.md'%n,'w').write(out)
+open('/tmp/wk/packets/%s.md'%('epilogue' if EPI else 'ch%02d'%n),'w').write(out)
 print(len(out.split()),'words')

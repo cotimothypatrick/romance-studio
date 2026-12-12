@@ -188,6 +188,29 @@ craft_terms:
     label: master's punch
     gloss: A small steel tool with a maker's mark cut into its face, tapped to stamp that mark into a watch plate. Handing it on is a sign of trust between generations of watchmakers.
 
+  graver:
+    match: \bgravers?\b
+    label: graver
+    gloss: A small, sharp hand tool for cutting lines and letters into metal. Engravers push it by hand under magnification.
+  oiler:
+    match: \boilers?\b
+    label: oiler
+    gloss: A tiny needle-like tool used to place a single drop of oil on a watch part.
+
+  rider:
+    match: \brider\b
+    label: rider
+    gloss: An extra clause attached to a contract. Viktor's lets him cancel the commission for any real departure from the design he ordered.
+  checksum:
+    match: \bchecksums?\b
+    label: checksum
+    gloss: A short code calculated from a computer file. If the file is changed or deleted, the code no longer matches, which shows that someone tampered with it.
+
+  burnisher:
+    match: \bburnishers?\b
+    label: burnisher
+    gloss: A hard, polished steel tool rubbed against metal to smooth and harden it rather than cut it. Watchmakers use it to finish pivots and edges to a shine.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'

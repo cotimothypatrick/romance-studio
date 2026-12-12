@@ -39,7 +39,7 @@ watchmakers_wager:
       signing_week_3: "2027-03-15"
       breach_week_8_night: "2027-04-21"       # Wed night; alarm trips
       olivier_log_wipe: "2027-04-19"          # two days before the breach
-      monaco_week_12: "2027-05-17"            # late May: harbor season, warm evenings
+      monaco_week_12: "2027-05-18"  # Tue; matches Ch.8            # late May: harbor season, warm evenings
       zurich_trip_week_17: "2027-06-21"
       paris_checkin_week_24: "2027-08-09"     # August Paris: half-empty city, hot
       delacroix_launch_week_30: "2027-09-20"
@@ -99,6 +99,86 @@ watchmakers_wager:
     - {fact: "Olivier is the leak", henri_suspects: "Ch.15", proven: "Ch.22"}
     - {fact: "design switch", eleonore_from: "Ch.27", viktor_from: "Ch.32", olivier_infers: "Ch.18 (Basel trace)", delacroix_from: "via Olivier, after Ch.22"}
     - {fact: "board vote", henri_from: "Ch.24", camille_from: "Ch.25 (Henri tells her)"}
+
+  # Character-and-setting bible (extracted from Ch.1-24 as written, 2026-12-12).
+  # Drafting packets carry it; the continuity checker verifies every physical/place detail against it.
+  bible:
+    rule: "Fixed details from Ch.1-24 as written, plus values T made final on 2026-12-12 (marked 'final, not yet on page'). Later chapters may not contradict them. This bible guides the model; the prose never lists traits. Show a detail only when a scene naturally calls for it, in the narrator's own voice, one detail at a time, never as a catalogue or introduction."
+    characters:
+      camille:
+        age: "29 (Ch.1,3,19). Bench in secret 5 yrs, ring sketches 3 yrs (Ch.1)"
+        eyes_hair: "final, not yet on page: dark brown eyes; dark brown hair, shoulder length, tucked back or pencil behind ear at bench (pencil behind ear Ch.16,24; hair damp at ends Ch.20)"
+        build: "shorter than Henri (Ch.24: on stair step they are 'level'); final, not yet on page: 1.68 m, slight"
+        hands: "steady always (Ch.1,5,15); tweezers callus on side of middle finger (Ch.14,19); nick on first knuckle (Ch.14, healing Ch.20); burn on left thumb (Ch.15); left wrist rests where bench dips (Ch.5); holds pegwood too high since 14 (Ch.19)"
+        habits: "black coffee (Ch.6); counts when frightened (Ch.1); goes quiet not calm (Ch.3); handwriting slants left when tired (Ch.3), small and upright (Ch.2,20); wears wrist watch with strap (Ch.19); apron (Ch.13,17), smock/overshoes/gloves in cleanroom (Ch.23); alarm code is her birthday (Ch.4); sleeps on her front, arm hanging (Ch.24)"
+        family: "grandmother dead; mother mentioned once, ate only half her plate (Ch.24)"
+      henri:
+        age: "36 (Ch.2). Owned the estate 11 yrs (Ch.7,11), in his grandmother's house (Ch.23)"
+        look: "tall, dark coat (Ch.1); eyes/hair never stated; final, not yet on page: dark brown hair, short, brushed back; dark brown eyes; 1.88 m; large hands (Ch.9)"
+        hands_wrist: "no rings (Ch.1); plain steel watch (Ch.1,13); gold cufflinks, self-gift (Ch.9,16); own loupe in inside pocket (Ch.1); small notebook and pen inside coat (Ch.5); gloves (Ch.1)"
+        voice_habits: "level, 'glacial' (Ch.3,7); handwriting small, square, no slope (Ch.5); straightens objects square to an edge (Ch.2,4,12); breathes out through nose (Ch.9,15,21); keeps to wall side (Ch.9); leather soles (Ch.1); no sugar (Ch.8); eats the bread end (Ch.7); arrives early (Ch.4); two steps back / knocks rule (Ch.12,13); grey suit (Ch.13); hid in boathouse as a child (Ch.10); Lausanne university (Ch.10); one fine in 2009 (Ch.6)"
+      edouard:
+        age: "78 (Ch.5,14,19,23); 35 in 1984 (Ch.1)"
+        eyes: "sees light, outlines and big shapes only; eyes cloudy at edges (Ch.7); reads headlines at arm's length (Ch.23); eyes 'finished' (Ch.1)"
+        look: "white cuffs rolled twice, reading glasses with loupe over them (Ch.1); good grey jacket (Ch.3); big knuckles, white nick across right thumb, new tremor in left hand (Ch.19); cane only from Ch.23; hair final, not yet on page: thin white"
+        habits: "winds regulator, due Sundays (Ch.14); calls Sundays (Ch.19); answers on sixth ring (Ch.23); two sugars (Ch.23); no longer drives (Ch.23); radio in back room (Ch.3); fountain pen, weighted (Ch.3)"
+      philippe: "67 canon only, not on page. Leather soles, unhurried (Ch.15); smile 'no decay, it just stops' (Ch.15); coat over arm (Ch.2); sits at head (Ch.2); never knocks (Ch.24); calls twice (Ch.9). Hair/height final, not yet on page: silver, upright, tall"
+      olivier:
+        age: "51 (Ch.22); runs Ops and Risk 11 yrs (Ch.2,22)"
+        habits: "sits facing the exit (Ch.2); holds cup by the saucer (Ch.21); walks like never late (Ch.4,22); pleasant smile (Ch.22); coat on hook (Ch.22)"
+      viktor:
+        age: "71 (Ch.8)"
+        look: "older than photographs, cane he does not need or lean on (Ch.3); grey eyes (inferred, Eléonore has 'her father's eyes, sharp and grey', Ch.3); low laugh with long tail (Ch.3); taps cane twice (Ch.3); black coffee never finished (Ch.3); sits back to the wall/water (Ch.8); travels in two cars (Ch.3)"
+      eleonore:
+        look: "grey sharp eyes (Ch.3); camel coat, tablet (Ch.3); glasses pushed up into hair (Ch.8,20); pen behind ear (Ch.9); sleeves rolled, own loupe, old fountain pen (Ch.20); handshake ends when she decides (Ch.3); 9 yrs in the vault (Ch.9). Hair colour final, not yet on page: dark, shoulder length, clipped up"
+      lukas:
+        look: "collar up (Ch.2); inclines head 4 degrees (Ch.4); reads paperback (Ch.8); paid by Henri, 4 yrs (Ch.2); drives, checks mirrors (Ch.2); rarely smiles (Ch.10); says goodbye by hanging up (Ch.18,20). Build final, not yet on page: early 50s, broad, cropped grey hair"
+      mireille:
+        look: "age/looks never stated; square handwriting (Ch.24); sniffs (Ch.6); radio in kitchen (Ch.6); starches Henri's collars (Ch.16); with Henri 20 yrs (Ch.4, 6, 10); lays terrace for two (Ch.10). Proposed, not yet on page: early 60s, short, grey hair pinned up"
+      gerber:
+        look: "narrow, gray work coat, reading glasses on a cord, knuckles stained (Ch.12); answers phone with surname only (Ch.17); hates telephones, speaks sparingly (Ch.10); 45 yrs in trade, never late (Ch.12); one apprentice, a dog (Ch.10); shop closed Sundays (Ch.10)"
+      imboden:
+        look: "Dr., sixties, cardigan over lab coat, glasses (Ch.18); two technicians; 'I don't do work I may have to testify about' (Ch.18)"
+      others:
+        sabine: "reading glasses; office with no view by choice, eighth floor (Ch.22). Age final, not yet on page: late 50s"
+        ferrand: "Delacroix director (Ch.21); a Delacroix director in his fifties, grey jacket, no tie at Monaco (Ch.8), probably same man"
+        henri_staff: "female assistant (Ch.12); lawyer since law school, 12 yrs (Ch.2); aunt on board (Ch.16)"
+    places:
+      rochat_atelier:
+        site: "rue des Granges, Old Town hill, lanes 'built for carts' (Ch.1,2); gold-leaf hours on door, opens at 8 (Ch.4); bell over door, a quarter tone low (Ch.3, 15); window onto street (Ch.2)"
+        interior: "eleven clocks; cuckoo by door (2 min slow); pendulum/regulator over Édouard's front desk, beats heavy on left (Ch.1,3); lathe 1971, cleaning bath 2008 (Ch.1); water stain over back window (Ch.1); Camille's bench at back under window (Ch.4), height 94 cm (Ch.5,6); long drawing table in back (Ch.3); counter with flap and cash drawer (Ch.5); safe for client pieces (Ch.4); camera recorder in cupboard by sink (Ch.5); beige alarm panel by back door (Ch.4); mortise lock replaced after Ch.5; back room (Ch.4); radiator knocks, bakery-oven pipe knocks at 7 (Ch.1,5)"
+        drawers: "Camille's bottom drawer, small brass key on hook under bench or in apron (Ch.1,13), lock clicks twice, second late (Ch.15); Édouard's notebook drawer now has a steel plate (Ch.7)"
+      estate:
+        grounds: "Lake Geneva; one gate, wall, gatehouse, garage, gravel drive (Ch.4,6,10); guard at night (Ch.6); boathouse at end of lawn, green door, dry rot (Ch.10); terrace faces lake and French shore, long doors (Ch.10)"
+        house: "entrance hall, stairs (Ch.14); kitchen: long table, chrome espresso machine, green oven clock, bread drawer under scales, fridge with cow magnet (Ch.6,7); dining room, library, wine cellar (Ch.7,10); study upstairs with lake view, cold hearth, rug, two armchairs (Ch.6,16); guest room upstairs end of corridor, locks inside (Ch.6); Henri's bedroom upstairs (Ch.24); safe at house (Ch.20)"
+        pavilion: "first on page Ch.26: glass-walled room at the lake end of the south wing, standing over the water, with a dock and two chairs outside; its far door (narrow pane, taped floor line, smocks on a hook) opens into the south-wing cleanroom. Inspections and client meetings happen here from Wk32"
+        south_wing_workshop: "long white room, three tall north windows, wall-mounted lamp arms, own slab, boiler moved, brass door handle, two keys (Camille, Édouard) (Ch.5,6); window seat, couch, regulator (Ch.11,17,19); by Ch.23 a cleanroom behind tape with a floor line, end of corridor on left"
+      other:
+        edouard_house: "green door, handle worn to brass; kitchen with oilcloth, stove, clock 2 min fast; tap dripping upstairs (Ch.19,23)"
+        laurent_hq: "boardroom sixth floor (Ch.2); vault suite fourth floor (Ch.6); Henri's office seventh, faces city (Ch.22); Sabine eighth (Ch.22); glass corridor over lake (Ch.4)"
+        vehicles: "Lukas drives Henri's car (Ch.2); Henri's plane (Ch.8); charter to Basel (Ch.18); Viktor's two cars (Ch.3)"
+        monaco: "terrace above harbor (Ch.8); Viktor's vault two floors under street, mirrored lift (Ch.9); hotel room 412 (Ch.9)"
+        paris: "hotel opposite closed bakery, adjoining rooms, street-facing shutters (Ch.20,21); Eléonore: second floor, stone, Right Bank, no plate, fan on filing cabinet, glass cases (Ch.20)"
+        gerber_zurich: "ground floor behind steel shutter, wire on pegs, draw bench under window, split-seat stool, copier (Ch.12)"
+        basel_lab: "ground floor near Rhine port, steel door, keypad, everything blue (Ch.18)"
+    objects:
+      honesty_card: "on workshop door in Camille's hand, 'Nothing kept back' (Ch.24); rules: honesty inside gate, silence outside, notice before not after (Ch.17)"
+      tuning_fork: "Édouard's, stem soft gray, gives A (Ch.11)"
+      bronze_stand_in: "bronze ring, wedding-band to bottle-cap size, three wires/posts, hung on silk (Ch.1,13); eleven seconds (Ch.1,13,23)"
+      sketchbook: "cracked green spine; paper bag of 43 failures (Ch.13)"
+      masters_punch: "steel, finger length, shank worn bright, face worn, wrapped in tissue (Ch.23)"
+      notebook: "black, elastic band, 1984 (Ch.5)"
+      brass_stand: "holds bare test movement, ring in three-point frame, 26 seconds (Ch.23,24)"
+    going_forward:   # contradictions found in Ch.1-24 were reconciled on revision branches (2026-12-12); these are the fixed values
+      mireille_tenure: "twenty years (Ch.4, 6, 10)"
+      gerber_tenure: "45 years in the trade (Ch.12); Rochat's wire for 43 years, since 1984 (Ch.10, 17)"
+      shop_bell: "a quarter tone low since before Camille was born (Ch.3, 15); past its mention cap"
+      notebook_drawer: "top drawer of Édouard's bench, left side, under the dividers; it sticks (Ch.3, 4); found closed after the breach (Ch.5, 13)"
+      stand_in_decay: "eleven seconds (Ch.1, 13, 23); Ch.15 'ten and a half' is a bench count, not a contradiction; past cap"
+      south_wing_view: "the workshop's three tall north windows face a yew hedge and gravel (Ch.6); the lake lies on the south side of the wing, below the bedroom window (Ch.7) and the pavilion (Ch.26)"
+      camille_bench: "from Ch.17 to Ch.34 her working bench is the estate workshop/cleanroom; the Rochat shop is Édouard's front room; from Ch.35 she works again at her own bench under the shop's back window. (Ch.12-15 scenes at the shop bench are unexplained but stand.)"
+      alarm_night: "Henri reached the shop at 3:41, before the police (5:20) (Ch.5, 12)"
+
 
 # --------------------------------------------------------------------------
 # Studio-wide name registry (first names). Check before naming ANYONE.

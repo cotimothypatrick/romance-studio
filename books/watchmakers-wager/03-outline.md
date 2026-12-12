@@ -235,6 +235,10 @@ repeats_prior_argument_from: null
 tags: [breakthrough, intimate_scene]
 intimate_scene: 1
 heat: L2.5
+scenes:
+  - type: intimate_scene
+    drafted: true
+    pattern: [she_leads, takes_folder_from_his_hands, undresses_him, study_rug, consent_asked_aloud, throw_after]
 ```
 The estate goes quiet after Philippe's car clears the gate. Camille walks into the study and confronts her own boundary: watching Henri risk his inheritance while stepping aside so *she* could make the decisive point proved he treats her as an equal, and she refuses to let Geneva's old boys' club run her life ("Let them talk; the watch will shut them up"). Both walls come down in an unhurried, consent-charged scene from Henri's POV.
 
@@ -307,6 +311,13 @@ repeats_prior_argument_from: null
 tags: [intimate_scene]
 intimate_scene: 2
 heat: L2.5
+scenes:
+  - type: intimate_scene
+    drafted: true
+    pattern: [after_argument, she_leads, hotel_shutters_open, undresses_him, flat_hands, consent_asked_aloud, minutes_joke]
+  - type: boundary_argument
+    drafted: true
+    pattern: [public_grievance, he_spoke_for_her, he_owns_it, practical_fix, heat_after]
 ```
 Back in their adjoining Paris rooms, Camille calls him out cleanly ("You spoke for me"). The grievance is specific: **he took her voice in a room where her voice was the job.** Henri owns it without excuses, and the sharp adult friction turns into a deeply charged reconciliation. Next morning Lukas's advance sweep photographs Olivier at breakfast across the street with Bastien Ferrand, Maison Delacroix's director—the link Lukas needs to match the purge timestamp to Olivier's keycard, terminal and expenses in Geneva.
 
@@ -351,6 +362,10 @@ repeats_prior_argument_from: null
 tags: [intimate_scene, loses_round]
 intimate_scene: 3
 heat: L2.5
+scenes:
+  - type: intimate_scene
+    drafted: true
+    pattern: [terrace_in_his_coat, she_leads, kiss_on_stairs, undresses_him, flat_hands, laughter, lamp_out]
 ```
 That night after Édouard leaves, relief and triumph break into an urgent, celebratory scene from Henri's POV—even as his Act 1 wound flickers (now the watch works, her reason to stay behind his gate is nearly over). The next morning (Monday, Week 30), after five weeks of quietly lobbying independent directors on Olivier's tip, Philippe triggers a formal vote to remove Henri as CEO for fiduciary recklessness (cancelled 1984 order, unapproved redesign, family shares at risk). Company rules require an outside review, setting the meeting for the day after Paris. Henri dares Philippe to come to Paris and hear the watch first, then drives home and decides not to tell Camille yet.
 
@@ -366,6 +381,10 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 distinct_from: {chapter: 21, why: "Ch.21 = he spoke over her in public. Ch.25 = he withheld information in private, breaking the explicit Ch.17 pact, with her credibility now at stake. Same root flaw, new grievance, new information, escalated stakes."}
 tags: []
+scenes:
+  - type: boundary_argument
+    drafted: true
+    pattern: [private_grievance, bench_between, four_word_question, grievance_on_credibility, counsel_interview, she_lists_rules, she_stays, no_heat_after]
 ```
 Weeks 30–31 (six to five weeks before delivery). Maison Delacroix launches its factory-built 1984 chiming watch to big Geneva press praise. Édouard listens to a launch clip, scoffs at how heavy and dull it sounds, and signs a notarized verification letter for his 1984 notebook with fierce pride. Viktor's office goes silent for two agonizing weeks while Delacroix's PR whispers that Laurent's build is failing and Camille is Henri's mistress. Near the end of Week 31, **Henri tells her himself** about Philippe's vote—two weeks after it was filed. The conversation happens on-page, as adults: Camille names exactly what broke (the Ch.17 honesty pact, not his protectiveness) and sets a cold, clear working boundary—she'll face Viktor's team strictly as Lead Watchmaker until he stops deciding what she gets to know. She stays; this is not a breakup.
 
@@ -424,6 +443,10 @@ repeats_prior_argument_from: null
 tags: [intimate_scene]
 intimate_scene: 4
 heat: L2.5
+scenes:
+  - type: intimate_scene
+    drafted: true
+    pattern: [boathouse_dock, release_handed_over_first, scarf_unwound_first, he_leads_slowly, hummed_note_as_consent, sailcloth, fade_on_pilings, lantern_left_burning]
 ```
 A candlelit lakeside farewell dinner with Mireille and Lukas on the terrace. By the water afterward, Henri hands her the signed debt release and tells her plainly that after Paris, whichever way it goes, the gate opens—she owes him nothing. Catching the fear behind his armor, Camille answers it completely on her own terms in a deeply chosen night from her POV.
 
@@ -453,6 +476,10 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: [ambush, loses_round, climax_setup]
 ambush_number: 2
+scenes:
+  - type: ambush
+    drafted: true
+    pattern: [private_salon, rival_goes_first, mistress_smear, hand_on_rider, won_by_sound, void_contract_pivot, ally_stakes_herself, evidence_after_sound]
 ```
 The candlelit private salon: Viktor, Eléonore, Philippe, collectors, Ferrand. Philippe corners Camille with icy skepticism before Viktor calls the room to order. **Ferrand goes first**, triggering his factory watch to impressed murmurs, then springs a trap before Camille can open her box: Rochat is scrambling to copy *Delacroix's* already-launched watch—and he drops the mistress smear loudly enough that Viktor's hand hovers over the cancellation rider. **Cliffhanger:** the room is turning as Camille steps forward to open the lacquer box.
 
@@ -483,6 +510,10 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: [ambush, climax, public_defense]
 ambush_number: 2
+scenes:
+  - type: public_defense
+    drafted: true
+    pattern: [deadpan_line_first, her_signal, she_laces_fingers, three_sentence_claim, doors_closed_to_rival, viktor_laughs_signs]
 ```
 Before Viktor signs, Ferrand swings at credibility one last time: "Why believe a CEO sleeping with his watchmaker?" Camille draws blood first with one ice-cold deadpan line about a rival house needing to rob an old man's notebook to stay relevant—then gives Henri their signal. Risking his shares before Viktor's pen touches paper, Henri steps to her side, takes her hand, and says it in two clipped sentences: "You're right about one thing: I'm hers. And she built the only watch in this room worth CHF 15 million. As long as I run Laurent Group, our doors are closed to Maison Delacroix." Viktor bursts out laughing, signs the acceptance on the spot, and tells Henri he's finally showing a pulse.
 

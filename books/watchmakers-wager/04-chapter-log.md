@@ -14,6 +14,13 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.18 doorframe kiss: her hand at his second button, his hand flat on the frame above her shoulder; broken by banter, his real laugh (USED)
 - Ch.21 INTIMATE SCENE 2 (Paris): shutters opened to the hot street; she unknots his tie; zip; walks him back onto the bed; buttons; palm flat on his chest; asked aloud each step; fade on "Minuted" (USED)
 - Ch.24 INTIMATE SCENE 3: terrace in his coat; kiss level on the stairs; sweater stuck over his head; her cold hands on his back; she sets the pace; lamp out (USED)
+- Ch.27 takes both his hands by the fingertips, edge-held, level, like lifting a movement from its case (USED)
+- Ch.29 INTIMATE SCENE 4 (boathouse): he unwinds her scarf, leads slowly; her hummed A as consent; sailcloth on the planks, rolled coat; fade at the water on the pilings; lantern left burning (USED)
+- Ch.30 he fastens her bracelet by the chain ends only, never her wrist (USED)
+- Ch.33 PUBLIC: on her bracelet signal she laces her fingers into his; his thumb moves once over her finger (USED)
+- Ch.34 she rests her forehead against his sleeve above the cuff, once, sitting on a low step (USED)
+- Ch.35 after 'May I?' she puts his hand with hers in her right coat pocket as they walk (USED)
+- Epilogue: her chin on his shoulder from behind his chair; she turns his wrist with two fingers to read the case seam (USED)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 
 ## prop_mentions  (full description once, then max 2 more)
@@ -21,8 +28,8 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 |---|---|---|
 | ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7, 13 (now a plot object: cap lifted from Ch.13) |
 | jam-jar balance wheel "Pay attention" | 1 | |
-| Henri's own loupe | 1 | |
-| Henri's steel watch (unidentified) | 1 | 13 |
+| Henri's own loupe | 1 | 28 |
+| Henri's steel watch (unidentified) | 1 | 13, 34 (CAP REACHED) |
 | 31 mm minute repeater, short hour note | 1 | 3 |
 
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
@@ -78,3 +85,29 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Close dropped threads early in Part 3: Sabine's recusal conditions (promised "by Friday" in Ch.22); Lukas's "line 41 / who changed the form" question.
 - Trim in Part 3 (recurring 3+ times): Henri "priced/pricing"; "good at waiting / doesn't fill the gap"; Mireille as food enforcer; hanging up without goodbye; hands behind back like a museum; "load-bearing"; counting seconds out loud.
 - Props past cap: shop bell, knuckle nick, bronze stand-in. "five years" credential cap reached (Ch.1, 2, 24). Ring runs 26 s uncased; plain steel case planned.
+| 25 | 2,989 | c178045 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Camille. Henri tells her (Sun 3 Oct); Lead Watchmaker boundary; notarized letter. No touch. |
+| 26 | 2,862 | c883dc2 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Henri. Line forty-one answered (Olivier's July template change); lets Camille own the inspection alone. No touch. |
+| 27 | 3,130 | d047267 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. Confesses the switch to Eléonore; half-chime; Wk33-36 granted; vote details; fingertip truce. |
+| 28 | 3,022 | 094b5e8 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Henri. Regulation, casing, C. Rochat engraved; release signed unconditionally; wound at full force. No touch. |
+| 29 | 2,847 | 45547dc | PASS | PASS (Sonnet; 2 fixes + 1 nit; bible checked) | Camille. Release handed over; answers his fear; intimate scene 4 (L2.5), boathouse. |
+| 30 | 2,881 | 6c2a7d8 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Vendôme check-in; Eléonore's warning passed on within the minute; bracelet signal agreed. |
+| 31 | 2,847 | 85ff760 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. Salon; Philippe corners her; Ferrand goes first, copy claim + mistress smear; she steps forward to open the box. Ambush 2 begins, loses round. |
+| 32 | 2,852 | 78424d3 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Full chime wins by sound; Ferrand's void-contract attack; Camille's two sentences; Eléonore stakes herself; folder to Viktor after. Ambush 2. |
+| 33 | 2,906 | 50e7f08 | PASS | PASS (Sonnet; 4 fixes; bible checked) | Camille. Deadpan line first; bracelet signal; 'I'm hers'; Viktor laughs and signs. Ambush 2 won. |
+| 34 | 2,883 | aef32ce | PASS | PASS (Sonnet; 2 fixes; bible checked) | Henri. Courtyard; board meeting on-page; refuses to trade; Philippe withdraws his motion; stiff nod. |
+| 35 | 2,983 | 4ce8b3f | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. New brass plate; Henri by his car, no security; she chooses him with nothing owed; she drives. |
+| epilogue | 1,462 | 8f77af7 | PASS | PASS (Sonnet; 3 fixes; bible checked) | Henri. Prize night Nov 2028; her sibling piece wins; steel-cased test movement on his wrist. Names Édouard and Viktor only. |
+
+## part_3_audit (after the epilogue)
+- Structural audit (Sonnet, full prose of Ch.25-35 + epilogue): outline delivered; no hard cap breached. Ambush 2 (Ch.31-33) won by sound, evidence after. No narrator tell; no shop bell, knuckle nick, bronze stand-in or "five years". Ch.29 intimate scene shares no blocking with Ch.16/21/24. Henri's steel watch cap reached (Ch.1, 13, 34).
+- Fixed (22 minor slips: Delacroix 6 s, morning-vs-hour times, steel days, "leave at nine", chair/phone on the dock, page numbers in Viktor's file, engraving date, Philippe seated, car not train, trim-list leftovers, three repeats of the locked-door image, two nose-breaths). Dropped thread closed: Ch.34 Sabine corridor line on the confidential complaint against Olivier. Left open on purpose: Viktor's "Who told you about Basel?", Gerber, Henri's steel watch. Epilogue names Édouard and Viktor only (outline's Mireille/Lukas back row dropped as roll call; they close in Ch.35).
+- POV blind test (Haiku, 12 x 500 words, names stripped): 11/12. Ch.29 misattributed (Henri, 60). Below 90: Ch.35 (60), Ch.28 (65), Ch.33 (75), Ch.30 (80), epilogue (80), Ch.25 (88).
+- Voice pass (Opus, narration only) together with the audit fixes, each on a revision branch from the chapter's logged save point, merged into the drafting branch. New save points: Ch.25 0a996a7, Ch.26 5f3f1dd, Ch.27 2928766, Ch.28 3638dcd, Ch.29 8a5ae47, Ch.30 d1e28a2, Ch.33 45fee0b, Ch.34 01326d7, Ch.35 1d390e0, Epilogue 8819548.
+- Retest (7 chapters, reshuffled): 6/7. Ch.25 93, epilogue 90, Ch.28 88, Ch.30 88, Ch.35 84, Ch.33 78; Ch.29 misattributed again (Henri, 60: its middle window is Henri's boathouse story). Escalated to T (gate failed twice).
+- Scene patterns updated to what was drafted (Ch.25, 29, 31, 33); gate PASS.
+
+## bible_reconciliation (Ch.1-24, T's request 2026-12-12)
+- Twelve one-line revisions on branches from each chapter's last save point, checked (Sonnet) and lint PASS, merged into the drafting branch: drawer (Ch.3), Mireille's twenty years (Ch.4), Gerber's spring order and 43 years (Ch.10), workshop windows at night (Ch.11, two lines), Delacroix paper 3 May and Henri before the police (Ch.12), drawer found closed (Ch.13), bell a quarter tone low (Ch.15), Mireille's table since April (Ch.17), gate at the end of the drive (Ch.19), Viktor last saw her in May (Ch.20). Canon: Monaco moved to Tue 18 May to match Ch.8.
+- Not contradictions on re-check: Ch.18-20 ring dates (cut Tue 20 Jul, delivered Wed 21 Jul, seat stoned Tue 27 Jul), canon ring week 21. Left as they stand: Camille at the shop bench in Ch.12-15; stand-in "ten and a half" as a bench count.
+- New save points: Ch.3 858aa16, Ch.4 7e992a0, Ch.10 ab7f82f, Ch.11 77cb3a3, Ch.12 d07b7f2, Ch.13 c6f15fb, Ch.15 a308eea, Ch.17 6892b37, Ch.19 c99450a, Ch.20 a702297.
+
