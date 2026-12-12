@@ -68,3 +68,13 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 22 | 2,811 | 6ab2961 | PASS | PASS (Sonnet; 4 fixes) | Henri. Olivier proven; disclosure to Sabine; recusal. |
 | 23 | 2,840 | 31ee210 | PASS | PASS (Sonnet; 2 fixes) | Camille. First strike; Édouard's master's punch. |
 | 24 | 2,900 | 193ffe5 | PASS | PASS (Sonnet; 5 fixes) | Henri. Board vote; loses round; intimate scene 3. Part 2 end. |
+
+## part_2_audit (after Ch.24)
+- Structural audit (Sonnet, full prose of Ch.13-24): no hard cap breached. Fixed on-page at 332cbeb: Édouard's best chime now 8 s (Ch.23/24, was 14, contradicting Ch.13); Ch.20 cancellation date now 12 July (matches Ch.17).
+- POV blind test (Haiku, 12 x 500 words, names stripped): 12/12 correct. Below 90: Ch.15 (80), Ch.17 (85), Ch.20 (85).
+- Intimate scenes used: Ch.16, 21, 24. Their pattern is converging (she undresses him, flat hands, asked-aloud consent, a "minutes" joke). Ch.29 must use a different rhythm: no asking aloud in the same form, no flat hands, no minutes joke.
+- Ambush count: Ch.15 is #1. Ch.22 and Ch.24 are borderline; treat the Ch.31-33 ambush as the second and last, won by sound, not data.
+- Ch.25 must not re-run Ch.16's "you decided what I get to know": turn it on new information (counsel interview, her credibility, her own boundary). Give the on-page reason Henri tells her before the case is done.
+- Close dropped threads early in Part 3: Sabine's recusal conditions (promised "by Friday" in Ch.22); Lukas's "line 41 / who changed the form" question.
+- Trim in Part 3 (recurring 3+ times): Henri "priced/pricing"; "good at waiting / doesn't fill the gap"; Mireille as food enforcer; hanging up without goodbye; hands behind back like a museum; "load-bearing"; counting seconds out loud.
+- Props past cap: shop bell, knuckle nick, bronze stand-in. "five years" credential cap reached (Ch.1, 2, 24). Ring runs 26 s uncased; plain steel case planned.
