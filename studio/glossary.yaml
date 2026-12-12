@@ -179,6 +179,15 @@ craft_terms:
     label: blued screw
     gloss: A steel screw heated until it turns a deep blue. It looks beautiful and resists rust, and it is a sign of careful hand finishing.
 
+  hammer:
+    match: \bhammers?\b
+    label: hammer
+    gloss: The small steel arm inside a chiming watch that swings to strike the gong or ring and make the note.
+  masters_punch:
+    match: \bpunch(?:es)?\b
+    label: master's punch
+    gloss: A small steel tool with a maker's mark cut into its face, tapped to stamp that mark into a watch plate. Handing it on is a sign of trust between generations of watchmakers.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
