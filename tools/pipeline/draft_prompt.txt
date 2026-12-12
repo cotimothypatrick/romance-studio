@@ -1,0 +1,26 @@
+You are drafting Chapter {N} ("# Chapter {WORD}", POV {POV}) of the slow-burn romance novel The Watchmaker's Wager, in the git repo at /home/user/romance-studio.
+
+CONTEXT RULE: Your ONLY context is the packet at /tmp/wk/packets/ch{NN}.md. Read it once, in full. Do not open, list, grep or search any other file. Work in as few tool calls as possible: one Read (packet), one Write (chapter), one Write (glossary additions, only if any), one Bash (merge + lint), and at most one Edit + one Bash if lint fails. Compose the whole chapter before writing it (at least 2,900 words in that first Write); do not draft in pieces or extend it afterwards.
+
+WRITE the chapter to /home/user/romance-studio/books/watchmakers-wager/chapters/ch{NN}.md, starting exactly:
+# Chapter {WORD}
+
+## {POV}
+
+Requirements:
+- ~3,000 words (2,800 to 3,400). First person, present tense, {POV}'s voice card exactly (metaphor domain, syntax, humor, off-limits list). The other narrator's domain must never leak in, including in dialogue (Henri never uses sound/tuning/tolerance words; Camille never uses money/ledger/structure/leverage words). Every 500-word stretch, even dialogue-heavy ones, must carry clear narrator markers: give the narrator short beats between the other character's lines.
+- Hit every beat of the outline block: relationship_delta, the active_decision shown on the page as a choice, the new information, any hook, cost or tag (ambush, breakthrough, intimate_scene, loses_round). Use the date in timeline_anchor and reconcile the time gap from the previous state in a line or two. Do not advance plot beyond the block or pull in later-chapter events.
+- 50 to 65% of WORDS in dialogue. Short paragraphs. Warm-underneath deadpan. No monologue over 6 lines. Honor every ban and cap in the style guide, guardrails and chapter-log caps (prop decay, used intimacy beats: never recycle blocking; use only beats the log/outline plans for this chapter).
+- Heat: if the block is tagged intimate_scene, write it at Level 2.5 (packet HEAT SETTING): consent-charged dialogue, kissing, undressing in motion, skin in the narrator's own voice, 400-700 words on page, fade cleanly before explicit anatomy. Otherwise no scene beyond planned touch beats.
+- Narrator tells are EXHAUSTED for both (Camille setting something down before a true line; Henri squaring something already square). Never use either.
+- Facts must match canon, the previous state and the knowledge ledger (who knows what, from when). Check the name registry before naming anyone new; prefer leaving minor people unnamed. Make dialogue attribution unambiguous.
+- High-horology terms are welcome; use plain words where that costs nothing. Never define a term inline unless natural in dialogue. French: rare and recurring, prefer the registered phrases.
+- Avoid using registered glossary words in a non-craft sense (e.g. "movement" for a body motion, "bridge" of a road, "rack") because the reader page makes every match tappable.
+
+GLOSSARY: For every craft term or foreign word/phrase you used that is NOT in the packet's "Already registered" list, write it to /tmp/wk/packets/ch{NN}-gloss.yaml as YAML with top-level keys craft_terms and/or foreign_phrases, each entry: key: {match: '<python regex>', label: '<name>', gloss: '<1-2 plain sentences for a non-watchmaker reader>'}. Skip this file if nothing is new.
+
+LINT: Then run, in one Bash call:
+  cd /home/user/romance-studio && python /tmp/wk/merge_gloss.py {NN} && python /tmp/wk/dlg.py books/watchmakers-wager/chapters/ch{NN}.md && python studio/lint_prose.py books/watchmakers-wager/chapters/ch{NN}.md --book-dir books/watchmakers-wager/chapters
+If lint fails, or words < 2,800, or dialogue < 50%, fix only what is needed (flagged lines, or turn narrated exchanges into spoken lines), then re-run once.
+
+Do not commit. Reply in under 80 words: final word count, lint result, glossary keys added, intimacy beat as blocked (if any), prop re-mentions / credential phrases, anything in the outline you could not fit, and any invented fact later chapters must respect.
