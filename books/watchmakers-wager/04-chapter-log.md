@@ -65,3 +65,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 20 | 3,154 | f611d64 | PASS | PASS (Sonnet; 4 fixes; 1 dialogue revision) | Henri. Paris check-in; Eléonore suspicious of cancelled order. No touch. |
 | 21 | 2,918 | d978f00 | PASS | PASS (Sonnet; 1 fix) | Camille. Paris; Olivier photo; intimate scene 2 (L2.5). |
 | 22 | 2,811 | 6ab2961 | PASS | PASS (Sonnet; 4 fixes) | Henri. Olivier proven; disclosure to Sabine; recusal. |
+| 23 | 2,840 | 31ee210 | PASS | PASS (Sonnet; 2 fixes) | Camille. First strike; Édouard's master's punch. |
