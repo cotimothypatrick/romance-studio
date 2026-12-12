@@ -60,3 +60,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 16 | 2,821 | b63094b | PASS | PASS (Sonnet; 1 fix) | Henri. BREAKTHROUGH; intimate scene 1 (L2.5). |
 | 17 | 2,886 | 2f83e20 | PASS | PASS (Sonnet; 2 fixes) | Camille. Sprint underway; touch beats. |
 | 18 | 2,763 | c7c79f3 | PASS | PASS (Sonnet; 1 fix) | Henri. Basel ring cut off-ledger; doorframe kiss. |
+| 19 | 3,204 | 6a1f3c0 | PASS | PASS (Sonnet; 1 fix) | Camille. Ring fitted; Édouard; no romantic touch beyond a shoulder bump. |
