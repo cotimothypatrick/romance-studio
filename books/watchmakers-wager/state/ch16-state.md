@@ -4,6 +4,7 @@
 - Camille stays until week thirty-six.
 - Camille is building the suspended ring. Philippe Laurent and two directors know; they want the build in-house.
 - Carve-out signed: ring, design and sketches are hers.
+- Henri told Camille the trust (9% in Viktor's trust) and that the March advance was his own money.
 - Camille has retired her Ch.11 boundary. She and Henri are lovers as of tonight (study rug). The household will know by morning.
 
 ## Characters: emotional state and active goal
