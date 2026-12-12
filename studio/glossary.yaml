@@ -157,6 +157,15 @@ craft_terms:
     label: annealing
     gloss: Heating metal and letting it cool slowly so it softens and loses the stresses left by earlier work.
 
+  feeler_blade:
+    match: (?i)\bfeeler blades?\b
+    label: feeler blade
+    gloss: A thin strip of steel made to an exact thickness, slid into a gap to measure how wide it is.
+  pivot:
+    match: (?i)\bpivots?\b
+    label: pivot
+    gloss: The fine polished tip of a wheel's axle that turns in its bearing. A rough edge on it slows the watch.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
