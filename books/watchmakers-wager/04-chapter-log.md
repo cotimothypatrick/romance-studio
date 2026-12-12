@@ -84,3 +84,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 26 | 2,862 | c883dc2 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Henri. Line forty-one answered (Olivier's July template change); lets Camille own the inspection alone. No touch. |
 | 27 | 3,130 | d047267 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. Confesses the switch to Eléonore; half-chime; Wk33-36 granted; vote details; fingertip truce. |
 | 28 | 3,022 | 094b5e8 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Henri. Regulation, casing, C. Rochat engraved; release signed unconditionally; wound at full force. No touch. |
+| 29 | 2,847 | 45547dc | PASS | PASS (Sonnet; 2 fixes + 1 nit; bible checked) | Camille. Release handed over; answers his fear; intimate scene 4 (L2.5), boathouse. |
