@@ -81,3 +81,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Props past cap: shop bell, knuckle nick, bronze stand-in. "five years" credential cap reached (Ch.1, 2, 24). Ring runs 26 s uncased; plain steel case planned.
 | 25 | 2,989 | c178045 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Camille. Henri tells her (Sun 3 Oct); Lead Watchmaker boundary; notarized letter. No touch. |
 | 26 | 2,862 | c883dc2 | PASS | PASS (Sonnet; 0 fixes; bible checked) | Henri. Line forty-one answered (Olivier's July template change); lets Camille own the inspection alone. No touch. |
+| 27 | 3,130 | d047267 | PASS | PASS (Sonnet; 2 fixes; bible checked) | Camille. Confesses the switch to Eléonore; half-chime; Wk33-36 granted; vote details; fingertip truce. |
