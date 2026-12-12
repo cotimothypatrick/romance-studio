@@ -188,6 +188,15 @@ craft_terms:
     label: master's punch
     gloss: A small steel tool with a maker's mark cut into its face, tapped to stamp that mark into a watch plate. Handing it on is a sign of trust between generations of watchmakers.
 
+  graver:
+    match: \bgravers?\b
+    label: graver
+    gloss: A small, sharp hand tool for cutting lines and letters into metal. Engravers push it by hand under magnification.
+  oiler:
+    match: \boilers?\b
+    label: oiler
+    gloss: A tiny needle-like tool used to place a single drop of oil on a watch part.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'

@@ -22,7 +22,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 |---|---|---|
 | ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7, 13 (now a plot object: cap lifted from Ch.13) |
 | jam-jar balance wheel "Pay attention" | 1 | |
-| Henri's own loupe | 1 | |
+| Henri's own loupe | 1 | 28 |
 | Henri's steel watch (unidentified) | 1 | 13 |
 | 31 mm minute repeater, short hour note | 1 | 3 |
 
