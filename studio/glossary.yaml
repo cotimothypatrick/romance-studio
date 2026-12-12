@@ -166,6 +166,19 @@ craft_terms:
     label: pivot
     gloss: The fine polished tip of a wheel's axle that turns in its bearing. A rough edge on it slows the watch.
 
+  inner_frame:
+    match: \binner frame\b
+    label: inner frame
+    gloss: The internal framework that holds the chiming parts in place inside the case. It has to sit exactly right, or the whole watch suffers.
+  seat:
+    match: \bseats?\b(?= (?:at|re-cut))|\bstoned the seat\b|\bFour seats\b
+    label: seat
+    gloss: A small cut shoulder or recess where one part rests against another. Watchmakers adjust seats by tiny amounts so parts fit cleanly.
+  blued_screw:
+    match: \bblued\b
+    label: blued screw
+    gloss: A steel screw heated until it turns a deep blue. It looks beautiful and resists rust, and it is a sign of careful hand finishing.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
