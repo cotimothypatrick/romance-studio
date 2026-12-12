@@ -100,7 +100,7 @@ The lights drop over the tables and come up on the stage. Two hundred people sto
 
 Under that, more slowly, comes something I have to examine twice before I trust it. I'm not afraid. Whatever happens on that stage is guaranteed by nothing I own, and it holds anyway.
 
-They do the smaller categories first. Camille sits through them rubbing the old burn on her left thumb with the side of her finger.
+They do the smaller categories first, the ones no career rests on. Camille sits through them rubbing the old burn on her left thumb with the side of her finger.
 
 "Your thumb," I say.
 
@@ -114,9 +114,9 @@ The woman at the next table leans across. "Mademoiselle Rochat? Good luck. Truly
 
 "Thank you," Camille says. "Your napkin's on my chair. Do you want it back?"
 
-The woman takes it and turns away, smiling at nobody.
+The woman takes it and turns away, smiling at nobody. Whatever position she hoped to open, it closed at the napkin.
 
-Then the presenter announces the last category, and a photograph of her piece fills the screen.
+Then the presenter announces the last category, and a photograph of her piece fills the screen. Twelve feet of it, fully exposed, and nobody standing in front.
 
 "People will think that's the Paris watch," I say.
 
@@ -136,23 +136,23 @@ Then the presenter announces the last category, and a photograph of her piece fi
 
 "It looks lit to everybody. That's the problem."
 
-The presenter opens the envelope. I keep my hands flat on the tablecloth.
+The presenter opens the envelope. If it isn't her, nothing I own can buy it back. I keep my hands flat on the tablecloth.
 
 He reads her name.
 
 The hall gets to its feet. I don't. Not first. I have stood first in a great many rooms, to show where the weight sat and who had decided. Tonight the room can decide without me. Only when the last front table is up do I stand.
 
-She goes up the steps without looking at them. She checked their height this afternoon.
+She goes up the steps without looking at them. She checked their height this afternoon, while I was checking who sat near them.
 
 At the lectern they hand her a slab of glass with a single steel hand set into it, and she holds it a little away from her body, the way she holds anything she hasn't inspected yet.
 
 "Thank you," she says. "It was made at a bench on the rue des Granges, on a platform that is mine. My grandfather told me at fourteen that I held my pegwood too high, and I still do."
 
-That's all. She doesn't mention me. I find I'm grateful, which I did not expect.
+That's all. She doesn't mention me. Nobody here can say whose name stood behind hers. I find I'm grateful, which I did not expect.
 
 I turn around.
 
-Back row, under the balcony. Édouard is standing with both hands on his cane. At that distance he can see only the light and the shape of her in it. Someone beside him has told him what the shape is doing. He takes off his glasses, wipes one eye with the back of his wrist, then the other, and puts them back on as if it were an adjustment and nothing more.
+Back row, under the balcony, the position he chose. Édouard is standing with both hands on his cane. At that distance he can see only the light and the shape of her in it. Someone beside him has told him what the shape is doing. He takes off his glasses, wipes one eye with the back of his wrist, then the other, and puts them back on as if it were an adjustment and nothing more.
 
 The tables break up. Half the room goes forward to shake her hand. I stay where I am; the front of that crowd is hers.
 
@@ -250,7 +250,7 @@ I hold out my wrist before I think about it. He bends close, sees nothing, and n
 
 We leave by the narrow door in the left wall. The man in the dinner jacket opens it, looks at the prize, then at me, and decides I'm not the one to congratulate.
 
-Outside it's November and properly cold. The street is wet.
+Outside it's November and properly cold.
 
 "Which way is the car?" Édouard asks.
 
