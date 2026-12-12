@@ -106,3 +106,8 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Retest (7 chapters, reshuffled): 6/7. Ch.25 93, epilogue 90, Ch.28 88, Ch.30 88, Ch.35 84, Ch.33 78; Ch.29 misattributed again (Henri, 60: its middle window is Henri's boathouse story). Escalated to T (gate failed twice).
 - Scene patterns updated to what was drafted (Ch.25, 29, 31, 33); gate PASS.
 
+## bible_reconciliation (Ch.1-24, T's request 2026-12-12)
+- Twelve one-line revisions on branches from each chapter's last save point, checked (Sonnet) and lint PASS, merged into the drafting branch: drawer (Ch.3), Mireille's twenty years (Ch.4), Gerber's spring order and 43 years (Ch.10), workshop windows at night (Ch.11, two lines), Delacroix paper 3 May and Henri before the police (Ch.12), drawer found closed (Ch.13), bell a quarter tone low (Ch.15), Mireille's table since April (Ch.17), gate at the end of the drive (Ch.19), Viktor last saw her in May (Ch.20). Canon: Monaco moved to Tue 18 May to match Ch.8.
+- Not contradictions on re-check: Ch.18-20 ring dates (cut Tue 20 Jul, delivered Wed 21 Jul, seat stoned Tue 27 Jul), canon ring week 21. Left as they stand: Camille at the shop bench in Ch.12-15; stand-in "ten and a half" as a bench count.
+- New save points: Ch.3 858aa16, Ch.4 7e992a0, Ch.10 ab7f82f, Ch.11 77cb3a3, Ch.12 d07b7f2, Ch.13 c6f15fb, Ch.15 a308eea, Ch.17 6892b37, Ch.19 c99450a, Ch.20 a702297.
+
