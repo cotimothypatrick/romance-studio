@@ -13,6 +13,7 @@ books/<slug>/
   voice-cards/  state/ (≤300-word state per chapter)  chapters/ (chNN.md)
   beats/        partN.md: scene beats per chapter (one Sonnet pass per Part, canon/timeline pre-checked); goes in the drafting packet
 tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page)
+  pipeline/    per-chapter packet builder, prompt templates, glossary merge, dialogue counter, lock/save-point script
 drafts/        text awaiting T's approval (e.g. Project Instructions)
 .claude/agents/ lean helper definitions: chapter-drafter (Opus; Read/Write/Edit/Bash for lint) and chapter-checker (Sonnet; read/search + writes only the state file)
 ```
