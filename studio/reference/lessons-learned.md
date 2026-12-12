@@ -321,3 +321,32 @@ Every manuscript build should pass these five automated gates before human revie
 3. **Per-Part Structural Audit (After Ch. 12, Ch. 24, Finale):** Check for repeated conflict loops, consecutive passive chapters, stalled escalation count, and antagonist-ambush count (Rule 3).
 4. **POV & Register Audit (Midpoint + Part Three):** Run the POV Blind Test and intimacy-blocking deduplication check (Rules 4 & 6).
 5. **Cross-Book Canon Diff (Spinoffs/Series):** Diff the completed draft's `timeline_anchor` events, character ages, child birthdates, and locations against prior books' `canon.yaml` before locking the epilogue.
+---
+
+## 5. Retrospective: *The Watchmaker's Wager*, Parts 1–2 (approved by T, 2026-12-12)
+
+Four changes for every future book, taken from drafting Ch.1–24. Each is built into the starter kit (`studio/new-book/checklist.md`). A fifth proposal (T's wife reads after each Part) was considered and rejected by T as not feasible; don't re-propose it.
+
+### Lesson 1: Write scene beats for the whole book before Ch.1
+- **What happened:** beats (`beats/partN.md`) were added only at Ch.16. Before that, the drafter worked from the outline paragraph alone and often let the other lead drive the scene. The Part 1 POV blind test put Ch.6, 8, 9 and 10 at 75–85%. After one voice pass, Ch.9 was misattributed (its middle was mostly Henri's dialogue in a Camille chapter) and needed a second pass. Part 2, drafted from beats from Ch.16 on, needed no voice pass.
+- **Rule:** one Sonnet beats pass per Part, all three done before Ch.1. Every beat block names what the narrator **leads** (decides, notices, drives), carries a Canon check and the Avoid list for touch, and ends the Part with a resolved `## Conflicts` list (the Part 2 pass caught seven outline/canon/timeline conflicts before drafting).
+- **Gate:** `tools/check_outline.py --beats` (zero tokens) fails a chapter with no beats block, no `Lead:` line or no `Canon check:`.
+
+### Lesson 2: Voice cards get sample passages, derived from the character profiles
+- **What happened:** the cards listed domain, syntax and humor, but gave the drafter no example of either narrator's rhythm to match, and the Part 1 voice passes had to supply it after the fact.
+- **Rule (T's condition):** first derive each lead's voice from their character profile (a table: profile fact → voice consequence; every trait must cite the profile), get T's approval, and only then write three short samples per lead (banter, under pressure, quiet and true), set in off-book situations. Samples must lint clean and pass a Haiku blind test at ≥90%. Samples set rhythm only; chapters never reuse their lines.
+- **Scope:** a setup step for new books (`studio/new-book/voice-card-template.md`). This book's cards stay as they are.
+
+### Lesson 3: Track scene types and their choreography, not just counts
+- **What happened:** the gate capped ambushes and near-misses but couldn't see shape. The three intimate scenes (Ch.16, 21, 24) converged on one pattern: she undresses him, flat hands, consent asked aloud in the same form, a "minutes" joke. It was only caught at the Part 2 audit, by reading.
+- **Rule:** outline headers may list `scenes:` with a `type` and a few-word `pattern` for each capped scene. `tools/check_outline.py` (zero tokens) FAILS over-cap counts per type and any two same-type scenes that share 3+ pattern elements; it WARNS on two shared elements, an element recurring in 3+ scenes, back-to-back chapters of one type, and three of one type within five chapters. At each Part audit, update the patterns to what was actually drafted and rerun, so the next Part is checked against the real book. Run against this book's Ch.16/21/24 as drafted, the check fails Ch.21 vs Ch.16 (four shared elements) and flags the "she undresses him" streak.
+
+### Lesson 4: Ship a reusable new-book starter kit
+What worked on this book, packaged in `studio/new-book/` so the next book starts with it instead of rediscovering it:
+- **Lean helper agents** (`.claude/agents/`): `chapter-drafter` (Opus) and `chapter-checker` (Sonnet), each with only the tools it needs.
+- **Drafter self-linting:** the drafter runs `lint_prose.py` and fixes only its own flagged lines in the same call, instead of a separate fix call.
+- **Merged continuity + state step:** the checker does the continuity check and writes the next ≤300-word state file in one call.
+- **Save points are commit SHAs** logged in `04-chapter-log.md` (chapter commit, then a "Log Ch.N save point" commit). No tags; T does no manual tagging or merging. The drafting thread merges to main at each Part boundary.
+- **Jargon and French:** register every craft term and foreign phrase in `studio/glossary.yaml`; the reader page makes them tap-to-define. The prose explains only when natural in voice, uses plain words for one-off terms, and keeps foreign phrases rare and recurring. Lint fails an unregistered foreign phrase. (Inline first-use explanations were tried first and read as heavy-handed.)
+- **The beats step** (Lesson 1), **voice samples** (Lesson 2) and **scene patterns** (Lesson 3).
+- **A step-by-step setup checklist** from locked premise to Ch.1 locked, plus templates for the voice card, beats, chapter log and project instructions.

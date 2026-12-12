@@ -1,0 +1,29 @@
+---
+name: new-romance-book
+description: Set up a new novel in the romance-studio repo, from a locked premise through canon, outline, voice cards, scene beats and glossary to a locked Ch.1. Use when T starts a new book.
+---
+
+# New romance book: locked premise to Ch.1
+
+Repo: `cotimothypatrick/romance-studio`. The full checklist is `studio/new-book/checklist.md`; this skill is the walk-through. Follow the repo layout in `README.md` and never create files outside it.
+
+## Ground rules
+- Never load `studio/reference/*` into a drafting or beats prompt. It is reference-only.
+- Models: Opus drafts prose (`chapter-drafter` agent); Sonnet runs outline audits, beats passes and continuity (`chapter-checker` agent); Haiku runs blind tests; the Python gates cost zero tokens and run first.
+- Canon changes go in their own commit before anything that depends on them.
+- Ask T only at the approval gates below, or when a gate fails twice.
+- Only one drafting thread runs at a time. Check before starting Ch.1.
+
+## Steps
+1. **Premise and leads.** Confirm `books/<slug>/01-premise.md` is locked and has a `## Leads` section with a profile per narrator (job, upbringing and languages, temperament, what they notice first, wound, humor, flaw). Vary the heroine from the last book (`studio/reader-profile.md`). Ask T for the heat level. *Gate: T approves the premise and profiles.*
+2. **Canon.** Add the book's block to `universe/canon.yaml`, keyed by the slug with `-` → `_`: `calendar.week_1_starts`, `narrators: {odd, even}`, dates, contracts, props, `knowledge_ledger`. Name every minor role and check `name_registry` across all books. Commit canon alone.
+3. **Outline.** `02-outline-original.md` → T approves → audit to `03-outline.md` with a YAML header per chapter, including `scenes:` with `type` and `pattern` for every intimate scene, ambush, near-miss, boundary argument, rescue and public defense. Plan same-type scenes to differ. Log every audit change with its reason in `05-outline-changelog.md`. *Gate: `python tools/check_outline.py books/<slug>/03-outline.md` passes.*
+4. **Voice cards.** For each narrator, from `studio/new-book/voice-card-template.md`: first derive the voice from the profile (profile fact → voice consequence), then fill the card. *Gate: T approves.* Only then write three off-book sample passages each, lint them from a scratch file in `/tmp`, and run the Haiku blind test. *Gate: ≥90% on all six and T approves.*
+5. **Beats for the whole book.** One Sonnet pass per Part into `beats/part1.md`–`part3.md` (`studio/new-book/beats-template.md`), from the outline, canon and voice cards. Every block names what the narrator leads, lists the canon check and the Avoid list. Resolve each `## Conflicts` item (canon first). *Gate: `check_outline.py ... --beats` passes.*
+6. **Glossary.** Pre-register the book's craft terms and foreign phrases in `studio/glossary.yaml` with plain-language glosses. The reader page makes them tap-to-define. Prose explains only when natural in voice.
+7. **Log and instructions.** Create `04-chapter-log.md` from the template. Fill `studio/new-book/project-instructions-template.md` into `drafts/project-instructions.md` and ask T to paste it into Project settings.
+8. **Ch.1 pilot.** Packet: style-guide-short, craft-guardrails, glossary, both voice cards with samples, Ch.1 outline block, Ch.1 beats block, the canon facts it touches. `chapter-drafter` drafts and self-lints (`studio/lint_prose.py`). `chapter-checker` checks continuity and writes `state/ch01-state.md`. Apply fixes, re-lint, register terms, and build the reader page (`tools/build_reader.py`). T reads it as the voice pilot.
+9. **Lock.** Commit the chapter with its state and glossary changes, then log its SHA in `04-chapter-log.md` as the save point in a second commit. No tags. Merge to main at each Part boundary. T does no manual git work.
+
+## After Ch.1
+Same pipeline per chapter. At each Part end (Ch.12, Ch.24, final chapter + epilogue), run the structural audit, update `scenes.pattern` to what was drafted and rerun the gate, run the POV blind test, merge to main, and wait for T's go.

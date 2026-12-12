@@ -1,0 +1,54 @@
+# New-Book Setup Checklist (locked premise → Ch.1 locked)
+
+The starter kit for every new book. Follow the steps in order; each ends at a gate. Lessons behind each step: `studio/reference/lessons-learned.md` §5 (reference only, never in a drafting prompt).
+
+Kit files in this folder: `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`.
+Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (Opus; drafts, lints, fixes its own flagged lines) and `chapter-checker` (Sonnet; continuity check + writes the next state file).
+
+## 1. Premise and lead profiles
+- `books/<slug>/01-premise.md`: the locked premise, tropes, heroine archetype (vary it from the last book; see `studio/reader-profile.md`), plus a `## Leads` section with one profile per narrator: age, job and expertise, upbringing and languages, temperament, what they notice first, wound, source of humor, and the flaw the plot will test.
+- T picks the heat level for this book (definitions in `studio/reader-profile.md`).
+- **Gate:** T approves the premise and both profiles.
+
+## 2. Canon block (own commit)
+- In `universe/canon.yaml`, add a block keyed by the slug with `-` → `_` (e.g. `watchmakers-wager` → `watchmakers_wager`): `calendar.week_1_starts`, `narrators: {odd: <A>, even: <B>}`, key dates, contracts, props, `knowledge_ledger` (who knows what, and when).
+- Name every minor role now and check `name_registry` for duplicates across all books; add the new names.
+- Optional `scene_caps:` to override the defaults in `tools/check_outline.py` (only with T's say-so).
+- **Commit canon alone** before any outline that depends on it.
+
+## 3. Outline and audit
+- `02-outline-original.md` → T approves → audit → `03-outline.md` (34–36 chapters + epilogue, three Parts, POV alternating) and `05-outline-changelog.md` (every change with its reason).
+- Every chapter gets a YAML header: `chapter, pov, weeks, timeline_anchor, conflict_type, relationship_delta, active_decision, new_information_introduced, repeats_prior_argument_from: null, tags`, and for any capped scene type a `scenes:` list:
+  ```yaml
+  scenes:
+    - type: intimate_scene
+      pattern: [he_initiates, rain_soaked, kitchen_counter, laughter_breaks_it, no_undressing_him]
+  ```
+  `pattern` names the choreography and shape in a few snake_case words. Two scenes of one type sharing 3 elements fail the gate, so plan intimate scenes, ambushes and boundary arguments to differ on purpose. Scene types and caps: `SCENE_CAPS` in `tools/check_outline.py`.
+- **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md` → PASS, with every WARN either fixed or noted in the changelog.
+
+## 4. Voice cards with samples
+- One card per narrator in `voice-cards/`, from `voice-card-template.md`, in its three passes: (1) derive the voice from the `## Leads` profile, (2) fill the card, then T approves; (3) only then write the three sample passages, lint them, and run the Haiku blind test.
+- **Gate:** samples lint PASS, blind test ≥90% on all six, T approves the cards.
+
+## 5. Scene beats for the whole book
+- `beats/part1.md`, `part2.md`, `part3.md` from `beats-template.md`: one Sonnet pass per Part, from the outline, canon and voice cards. Every beat block names what the narrator **leads** (on The Watchmaker's Wager, beats arrived only at Ch.16; Ch.6, 8, 9 and 10 needed a voice pass after the Part 1 blind test, and Ch.9 was misattributed because its middle was mostly the other lead talking).
+- Each pass ends with a `## Conflicts` list. Resolve each one before drafting (canon first, own commit; outline fixes logged in the changelog).
+- **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md --beats` → PASS.
+
+## 6. Glossary
+- Pre-register in `studio/glossary.yaml` the craft terms and foreign phrases this world will need (`match`, `label`, `gloss` in plain words for the reader).
+- Rules for the prose: the reader page (`tools/build_reader.py`) makes every registered term tap-to-define, so the prose doesn't stop to define or translate. Explain only when it is natural in voice (one lead explaining to the other). Use plain words for a one-off term. Keep foreign phrases rare and recurring. `studio/lint_prose.py` fails a chapter with an unregistered foreign phrase. (History: inline first-use explanations were tried first and read as heavy-handed; tap-to-define replaced them.)
+
+## 7. Chapter log and project instructions
+- `04-chapter-log.md` from `chapter-log-template.md`.
+- `drafts/project-instructions.md` from `project-instructions-template.md`; ask T to paste it into Project settings > Instructions.
+
+## 8. Ch.1 voice pilot
+- Packet: `studio/style-guide-short.md`, `studio/craft-guardrails.md`, glossary, both voice cards (with samples), Ch.1's outline block, Ch.1's beats block, the canon facts it touches. No reference files.
+- `chapter-drafter` drafts and self-lints (`python studio/lint_prose.py books/<slug>/chapters/ch01.md --book-dir books/<slug>/chapters`) → `chapter-checker` checks continuity and writes `state/ch01-state.md` (≤300 words) → apply fixes and re-lint → register glossary terms → build the reader page.
+- T reads Ch.1 as the voice pilot. Adjust the cards only with T.
+- **Lock:** commit the chapter (with its state file and glossary changes), then add its SHA to `locked_chapters` in a second commit (`Log Ch.1 save point <sha>`). No tags.
+
+## After Ch.1
+Same pipeline per chapter. Stop at each Part end (Ch.12, Ch.24, final chapter + epilogue): structural audit, scene-variety re-check (update `scenes.pattern` lines to what was actually drafted, log it in the changelog, rerun the gate), POV blind test, merge to main, and wait for T's go.
