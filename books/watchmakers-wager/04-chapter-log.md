@@ -8,23 +8,27 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Ch.7 hand steadies shoulder; brushes brass dust from collarbone (USED)
 - Ch.9 hand at small of back at suite door, lingers to waist, one thumb stroke (USED, near-miss 1/2)
 - Ch.11 hand closes over hers on tuning-fork stem to stop its ring; mouth a breath away; she stops it (USED, near-miss 2/2)
-- Ch.14 kisses her knuckles (planned)
-- Ch.18 kiss against doorframe, broken by banter (planned)
+- Ch.14 kisses her knuckles (the nick and the two beside it), lowers her hand, lets go (USED)
+- Ch.16 INTIMATE SCENE 1: she takes the folder from his hands, lays it on the desk; cufflinks, buttons in turns; kiss on the study rug; fade at skin; after, his shirt, shoulder to shoulder under a throw (USED)
+- Ch.17 bare foot on his shoe under the lunch table; tweezers a brass splinter from his finger, his hand palm up in hers (USED)
+- Ch.18 doorframe kiss: her hand at his second button, his hand flat on the frame above her shoulder; broken by banter, his real laugh (USED)
+- Ch.21 INTIMATE SCENE 2 (Paris): shutters opened to the hot street; she unknots his tie; zip; walks him back onto the bed; buttons; palm flat on his chest; asked aloud each step; fade on "Minuted" (USED)
+- Ch.24 INTIMATE SCENE 3: terrace in his coat; kiss level on the stairs; sweater stuck over his head; her cold hands on his back; she sets the pace; lamp out (USED)
 - BANNED (Gold Sample 4): wrist catch + thumb on pulse + "If you're going to tell me to stop..."
 
 ## prop_mentions  (full description once, then max 2 more)
 | prop | intro ch | later mentions |
 |---|---|---|
-| ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7 |
+| ring prototype (bronze stand-in, three wires, 11 s) | 1 | 7, 13 (now a plot object: cap lifted from Ch.13) |
 | jam-jar balance wheel "Pay attention" | 1 | |
 | Henri's own loupe | 1 | |
-| Henri's steel watch (unidentified) | 1 | |
+| Henri's steel watch (unidentified) | 1 | 13 |
 | 31 mm minute repeater, short hour note | 1 | 3 |
 
 ## credential_mentions  (e.g. "five years behind his bench" — max 2 after intro)
 | phrase | chapters |
 |---|---|
-| five years (Camille's hidden finishing) | 1, 2 |
+| five years (Camille's hidden finishing) | 1, 2, 24 (CAP REACHED) |
 | Camille tell: sets something down before a true line (max 3) | 1, 3, 11 (EXHAUSTED) |
 | Henri tell: squares something already square (max 3) | 2, 4, 12 (EXHAUSTED) |
 
@@ -50,3 +54,27 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - POV blind test (Haiku, 12 x 500-word excerpts, names stripped): 12/12 attributed correctly. Confidence below 90 on Ch.6 (85), Ch.8 (85), Ch.9 (80), Ch.10 (75).
 - Carry into Part 2: Camille still doesn't know about Henri's trust/shares and advance; reopen the ring wire gap and hour note, Viktor's "number four", Édouard (off-page since Ch.7); Olivier stays unsuspected until Ch.15.
 - Later-mention props to track: shop bell a quarter tone low (Ch.5, 7), grandfather's tuning fork (Ch.11), four-year calendar wheel (Ch.10).
+- Voice pass (Opus, narration only) on Ch.6, 8, 9, 10: commit accac9e. Retest: 11/12 correct. Ch.8 95, Ch.6 88, Ch.10 85; Ch.9 misattributed (Henri, 65; its middle window is mostly Henri's dialogue). Ch.5 dropped to 80 on a reshuffle. Escalated to T (gate failed twice).
+- Ch.9 second pass: commit 2b9e637. Retest (Ch.5, 6, 9, 10 shuffled): 4/4 correct; Ch.6 92, Ch.10 94, Ch.5 92, Ch.9 85. T chose to continue to Part 2.
+| 13 | 3,019 | 5293294 | PASS | PASS (Sonnet; 1 fix) | Camille. Delacroix proof; ring platform; 16-week sprint proposed. |
+| 14 | 2,939 | 790bf67 | PASS | PASS (Sonnet; 1 fix) | Henri. Wager committed; IP carve-out; knuckle kiss. |
+| 15 | 3,220 | 6bc703f | PASS | PASS (Sonnet; 2 fixes) | Camille. Ambush 1/2; speaks for herself; Philippe's cost line. |
+| 16 | 2,821 | b63094b | PASS | PASS (Sonnet; 1 fix) | Henri. BREAKTHROUGH; intimate scene 1 (L2.5). |
+| 17 | 2,886 | 2f83e20 | PASS | PASS (Sonnet; 2 fixes) | Camille. Sprint underway; touch beats. |
+| 18 | 2,763 | c7c79f3 | PASS | PASS (Sonnet; 1 fix) | Henri. Basel ring cut off-ledger; doorframe kiss. |
+| 19 | 3,204 | 6a1f3c0 | PASS | PASS (Sonnet; 1 fix) | Camille. Ring fitted; Édouard; no romantic touch beyond a shoulder bump. |
+| 20 | 3,154 | f611d64 | PASS | PASS (Sonnet; 4 fixes; 1 dialogue revision) | Henri. Paris check-in; Eléonore suspicious of cancelled order. No touch. |
+| 21 | 2,918 | d978f00 | PASS | PASS (Sonnet; 1 fix) | Camille. Paris; Olivier photo; intimate scene 2 (L2.5). |
+| 22 | 2,811 | 6ab2961 | PASS | PASS (Sonnet; 4 fixes) | Henri. Olivier proven; disclosure to Sabine; recusal. |
+| 23 | 2,840 | 31ee210 | PASS | PASS (Sonnet; 2 fixes) | Camille. First strike; Édouard's master's punch. |
+| 24 | 2,900 | 193ffe5 | PASS | PASS (Sonnet; 5 fixes) | Henri. Board vote; loses round; intimate scene 3. Part 2 end. |
+
+## part_2_audit (after Ch.24)
+- Structural audit (Sonnet, full prose of Ch.13-24): no hard cap breached. Fixed on-page at 332cbeb: Édouard's best chime now 8 s (Ch.23/24, was 14, contradicting Ch.13); Ch.20 cancellation date now 12 July (matches Ch.17).
+- POV blind test (Haiku, 12 x 500 words, names stripped): 12/12 correct. Below 90: Ch.15 (80), Ch.17 (85), Ch.20 (85).
+- Intimate scenes used: Ch.16, 21, 24. Their pattern is converging (she undresses him, flat hands, asked-aloud consent, a "minutes" joke). Ch.29 must use a different rhythm: no asking aloud in the same form, no flat hands, no minutes joke.
+- Ambush count: Ch.15 is #1. Ch.22 and Ch.24 are borderline; treat the Ch.31-33 ambush as the second and last, won by sound, not data.
+- Ch.25 must not re-run Ch.16's "you decided what I get to know": turn it on new information (counsel interview, her credibility, her own boundary). Give the on-page reason Henri tells her before the case is done.
+- Close dropped threads early in Part 3: Sabine's recusal conditions (promised "by Friday" in Ch.22); Lukas's "line 41 / who changed the form" question.
+- Trim in Part 3 (recurring 3+ times): Henri "priced/pricing"; "good at waiting / doesn't fill the gap"; Mireille as food enforcer; hanging up without goodbye; hands behind back like a museum; "load-bearing"; counting seconds out loud.
+- Props past cap: shop bell, knuckle nick, bronze stand-in. "five years" credential cap reached (Ch.1, 2, 24). Ring runs 26 s uncased; plain steel case planned.

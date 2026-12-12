@@ -118,6 +118,75 @@ craft_terms:
     match: '\btaper(?:s|ed)?\b'
     label: "taper"
     gloss: "Wire drawn so it gets gradually thinner from one end to the other, instead of staying the same thickness all along."
+  suspended_ring:
+    match: '\bsuspended(?: inner)?(?: acoustic)? rings?\b'
+    label: "suspended ring"
+    gloss: "Camille's own design: a small metal ring that floats inside the case on three tiny posts, with the gongs fixed to it. Because the case barely touches it, the chime rings clearer and longer and the case can be made thin."
+  regulation:
+    match: '\bregulation\b'
+    label: "regulation"
+    gloss: "The last, slow job on a finished watch: adjusting it over days until it keeps time accurately in every position."
+  carve_out:
+    match: '\bcarve-outs?\b'
+    label: "carve-out"
+    gloss: "A legal document that sets one thing aside from a larger deal. Here, it confirms that Camille's ring design belongs only to her, not to Laurent or Viktor."
+  key_person_clause:
+    match: '\bkey-person clause\b'
+    label: "key-person clause"
+    gloss: "A line in a contract that names one person as essential. Here, it names Camille as lead watchmaker: if she is taken off the job, Viktor may cancel the whole commission the same day."
+
+  suspension frame:
+    match: \bsuspension frames?\b
+    label: suspension frame
+    gloss: The small holder that cradles a sounding ring so it can vibrate freely. Every point where it touches the ring can deaden the note.
+  node:
+    match: \bnodes?\b
+    label: node
+    gloss: A spot on a vibrating part that stays almost still while the rest of it sounds. Holding a part only at its nodes lets it ring longest.
+  chime wire:
+    match: \bchime[- ]wire\b
+    label: chime wire
+    gloss: Hardened steel wire drawn to an exact thickness for the sounding parts of a chiming watch. Its thickness and stiffness decide the note.
+
+  spark_erosion:
+    match: \bspark erosion\b
+    label: spark erosion
+    gloss: A way of cutting metal with tiny electrical sparks instead of a blade. It is slow, but it puts almost no heat or force into the part.
+  annealed:
+    match: \banneal(?:ed|ing)?\b
+    label: annealing
+    gloss: Heating metal and letting it cool slowly so it softens and loses the stresses left by earlier work.
+
+  feeler_blade:
+    match: (?i)\bfeeler blades?\b
+    label: feeler blade
+    gloss: A thin strip of steel made to an exact thickness, slid into a gap to measure how wide it is.
+  pivot:
+    match: (?i)\bpivots?\b
+    label: pivot
+    gloss: The fine polished tip of a wheel's axle that turns in its bearing. A rough edge on it slows the watch.
+
+  inner_frame:
+    match: \binner frame\b
+    label: inner frame
+    gloss: The internal framework that holds the chiming parts in place inside the case. It has to sit exactly right, or the whole watch suffers.
+  seat:
+    match: \bseats?\b(?= (?:at|re-cut))|\bstoned the seat\b|\bFour seats\b
+    label: seat
+    gloss: A small cut shoulder or recess where one part rests against another. Watchmakers adjust seats by tiny amounts so parts fit cleanly.
+  blued_screw:
+    match: \bblued\b
+    label: blued screw
+    gloss: A steel screw heated until it turns a deep blue. It looks beautiful and resists rust, and it is a sign of careful hand finishing.
+
+  hammer:
+    match: \bhammers?\b
+    label: hammer
+    gloss: The small steel arm inside a chiming watch that swings to strike the gong or ring and make the note.
+  masters_punch:
+    match: \bpunch(?:es)?\b
+    label: master's punch
+    gloss: A small steel tool with a maker's mark cut into its face, tapped to stamp that mark into a watch plate. Handing it on is a sign of trust between generations of watchmakers.
 
 foreign_phrases:
   atelier:
@@ -136,6 +205,10 @@ foreign_phrases:
     match: '\bmonsieur\b'
     label: "Monsieur"
     gloss: "French for Mr. or sir."
+  mademoiselle:
+    match: '\bmademoiselle\b'
+    label: "Mademoiselle"
+    gloss: "French for Miss. A polite, slightly formal way to address a young woman."
 
 # Words the foreign-phrase check should never flag (accented or French-looking but fine).
 # Character names come from universe/canon.yaml name_registry automatically.
