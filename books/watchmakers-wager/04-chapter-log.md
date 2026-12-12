@@ -128,3 +128,7 @@ New save points: Ch.3 55e32d8 · Ch.4 99d4b21 · Ch.5 f14c4fd · Ch.6 5ed5da4 ·
 ### Reader note: Henri's stake in Ch.2 (2026-12-12)
 Two short paragraphs after "back her yourself": the von Berg deal is Henri's own and dies without a guarantee, his father has waited for him to fail, and five years of zero returns is more than he has backed men on. No canon or outline change. Lint PASS.
 New save point: Ch.2 5ea54c1
+
+### Reader note: seed Henri's stake in Ch.1 (2026-12-12)
+Two light seeds for the Ch.2 motive: Henri says the collector "asked me", not just the Group, and that a no sends him to someone who'll do it badly; and Camille sees a folded Laurent-blue return form in his coat. No canon or outline change. Lint PASS.
+New save point: Ch.1 d2e6aae
