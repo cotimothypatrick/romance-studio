@@ -4,7 +4,19 @@ Zero-token outline gate. Parses the ```yaml beat headers in a book's outline
 and checks them against studio rules and universe/canon.yaml.
 
 Usage:
-    python tools/check_outline.py books/watchmakers-wager/03-outline.md
+    python tools/check_outline.py books/<slug>/03-outline.md
+    python tools/check_outline.py books/<slug>/03-outline.md --beats   # also check beats/ coverage
+
+The book's canon block is universe/canon.yaml -> <slug with _ for ->. Narrators come
+from that block's `narrators: {odd: A, even: B}`, else from the POV of Ch.1 and Ch.2.
+
+Scene variety (see studio/new-book/checklist.md, step 5): each chapter header may list
+    scenes:
+      - type: intimate_scene        # one of SCENE_CAPS below, or any other name
+        pattern: [she_initiates, undresses_him, flat_hands, consent_asked_aloud]
+Tags that name a scene type (ambush, near_miss, intimate_scene, ...) count too.
+Over-cap counts and scenes that share 3+ pattern elements FAIL; near-repeats WARN.
+Caps can be overridden per book with `scene_caps:` in its canon block.
 
 Exit 0 = PASS (warnings allowed), 1 = FAIL.
 Needs PyYAML:  pip install pyyaml
@@ -20,6 +32,21 @@ ROOT = Path(__file__).resolve().parent.parent
 MAX_AMBUSH = 2
 MAX_NEAR_MISS = 2
 
+# Scene-variety caps: how many separate occurrences a book may have of each scene type.
+# Chapters of one sequence share a number (`ambush_number: 2`, or `sequence: 2` on a scene).
+SCENE_CAPS = {
+    "ambush": 2,               # smug antagonist ambush -> takedown (also capped above)
+    "near_miss": 2,            # interrupted "almost" (capped before the breakthrough above)
+    "intimate_scene": 5,
+    "boundary_argument": 3,    # a lead names or resets a boundary / grievance
+    "rescue": 2,               # one lead saves the other from a physical or public threat
+    "public_defense": 2,       # the hero claims and backs her in front of a room
+    "jealousy": 1,
+    "evidence_reveal": 4,      # security chief / ally brings the next proof
+}
+PATTERN_FAIL_SHARED = 3        # two scenes of one type sharing this many pattern elements
+PATTERN_STREAK = 3             # one pattern element in this many scenes of one type
+
 
 def load_beats(path):
     text = Path(path).read_text(encoding="utf-8")
@@ -32,21 +59,114 @@ def week_of(date_str, week1):
     return (d - week1).days // 7 + 1
 
 
-def main(path):
+def chapter_scenes(b, known):
+    """(type, pattern set, sequence key) for each scene a chapter header declares."""
+    ch = b.get("chapter")
+    out, seen = [], set()
+    for sc in b.get("scenes") or []:
+        t = sc.get("type")
+        if not t:
+            continue
+        seq = sc.get("sequence") or b.get(f"{t}_number") or ch
+        out.append((t, set(sc.get("pattern") or []), seq))
+        seen.add(t)
+    for t in b.get("tags") or []:
+        if t in known and t not in seen:
+            out.append((t, set(), b.get(f"{t}_number") or ch))
+    return out
+
+
+def check_scene_variety(beats, caps, fails, warns):
+    by_type = {}
+    for b in beats:
+        for t, pat, seq in chapter_scenes(b, caps):
+            by_type.setdefault(t, []).append((b["chapter"], pat, seq))
+
+    for t, occ in sorted(by_type.items()):
+        # over-cap counts
+        seqs = []
+        for _, _, seq in occ:
+            if seq not in seqs:
+                seqs.append(seq)
+        if t in caps and len(seqs) > caps[t]:
+            fails.append(f"Scene type {t}: {len(seqs)} occurrences > cap {caps[t]} (chapters {[c for c, _, _ in occ]})")
+
+        # same type in back-to-back chapters (different sequences)
+        ints = [(c, seq) for c, _, seq in occ if isinstance(c, int)]
+        for (c1, s1), (c2, s2) in zip(ints, ints[1:]):
+            if c2 == c1 + 1 and s1 != s2:
+                warns.append(f"Scene type {t} in back-to-back chapters {c1} and {c2}")
+        first = {}
+        for c, seq in ints:
+            first.setdefault(seq, c)
+        chs = sorted(first.values())    # one chapter per sequence
+        for i in range(len(chs) - 2):
+            if chs[i + 2] - chs[i] <= 4:
+                warns.append(f"Scene type {t} three times within five chapters: {chs[i:i + 3]}")
+
+        # repeated choreography / shape
+        pats = [(c, p) for c, p, _ in occ if p]
+        for i, (c1, p1) in enumerate(pats):
+            for c2, p2 in pats[i + 1:]:
+                shared = sorted(p1 & p2)
+                if len(shared) >= PATTERN_FAIL_SHARED:
+                    fails.append(f"{t}: Ch.{c2} repeats Ch.{c1}'s pattern {shared}")
+                elif len(shared) == 2:
+                    warns.append(f"{t}: Ch.{c2} shares {shared} with Ch.{c1}")
+        counts = {}
+        for c, p in pats:
+            for el in p:
+                counts.setdefault(el, []).append(c)
+        for el, cs in sorted(counts.items()):
+            if len(cs) >= PATTERN_STREAK:
+                warns.append(f"{t}: '{el}' recurs in chapters {cs} (pattern converging)")
+
+    tally = ", ".join(f"{t} {len({s for _, _, s in o})}" for t, o in sorted(by_type.items()))
+    return tally
+
+
+def check_beats(outline_path, chapters, fails, warns):
+    """Every outline chapter has a scene-beats block in beats/part*.md with a narrator lead."""
+    beats_dir = Path(outline_path).parent / "beats"
+    text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(beats_dir.glob("part*.md")))
+    blocks = dict(re.findall(r"^## Ch\.?\s*(\d+|epilogue)\s*\n(.*?)(?=^## |\Z)", text, re.S | re.M | re.I))
+    for b in chapters:
+        ch = str(b["chapter"])
+        blk = blocks.get(ch)
+        if blk is None:
+            fails.append(f"Beats: no '## Ch.{ch}' block in {beats_dir}/part*.md")
+            continue
+        if "Lead:" not in blk:
+            fails.append(f"Beats Ch.{ch}: no 'Lead:' line (which beat the narrator leads)")
+        if "Canon check:" not in blk:
+            fails.append(f"Beats Ch.{ch}: no 'Canon check:' line")
+        if "intimate_scene" in (b.get("tags") or []) and not ("Heat:" in blk and "Avoid" in blk):
+            fails.append(f"Beats Ch.{ch}: intimate scene needs a 'Heat:' line and an Avoid list")
+    return len(blocks)
+
+
+def main(path, want_beats=False):
     canon = yaml.safe_load((ROOT / "universe/canon.yaml").read_text(encoding="utf-8"))
-    book = canon["watchmakers_wager"]
+    key = Path(path).resolve().parent.name.replace("-", "_")
+    if key not in canon:
+        print(f"FAIL: no '{key}' block in universe/canon.yaml\nSTATUS: FAIL")
+        return 1
+    book = canon[key]
     week1 = dt.date.fromisoformat(book["calendar"]["week_1_starts"])
     beats = load_beats(path)
     fails, warns = [], []
 
     chapters = [b for b in beats if isinstance(b.get("chapter"), int)]
+    narr = book.get("narrators") or {}
+    by_ch = {b["chapter"]: b.get("pov") for b in chapters}
+    odd_pov, even_pov = narr.get("odd") or by_ch.get(1), narr.get("even") or by_ch.get(2)
     last_week = 0
     for b in beats:
         ch = b["chapter"]
         tag = f"Ch.{ch}"
         # POV alternation
         if isinstance(ch, int):
-            want = "Camille" if ch % 2 else "Henri"
+            want = odd_pov if ch % 2 else even_pov
             if b["pov"] != want:
                 fails.append(f"{tag}: POV {b['pov']} breaks alternation (want {want})")
         # circular arguments
@@ -90,7 +210,7 @@ def main(path):
     # intimate scenes: count, POV split, heat
     intim = [b for b in beats if "intimate_scene" in (b.get("tags") or [])]
     povs = [b["pov"] for b in intim]
-    if povs.count("Camille") != povs.count("Henri"):
+    if povs.count(odd_pov) != povs.count(even_pov):
         warns.append(f"Intimate scenes POV split uneven: {povs}")
     for b in intim:
         if str(b.get("heat")).startswith("OPEN"):
@@ -119,7 +239,16 @@ def main(path):
             if a != c and a[:5].lower() == c[:5].lower() and "chose to keep" not in str(canon["name_registry"].get(c, "")) + str(canon["name_registry"].get(a, "")):
                 warns.append(f"Near-duplicate names in registry: {a} / {c}")
 
+    # scene variety (counts, back-to-back repeats, converging choreography)
+    caps = {**SCENE_CAPS, **(book.get("scene_caps") or {})}
+    tally = check_scene_variety(beats, caps, fails, warns)
+
+    nb = check_beats(path, chapters, fails, warns) if want_beats else None
+
     print(f"Checked {n} chapters + {len(beats) - n} other.")
+    print(f"Scene types: {tally or 'none declared'}")
+    if nb is not None:
+        print(f"Beats blocks found: {nb}")
     for w in warns:
         print("WARN:", w)
     for f in fails:
@@ -129,4 +258,7 @@ def main(path):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 1:
+        sys.exit(__doc__)
+    sys.exit(main(args[0], want_beats="--beats" in sys.argv))
