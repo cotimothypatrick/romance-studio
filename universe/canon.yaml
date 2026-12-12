@@ -103,26 +103,26 @@ watchmakers_wager:
   # Character-and-setting bible (extracted from Ch.1-24 as written, 2026-12-12).
   # Drafting packets carry it; the continuity checker verifies every physical/place detail against it.
   bible:
-    rule: "Fixed details from Ch.1-24 as written. Later chapters may not contradict them. A 'proposed' value becomes fixed the first time it appears on page; log it."
+    rule: "Fixed details from Ch.1-24 as written, plus values T made final on 2026-12-12 (marked 'final, not yet on page'). Later chapters may not contradict them. This bible guides the model; the prose never lists traits. Show a detail only when a scene naturally calls for it, in the narrator's own voice, one detail at a time, never as a catalogue or introduction."
     characters:
       camille:
         age: "29 (Ch.1,3,19). Bench in secret 5 yrs, ring sketches 3 yrs (Ch.1)"
-        eyes_hair: "proposed, not yet on page: dark brown eyes; dark brown hair, shoulder length, tucked back or pencil behind ear at bench (pencil behind ear Ch.16,24; hair damp at ends Ch.20)"
-        build: "shorter than Henri (Ch.24: on stair step they are 'level'); proposed, not yet on page: 1.68 m, slight"
+        eyes_hair: "final, not yet on page: dark brown eyes; dark brown hair, shoulder length, tucked back or pencil behind ear at bench (pencil behind ear Ch.16,24; hair damp at ends Ch.20)"
+        build: "shorter than Henri (Ch.24: on stair step they are 'level'); final, not yet on page: 1.68 m, slight"
         hands: "steady always (Ch.1,5,15); tweezers callus on side of middle finger (Ch.14,19); nick on first knuckle (Ch.14, healing Ch.20); burn on left thumb (Ch.15); left wrist rests where bench dips (Ch.5); holds pegwood too high since 14 (Ch.19)"
         habits: "black coffee (Ch.6); counts when frightened (Ch.1); goes quiet not calm (Ch.3); handwriting slants left when tired (Ch.3), small and upright (Ch.2,20); wears wrist watch with strap (Ch.19); apron (Ch.13,17), smock/overshoes/gloves in cleanroom (Ch.23); alarm code is her birthday (Ch.4); sleeps on her front, arm hanging (Ch.24)"
         family: "grandmother dead; mother mentioned once, ate only half her plate (Ch.24)"
       henri:
         age: "36 (Ch.2). Owned the estate 11 yrs (Ch.7,11), in his grandmother's house (Ch.23)"
-        look: "tall, dark coat (Ch.1); eyes/hair never stated; proposed, not yet on page: dark brown hair, short, brushed back; dark brown eyes; 1.88 m; large hands (Ch.9)"
+        look: "tall, dark coat (Ch.1); eyes/hair never stated; final, not yet on page: dark brown hair, short, brushed back; dark brown eyes; 1.88 m; large hands (Ch.9)"
         hands_wrist: "no rings (Ch.1); plain steel watch (Ch.1,13); gold cufflinks, self-gift (Ch.9,16); own loupe in inside pocket (Ch.1); small notebook and pen inside coat (Ch.5); gloves (Ch.1)"
         voice_habits: "level, 'glacial' (Ch.3,7); handwriting small, square, no slope (Ch.5); straightens objects square to an edge (Ch.2,4,12); breathes out through nose (Ch.9,15,21); keeps to wall side (Ch.9); leather soles (Ch.1); no sugar (Ch.8); eats the bread end (Ch.7); arrives early (Ch.4); two steps back / knocks rule (Ch.12,13); grey suit (Ch.13); hid in boathouse as a child (Ch.10); Lausanne university (Ch.10); one fine in 2009 (Ch.6)"
       edouard:
         age: "78 (Ch.5,14,19,23); 35 in 1984 (Ch.1)"
         eyes: "sees light, outlines and big shapes only; eyes cloudy at edges (Ch.7); reads headlines at arm's length (Ch.23); eyes 'finished' (Ch.1)"
-        look: "white cuffs rolled twice, reading glasses with loupe over them (Ch.1); good grey jacket (Ch.3); big knuckles, white nick across right thumb, new tremor in left hand (Ch.19); cane only from Ch.23; hair proposed, not yet on page: thin white"
+        look: "white cuffs rolled twice, reading glasses with loupe over them (Ch.1); good grey jacket (Ch.3); big knuckles, white nick across right thumb, new tremor in left hand (Ch.19); cane only from Ch.23; hair final, not yet on page: thin white"
         habits: "winds regulator, due Sundays (Ch.14); calls Sundays (Ch.19); answers on sixth ring (Ch.23); two sugars (Ch.23); no longer drives (Ch.23); radio in back room (Ch.3); fountain pen, weighted (Ch.3)"
-      philippe: "67 canon only, not on page. Leather soles, unhurried (Ch.15); smile 'no decay, it just stops' (Ch.15); coat over arm (Ch.2); sits at head (Ch.2); never knocks (Ch.24); calls twice (Ch.9). Hair/height proposed, not yet on page: silver, upright, tall"
+      philippe: "67 canon only, not on page. Leather soles, unhurried (Ch.15); smile 'no decay, it just stops' (Ch.15); coat over arm (Ch.2); sits at head (Ch.2); never knocks (Ch.24); calls twice (Ch.9). Hair/height final, not yet on page: silver, upright, tall"
       olivier:
         age: "51 (Ch.22); runs Ops and Risk 11 yrs (Ch.2,22)"
         habits: "sits facing the exit (Ch.2); holds cup by the saucer (Ch.21); walks like never late (Ch.4,22); pleasant smile (Ch.22); coat on hook (Ch.22)"
@@ -130,9 +130,9 @@ watchmakers_wager:
         age: "71 (Ch.8)"
         look: "older than photographs, cane he does not need or lean on (Ch.3); grey eyes (inferred, Eléonore has 'her father's eyes, sharp and grey', Ch.3); low laugh with long tail (Ch.3); taps cane twice (Ch.3); black coffee never finished (Ch.3); sits back to the wall/water (Ch.8); travels in two cars (Ch.3)"
       eleonore:
-        look: "grey sharp eyes (Ch.3); camel coat, tablet (Ch.3); glasses pushed up into hair (Ch.8,20); pen behind ear (Ch.9); sleeves rolled, own loupe, old fountain pen (Ch.20); handshake ends when she decides (Ch.3); 9 yrs in the vault (Ch.9). Hair colour proposed, not yet on page: dark, shoulder length, clipped up"
+        look: "grey sharp eyes (Ch.3); camel coat, tablet (Ch.3); glasses pushed up into hair (Ch.8,20); pen behind ear (Ch.9); sleeves rolled, own loupe, old fountain pen (Ch.20); handshake ends when she decides (Ch.3); 9 yrs in the vault (Ch.9). Hair colour final, not yet on page: dark, shoulder length, clipped up"
       lukas:
-        look: "collar up (Ch.2); inclines head 4 degrees (Ch.4); reads paperback (Ch.8); paid by Henri, 4 yrs (Ch.2); drives, checks mirrors (Ch.2); rarely smiles (Ch.10); says goodbye by hanging up (Ch.18,20). Build proposed, not yet on page: early 50s, broad, cropped grey hair"
+        look: "collar up (Ch.2); inclines head 4 degrees (Ch.4); reads paperback (Ch.8); paid by Henri, 4 yrs (Ch.2); drives, checks mirrors (Ch.2); rarely smiles (Ch.10); says goodbye by hanging up (Ch.18,20). Build final, not yet on page: early 50s, broad, cropped grey hair"
       mireille:
         look: "age/looks never stated; square handwriting (Ch.24); sniffs (Ch.6); radio in kitchen (Ch.6); starches Henri's collars (Ch.16); with Henri 19 or 20 yrs (see contradictions); lays terrace for two (Ch.10). Proposed, not yet on page: early 60s, short, grey hair pinned up"
       gerber:
@@ -140,7 +140,7 @@ watchmakers_wager:
       imboden:
         look: "Dr., sixties, cardigan over lab coat, glasses (Ch.18); two technicians; 'I don't do work I may have to testify about' (Ch.18)"
       others:
-        sabine: "reading glasses; office with no view by choice, eighth floor (Ch.22). Age proposed, not yet on page: late 50s"
+        sabine: "reading glasses; office with no view by choice, eighth floor (Ch.22). Age final, not yet on page: late 50s"
         ferrand: "Delacroix director (Ch.21); a Delacroix director in his fifties, grey jacket, no tie at Monaco (Ch.8), probably same man"
         henri_staff: "female assistant (Ch.12); lawyer since law school, 12 yrs (Ch.2); aunt on board (Ch.16)"
     places:
