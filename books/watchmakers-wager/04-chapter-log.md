@@ -61,3 +61,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 17 | 2,886 | 2f83e20 | PASS | PASS (Sonnet; 2 fixes) | Camille. Sprint underway; touch beats. |
 | 18 | 2,763 | c7c79f3 | PASS | PASS (Sonnet; 1 fix) | Henri. Basel ring cut off-ledger; doorframe kiss. |
 | 19 | 3,204 | 6a1f3c0 | PASS | PASS (Sonnet; 1 fix) | Camille. Ring fitted; Édouard; no romantic touch beyond a shoulder bump. |
+| 20 | 3,154 | f611d64 | PASS | PASS (Sonnet; 4 fixes; 1 dialogue revision) | Henri. Paris check-in; Eléonore suspicious of cancelled order. No touch. |
