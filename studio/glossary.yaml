@@ -148,6 +148,15 @@ craft_terms:
     label: chime wire
     gloss: Hardened steel wire drawn to an exact thickness for the sounding parts of a chiming watch. Its thickness and stiffness decide the note.
 
+  spark_erosion:
+    match: \bspark erosion\b
+    label: spark erosion
+    gloss: A way of cutting metal with tiny electrical sparks instead of a blade. It is slow, but it puts almost no heat or force into the part.
+  annealed:
+    match: \banneal(?:ed|ing)?\b
+    label: annealing
+    gloss: Heating metal and letting it cool slowly so it softens and loses the stresses left by earlier work.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
