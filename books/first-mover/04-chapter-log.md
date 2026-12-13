@@ -34,3 +34,9 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 10 | 3,018 | 6d7fe0e | PASS | PASS after 1 line fix | 56% dialogue after dialogue rewrite. No touch beat. |
 | 11 | 2,849 | e7b7110 | PASS | PASS after 2 line fixes | 58% dialogue. Near-miss 2 of 2 (thumb over knuckles, palm to jaw). |
 | 12 | 2,832 | 773ca1e | PASS | PASS after 4 line fixes | 54% dialogue. No touch beat. Folder locked Thu 1 Oct 9:52 p.m. |
+
+## Part 1 end (Ch.1-12): audit
+- Blind test (Haiku, Ch.7-12 mid-chapter excerpts, names masked): 6/6 correct, confidence 4-5.
+- Scene variety Ch.7-12: Hamptons guest room, Prescott boardroom, SoHo loft, restaurant, Tribeca kitchen, Central Park and car. No repeats; outline patterns unchanged.
+- scan_repeats: load max 4.7 (Ch.2), none over cap. "looks at me for a long" 6x and "like a man" 6x flagged TRIM for later beats Avoid lists.
+- Measured usage, Ch.7-12 helper agents only: about 620k tokens (drafters ~330k, checkers ~240k, blind test 40k). Thread-level tokens are not exposed to this thread, so they are not recorded.
