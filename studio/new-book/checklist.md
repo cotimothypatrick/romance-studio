@@ -2,7 +2,9 @@
 
 The starter kit for every new book. Follow the steps in order; each ends at a gate. Lessons behind each step: `studio/reference/lessons-learned.md` §5 (reference only, never in a drafting prompt).
 
-Kit files in this folder: `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`.
+T's short version: `GUIDE.md`. When Gemini writes the premise and outline, start with `gemini-prompt.md` and `python tools/intake_gemini.py <reply> <slug>` (zero tokens); it fills steps 1, 2 (seed) and 4 (original outline), so those steps become checks.
+
+Kit files in this folder: `GUIDE.md`, `gemini-prompt.md`, `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`.
 Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (Opus; drafts, lints, fixes its own flagged lines) and `chapter-checker` (Sonnet; continuity check + writes the next state file).
 
 ## 1. Premise and lead profiles

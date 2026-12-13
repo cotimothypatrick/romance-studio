@@ -1,6 +1,6 @@
 ---
 name: new-romance-book
-description: Set up a new novel in the romance-studio repo, from a locked premise through canon, a character and setting bible, outline, voice cards, scene beats and glossary to a locked Ch.1. Use when T starts a new book.
+description: Set up a new novel in the romance-studio repo, from a Gemini premise/outline or a locked premise through canon, a character and setting bible, outline, voice cards, scene beats and glossary to a locked Ch.1. Use when T starts a new book.
 ---
 
 # New romance book: locked premise to Ch.1
@@ -16,6 +16,7 @@ Repo: `cotimothypatrick/romance-studio`. The full checklist is `studio/new-book/
 - Only one drafting thread runs at a time. Check before starting Ch.1.
 
 ## Steps
+0. **Gemini intake (if the premise and outline came from Gemini).** Save T's reply to a scratch file and run `python tools/intake_gemini.py <file> <slug>`. On FAIL, give T the FAIL lines to paste back to Gemini, or fix small ones yourself. It writes the premise, `02-outline-original.md` and `drafts/<slug>-canon-seed.yaml`; steps 1–4 then check and merge these rather than writing them. T's overview is `studio/new-book/GUIDE.md`.
 1. **Premise and leads.** Confirm `books/<slug>/01-premise.md` is locked and has a `## Leads` section with a profile per narrator (job, upbringing and languages, temperament, what they notice first, wound, humor, flaw). Vary the heroine from the last book (`studio/reader-profile.md`). Confirm how the reader reads (phone, partial focus) and record it in the reader profile. Ask T for the heat level. *Gate: T approves the premise and profiles.*
 2. **Canon.** Add the book's block to `universe/canon.yaml`, keyed by the slug with `-` → `_`: `calendar.week_1_starts`, `narrators: {odd, even}`, dates, contracts, props, `knowledge_ledger`. Name every minor role and check `name_registry` across all books. Commit canon alone.
 3. **Character and setting bible.** From `studio/new-book/bible-template.yaml`, add `characters:` and `places:` under `universes.<universe>` in `universe/canon.yaml` (not the book block, so spinoffs inherit it). For every recurring character: all names the prose uses, age per book, eyes, hair, height, build, marks and scars with side, voice, hands, signature clothing and props, and a `never` list. For every recurring place: layout, fixed objects, light, smell, sound, `never`. Reuse and extend entries for returning characters; never redefine them. Commit it alone as canon. *Gate: T approves the leads' entries.* From here on, `studio/lint_prose.py` fails an eye or hair colour that contradicts an entry.
