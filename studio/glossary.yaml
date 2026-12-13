@@ -356,6 +356,17 @@ craft_terms:
     book: watchmakers-wager
     gloss: Made ahead of time and saved as finished video, instead of being created live on the spot. A pre-rendered demo can look impressive while hiding what the tool really does.
 
+  managing_partner:
+    match: '[Mm]anaging partner'
+    label: managing partner
+    book: watchmakers-wager
+    gloss: The person who runs an investment firm day to day and has the final say on its decisions. At Prescott Capital, that is Reed.
+  vendor_ledger:
+    match: '[Vv]endor (?:ledger|records)'
+    label: vendor ledger
+    book: watchmakers-wager
+    gloss: The list of outside companies a business has paid, with names, amounts and dates. It shows where the money actually went.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
