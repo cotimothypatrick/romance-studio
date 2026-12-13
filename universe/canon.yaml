@@ -409,6 +409,13 @@ first_mover:
 
   narrators: {odd: Claire, even: Reed}
 
+  backstory:
+    kestrel_founded: "March 2024, by Claire, Derek and Jenna (Claire's first sketchbooks are dated from January 2024)"
+    derek_split: "February 2025: Derek tried to push Claire out, she refused, the engagement ended, and he left with the early client list"
+    mirage_launched: "summer 2025"
+    reed_named_managing_partner: "2016, age 28, when his father James Prescott died; Diana chose Reed over Warren, which Warren never forgave"
+    reed_personal_capital: "Reed invests his own money outside the firm, by one rule: he backs the product, never the pitch"
+
   characters:
     claire_donovan: {age: 30, role: "Founder and CEO of Kestrel, a visual AI tool for film studios", pov: odd_chapters, status: locked}
     reed_prescott: {age: 38, role: "Managing Partner, Prescott Capital", pov: even_chapters_and_epilogue, status: locked}
@@ -423,7 +430,8 @@ first_mover:
     omar_haddad: {age: 26, role: "Kestrel's lead engineer (the exhausted engineer Claire shields in Ch.3)"}
     frank_donovan: {role: "Claire's father; owns a diner in Queens"}
     ellen_donovan: {role: "Claire's mother; high-school art teacher"}
-    lena_ross: {role: "tech reporter who covers the Mirage trailer and the smear"}
+    lena_ross: {role: "tech reporter who covers the Mirage trailer and the smear; calls Reed for comment in Ch.22"}
+    james_prescott: {role: "Reed's late father (d. 2016); mentioned only"}
 
   entities:
     kestrel: {type: "small SoHo visual-AI startup", product: "turns a studio's rough sketch into a finished visual scene in seconds", team: "Claire, Jenna, Omar and a handful of others"}
@@ -508,3 +516,4 @@ name_registry:
   Frank: first_mover (Frank Donovan)
   Ellen: first_mover (Ellen Donovan)
   Lena: first_mover (Lena Ross)
+  James: first_mover (James Prescott, Reed's late father)
