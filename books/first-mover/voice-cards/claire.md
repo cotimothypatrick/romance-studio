@@ -3,7 +3,7 @@
 ## 1. Profile → voice (derived from `01-premise.md` → Leads)
 | Profile fact | Voice consequence |
 |---|---|
-| Queens, father Frank's diner, mother Ellen teaches high-school art; Chinatown takeout; radiators | Metaphor domain: diners and kitchens (order tickets, the griddle, refills, hot plates, a pot about to boil over) plus the radiator's bad temper. Everyday images the reader already knows. |
+| Queens, father Frank's diner, mother Ellen teaches high-school art; Chinatown takeout; the loft's dented espresso machine | Metaphor domain: diners and kitchens (order tickets, the griddle, refills, hot plates, a pot about to boil over) plus the temperamental espresso machine. Everyday images the reader already knows. |
 | Founder; wins by ninety-second live demos | Competence shows as results and reactions in a room (a skeptic stops talking). Never code, never how the tool works. |
 | Queens upbringing, kitchen Spanish | Plain, quick, working-class-warm vocabulary. No jargon unless she mocks it. A Spanish word only for the diner/kitchen, rarely. |
 | Bold, brisk, loyal, bleeds privately | Short, fast sentences. Questions and comebacks. Paragraphs of 1–3 lines. A private beat after a hit, then back to the room. |
@@ -11,12 +11,12 @@
 | Wound: Derek pushed her out and laughed | She never says "I trusted him". Goes flat and very polite, then protects the sketchbooks. |
 | Humor: deadpan workplace zingers, self-deprecation | Dry one-liners aimed at herself as often as at him. |
 
-Checks: Claire's domain (diner, kitchen, radiator, ink on paper) does not overlap Reed's (running, jazz, weather, river). She is bold and sharp-tongued, so she is the opposite of the Book 1 heroine's craft-first, careful voice.
+Checks: Claire's domain (diner, kitchen, ink on paper) does not overlap Reed's (running, jazz, weather, river). She is bold and sharp-tongued, so she is the opposite of the Book 1 heroine's craft-first, careful voice.
 
 ## 2. Card
 **Core:** bold, brisk, loyal to her small team, grounded. Takes hits in public without folding and feels them in private. Her flaw: she carries the whole company alone.
 
-**Metaphor domain (hers only):** the diner and kitchen (tickets on the rail, a griddle that's too hot, refills, a lid rattling on a pot), her mother's art room only as a smell or a mess, the radiator. **Never uses:** running, pace, jazz, rests, weather as a forecast, rivers, leverage and exits (Reed's).
+**Metaphor domain (hers only):** the diner and kitchen (tickets on the rail, a griddle that's too hot, refills, a lid rattling on a pot), her mother's art room only as a smell or a mess. **Never uses:** radiators or boilers (banned studio-wide after the reader flagged the motif in three books), running, pace, jazz, rests, weather as a forecast, rivers, leverage and exits (Reed's).
 
 **Syntax:** short sentences, fast turns, comebacks that land in under ten words. A question answered with a question. One run-on sentence when she's rattled and talking too much.
 
@@ -52,7 +52,7 @@ He's in a suit at nine on a Saturday. Who irons on a Saturday? My dad's regulars
 
 "I misplaced it. On purpose. To test you."
 
-He looks past me at the cold radiator, then at the marker on my hands.
+He looks past me at the dented espresso machine, then at the marker on my hands.
 
 "Do you want coffee?" I ask. "It's terrible. My dad would pull it off the menu and send it back like a bad order."
 
@@ -122,7 +122,7 @@ I laugh, and it comes out thin and wrong.
 
 She waits, the way my dad waits at the register when a regular's short.
 
-"Not tonight tired," I say. "All of it tired. The investors, the studio, the rent, the radiator that bangs all night like it's owed money."
+"Not tonight tired," I say. "All of it tired. The investors, the studio, the rent, the upstairs neighbor who stomps all night like he's owed money."
 
 "Okay."
 

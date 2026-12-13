@@ -1,7 +1,7 @@
 # State after Ch.1 (Claire, Week 1, Mon 14 Sep 2026)
 
 ## Date and place
-- Mon 14 Sep 2026, about 3 p.m., Kestrel's SoHo loft (4th floor, sticky freight elevator, radiator knocks).
+- Mon 14 Sep 2026, about 3 p.m., Kestrel's SoHo loft (4th floor, sticky freight elevator, traffic hum).
 - Next: Ch.2, Reed POV, Tue 15 Sep, Prescott Capital.
 
 ## Who knows what
@@ -12,7 +12,7 @@
 
 ## Props and promises
 - Dated sketchbooks: full intro (three black books, first dated Jan 2024, ink on her right hand); 2 later mentions used, no more.
-- Reed's cream card (private cell on back) propped against the radiator pipe; 3 mentions used, no more.
+- Reed's cream card (private cell on back) propped against her monitor; 3 mentions used, no more.
 - Reed took back his one-page offer: "The offer stands."
 - The napkin sketch (room, lamp, moon, a woman in a chair) was Jenna's napkin.
 - Omar's haircut, promised "when we close a round".

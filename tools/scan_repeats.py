@@ -78,9 +78,46 @@ def body(text):
     return "\n".join(l for l in text.splitlines() if not l.startswith("#"))
 
 
+COMMON = set("""about above after again against almost already always another anything around because before behind being below between could doing during either enough every everyone everything first happen having itself looks maybe might never nobody nothing other people please really right second should since small something still stand stops takes thing things think those three through today together toward under until using where while whole without would wrong years""".split())
+
+
+def cross_book(opening, top):
+    """Zero-token tic finder: lowercase words (5+ letters) used 3+ times in one book's opening chapters
+    that also do so in at least one other book. Catches motifs that carry from book to book (e.g. radiators)."""
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "books")
+    per = {}
+    for d in sorted(glob.glob(os.path.join(root, "*", "chapters"))):
+        slug = os.path.basename(os.path.dirname(d))
+        fs = sorted(glob.glob(os.path.join(d, "ch*.md")))[:opening]
+        if not fs:
+            continue
+        cnt = defaultdict(int)
+        for f in fs:
+            for w in re.findall(r"\b[a-z][a-z'-]{4,}\b", body(open(f, encoding="utf-8").read())):
+                if w not in STOP and w not in COMMON and "'" not in w:
+                    cnt[w] += 1
+        per[slug] = cnt
+    if len(per) < 2:
+        print("need at least two books with drafted chapters")
+        return 0
+    words = defaultdict(dict)
+    for slug, cnt in per.items():
+        for w, n in cnt.items():
+            if n >= 3:
+                words[w][slug] = n
+    rows = [(w, d) for w, d in words.items() if len(d) >= 2]
+    rows.sort(key=lambda r: -sum(r[1].values()))
+    print(f"CROSS-BOOK MOTIFS (3+ uses in the first {opening} chapters of 2+ books; judge each: setting words are fine, a repeated image is a tic)")
+    for w, d in rows[:top]:
+        print(f"  {w:14s} " + "  ".join(f"{s}:{n}" for s, n in sorted(d.items())))
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("chapters_dir")
+    ap.add_argument("chapters_dir", nargs="?", default="")
+    ap.add_argument("--cross-book", action="store_true", help="report motif words that recur in the opening chapters of 2+ books (no chapters_dir needed)")
+    ap.add_argument("--opening", type=int, default=5, help="how many opening chapters per book for --cross-book")
     ap.add_argument("--upto", type=int, default=0)
     ap.add_argument("--glossary", default="studio/glossary.yaml")
     ap.add_argument("--min-chapters", type=int, default=4, help="report phrases in this many chapters")
@@ -90,6 +127,8 @@ def main():
     ap.add_argument("--top", type=int, default=25)
     a = ap.parse_args()
 
+    if a.cross_book:
+        return cross_book(a.opening, a.top)
     files = chapter_files(a.chapters_dir, a.upto)
     if not files:
         sys.exit("no chapters found")

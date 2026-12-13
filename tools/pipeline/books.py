@@ -11,7 +11,7 @@ BOOKS = {
  'first-mover': dict(title="First Mover", canon_key='first_mover', canon_marker="# Book: First Mover",
     odd='Claire', even='Reed', cards=('claire', 'reed'), heat='2.5',
     extra=("- Narrator tells are rationed (max 3 uses in the whole book, per the voice card); use one only if the scene earns it, and log it.\n"
-           "- Domains: Claire (diner, kitchen, radiator) never uses running, jazz, river or leverage/exit words; Reed (running, jazz, river, weather) never uses diner/kitchen/ink words and never prices people.\n"
+           "- Domains: Claire (diner, kitchen; never radiators) never uses running, jazz, river or leverage/exit words; Reed (running, jazz, river, weather) never uses diner/kitchen/ink words and never prices people.\n"
            "- READER: she reads on her phone without full focus. Keep AI, venture-capital and board words plain: show what a thing does, never stack two terms in a sentence, gloss via the glossary not inline. Every big choice a lead makes must be visibly set up in the scene. Start each chapter by orienting the reader (weekday, place, time) within the first lines.\n"),
     gloss_for="a reader new to AI, startups and venture capital", tellnote="narrator tells are rationed (max 3 per book)"),
 }

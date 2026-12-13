@@ -11,7 +11,7 @@
 | Wound: Warren weaponized family and the Prescott name | He avoids saying what he wants; acts first, explains briefly. Says "it's handled" and means "I'm carrying it alone". |
 | Humor: clipped, economical deadpan, never smiles | One flat sentence after a long silence. |
 
-Checks: Reed's domain (running, jazz, river) does not overlap Claire's (diner, kitchen, radiator). He is a decisive, never-whiny hero and stays faithful. The old Book 1 hero's "structures and exposure" domain is not reused: no walls, positions or pricing images. He uses "leverage" as a noun the way a person reads a room, never as an image for Claire.
+Checks: Reed's domain (running, jazz, river) does not overlap Claire's (diner, kitchen, ink on paper). He is a decisive, never-whiny hero and stays faithful. The old Book 1 hero's "structures and exposure" domain is not reused: no walls, positions or pricing images. He uses "leverage" as a noun the way a person reads a room, never as an image for Claire.
 
 ## 2. Card
 **Core:** stoic, decisive, protective, never whiny. Icy to flatterers and Warren, devastatingly attentive to Claire. Faithful. His flaw: he absorbs every family war alone.

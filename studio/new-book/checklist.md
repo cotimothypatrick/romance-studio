@@ -64,4 +64,5 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 - **Lock:** commit the chapter (with its state file and glossary changes), then add its SHA to `locked_chapters` in a second commit (`Log Ch.1 save point <sha>`). No tags.
 
 ## After Ch.1
+After the Ch.1 pilot also run `python tools/scan_repeats.py --cross-book` (motif words shared with earlier books' opening chapters; reader feedback on three books flagged radiators). The lint caps `radiator`/`boiler` studio-wide.
 Same pipeline per chapter, plus `python tools/scan_repeats.py books/<slug>/chapters` after each lock. Stop at each Part end (Ch.12, Ch.24, final chapter + epilogue): structural audit, scene-variety re-check (update `scenes.pattern` lines to what was actually drafted, log it in the changelog, rerun the gate), POV blind test, a readability read in the audit (where would the reader drift? which passages need full focus?), measured thread usage logged, merge to main, and wait for T's go.

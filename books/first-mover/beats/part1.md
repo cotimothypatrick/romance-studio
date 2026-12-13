@@ -7,7 +7,7 @@ Reader note: every block opens with weekday, date, week and time of day so a pho
 1. Loft, 2:40 p.m. Claire at her corner desk reads Derek's "Prescott is about to back us" quote aloud to Jenna and Omar, deadpan. Turn: the freight elevator sticks and opens on a stranger in a charcoal suit. Lead: Claire clocks his still jaw and his unhurried walk (staging, not fear) and sends Omar back to his desk.
 2. Her desk. Reed Prescott slides a one-page buyout sheet across; the number is small on purpose. Turn: she reads it once, slides it back, asks what he's selling besides the offer. Lead: she keeps her sketchbooks closed under her palm and does not offer him a chair.
 3. The big screen. He says Mirage's demo is better. She says "Ninety seconds," and runs a live demo on his own napkin-sketch of a scene. Turn: his face stays blank but he stops checking his phone. Active decision lands here: she refuses the offer.
-4. Elevator. He leaves a heavy cream card on her desk, "Call when you change your mind." She tells him the elevator sticks and walks him to it herself. Hook: she props the card against the radiator pipe and does not throw it out.
+4. Elevator. He leaves a heavy cream card on her desk, "Call when you change your mind." She tells him the elevator sticks and walks him to it herself. Hook: she props the card against her monitor and does not throw it out.
 **Touch:** none. Avoid: nothing used yet.
 **Canon check:** Claire knows Mirage is a stall (NDA'd demos) already; Reed does not know yet (Ch.2). No one has met Hannah or Diana. Derek is offstage. Show the sketchbook habit once, in full (dated paper, ink on her right hand); max 2 later mentions.
 **Bible:** Claire, Reed, Jenna, Omar; kestrel_soho_loft.
