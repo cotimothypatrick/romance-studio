@@ -4,6 +4,8 @@ Reader note: every block opens with weekday, date, week and time of day. Tech an
 
 **Avoid in every Part 2 chapter (scan_repeats flagged):** "looks at me for a long" (and any "looks at me for a long beat/moment"), "like a man", "off the vote"/"off that vote", "read it twice", "going to tell", "going to ask", "it's the only", "both of us". Find other words. No radiator or boiler, ever. Claire never uses running, jazz, river or leverage words; Reed never uses diner, kitchen or ink words.
 
+**Still creeping in Ch.13-18 despite the Avoid list (scan_repeats, 6-8x):** "looks at me for a long", "neither of us", "like a man", "doesn't say anything", "ask you something", "that's the whole", "it's the only", "i'm not going". Ch.19+ drafts: use none of these; drafter should search its own file for them before reporting.
+
 **Tells:** Claire pen cap/uncap 1 of 3 used (plan: one more in Ch.23). Reed watch quarter turn 2 of 3 used (plan: none in Part 2; keep the last for Part 3). Reed's rule and dated sketchbooks are at cap: do not mention. The black hardcover sketchbook (Ch.12 gift) is separate from the dated ones; it may appear at most twice in Part 2.
 
 ## Ch.13

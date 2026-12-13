@@ -3,6 +3,7 @@
 One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gate reads only the last entry plus the lists below.
 
 ## used_intimacy_beats
+<!-- Part 2 used: Ch.14 shoulder against shoulder in elevator; Ch.15 hand in arm, coat over shoulders; Ch.16 lapel grab, kiss, jacket to floor, cufflink, zipper, fade at bedroom door (first intimate scene); Ch.17 ankles hooked on stools. Ch.20 must differ from Ch.16. -->
 <!-- one line per physical beat, with chapter. Planned in Part 1: Ch.6 hand at small of back (USED, Ch.6); Ch.7 handshake (USED, Ch.7); Ch.9 marker taken from hand (USED, Ch.9); Ch.11 thumb over knuckles, hand rising to jaw (USED, Ch.11). Mark (USED) once drafted. -->
 
 ## prop_mentions  (full description once, then max 2 more)
@@ -15,7 +16,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | phrase | chapters |
 |---|---|
 | Claire tell: caps and uncaps the pen (max 3) | Ch.7 (1) |
-| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1), Ch.8 (2) |
+| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1), Ch.8 (2); none in Part 2, keep the last for Part 3 |
 | Reed's rule: back the product, never the pitch | Ch.2 (intro), Ch.4, Ch.8 (cap reached) |
 
 ## locked_chapters
