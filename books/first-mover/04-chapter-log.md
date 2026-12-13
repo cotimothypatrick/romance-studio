@@ -70,3 +70,10 @@ Part 1 (Ch.7-12, helpers only): ~620k. Part 2 (Ch.19-24, helpers only): ~585k. T
 | 28 | 2,926 | 9688042 | PASS | PASS (checker no shell; scripts PASS) | 63% dialogue. No touch. Glossary: managing_partner, vendor_ledger, gaffer_tape. Skim 4. Invented: Warren phoned Diana twice Wed; Diana framed a report card Warren forged at eleven; Sunday tea habit; Paul found Warren's signature on Gowanus Ridge account papers. Diana wears reading glasses (not in bible). |
 | 29 | 3,045 | 9882759 | PASS | PASS after 1 line fix (checker no shell; scripts PASS) | 60% dialogue. No touch. Glossary: prompt. Skim 4. Invented: Reed carried Diana's chair in at 10 a.m.; podium drawer key on red tag in Claire's blazer; Derek's press badge via a podcast friend; Brennan's assistant unnamed. |
 | 30 | 2,891 | 13565e2 | PASS | PASS after 2 line fixes (checker no shell; scripts PASS) | 56% dialogue. Touch: collar straightened, temple kiss (USED). Skim 4. Invented: Claire in right wing; Hannah third row aisle holding Reed's phone; an unnamed reporter beside Derek; Diana on the right aisle, Brennan fourth in; Warren six rows back left aisle. |
+
+## Handoff after Ch.30 (Thread 1 of Part 3 ends)
+- Locked: Ch.25-30 (save points in the table above). Next: Ch.31 (Claire POV, Thu 29 Oct, 7:30 p.m.), then Ch.32-35 and the epilogue. State: state/ch30-state.md. Beats: beats/part3.md.
+- Per chapter: build_packet.py N, mk.py N, chapter-drafter, readability.py + skimmer, chapter-checker, fix, lock.py. Helper agents are listed in .claude/agents/; the phone-skimmer agent was added this session, so a thread started later can call it by name (this thread used a general-purpose Haiku agent with skim_prompt.txt).
+- Part 3 usage so far (helpers, Ch.25-30): see usage.csv; thread row is "unmeasured".
+- Ch.32 owns Reed's last watch tell and the sketchbook pages on the big screen; Ch.35 owns Claire's last pen tell.
+- Skim scores Ch.25-30: 4,4,4,4,4,4. Checker had no shell in any call: the thread ran the scripts.
