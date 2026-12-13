@@ -4,7 +4,7 @@ Use this when Gemini writes the premise and outline. Gemini's answer then drops 
 
 **How to use it**
 1. Get the prompt with her full reader profile (`studio/reader-profile.md`) and the current used-names list filled in. Either run `python tools/intake_gemini.py --prompt` or ask Claude "give me the Gemini prompt". Both are free.
-2. Fill in the `<<...>>` lines at the top and paste the whole prompt into Gemini. Iterate with Gemini on the story until you like it. That's where the creative back-and-forth belongs, and it costs no Claude usage.
+2. Paste the whole prompt into Gemini. It opens by pitching you 5 distinct premises and asking which to develop. Optionally edit the two optional lines (heat, heroine type) first; they default to "pitch a mix". Iterate with Gemini on the chosen premise until you like it. That's where the creative back-and-forth belongs, and it costs no Claude usage.
 3. When you're happy, tell Gemini: **"Now output the final version in the exact format."** Save the whole reply as one text file and upload it to the project, or paste it to Claude.
 4. Claude runs `python tools/intake_gemini.py <file> <slug>`, which splits the reply into files and checks every field, at zero token cost.
 
@@ -15,12 +15,13 @@ Why this format: every field below is something a gate checks or a drafting pack
 ## The prompt (paste everything between the lines)
 
 ----------------------------------------------------------------
+START BRAINSTORMING: pitch me 5 distinct premises that fit the reader profile and rules below. Each needs a one-line hook, the heroine and hero (job, temperament, wound), the workplace or high-stakes setup plus a second trope, the external threat they fight together, and why it would read easily on a phone for her. Make the 5 clearly different from each other (different worlds, different heroine types). Then ask me which to develop, and wait for my answer. Do not output any file until I say "Now output the final version in the exact format".
+
 You are outlining a slow-burn romance novel for ONE specific reader. Work with me on the story first. When I say "Now output the final version in the exact format", reply with ONLY the four files below, in this order, with no commentary before, between or after them.
 
-MY IDEA:
-<<one paragraph: setting, the two leads, their jobs, the hook. Or "surprise me within the brief">>
-HEAT LEVEL: <<2 or 2.5>>
-HEROINE TYPE THIS TIME: <<bold and sharp-tongued / quiet and observant / underdog; the last book was quiet and observant>>
+OPTIONAL (leave as is to get a mix):
+HEAT LEVEL: pitch a mix
+HEROINE TYPE THIS TIME: pitch a mix (bold and sharp-tongued, quiet and observant, underdog); do not clone the last book's heroine
 
 READER PROFILE (who this book is for; her tastes and dealbreakers override everything below)
 {READER_PROFILE}
