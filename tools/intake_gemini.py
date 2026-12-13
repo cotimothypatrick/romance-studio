@@ -38,7 +38,8 @@ def used_names():
 def print_prompt():
     text = PROMPT.read_text(encoding="utf-8")
     body = text.split("-" * 64)[1].strip()
-    print(body.replace("{USED_NAMES}", ", ".join(used_names())))
+    profile = (ROOT / "studio/reader-profile.md").read_text(encoding="utf-8").strip()
+    print(body.replace("{USED_NAMES}", ", ".join(used_names())).replace("{READER_PROFILE}", profile))
 
 
 def split(reply):

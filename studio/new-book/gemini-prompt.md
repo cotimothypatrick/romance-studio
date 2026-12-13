@@ -3,7 +3,7 @@
 Use this when Gemini writes the premise and outline. Gemini's answer then drops straight into the repo with `tools/intake_gemini.py` and goes through the outline gate with little or no rework.
 
 **How to use it**
-1. Get the prompt with the current used-names list filled in. Either run `python tools/intake_gemini.py --prompt` or ask Claude "give me the Gemini prompt". Both are free.
+1. Get the prompt with her full reader profile (`studio/reader-profile.md`) and the current used-names list filled in. Either run `python tools/intake_gemini.py --prompt` or ask Claude "give me the Gemini prompt". Both are free.
 2. Fill in the `<<...>>` lines at the top and paste the whole prompt into Gemini. Iterate with Gemini on the story until you like it. That's where the creative back-and-forth belongs, and it costs no Claude usage.
 3. When you're happy, tell Gemini: **"Now output the final version in the exact format."** Save the whole reply as one text file and upload it to the project, or paste it to Claude.
 4. Claude runs `python tools/intake_gemini.py <file> <slug>`, which splits the reply into files and checks every field, at zero token cost.
@@ -22,7 +22,10 @@ MY IDEA:
 HEAT LEVEL: <<2 or 2.5>>
 HEROINE TYPE THIS TIME: <<bold and sharp-tongued / quiet and observant / underdog; the last book was quiet and observant>>
 
-READER BRIEF (hard rules)
+READER PROFILE (who this book is for; her tastes and dealbreakers override everything below)
+{READER_PROFILE}
+
+STUDIO RULES (format and lessons from her last book)
 - Alternating first-person present tense: heroine narrates ODD chapters, hero narrates EVEN chapters and the epilogue.
 - 35 chapters plus a short epilogue, in three Parts: Ch.1-12, Ch.13-24, Ch.25-35 + epilogue. About 3,000 words per chapter.
 - Hero: decisive, protective, composed, faithful, never whiny, never cruel without an earned grovel. Heroine: genuinely competent, grounded, never smug.
