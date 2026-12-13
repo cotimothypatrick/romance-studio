@@ -8,7 +8,8 @@ Every voice trait cites the profile fact it comes from. If a row has no profile 
 
 | Profile fact | Voice consequence |
 |---|---|
-| Job / expertise: … | Metaphor domain: … (the narrator's own; the other lead never uses it) |
+| Life outside the job (family, food, place, hobby): … | Metaphor domain: … (the narrator's own; the other lead never uses it). Everyday images the reader shares, not job jargon. |
+| Job / expertise: … | How competence shows: results, sounds, habits; never mechanism explanations |
 | Upbringing, class, languages: … | Vocabulary and formality: … |
 | Temperament: … | Syntax and rhythm: sentence length, questions vs statements, paragraph shape |
 | What they notice first (trained eye): … | What the narration lands on in a new room |

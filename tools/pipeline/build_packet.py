@@ -41,7 +41,8 @@ parts=[
  ('CANON (universe/canon.yaml, this book + name registry)', book_canon),
  ('CHAPTER LOG CAPS (used beats, props, credentials)', log),
 ]
-out='\n\n'.join('=== %s ===\n%s'%(h,t) for h,t in parts)
+# XML-tagged sections: Claude separates instructions from story data more reliably this way.
+out='\n\n'.join('<section name="%s">\n%s\n</section>'%(h,t) for h,t in parts)
 os.makedirs('/tmp/wk/packets',exist_ok=True)
 open('/tmp/wk/packets/%s.md'%('epilogue' if EPI else 'ch%02d'%n),'w').write(out)
 print(len(out.split()),'words')

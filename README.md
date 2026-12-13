@@ -5,14 +5,14 @@ Private, repeatable pipeline for slow-burn romance novels written for one reader
 ```
 studio/        reader profile, style guide, craft guardrails, glossary.yaml, lint_prose.py
   reference/   lessons-learned + debrief (reference only, never in chapter prompts)
-  new-book/    starter kit: setup checklist + templates (character & setting bible, voice card, beats, chapter log, project instructions)
+  new-book/    starter kit: GUIDE.md (T's step-by-step), gemini-prompt.md (premise/outline intake format), gemini-checks.md (brainstorm checks), setup checklist + templates (character & setting bible, voice card, beats, chapter log, project instructions)
 universe/      canon.yaml  (timelines, contracts, props, who-knows-what, studio-wide name registry; per-universe character & setting bible)
 books/<slug>/
   01-premise.md  02-outline-original.md  03-outline.md (audited, YAML beat headers)
   04-chapter-log.md  05-outline-changelog.md
   voice-cards/  state/ (≤300-word state per chapter)  chapters/ (chNN.md)
   beats/        partN.md: scene beats per chapter (one Sonnet pass per Part, canon/timeline pre-checked); goes in the drafting packet
-tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page)
+tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page), scan_repeats.py (zero-token repetition + technical-load scan), intake_gemini.py (zero-token split + check of a Gemini premise/outline)
   pipeline/    per-chapter packet builder, prompt templates, glossary merge, dialogue counter, lock/save-point script
 drafts/        text awaiting T's approval (e.g. Project Instructions)
 .claude/agents/ lean helper definitions: chapter-drafter (Opus; Read/Write/Edit/Bash for lint) and chapter-checker (Sonnet; read/search + writes only the state file)
@@ -26,7 +26,7 @@ drafts/        text awaiting T's approval (e.g. Project Instructions)
 Path note: the guardrails text says `canon/canon.yaml` and `scripts/lint_prose.py`; in this repo they live at `universe/canon.yaml` and `studio/lint_prose.py`.
 
 ## New book
-Follow `studio/new-book/checklist.md` from the locked premise to Ch.1.
+Start with `studio/new-book/GUIDE.md` (Gemini premise → Her Library). Claude follows `studio/new-book/checklist.md` from the premise to Ch.1.
 
 ## Versioning
 One commit per locked chapter; its SHA is recorded in `04-chapter-log.md` as the save point (no tags). Revisions branch from that commit. Canon changes get their own commit. The drafting thread merges its own work to main at each Part boundary.

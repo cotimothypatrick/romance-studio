@@ -355,3 +355,17 @@ What worked on this book, packaged in `studio/new-book/` so the next book starts
 - **Risk:** without fixed traits, a long book drifts (eye colour, scar side, a room's layout), and the earlier books show the pattern (section 3: the shoebox stamp flips from blue to red in *Unnoticed*; Ashworth Tower moves uptown in *After Hours*). The Watchmaker's Wager's canon fixes plot facts and props but no physical traits; its prose names an eye colour only once in Ch.1–24, so it got lucky rather than being protected.
 - **Rule:** a character and setting bible under `universes.<universe>.characters` / `.places` in `universe/canon.yaml`, so spinoffs inherit it. Written and committed as canon before the outline gate (`studio/new-book/bible-template.yaml`). The drafting packet carries only the entries for who and where is on page; `chapter-checker` checks every physical description against them.
 - **Gate:** `studio/lint_prose.py` (zero tokens) fails an eye or hair colour that contradicts a character's entry when the sentence ties it to that character (possessive, sole name in the sentence, or "my" with `--narrator`). It skips ambiguous sentences rather than guess; the checker covers the rest.
+
+## 6. Retrospective: *The Watchmaker's Wager*, whole book (2026-12-13)
+
+### Measured cost
+All 11 project sessions (setup, pilot, Parts 1-3, starter kit, reader review, coordinators): **~183.6M tokens processed**, of which 171.8M were cache re-reads, 9.6M cache writes, 2.2M output and under 0.01M fresh input. API-equivalent ~$116. Every session ran on Opus 5.5. Helper estimates logged per chapter (220k → 130k → 85-105k) were real for the helpers but add up to only ~6M (~3%); the rest is the orchestrating threads re-reading their own 150-300k contexts on every tool call. Revisions after the draft (reader review, three passes, Ch.1-2 setup) were ~17% of the book.
+
+### Lesson 6: the thread, not the chapter, is the cost
+- **Rule:** orchestrating threads run on Sonnet, never read prose, and hand off every 6 chapters. Log measured session usage at each Part end.
+
+### Lesson 7: catch reader problems before prose
+- **Too technical:** caused upstream. Voice cards gave both leads job-based metaphor domains and the draft prompt welcomed craft terms; the reader flagged it at the Ch.1 pilot, but the rule never reached the packet. **Rule:** reading conditions in the reader profile, everyday metaphor domains, a readability line in the instructions, and `tools/scan_repeats.py` LOAD as a gate.
+- **Henri's motive lacked setup:** an outline-level gap. **Rule:** one Sonnet motive pass at the outline gate.
+- **Repeated phrases:** the Part 2 audit listed them at Ch.24, but only for Part 3; 18 chapters were trimmed later. **Rule:** `tools/scan_repeats.py` after every lock; real tics become Avoid items in the next beats. On this book it lists "through his nose" and "looks at me for a long" by Ch.15.
+- **Fix beats, not prose:** Ch.9 and Ch.29 each needed two prose passes for a beats problem (the other lead carried the middle). Rewrite the beats and redraft the stretch.

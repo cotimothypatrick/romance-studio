@@ -2,11 +2,14 @@
 
 The starter kit for every new book. Follow the steps in order; each ends at a gate. Lessons behind each step: `studio/reference/lessons-learned.md` §5 (reference only, never in a drafting prompt).
 
-Kit files in this folder: `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`.
+T's short version: `GUIDE.md`. When Gemini writes the premise and outline, start with `gemini-prompt.md` and `python tools/intake_gemini.py <reply> <slug>` (zero tokens); it fills steps 1, 2 (seed) and 4 (original outline), so those steps become checks.
+
+Kit files in this folder: `GUIDE.md`, `gemini-prompt.md`, `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`.
 Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (Opus; drafts, lints, fixes its own flagged lines) and `chapter-checker` (Sonnet; continuity check + writes the next state file).
 
 ## 1. Premise and lead profiles
 - `books/<slug>/01-premise.md`: the locked premise, tropes, heroine archetype (vary it from the last book; see `studio/reader-profile.md`), plus a `## Leads` section with one profile per narrator: age, job and expertise, upbringing and languages, temperament, what they notice first, wound, source of humor, and the flaw the plot will test.
+- **Reading conditions:** confirm with T how the reader reads (Book 1: on a phone, without full focus; she found craft and legal detail hard going). Record it in `studio/reader-profile.md`; it sets the readability rule in the instructions and the LOAD cap in `tools/scan_repeats.py`.
 - T picks the heat level for this book (definitions in `studio/reader-profile.md`).
 - **Gate:** T approves the premise and both profiles.
 
@@ -32,15 +35,18 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
       pattern: [he_initiates, rain_soaked, kitchen_counter, laughter_breaks_it, no_undressing_him]
   ```
   `pattern` names the choreography and shape in a few snake_case words. Two scenes of one type sharing 3 elements fail the gate, so plan intimate scenes, ambushes and boundary arguments to differ on purpose. Scene types and caps: `SCENE_CAPS` in `tools/check_outline.py`.
-- **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md` → PASS, with every WARN either fixed or noted in the changelog.
+- **Motive and setup pass (Sonnet, one call, outline + premise only):** for every major choice a lead makes (stakes money, lies, forgives, leaves), name the earlier chapter that shows the reason on the page. Any choice with no setup gets a seed added to an earlier block. (Book 1: Henri staking his family's majority in Ch.2 had no on-page reason; the reader caught it after the book was finished, and fixing it took three revision rounds.)
+- **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md` → PASS, with every WARN either fixed or noted in the changelog, and the motive pass has no open item.
 
 ## 5. Voice cards with samples
+- Metaphor domains come from everyday life the reader shares (food, weather, family, music), not from the job. The job shows as results and habits, not as images she must decode. (Book 1 gave Camille a watch-part domain and Henri a balance-sheet domain; the reader review found ~30 shop similes and Henri's "position/walls/pricing" images throughout.)
 - One card per narrator in `voice-cards/`, from `voice-card-template.md`, in its three passes: (1) derive the voice from the `## Leads` profile, (2) fill the card, then T approves; (3) only then write the three sample passages, lint them, and run the Haiku blind test.
 - **Gate:** samples lint PASS, blind test ≥90% on all six, T approves the cards.
 
 ## 6. Scene beats for the whole book
 - `beats/part1.md`, `part2.md`, `part3.md` from `beats-template.md`: one Sonnet pass per Part, from the outline, canon (with the bible) and voice cards. Every beat block names what the narrator **leads** (on The Watchmaker's Wager, beats arrived only at Ch.16; Ch.6, 8, 9 and 10 needed a voice pass after the Part 1 blind test, and Ch.9 was misattributed because its middle was mostly the other lead talking).
 - Each pass ends with a `## Conflicts` list. Resolve each one before drafting (canon first, own commit; outline fixes logged in the changelog).
+- Beats are written per Part but **refreshed rolling**: when a chapter locks, the checker's same call updates the next two chapters' beats from the new state file and the `scan_repeats.py` report (new Avoid items, a reveal that moved). When a chapter fails for a structural reason (wrong lead voice, missing setup, flat scene), rewrite its beats block and redraft that stretch instead of patching prose. (Book 1: Ch.9 and Ch.29 each took two prose passes for a problem that was in the beats: the other lead carried the middle.)
 - **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md --beats` → PASS.
 
 ## 7. Glossary
@@ -58,4 +64,4 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 - **Lock:** commit the chapter (with its state file and glossary changes), then add its SHA to `locked_chapters` in a second commit (`Log Ch.1 save point <sha>`). No tags.
 
 ## After Ch.1
-Same pipeline per chapter. Stop at each Part end (Ch.12, Ch.24, final chapter + epilogue): structural audit, scene-variety re-check (update `scenes.pattern` lines to what was actually drafted, log it in the changelog, rerun the gate), POV blind test, merge to main, and wait for T's go.
+Same pipeline per chapter, plus `python tools/scan_repeats.py books/<slug>/chapters` after each lock. Stop at each Part end (Ch.12, Ch.24, final chapter + epilogue): structural audit, scene-variety re-check (update `scenes.pattern` lines to what was actually drafted, log it in the changelog, rerun the gate), POV blind test, a readability read in the audit (where would the reader drift? which passages need full focus?), measured thread usage logged, merge to main, and wait for T's go.
