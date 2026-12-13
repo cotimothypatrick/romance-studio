@@ -24,3 +24,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 |---|---|---|---|---|---|
 | 1 | 2,874 | 198902f | PASS | PASS after 2 line fixes | Pilot. Radiator mentions cut 5 to 0 after reader feedback (first save point b63bcdc; seams fixed at 198902f). No tells used. |
 | 2 | 3,004 | 198902f | PASS | PASS after 4 line fixes | 3,011 words, 56% dialogue. Warren cufflinks, Paul suit on page. |
+| 3 | 3,057 | af37724 | PASS | PASS after 1 line fix | 3,054 words, 53% dialogue. Showcase set in the Chelsea hall (canon), outline updated. |
