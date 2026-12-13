@@ -157,6 +157,12 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
             fails.append(f"Beats Ch.{ch}: no 'Canon check:' line")
         if "intimate_scene" in (b.get("tags") or []) and not ("Heat:" in blk and "Avoid" in blk):
             fails.append(f"Beats Ch.{ch}: intimate scene needs a 'Heat:' line and an Avoid list")
+        # Backward compatible: only outlines that carry a scene_list are held to it.
+        sl = b.get("scene_list")
+        if isinstance(sl, list) and sl:
+            steps = len(re.findall(r"^\s*\d+\.\s", blk, re.M))
+            if steps < len(sl):
+                fails.append(f"Beats Ch.{ch}: {steps} numbered beats for {len(sl)} scenes in scene_list (one or more beats per scene)")
     return len(blocks)
 
 

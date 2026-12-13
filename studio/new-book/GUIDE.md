@@ -12,9 +12,9 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 | 2 | Canon + bible | Sonnet | **T** approves the leads' looks (one card) |
 | 3 | Outline audit + motive pass | Sonnet + script | **T** approves the change list (one card) |
 | 4 | Voice cards + samples | Sonnet, Opus samples, Haiku test | **T** approves the cards |
-| 5 | Beats, glossary, log, instructions | Sonnet | **T** pastes the instructions into Project settings once |
-| 6 | Ch.1 pilot | Opus drafter + Sonnet checker | **T** and the reader read Ch.1 and answer 4 questions |
-| 7 | Draft Parts 1–3 | Sonnet thread, Opus drafter, Sonnet checker | **T** says "go" at Ch.12, Ch.24 and the end |
+| 5 | Beats, glossary, log, instructions | Sonnet (state files and glossary entries later: Haiku) | **T** pastes the instructions into Project settings once |
+| 6 | Ch.1 pilot | Opus drafter, Sonnet checker, Haiku state | **T** and the reader read Ch.1 and answer 4 questions |
+| 7 | Draft Parts 1–3 | Sonnet thread, Opus drafter, Sonnet checker, Haiku state | **T** says "go" at Ch.12, Ch.24 and the end |
 | 8 | Reader review + fixes | Sonnet reviewer helper, Opus fixes | **T** picks the fix plan (one card) |
 | 9 | Deliver | script + Sonnet | **T** confirms the Her Library entry |
 | 10 | Close | Sonnet | nothing |
@@ -24,11 +24,12 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 ## 0. Story in Gemini (no Claude usage)
 - Get the prompt: run `python tools/intake_gemini.py --prompt`, or ask Claude for "the Gemini prompt". It fills in the names already used in her books.
 - Fill in the three `<<...>>` lines and paste it into Gemini. Do all the creative back-and-forth there: premise, leads, twists, chapter order. This is the cheapest place to change your mind.
-- Run the checks in `gemini-checks.md` at the end of each stage: premise picked (1), leads done (2), outline drafted (3 development, 4 logic, 5 reader interest, back to back in a new chat), final output (6).
+- Run the checks in `gemini-checks.md` at the end of each stage: premise picked (1), leads done (2), outline drafted (3 development, 4 logic, 5 reader interest, back to back in a new chat), banter, scenes and images (6), final output (7).
+- The final reply now carries four files: premise, canon seed, **banter bank and image palettes**, and the outline with a **3-4 scene list for every chapter**. Gemini does that brainstorming for free; it is what keeps chapters from coming out thin.
 - When you're happy, say **"Now output the final version in the exact format."** Save the reply as one file (or copy it) and upload it to the project chat with "start a new book: <title>".
 
 ## 1. Intake (zero tokens, then one short Sonnet step)
-- `python tools/intake_gemini.py <reply> <slug>` splits the reply into `books/<slug>/01-premise.md`, `02-outline-original.md` and `drafts/<slug>-canon-seed.yaml`, and checks every field.
+- `python tools/intake_gemini.py <reply> <slug>` splits the reply into `books/<slug>/01-premise.md`, `02-outline-original.md`, `06-banter-images.yaml` and `drafts/<slug>-canon-seed.yaml`, and checks every field: scene counts per chapter, 10-15 banter lines per lead, 5-6 image details per place, no radiators.
 - On FAIL, Claude gives you the FAIL lines to paste back to Gemini ("fix these and output the final version again"). That costs nothing on Claude's side. Small fixes Claude makes itself.
 
 ## 2. Canon and bible (Sonnet, own commit)
@@ -44,7 +45,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 - Cards from `voice-card-template.md`. The voice comes from the leads' profiles, with metaphors from everyday life rather than the job. **T** approves the cards, then three samples per lead go through lint and a blind test (≥90%).
 
 ## 5. Beats, glossary, log, instructions (Sonnet)
-- Part 1 beats now (Parts 2 and 3 at their Part stops), refreshed two chapters ahead as chapters lock. Glossary seeded. Chapter log from the template.
+- Each chapter's beats keep all of its Gemini scenes and pull banter and images from the bank. Part 1 beats now (Parts 2 and 3 at their Part stops), refreshed two chapters ahead as chapters lock. Glossary seeded. Chapter log from the template.
 - **T:** paste `drafts/project-instructions.md` into Project settings once. It tells every thread to run on Sonnet and hand off every 6 chapters.
 
 ## 6. Ch.1 pilot
@@ -56,7 +57,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
   4. Too much, too little or just right: banter, description, heat?
 
 ## 7. Draft Parts 1–3
-- One thread per 6 chapters, on Sonnet. Per chapter: packet → Opus drafter (self-lints) → Sonnet checker (continuity, state file, next two beats) → `scan_repeats.py` → commit + save point.
+- One thread per 6 chapters, on Sonnet. Per chapter: packet → Opus drafter (self-lints) → Sonnet checker (continuity, next two beats) → Haiku state-keeper (state file, glossary entries) → `scan_repeats.py` → commit + save point.
 - Each Part stop runs the structural audit, a readability read, the blind POV test and a measured usage log, and merges to main.
 - **T:** say "go" (or tap) at Ch.12, Ch.24 and the end. If you can, send the reader a Part's reader page at each stop; her notes then fix the next Part's beats instead of finished prose.
 
