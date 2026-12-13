@@ -1,0 +1,42 @@
+# Chapter Log — First Mover
+
+One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gate reads only the last entry plus the lists below.
+
+## used_intimacy_beats
+<!-- one line per physical beat, with chapter. Planned in Part 1: Ch.6 hand at small of back (USED, Ch.6); Ch.7 handshake (USED, Ch.7); Ch.9 marker taken from hand (USED, Ch.9); Ch.11 thumb over knuckles, hand rising to jaw (USED, Ch.11). Mark (USED) once drafted. -->
+
+## prop_mentions  (full description once, then max 2 more)
+| prop | intro ch | later mentions |
+|---|---|---|
+| dated sketchbooks | 1 | 413, 593 (cap reached) |
+| Reed cream card | 1 | 559-579 (cap reached) |
+
+## credential_mentions  (max 2 after intro)
+| phrase | chapters |
+|---|---|
+| Claire tell: caps and uncaps the pen (max 3) | Ch.7 (1) |
+| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1), Ch.8 (2) |
+| Reed's rule: back the product, never the pitch | Ch.2 (intro), Ch.4, Ch.8 (cap reached) |
+
+## locked_chapters
+<!-- commit = the chapter's own commit SHA: the save point. No tags. Revisions branch from it. -->
+| ch | words | commit (save point) | lint | continuity | notes |
+|---|---|---|---|---|---|
+| 1 | 2,874 | 198902f | PASS | PASS after 2 line fixes | Pilot. Radiator mentions cut 5 to 0 after reader feedback (first save point b63bcdc; seams fixed at 198902f). No tells used. |
+| 2 | 3,004 | 198902f | PASS | PASS after 4 line fixes | 3,011 words, 56% dialogue. Warren cufflinks, Paul suit on page. |
+| 3 | 3,057 | af37724 | PASS | PASS after 1 line fix | 3,054 words, 53% dialogue. Showcase set in the Chelsea hall (canon), outline updated. |
+| 4 | 2,960 | e6268f4 | PASS | PASS after 6 line fixes | 2,960 words, 56% dialogue. Rule re-mentioned (1 left). Claire takes the train. |
+| 5 | 2,769 | 126c99a | PASS | PASS after 9 line fixes | 2,769 words (a little under the 2,800 floor), 60% dialogue. Warren moved the sofas; sketchbook cap kept. |
+| 6 | 2,777 | cca56d9 | PASS | PASS after 12 line fixes | 2,781 words, 54% dialogue (just under the 2,800 floor). Public defense #1 of 2. Hand at small of back used. |
+| 7 | 2,871 | 3741a62 | PASS | PASS after 1 line fix | Handshake used. Pen tell 1 of 3. Pact on back of train ticket. |
+| 8 | 2,856 | 5f78f35 | PASS | PASS after 1 line fix | 56% dialogue. Reed rule cap reached; watch tell 2 of 3. No touch beat. |
+| 9 | 2,797 | 6cd60c4 | PASS | PASS after 3 line fixes | 50% dialogue. Near-miss 1 of 2 (marker from hand). Notebook re-mention. |
+| 10 | 3,018 | 6d7fe0e | PASS | PASS after 1 line fix | 56% dialogue after dialogue rewrite. No touch beat. |
+| 11 | 2,849 | e7b7110 | PASS | PASS after 2 line fixes | 58% dialogue. Near-miss 2 of 2 (thumb over knuckles, palm to jaw). |
+| 12 | 2,832 | 773ca1e | PASS | PASS after 4 line fixes | 54% dialogue. No touch beat. Folder locked Thu 1 Oct 9:52 p.m. |
+
+## Part 1 end (Ch.1-12): audit
+- Blind test (Haiku, Ch.7-12 mid-chapter excerpts, names masked): 6/6 correct, confidence 4-5.
+- Scene variety Ch.7-12: Hamptons guest room, Prescott boardroom, SoHo loft, restaurant, Tribeca kitchen, Central Park and car. No repeats; outline patterns unchanged.
+- scan_repeats: load max 4.7 (Ch.2), none over cap. "looks at me for a long" 6x and "like a man" 6x flagged TRIM for later beats Avoid lists.
+- Measured usage, Ch.7-12 helper agents only: about 620k tokens (drafters ~330k, checkers ~240k, blind test 40k). Thread-level tokens are not exposed to this thread, so they are not recorded.

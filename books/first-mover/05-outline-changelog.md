@@ -27,3 +27,6 @@ Every major choice now points to an earlier chapter: Reed's loan and stepping of
 ## Notes for the beats pass
 - Week 7 holds 13 chapters (Ch.22–34, Tue 27 to Fri 30 Oct). That's intended (the countdown week), but beats should label day and time on each chapter so a phone reader keeps her place.
 - Ch.8 and Ch.9 are tagged ambush but no antagonist is in the room in Ch.9. The gate counts them as one sequence, which is fine.
+
+## Drafting notes
+- Ch.3 (and Ch.4, Ch.2 mention): the Thu 17 Sep buyers' showcase is set in the Chelsea hall, canon's `showcase_venue`, not "Midtown". The same hall hosts the Oct 29 flagship, so the reader meets it early. Outline and beats text updated to match. (Claude, 2026-12-13)

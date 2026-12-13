@@ -27,6 +27,11 @@ style-guide-short · craft-guardrails · glossary · both voice cards (with samp
 5. Register new craft terms and foreign phrases in the glossary; update the chapter-log lists; rebuild the reader page.
 6. Commit the chapter, then record its SHA in `04-chapter-log.md` as the save point. No tags. The drafting thread merges its own work to main at each Part boundary.
 
+**Process improvement (always on)**
+- Treat the process itself as work to improve. At each Part end, alongside the audit, report to T in plain words: measured tokens for the Part vs the previous one, the biggest cost driver, any gate that failed or caught something late, and up to 3 ranked changes with expected savings or quality gain.
+- Anytime a step repeats by hand, wastes tokens, or a reader note points to an earlier gate that should have caught it, propose a fix (a script, a template field, a gate) instead of just working around it.
+- Never apply process changes to the repo or these instructions without T's yes. Approved changes go into `studio/new-book/` so the next book inherits them.
+
 **Hard rules**
 - One drafting thread at a time.
 - Never edit a locked chapter in place. Revisions branch from its logged commit.

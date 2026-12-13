@@ -41,7 +41,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: []
 ```
-Back at Prescott Capital, Reed replays Claire's demo in his head while his phone buzzes with a sharp text from her—using the private card he left on her desk—billing him a joke consulting fee for his wasted fifteen minutes. Trading two clipped, dry texts with her puts an unfamiliar dent in his morning before Warren strides in pushing hard to fast-track the Mirage acquisition, with the old edge he has carried since Diana handed Reed the firm over him ten years ago. Auditing Warren's Mirage file, Reed discovers Derek has been stalling every live Mirage demo behind an exclusive buyer NDA until next month's showcase. Recognizing a hollow knockoff that could humiliate the firm, and remembering his one rule for his own money (back the product, never the pitch), Reed quietly secures a guest pass to Thursday's Midtown studio-buyers' showcase to watch Claire work a live room.
+Back at Prescott Capital, Reed replays Claire's demo in his head while his phone buzzes with a sharp text from her—using the private card he left on her desk—billing him a joke consulting fee for his wasted fifteen minutes. Trading two clipped, dry texts with her puts an unfamiliar dent in his morning before Warren strides in pushing hard to fast-track the Mirage acquisition, with the old edge he has carried since Diana handed Reed the firm over him ten years ago. Auditing Warren's Mirage file, Reed discovers Derek has been stalling every live Mirage demo behind an exclusive buyer NDA until next month's showcase. Recognizing a hollow knockoff that could humiliate the firm, and remembering his one rule for his own money (back the product, never the pitch), Reed quietly secures a guest pass to Thursday's studio-buyers' showcase in Chelsea to watch Claire work a live room.
 
 ```yaml
 chapter: 3
@@ -56,7 +56,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: []
 ```
-At a Midtown film-studio buyers' showcase, Claire is making headway with Meridian Studios' production chief, Scott Brennan, when Derek strolls over to poison the conversation. With practiced charm, Derek hints Kestrel is unstable and quietly tries to poach Claire's lead engineer right in front of Brennan. Claire dismantles Derek's jab with razor-dry poise and takes the reputational hit herself to keep her team out of the crossfire, watching Brennan's interest cool a critical degree. Stepping into a quiet service hallway once the crowd shifts, she lets her breath shake for five honest seconds—feeling the old sting of Derek's betrayal—before straightening her blazer.
+At a film-studio buyers' showcase in a Chelsea gallery hall, Claire is making headway with Meridian Studios' production chief, Scott Brennan, when Derek strolls over to poison the conversation. With practiced charm, Derek hints Kestrel is unstable and quietly tries to poach Claire's lead engineer right in front of Brennan. Claire dismantles Derek's jab with razor-dry poise and takes the reputational hit herself to keep her team out of the crossfire, watching Brennan's interest cool a critical degree. Stepping into a quiet service hallway once the crowd shifts, she lets her breath shake for five honest seconds—feeling the old sting of Derek's betrayal—before straightening her blazer.
 
 ```yaml
 chapter: 4
@@ -319,7 +319,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: []
 ```
-Claire hosts a loud, warm Saturday dinner in her small SoHo apartment with Jenna and Hannah, clanking radiators and all. Watching New York's most intimidating investor squeeze into her tiny kitchen to sear cast-iron steaks and trade deadpan jokes with Jenna cracks open the last piece of Claire's old guard. As the plates clear, Hannah pulls Reed and Claire aside with a serious warning: Warren has been privately polling conservative Prescott board members all week, using Reed's Gala speech as his wedge.
+Claire hosts a loud, warm Saturday dinner in her small SoHo apartment with Jenna and Hannah, thin walls and all. Watching New York's most intimidating investor squeeze into her tiny kitchen to sear cast-iron steaks and trade deadpan jokes with Jenna cracks open the last piece of Claire's old guard. As the plates clear, Hannah pulls Reed and Claire aside with a serious warning: Warren has been privately polling conservative Prescott board members all week, using Reed's Gala speech as his wedge.
 
 ```yaml
 chapter: 20

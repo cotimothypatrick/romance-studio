@@ -23,12 +23,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GLOSSARY = os.path.join(ROOT, "studio", "glossary.yaml")
 
 
-def load_terms():
+def load_terms(book=None):
     with open(GLOSSARY, encoding="utf-8") as f:
         g = yaml.safe_load(f) or {}
     terms = {}
     for sec in ("craft_terms", "foreign_phrases"):
         for key, cfg in (g.get(sec) or {}).items():
+            if cfg.get('book') and cfg['book'] != book:
+                continue
             terms[key] = {
                 "re": re.compile(cfg["match"], re.IGNORECASE),
                 "label": cfg.get("label") or key.replace("_", " "),
@@ -142,8 +144,9 @@ def main():
     ap.add_argument("chapters", nargs="+")
     ap.add_argument("-o", "--out", required=True)
     ap.add_argument("--title", default="The Watchmaker's Wager")
+    ap.add_argument("--book", default="watchmakers-wager", help="book slug; glossary entries tagged for another book are skipped")
     a = ap.parse_args()
-    terms, used, bodies, heads = load_terms(), set(), [], []
+    terms, used, bodies, heads = load_terms(a.book), set(), [], []
     for path in a.chapters:
         ch_used = set()
         with open(path, encoding="utf-8") as f:

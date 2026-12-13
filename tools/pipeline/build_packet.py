@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Assemble the drafting packet for chapter N (only the files the Project Instructions allow)."""
 import re, sys, os
-R='/home/user/romance-studio'; B=R+'/books/watchmakers-wager'
+import sys as _s; _s.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+from books import R,B,CFG,BOOK
 EPI=sys.argv[1]=='epilogue'
 n=36 if EPI else int(sys.argv[1])   # epilogue follows the last chapter (35)
 def rd(p): return open(p,encoding='utf-8').read().strip()
@@ -21,23 +22,31 @@ def gloss(text):
     keys=[];ent=[]
     for sec in ('craft_terms','foreign_phrases'):
         for k,c in (g.get(sec) or {}).items():
+            if c.get('book') and c['book']!=BOOK: continue
             keys.append(c.get('label',k))
             if re.search(c['match'],text,re.I): ent.append('- %s: %s'%(c.get('label',k),c['gloss']))
     return 'Already registered (do not re-add): '+', '.join(keys)+'\n\nRelevant definitions:\n'+('\n'.join(ent) or '(none matched)')
 canon=rd(R+'/universe/canon.yaml')
-i=canon.index('# Book: The Watchmaker')
-book_canon=canon[:canon.index('# Universe 1')]+canon[canon.rfind('# ---',0,i):]
+i=canon.index(CFG['canon_marker'])
+j=canon.find('\n# ----',i+len(CFG['canon_marker']))
+j=canon.find('\n# ----',j+5) if j!=-1 and canon[j:j+400].count('# Studio-wide')==0 else j
+book_canon=canon[:canon.index('# Universe 1')]+canon[canon.rfind('# ---',0,i):(j if j!=-1 else len(canon))]
+bible=canon[canon.index('universes:'):]
+import re as _re
+bible=_re.search(r'  nyc_prescott:.*?(?=\n# ----)',canon,_re.S)
+bible=bible.group(0) if bible and BOOK=='first-mover' else ''
+if bible: book_canon+='\n\n# Universe bible (characters and places)\nuniverses:\n'+bible
 log=rd(B+'/04-chapter-log.md'); log=log[:log.index('## locked_chapters')].strip()
 parts=[
  ('STYLE GUIDE (drafting summary)', rd(R+'/studio/style-guide-short.md')),
  ('CRAFT GUARDRAILS', rd(R+'/studio/craft-guardrails.md')),
  ('GLOSSARY (entries likely in this chapter + all registered keys)', gloss(blk+'\n'+beats(n))),
- ('VOICE CARD: CAMILLE', rd(B+'/voice-cards/camille.md')),
- ('VOICE CARD: HENRI', rd(B+'/voice-cards/henri.md')),
- ('HEAT SETTING (reader profile excerpt)', 'Level 2.5 for this book: open-door, a little longer and warmer than Level 2. On-page: consent-charged dialogue, kissing, undressing in motion, hands and skin in the POV voice. Fade cleanly BEFORE explicit anatomy or mechanical play-by-play. ~400-700 words of on-page intimacy max per scene. Only chapters tagged intimate_scene in the outline get an on-page scene; other chapters use only the touch beats the chapter log plans.'),
+ ('VOICE CARD: '+CFG['cards'][0].upper(), rd(B+'/voice-cards/%s.md'%CFG['cards'][0])),
+ ('VOICE CARD: '+CFG['cards'][1].upper(), rd(B+'/voice-cards/%s.md'%CFG['cards'][1])),
+ ('HEAT SETTING (reader profile excerpt)', 'Level '+CFG['heat']+' for this book: open-door, a little longer and warmer than Level 2. On-page: consent-charged dialogue, kissing, undressing in motion, hands and skin in the POV voice. Fade cleanly BEFORE explicit anatomy or mechanical play-by-play. ~400-700 words of on-page intimacy max per scene. Only chapters tagged intimate_scene in the outline get an on-page scene; other chapters use only the touch beats the chapter log plans.'),
  ('THIS CHAPTER\'S OUTLINE BLOCK', blk),
  ('SCENE BEATS FOR THIS CHAPTER (follow these; they refine the outline block)', beats(n)),
- ('STATE AFTER PREVIOUS CHAPTER', rd(B+'/state/ch%02d-state.md'%(n-1))),
+ ('STATE AFTER PREVIOUS CHAPTER', rd(B+'/state/ch%02d-state.md'%(n-1)) if n>1 else '(none: this is the first chapter of the book)'),
  ('CANON (universe/canon.yaml, this book + name registry)', book_canon),
  ('CHAPTER LOG CAPS (used beats, props, credentials)', log),
 ]

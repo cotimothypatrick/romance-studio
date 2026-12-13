@@ -8,4 +8,4 @@ Per chapter N:
 3. Drafter (chapter-drafter agent, Opus): "Read /tmp/wk/prompts/draftNN.txt and follow it exactly." It merges glossary additions (merge_gloss.py), counts dialogue (dlg.py) and lints.
 4. Checker (chapter-checker agent, Sonnet): "Read /tmp/wk/prompts/contNN.txt ..." checks continuity and writes state/chNN-state.md. Apply its FIXES, update the chapter log lists.
 5. `python tools/pipeline/lock.py N "<continuity note>" "<notes>"` commits the chapter, then logs its SHA as the save point.
-Paths inside the scripts assume the repo at /home/user/romance-studio and the book watchmakers-wager.
+Select the book with `BOOK=<slug>` (default watchmakers-wager; settings in `books.py`). Run every script with the same BOOK, e.g. `BOOK=first-mover python tools/pipeline/build_packet.py 1`.

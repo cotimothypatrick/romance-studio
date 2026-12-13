@@ -55,6 +55,12 @@ HARD_BANS: List[Tuple[str, str]] = [
 ]
 
 CAP_RULES: Dict[str, Dict[str, object]] = {
+    # Studio-wide motif cap: the reader counted ~5 radiator mentions in the first chapters of all three books.
+    "radiator_motif": {
+        "pattern": r"(?i)\b(?:radiators?|boiler)\b",
+        "max_per_chapter": 1,
+        "max_per_book": 3,
+    },
     "rib_sternum_emotion": {
         "pattern": r"(?i)(?:behind|under) (?:my|his|her) (?:ribs|sternum)",
         "max_per_chapter": 1,

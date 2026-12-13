@@ -171,16 +171,16 @@ universes:
         fixed_objects: ["glass whiteboard covered in Claire's layouts", "dented espresso machine", "big demo monitor on a rolling stand"]
         light: "tall dusty windows; fluorescent strips at night"
         smell: "burnt espresso, warm electronics, takeout"
-        sound: "radiator knock, fans, Canal Street traffic below"
+        sound: "fans, the espresso machine, Canal Street traffic below"
         never: ["a receptionist", "a view of the river"]
       claire_soho_apartment:
         names: ["my apartment", "her place", "the walk-up"]
         where: "small one-bedroom fifth-floor walk-up, SoHo"
         layout: "door -> galley kitchen -> living room with a two-seat sofa and a drafting table by the window -> bedroom"
-        fixed_objects: ["clanking cast-iron radiators", "takeout menus on the fridge", "stack of dated notebooks on the drafting table"]
+        fixed_objects: ["takeout menus on the fridge", "stack of dated notebooks on the drafting table"]
         light: "one window to the fire escape; a cheap gooseneck lamp"
-        smell: "radiator dust, lo mein, pencil shavings"
-        sound: "radiators clanking, neighbor's TV through the wall"
+        smell: "lo mein, pencil shavings, old paper"
+        sound: "neighbor's TV through the wall, the fire-escape door, street noise"
         never: ["a doorman", "an elevator"]
       prescott_midtown_offices:
         names: ["Prescott Capital", "the office", "Reed's office"]
