@@ -350,6 +350,12 @@ craft_terms:
     book: watchmakers-wager
     gloss: A single entry on a budget or a list of costs. Calling a person a line item means treating them as one small expense among many.
 
+  pre-rendered:
+    match: \b[Pp]re-rendered\b
+    label: pre-rendered
+    book: watchmakers-wager
+    gloss: Made ahead of time and saved as finished video, instead of being created live on the spot. A pre-rendered demo can look impressive while hiding what the tool really does.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
