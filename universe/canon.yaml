@@ -26,6 +26,10 @@ universes:
     books: [watchmakers_wager]
     status: active
 
+  nyc_prescott:
+    books: [first_mover]
+    status: active
+
 # --------------------------------------------------------------------------
 # Book: The Watchmaker's Wager
 # --------------------------------------------------------------------------
@@ -181,6 +185,72 @@ watchmakers_wager:
 
 
 # --------------------------------------------------------------------------
+# Book: First Mover
+# --------------------------------------------------------------------------
+first_mover:
+  universe: nyc_prescott
+  heat: "Level 2.5 (see studio/reader-profile.md)"
+  calendar:
+    status: proposed
+    story_year: 2026
+    week_1_starts: "2026-09-14"        # Monday. Week N starts week_1 + 7*(N-1) days.
+    key_dates:
+      loft_walkout: "2026-09-14"               # Mon; Ch.1
+      midtown_buyers_showcase: "2026-09-17"    # Thu
+      reed_formal_recusal: "2026-09-22"        # Tue
+      hamptons_weekend: "2026-09-25"           # Fri
+      meridian_pilot_freeze: "2026-09-28"      # Mon
+      manhattan_foundation_gala: "2026-10-10"  # Sat
+      mirage_trailer_drop: "2026-10-18"        # Sun
+      ambush_two_coup_and_smear: "2026-10-27"  # Tue
+      kestrel_flagship_showcase: "2026-10-29"  # Thu
+      prescott_board_vote: "2026-10-30"        # Fri
+      meridian_deal_signing: "2026-11-13"      # Fri
+      epilogue_launch_dinner: "2027-05-15"     # Sat
+    seasons: {september: "late summer into early fall, warm days", october: "crisp fall, early dark by month end", may: "late spring"}
+
+  narrators: {odd: Claire, even: Reed}
+
+  characters:
+    claire_bennett: {age: 30, role: "Founder and CEO of Kestrel, a visual AI tool for film studios", pov: odd_chapters, status: locked}
+    reed_prescott: {age: 38, role: "Managing Partner, Prescott Capital", pov: even_chapters_and_epilogue, status: locked}
+    jenna_miller: {age: 31, role: "Kestrel co-founder; Claire's best friend", status: locked}
+    hannah_prescott: {age: 32, role: "Reed's younger sister", status: locked}
+    diana_prescott: {age: 74, role: "Prescott matriarch; swing vote on the Prescott Holdings board", status: locked}
+    paul_dawson: {age: 44, role: "Reed's head of operations and security at Prescott Capital", status: locked}
+    warren_prescott: {age: 41, role: "Reed's older brother; partner at Prescott Capital pushing the Mirage buyout and a board coup", status: locked}
+    derek_hale: {age: 33, role: "Claire's ex-fiance and former co-founder; CEO of copycat startup Mirage", status: "surname proposed (Hollis collides with Graham Hollis, After Hours)"}
+    scott_brennan: {age: 48, role: "Head of Production, Meridian Studios; Kestrel's anchor buyer", status: locked}
+    # Minor roles named in setup (proposed; rename freely before Ch.1):
+    omar_haddad: {age: 26, role: "Kestrel's lead engineer (the exhausted engineer Claire shields in Ch.3)"}
+    frank_bennett: {role: "Claire's father; owns a diner in Queens"}
+    ellen_bennett: {role: "Claire's mother; high-school art teacher"}
+    lena_ross: {role: "tech reporter who covers the Mirage trailer and the smear"}
+
+  entities:
+    kestrel: {type: "small SoHo visual-AI startup", product: "turns a studio's rough sketch into a finished visual scene in seconds", team: "Claire, Jenna, Omar and a handful of others"}
+    mirage: {type: "flashy copycat startup", truth: "demos are pre-rendered CGI from a Brooklyn animation shop, not live AI"}
+    prescott_capital: {type: "storied Manhattan investment firm", control: "Prescott Holdings board, where Diana holds the swing vote"}
+    meridian_studios: {type: "film studio; Kestrel's make-or-break anchor buyer"}
+    brooklyn_cgi_shop: {name: "Atlantic Yard Pictures (fictional)", role: "traditional animation shop Derek hired to fake Mirage's demos"}
+    shell_llc: {name: "Gowanus Ridge LLC (fictional)", role: "Warren's shell company that paid the Brooklyn shop"}
+
+  props:
+    dated_sketchbooks: {owner: claire_bennett, key_fact: "Claire's hand-dated early concept notebooks proving Kestrel's workflow predates Mirage"}
+    reed_business_card: {owner: reed_prescott, key_fact: "Heavy cream card with Reed's private cell number, left on Claire's desk in Ch.1"}
+    meridian_pilot_letter: {owner: scott_brennan, key_fact: "One-page Meridian pilot letter kept ready after Ch.14 and signed backstage in Ch.32"}
+    shell_llc_ledger: {owner: warren_prescott, key_fact: "Unredacted Mirage vendor ledger inside Warren's Ch.22 board packet linking his shell LLC to the Brooklyn shop"}
+
+  knowledge_ledger:
+    - {fact: "Mirage is a hollow knockoff stalling live demos behind an NDA", reed_from: "Ch.2", claire_from: "Ch.1"}
+    - {fact: "Reed formally stepped off the Prescott Capital funding vote", reed_from: "Ch.4", claire_from: "Ch.6", warren_from: "Ch.6", diana_from: "Ch.6"}
+    - {fact: "Derek hired a traditional Brooklyn CGI animation shop three weeks earlier", jenna_from: "Ch.9", claire_from: "Ch.9", reed_from: "Ch.9"}
+    - {fact: "Warren locked Mirage's vendor invoices behind partner-only access", paul_from: "Ch.12", reed_from: "Ch.12", diana_from: "Ch.13", claire_from: "Ch.13"}
+    - {fact: "Mirage's hyped public trailer is pre-rendered CGI, not live AI", claire_from: "Ch.21", reed_from: "Ch.21", scott_from: "Ch.32"}
+    - {fact: "Warren paid the Brooklyn CGI shop through a shell LLC to fake Mirage's demo", reed_from: "Ch.24", paul_from: "Ch.24", claire_from: "Ch.25", diana_from: "Ch.28"}
+
+
+# --------------------------------------------------------------------------
 # Studio-wide name registry (first names). Check before naming ANYONE.
 # --------------------------------------------------------------------------
 name_registry:
@@ -226,3 +296,17 @@ name_registry:
   Ruth: watchmakers_wager
   Bastien: watchmakers_wager
   Sabine: watchmakers_wager
+  # first_mover
+  Claire: first_mover (Claire Bennett)
+  Reed: first_mover (Reed Prescott)
+  Jenna: first_mover (Jenna Miller)
+  Hannah: first_mover (Hannah Prescott)
+  Diana: first_mover (Diana Prescott)
+  Paul: first_mover (Paul Dawson)
+  Warren: first_mover (Warren Prescott)
+  Derek: first_mover (Derek Hale)
+  Scott: first_mover (Scott Brennan)
+  Omar: first_mover (Omar Haddad)
+  Frank: first_mover (Frank Bennett)
+  Ellen: first_mover (Ellen Bennett)
+  Lena: first_mover (Lena Ross)
