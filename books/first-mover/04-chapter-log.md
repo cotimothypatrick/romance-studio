@@ -15,8 +15,8 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | phrase | chapters |
 |---|---|
 | Claire tell: caps and uncaps the pen (max 3) | Ch.7 (1) |
-| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1) |
-| Reed's rule: back the product, never the pitch | Ch.2 (intro) |
+| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1), Ch.8 (2) |
+| Reed's rule: back the product, never the pitch | Ch.2 (intro), Ch.4, Ch.8 (cap reached) |
 
 ## locked_chapters
 <!-- commit = the chapter's own commit SHA: the save point. No tags. Revisions branch from it. -->
