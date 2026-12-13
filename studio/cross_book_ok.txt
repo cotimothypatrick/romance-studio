@@ -1,0 +1,22 @@
+# Words judged fine in a book's opening chapters (settings, universal objects). One per line; '#' starts a comment.
+coffee
+window
+chair
+watch  # Watchmaker's Wager only; remove if a later book leans on it
+sheet
+pocket
+floor
+light
+hands
+comes
+short
+built
+inside
+anyone
+answer
+front
+twice
+minutes
+close
+laugh
+problem  # common words, not images
