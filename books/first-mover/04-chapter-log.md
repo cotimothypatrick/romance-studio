@@ -43,3 +43,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 13 | 2,814 | c6d7abb | PASS | PASS (checker could not run script; script PASS) | 2,820 words, 59% dialogue. No touch. Lock revealed by Diana. Black sketchbook 2 of 2 used. Invented: Diana's analysts, hall payment plan. |
 | 14 | 2,831 | 33a664f | PASS | PASS after 1 line fix | 2,828 words, 59% dialogue. Touch: shoulder against shoulder in elevator (USED). Invented: Brennan's scotch after Reed's vendor tip. |
 | 15 | 2,837 | 8ab8297 | PASS | PASS after 5 line fixes | Public defense 2 of 2 (cap). Touch: hand in his arm; his coat over her shoulders. Invented: Gordon Ames; Frank's laminated A grade. |
+| 16 | 2,824 | 0d302f8 | PASS | PASS after 1 line fix | First intimate scene (Level 2.5): lapel grab, kiss, jacket to floor, cufflink laugh, zipper at record wall, fade at bedroom door (USED). Answers Ch.10 'who died'. Scar seen once. |
