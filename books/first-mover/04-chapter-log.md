@@ -78,3 +78,4 @@ Part 1 (Ch.7-12, helpers only): ~620k. Part 2 (Ch.19-24, helpers only): ~585k. T
 - Ch.32 owns Reed's last watch tell and the sketchbook pages on the big screen; Ch.35 owns Claire's last pen tell.
 - Skim scores Ch.25-30: 4,4,4,4,4,4. Checker had no shell in any call: the thread ran the scripts.
 | 31 | 2,861 | dbeb93c | PASS | PASS (checker no shell; scripts PASS) | 54% dialogue. No touch. Skim 4. Invented: Derek shouts 'Stop the feed! That's not live...'; Brennan promised a drink if the rain catches the lamps; brass podium key. |
+| 32 | 2,863 | 6e85cb3 | PASS | PASS (checker no shell; scripts PASS) | 53% dialogue. Touch: her hand across the gap, one second. Watch tell 3 of 3 (used up). Skim 4. Invented: stand-still deal in Reed's hall Wed; Paul assumed since this afternoon; Derek took a cab north; Brennan promised a drink after Fri. |
