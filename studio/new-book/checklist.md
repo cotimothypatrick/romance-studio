@@ -75,4 +75,4 @@ Same pipeline per chapter, plus `python tools/scan_repeats.py books/<slug>/chapt
 
 ## Added after Book 2 Part 3 (approved)
 - Per book: write `props.txt` (word and per-chapter cap, e.g. `cufflinks 3`) and `formal.txt` (`Name|tag-regex` for the lead who speaks without contractions); the checker runs `check_props.py` each chapter.
-- Beats: every beat narrated by the quieter-voiced lead needs one body image from their domain and one flat, formal line, because the blind test misreads that lead's chapters first (Part 3: Ch.34 read as the other lead, Ch.31 and 32 at confidence 2).
+- Beats: every beat narrated by the quieter-voiced lead needs one body image from their domain and one flat, formal line, because the blind test misreads that lead's chapters first (Part 3: Ch.34 read as the other lead, Ch.31 and 32 at confidence 2).- Skim gate (approved): one batched phone-skimmer call per Part (`skim_batch.py`), not one per chapter; the zero-token readability.py still runs on every chapter.
