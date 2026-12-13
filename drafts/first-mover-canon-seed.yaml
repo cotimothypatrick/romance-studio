@@ -15,14 +15,14 @@ calendar:
     epilogue_launch_dinner: "2027-05-15"
 narrators: {odd: Claire, even: Reed}
 characters:
-  claire_bennett: {age: 30, role: "Founder and CEO of Kestrel; bold, sharp-tongued Manhattan visual-AI founder"}
+  claire_donovan: {age: 30, role: "Founder and CEO of Kestrel; bold, sharp-tongued Manhattan visual-AI founder"}
   reed_prescott: {age: 38, role: "Managing Partner of Prescott Capital; stoic, decisive, fiercely territorial alpha"}
   jenna_miller: {age: 31, role: "Kestrel co-founder and Claire's warm, pragmatic best friend"}
   hannah_prescott: {age: 32, role: "Reed's sharp, warm younger sister who sees through his armor"}
   diana_prescott: {age: 74, role: "Prescott matriarch holding the decisive swing vote on the Prescott Holdings board"}
   paul_dawson: {age: 44, role: "Reed's loyal, deadpan head of operations and security at Prescott Capital"}
   warren_prescott: {age: 41, role: "Reed's polished, scheming older brother pushing the Mirage buyout and board coup"}
-  derek_hollis: {age: 33, role: "Claire's sleazy ex-fiancé and former co-founder, now CEO of copycat startup Mirage"}
+  derek_hale: {age: 33, role: "Claire's sleazy ex-fiancé and former co-founder, now CEO of copycat startup Mirage"}
   scott_brennan: {age: 48, role: "Head of Production at Meridian Studios; Kestrel's make-or-break anchor buyer"}
 places:
   kestrel_soho_loft: "Cramped fourth-floor SoHo work loft with brick walls, glass whiteboard, and burnt espresso smell"
@@ -33,17 +33,17 @@ places:
   diana_ues_townhome: "Classic Upper East Side limestone townhome with silver tea service and framed family portraits"
   showcase_venue: "Industrial-chic Chelsea gallery hall rigged with a towering main screen and dim velvet-draped wings"
 looks:
-  claire_bennett: {eyes: "dark hazel", hair: "chestnut bob tucked behind one ear", height: "5'6\"", build: "lean, poised", marks: "faint ink smudge often near right thumb", signature: "sharp blazers over worn crewnecks"}
+  claire_donovan: {eyes: "dark hazel", hair: "chestnut bob tucked behind one ear", height: "5'6\"", build: "lean, poised", marks: "faint ink smudge often near right thumb", signature: "sharp blazers over worn crewnecks"}
   reed_prescott: {eyes: "cool slate gray", hair: "dark brown, neatly cut", height: "6'2\"", build: "broad-shouldered, runner's frame", marks: "thin scar above left collarbone", signature: "charcoal bespoke suits with unbuttoned collar after dark"}
   jenna_miller: {eyes: "warm brown", hair: "shoulder-length dark waves", height: "5'4\"", build: "athletic", marks: "none", signature: "oversized cardigans and twin iced coffees"}
   hannah_prescott: {eyes: "blue-gray", hair: "honey blonde", height: "5'8\"", build: "slender", marks: "none", signature: "effortless silk blouses and dry smiles"}
   diana_prescott: {eyes: "sharp steel gray", hair: "silver chignon", height: "5'5\"", build: "trim, erect posture", marks: "none", signature: "single strand of pearls and clipped wit"}
   warren_prescott: {eyes: "pale gray", hair: "slicked light brown", height: "6'0\"", build: "softening executive", marks: "none", signature: "flashy gold cufflinks"}
-  derek_hollis: {eyes: "bright hazel", hair: "styled dark blond", height: "5'11\"", build: "gym-polished", marks: "none", signature: "open-collar designer shirts and practiced charm"}
+  derek_hale: {eyes: "bright hazel", hair: "styled dark blond", height: "5'11\"", build: "gym-polished", marks: "none", signature: "open-collar designer shirts and practiced charm"}
   scott_brennan: {eyes: "tired dark brown", hair: "salt-and-pepper crew cut", height: "5'10\"", build: "stocky", marks: "none", signature: "rumpled navy jacket and blunt stares"}
   paul_dawson: {eyes: "watchful dark brown", hair: "short gray-flecked", height: "6'0\"", build: "solid", marks: "none", signature: "plain dark suits and quiet efficiency"}
 props:
-  dated_sketchbooks: {owner: "claire_bennett", key_fact: "Claire's hand-dated early concept notebooks proving Kestrel's visual workflow predates Mirage"}
+  dated_sketchbooks: {owner: "claire_donovan", key_fact: "Claire's hand-dated early concept notebooks proving Kestrel's visual workflow predates Mirage"}
   reed_business_card: {owner: "reed_prescott", key_fact: "Heavy cream card with Reed's private cell number left on Claire's desk in Ch.1"}
   meridian_pilot_letter: {owner: "scott_brennan", key_fact: "One-page Meridian Studios pilot letter kept ready after Ch.14 and signed backstage in Ch.32"}
   shell_llc_ledger: {owner: "warren_prescott", key_fact: "Unredacted Mirage vendor ledger inside Warren's Ch.22 board packet linking his shell LLC to the Brooklyn CGI shop"}

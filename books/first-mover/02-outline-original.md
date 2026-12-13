@@ -13,7 +13,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: []
 ```
-Derek Hollis has been bragging in industry press that Prescott Capital is about to acquire his copycat startup Mirage, so Claire is already bristling when Reed Prescott drops unannounced into Kestrel's cramped SoHo loft between Midtown meetings. Coolly arrogant, Reed slides a lowball buyout sheet across her desk to test whether Mirage's only rival folds for an easy payday. Claire snaps her dated paper sketchbooks shut—silently honoring her vow never to hand a backer her original work again—hands his offer back with a deadpan barb, and runs a ninety-second live studio demo that freezes his unreadable face. Reed leaves his private card on her desk with a quiet challenge to call when she changes her mind, and Claire politely shows him out.
+Derek Hale has been bragging in industry press that Prescott Capital is about to acquire his copycat startup Mirage, so Claire is already bristling when Reed Prescott drops unannounced into Kestrel's cramped SoHo loft between Midtown meetings. Coolly arrogant, Reed slides a lowball buyout sheet across her desk to test whether Mirage's only rival folds for an easy payday. Claire snaps her dated paper sketchbooks shut—silently honoring her vow never to hand a backer her original work again—hands his offer back with a deadpan barb, and runs a ninety-second live studio demo that freezes his unreadable face. Reed leaves his private card on her desk with a quiet challenge to call when she changes her mind, and Claire politely shows him out.
 
 ```yaml
 chapter: 2
@@ -242,7 +242,7 @@ scenes:
   - type: public_defense
     pattern: [reed_interrupts, gala_head_table, glass_set_down, pledges_personal_backing]
 ```
-At Manhattan's black-tie Foundation Gala, Claire is seated near Scott Brennan and top studio buyers when a snooty rival investor repeats Derek's TechWire whisper aloud, mocking Kestrel as a shaky side project. Before Claire finishes her dry counter-punch, Reed steps behind her chair, sets his glass down softly enough to quiet the entire table, and speaks in the calm voice that stops rooms cold. Respecting his Prescott recusal, Reed puts his own personal name and personal capital on the record behind Claire Bennett—making it unmistakable that anyone betting against her is betting against him. Across the ballroom, Warren's jaw goes rigid as reporters scribble down every word.
+At Manhattan's black-tie Foundation Gala, Claire is seated near Scott Brennan and top studio buyers when a snooty rival investor repeats Derek's TechWire whisper aloud, mocking Kestrel as a shaky side project. Before Claire finishes her dry counter-punch, Reed steps behind her chair, sets his glass down softly enough to quiet the entire table, and speaks in the calm voice that stops rooms cold. Respecting his Prescott recusal, Reed puts his own personal name and personal capital on the record behind Claire Donovan—making it unmistakable that anyone betting against her is betting against him. Across the ballroom, Warren's jaw goes rigid as reporters scribble down every word.
 
 ```yaml
 chapter: 16

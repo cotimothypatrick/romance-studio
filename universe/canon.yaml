@@ -417,7 +417,7 @@ first_mover:
     diana_prescott: {age: 74, role: "Prescott matriarch; swing vote on the Prescott Holdings board", status: locked}
     paul_dawson: {age: 44, role: "Reed's head of operations and security at Prescott Capital", status: locked}
     warren_prescott: {age: 41, role: "Reed's older brother; partner at Prescott Capital pushing the Mirage buyout and a board coup", status: locked}
-    derek_hale: {age: 33, role: "Claire's ex-fiance and former co-founder; CEO of copycat startup Mirage", status: "surname proposed (Hollis collides with Graham Hollis, After Hours)"}
+    derek_hale: {age: 33, role: "Claire's ex-fiance and former co-founder; CEO of copycat startup Mirage", status: "locked (renamed from Hollis, T 2026-12-13)"}
     scott_brennan: {age: 48, role: "Head of Production, Meridian Studios; Kestrel's anchor buyer", status: locked}
     # Minor roles named in setup (proposed; rename freely before Ch.1):
     omar_haddad: {age: 26, role: "Kestrel's lead engineer (the exhausted engineer Claire shields in Ch.3)"}
