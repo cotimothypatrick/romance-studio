@@ -7,7 +7,7 @@ setting bible), both voice cards. Never chapter text.
 Each pass ends with a ## Conflicts list; resolve every item (canon change first, own commit)
 before the Part's first chapter is drafted. Gate: python tools/check_outline.py books/<slug>/03-outline.md --beats
 The drafting packet carries only this chapter's block.
-Every beat carries a Spoken: line (gate: check_outline.py --beats). Zero-token checks the drafter runs: dlg.py (50% dialogue, 2,800 words) and check_continuity.py (banned words, clock times, distances; facts in books/<slug>/continuity.yaml).
+Every beat carries a Spoken: line and every chapter a **Facts:** line (gate: check_outline.py --beats; the Facts rule applies to any beats file that uses it). Zero-token checks the drafter runs: dlg.py (50% dialogue, 2,800 words) and check_continuity.py (banned words, clock times, distances; facts in books/<slug>/continuity.yaml).
 -->
 
 ## Ch.<n>
@@ -20,6 +20,8 @@ Every beat carries a Spoken: line (gate: check_outline.py --beats). Zero-token c
 **Banter:** <running joke or pet phrase planned here, or "none"; which 1-2 palette details per place>.
 **Touch:** <planned beat, or "none">. Avoid: <every earlier blocking from 04-chapter-log.md used_intimacy_beats that this could echo>.
 **Heat:** <level, intimate chapters only>. Avoid: <earlier intimate scenes' blocking, settings and lines>.
+**Facts:** <hard facts this chapter touches, that the drafter must not contradict: clock times and their order, dates and weekdays, counts (chairs, guests, signatures), amounts, distances, who knows what. One line, semicolon-separated. Checked against continuity.yaml and the previous state when the beats are written. Added after Part 2, where the checker found a clock-time mix-up, a wrong chair count and a wrong bill date only after drafting.>
+**Avoid phrases:** <quoted phrases from the latest scan_repeats TRIM list, e.g. "looks at me for a long", "like a man"; tools/pipeline/avoid_check.py fails the chapter if one appears. A Part-wide list may also sit under the file's intro as **Avoid phrases (every chapter):**>
 **Canon check:** <who knows what at this point; dates; props; what must NOT happen yet>.
 **Bible:** <recurring characters and places on page, by bible key; their entries go in the drafting packet>.
 
