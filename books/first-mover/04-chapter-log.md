@@ -22,4 +22,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 <!-- commit = the chapter's own commit SHA: the save point. No tags. Revisions branch from it. -->
 | ch | words | commit (save point) | lint | continuity | notes |
 |---|---|---|---|---|---|
-| 1 | 2,916 | b63bcdc | PASS | PASS after 2 line fixes | Pilot. 2,916 words, 52% dialogue. No tells used. |
+| 1 | 2,903 | cf1a29e | PASS | PASS after 2 line fixes | Pilot. Radiator mentions cut 5 to 0 after reader feedback (first save point b63bcdc). No tells used. |
