@@ -306,6 +306,17 @@ craft_terms:
     book: first-mover
     gloss: "The family company that owns Prescott Capital. Its board decides the big votes, and Diana holds the swing vote."
 
+  pitch:
+    match: \bpitch(es)?\b
+    label: pitch
+    book: first-mover
+    gloss: A startup's sales presentation to people who might invest. Reed trusts what a product does over how well it is sold.
+  reel:
+    match: \breel\b
+    label: reel
+    book: first-mover
+    gloss: A short, polished video showing off a product. Unlike a live demo, it is recorded, so nothing can go wrong on camera.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
