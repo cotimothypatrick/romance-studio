@@ -323,6 +323,22 @@ craft_terms:
     book: first-mover
     gloss: When a person making a decision has a personal stake in the outcome. People in that spot are expected to step aside from the decision.
 
+  demo:
+    match: \bdemos?\b
+    label: demo
+    book: watchmakers-wager
+    gloss: A live showing of a product doing its job in front of people. For Kestrel, it means turning a rough sketch into a finished scene on screen while the room watches.
+  vendor_invoices:
+    match: \bvendor invoices?\b
+    label: vendor invoices
+    book: watchmakers-wager
+    gloss: The bills a company receives from the outside businesses it pays for work. They show who was paid, how much, and for what.
+  partner_only:
+    match: \bpartner-only\b
+    label: partner-only
+    book: watchmakers-wager
+    gloss: Locked so that only the senior owners of the firm can open it. Staff and outside reviewers are kept out.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
