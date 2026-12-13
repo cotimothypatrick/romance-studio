@@ -49,3 +49,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 18 | 2,884 | b1d4412 | PASS | PASS after 4 line fixes | 56% dialogue. No touch beat. Warren at reservoir, gives nothing on Brooklyn/lock. Invented: board question draft. |
 | 19 | 2,822 | d5e85a3 | PASS | PASS (checker no shell; scripts PASS) | 58% dialogue. Touch: chin on her head at the stove (USED). Invented: Reed learned steak from Hamptons cook; Frank's Saturday meatloaf; a woman board member called Hannah. |
 | 20 | 3,064 | 7b8c450 | PASS | PASS after 1 line fix | 50% dialogue. Intimate scene 2 (morning, USED). Invented: Reed sent car home; trailer was announced for Sun 25 Oct (moved up a week); Hannah has a dog. |
+| 21 | 2,876 | 431b528 | PASS | PASS after 2 line fixes | 59% dialogue. Touch: noodle off chopsticks (USED). Glossary: pre-rendered. Invented: Frank's mop Gary; trailer proof kept secret until Thursday. |
