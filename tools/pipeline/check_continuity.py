@@ -45,6 +45,37 @@ for i, l in enumerate(lines, 1):
                 if f.get('allow_times') is not None and not any(a in m.group(0) for a in f['allow_times']): fails.append('fact %s line %d: time %s not in %s' % (f['name'], i, m.group(0), f['allow_times']))
             for m in DIST.finditer(l):
                 if f.get('allow_dist') is not None and f.get('allow_dist') != [] and m.group(0).lower() not in [a.lower() for a in f['allow_dist']]: fails.append('fact %s line %d: "%s" not in %s' % (f['name'], i, m.group(0), f['allow_dist']))
+# Relative-time and count checks (approved after Book 3: the checker's late catches were a wrong "last week" and numbers that disagreed).
+REL = re.compile(r"\b(last week|a week ago|last month|yesterday|tomorrow|the day before|the night before|last night|this morning|tonight)\b", re.I)
+for i, l in enumerate(lines, 1):
+    for m in REL.finditer(l): facts.append('L%d reltime "%s"' % (i, m.group(0)))
+def _num(t):
+    t = t.lower().replace('-', ' ')
+    return t
+for c in cfg.get('counts') or []:      # counts: [{name: guests, noun: 'guests?', allow: ['nine', '9']}]
+    pat = re.compile(r'\b(' + NUM + r'(?:[ -]\w+)?)\s+' + c['noun'] + r'\b', re.I)
+    allow = [_num(a) for a in c.get('allow', [])]
+    for i, l in enumerate(lines, 1):
+        for m in pat.finditer(l):
+            if _num(m.group(1)) not in allow and not any(_num(m.group(1)).endswith(a) for a in allow):
+                fails.append('count %s line %d: "%s" not in %s' % (c['name'], i, m.group(0), c.get('allow')))
+# "last week" etc. against the outline's anchors: chapter N and N-1 anchor dates (outline header timeline_anchor)
+try:
+    import datetime as dt
+    n = re.search(r'ch(\d+)\.md$', p)
+    if n and os.path.exists(B + '/03-outline.md'):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+        from check_outline import load_beats
+        hs = {h['chapter']: h for h in load_beats(B + '/03-outline.md') if isinstance(h, dict) and isinstance(h.get('chapter'), int)}
+        k = int(n.group(1))
+        if k - 1 in hs and k in hs:
+            gap = (dt.date.fromisoformat(str(hs[k]['timeline_anchor'])) - dt.date.fromisoformat(str(hs[k-1]['timeline_anchor']))).days
+            facts.append('gap since previous chapter %d days' % gap)
+            for i, l in enumerate(lines, 1):
+                if re.search(r'\b(last week|a week ago)\b', l, re.I) and gap < 5 and not cfg.get('allow_last_week'):
+                    fails.append('"last week" line %d but the previous chapter was only %d days earlier (check it is not about this week)' % (i, gap))
+except Exception as e:
+    facts.append('anchor check skipped: %s' % e)
 print('FACTS: ' + ('; '.join(facts) or 'none'))
 for f in fails: print('FAIL: ' + f)
 print('CONTINUITY ' + ('FAIL' if fails else 'PASS')); sys.exit(1 if fails else 0)

@@ -81,7 +81,7 @@ def body(text):
 COMMON = set("""about above after again against almost already always another anything around because before behind being below between could doing during either enough every everyone everything first happen having itself looks maybe might never nobody nothing other people please really right second should since small something still stand stops takes thing things think those three through today together toward under until using where while whole without would wrong years""".split())
 
 
-def cross_book(opening, top):
+def cross_book(opening, top, book="", fail=False, cap=4):
     """Zero-token tic finder: lowercase words (5+ letters) used 3+ times in one book's opening chapters
     that also do so in at least one other book. Catches motifs that carry from book to book (e.g. radiators)."""
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "books")
@@ -107,9 +107,25 @@ def cross_book(opening, top):
                 words[w][slug] = n
     rows = [(w, d) for w, d in words.items() if len(d) >= 2]
     rows.sort(key=lambda r: -sum(r[1].values()))
+    if book or fail:
+        # Image gate (approved after Book 3): any concrete object word, not just radiators. Words T has judged fine
+        # (settings, universal objects) live in studio/cross_book_ok.txt; verbs, adverbs and abstract words are skipped.
+        okf = os.path.join(root, "..", "studio", "cross_book_ok.txt")
+        ok = {l.split("#")[0].strip().lower() for l in open(okf, encoding="utf-8")} if os.path.exists(okf) else set()
+        skip = re.compile(r"(ing|ly|ed|ness|ment|tion|ous|ful|self)$")
+        rows = [(w, d) for w, d in rows if w not in ok and not skip.search(w)
+                and (not book or d.get(book, 0) >= cap)]
+        if book:
+            print(f"IMAGE GATE for {book}: words used {cap}+ times in its first {opening} chapters and 3+ times in an earlier book's opening")
+
     print(f"CROSS-BOOK MOTIFS (3+ uses in the first {opening} chapters of 2+ books; judge each: setting words are fine, a repeated image is a tic)")
     for w, d in rows[:top]:
         print(f"  {w:14s} " + "  ".join(f"{s}:{n}" for s, n in sorted(d.items())))
+    if fail and rows:
+        print(f"IMAGE GATE FAIL: {len(rows)} word(s). Vary the image in the next chapters' beats, or add the word to studio/cross_book_ok.txt if it is just setting.")
+        return 1
+    if fail:
+        print("IMAGE GATE PASS")
     return 0
 
 
@@ -118,6 +134,8 @@ def main():
     ap.add_argument("chapters_dir", nargs="?", default="")
     ap.add_argument("--cross-book", action="store_true", help="report motif words that recur in the opening chapters of 2+ books (no chapters_dir needed)")
     ap.add_argument("--opening", type=int, default=5, help="how many opening chapters per book for --cross-book")
+    ap.add_argument("--book", default="", help="with --cross-book: only words this book overuses (use at the Ch.2 pilot, with --opening 2)")
+    ap.add_argument("--fail", action="store_true", help="with --cross-book: exit 1 on any word not in studio/cross_book_ok.txt")
     ap.add_argument("--upto", type=int, default=0)
     ap.add_argument("--glossary", default="studio/glossary.yaml")
     ap.add_argument("--min-chapters", type=int, default=4, help="report phrases in this many chapters")
@@ -128,7 +146,7 @@ def main():
     a = ap.parse_args()
 
     if a.cross_book:
-        return cross_book(a.opening, a.top)
+        sys.exit(cross_book(a.opening, a.top, a.book, a.fail))
     files = chapter_files(a.chapters_dir, a.upto)
     if not files:
         sys.exit("no chapters found")
