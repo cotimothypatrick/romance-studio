@@ -2,4 +2,5 @@
 banned: [radiator, boiler]
 facts:
   - {name: warren_vendor_lock, when: 'lock(ed)? .*(invoice|folder|Mirage)|9:52', allow_times: ['9:52'], allow_dist: null}
+  - {name: board_vote, when: 'board vote|the vote', allow_times: ['9:00','9 a.m','9 am','9 o'], allow_dist: null}
 distances: {}

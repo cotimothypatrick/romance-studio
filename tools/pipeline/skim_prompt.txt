@@ -1,0 +1,5 @@
+Read /tmp/wk/skim/ch{NN}.txt (one page from Chapter {N}). You are skimming on a phone, half paying attention, with no background in AI, startups, boards or money. Story so far (so you are not lost on names): Claire runs a small film-tech startup; Reed is her boyfriend and an investor; his brother Warren and her ex Derek are the villains; Jenna and Omar are her team. Do not list names or story background as LOST; list only jargon, numbers, steps of an explanation, or sentences you had to reread. Reply in under 70 words, exactly:
+GIST: <what happened, one sentence>
+LOST: <every word, number or step you did not follow, or "none">
+SKIPPABLE: <any stretch you would skim past, or "none">
+SCORE: <1-5, 5 = effortless>

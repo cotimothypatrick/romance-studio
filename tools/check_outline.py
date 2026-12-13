@@ -153,6 +153,9 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
         spoken_file = any("Spoken:" in f.read_text(encoding="utf-8") and re.search(rf"^## Ch\.?\s*{ch}\b", f.read_text(encoding="utf-8"), re.M) for f in beats_dir.glob("part*.md"))
         if spoken_file and "Spoken:" not in blk:
             fails.append(f"Beats Ch.{ch}: no 'Spoken:' line (spoken exchanges per beat)")
+        facts_file = any("**Facts:**" in f.read_text(encoding="utf-8") and re.search(rf"^## Ch\.?\s*{ch}\b", f.read_text(encoding="utf-8"), re.M | re.I) for f in beats_dir.glob("part*.md"))
+        if facts_file and "**Facts:**" not in blk:
+            fails.append(f"Beats Ch.{ch}: no '**Facts:**' line (times, dates, counts, who knows what the drafter must not contradict)")
         if "Canon check:" not in blk:
             fails.append(f"Beats Ch.{ch}: no 'Canon check:' line")
         if "intimate_scene" in (b.get("tags") or []) and not ("Heat:" in blk and "Avoid" in blk):

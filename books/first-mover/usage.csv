@@ -1,0 +1,41 @@
+ch,who,tokens,source
+25,drafter,57377,agent-result
+25,checker,42336,agent-result
+25,skimmer,71500,agent-result-x2
+26,drafter,51537,agent-result
+26,checker,40895,agent-result
+26,skimmer,35846,agent-result
+27,drafter,54316,agent-result
+27,checker,42848,agent-result
+27,skimmer,35521,agent-result
+28,drafter,60144,agent-result
+28,checker,42934,agent-result
+28,skimmer,35755,agent-result
+29,drafter,61096,agent-result
+29,checker,42252,agent-result
+29,skimmer,35547,agent-result
+30,drafter,61466,agent-result
+30,checker,40783,agent-result
+30,skimmer,35818,agent-result
+25-30,thread,unmeasured,not exposed in this session; ask T for the session usage readout
+31,drafter,55677,agent-result
+31,checker,40298,agent-result
+31,skimmer,35525,agent-result
+32,drafter,65230,agent-result
+32,checker,40619,agent-result
+32,skimmer,35331,agent-result
+33,drafter,59707,agent-result
+33,checker,41870,agent-result
+33,skimmer,35368,agent-result
+34,drafter,59727,agent-result
+34,checker,40618,agent-result
+34,skimmer,35704,agent-result
+35,drafter,61257,agent-result
+35,checker,43610,agent-result
+35,skimmer,35494,agent-result
+epilogue,drafter,52884,agent-result
+epilogue,checker,41694,agent-result
+epilogue,skimmer,36500,agent-result
+epilogue,skimmer,34917,agent-result (failed run: wrong page path)
+31-epilogue,blindtest,42484,agent-result
+31-epilogue,thread,unmeasured,not exposed in this session; no transcript or usage file found on the container

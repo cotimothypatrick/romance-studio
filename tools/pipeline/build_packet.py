@@ -14,7 +14,9 @@ def beats(n):
     import glob
     for f in sorted(glob.glob(B+'/beats/part*.md')):
         t=open(f).read(); m=re.search(r'^## Ch\.%s\b.*?(?=^## |\Z)'%('epilogue' if EPI else n),t,re.M|re.S)
-        if m: return m.group(0).strip()
+        if m:
+            head='\n'.join(l for l in t.split('\n## Ch')[0].splitlines() if l.startswith(('**Avoid','**Reed','**Tells')))
+            return (head+'\n\n' if head else '')+m.group(0).strip()
     return '(none: draft from the outline block)'
 def gloss(text):
     import yaml

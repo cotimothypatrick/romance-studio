@@ -13,10 +13,10 @@ books/<slug>/
   04-chapter-log.md  05-outline-changelog.md
   voice-cards/  state/ (≤300-word state per chapter)  chapters/ (chNN.md)
   beats/        partN.md: scene beats per chapter (one Sonnet pass per Part, canon/timeline pre-checked); goes in the drafting packet
-tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page), scan_repeats.py (zero-token repetition + technical-load scan), intake_gemini.py (zero-token split + check of a Gemini premise/outline)
+tools/         check_outline.py (zero-token outline gate), build_reader.py (tap-to-define reader page), scan_repeats.py (zero-token repetition + technical-load scan), readability.py (zero-token phone-skim gate; page for the Haiku phone-skimmer agent), usage_log.py (measured token ledger), intake_gemini.py (zero-token split + check of a Gemini premise/outline)
   pipeline/    per-chapter packet builder, prompt templates, glossary merge, dialogue counter, lock/save-point script
 drafts/        text awaiting T's approval (e.g. Project Instructions)
-.claude/agents/ lean helper definitions: chapter-drafter (Opus; Read/Write/Edit/Bash for lint) and chapter-checker (Sonnet; read/search + writes only the state file) and state-keeper (Haiku; state file + glossary entries, used from Book 2)
+.claude/agents/ lean helper definitions: phone-skimmer (Haiku; reads one page as a distracted phone reader), chapter-drafter (Opus; Read/Write/Edit/Bash for lint) and chapter-checker (Sonnet; read/search + writes only the state file) and state-keeper (Haiku; state file + glossary entries, used from Book 2)
 ```
 
 ## Gates

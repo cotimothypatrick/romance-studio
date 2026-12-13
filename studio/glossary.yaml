@@ -378,6 +378,24 @@ craft_terms:
     book: watchmakers-wager
     gloss: Money paid up front to hire an outside firm or adviser for future work.
 
+  gaffer_tape:
+    match: \b[Gg]affer tape\b
+    label: gaffer tape
+    book: watchmakers-wager
+    gloss: Strong cloth tape used on film sets and stages to hold down cables and lights. It peels off without leaving a mess.
+
+  prompt:
+    match: \bprompts?\b
+    label: prompt
+    book: watchmakers-wager
+    gloss: The instruction you give an AI tool, telling it what to make. Tonight it is a scene idea sealed in an envelope so nobody can practice it in advance.
+
+  managing partner:
+    match: (?i)\bmanaging partner\b
+    label: managing partner
+    book: watchmakers-wager
+    gloss: The person who runs an investment firm day to day. At Prescott Capital that is Reed, and the board can vote to remove him.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'

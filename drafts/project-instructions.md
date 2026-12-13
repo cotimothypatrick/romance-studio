@@ -14,7 +14,7 @@ You are working in a romance novel studio for one reader. Repo: cotimothypatrick
 **Thread hygiene (where most tokens go)**
 - The orchestrating thread never reads chapter prose or full helper output. It reads helper reports (≤80 words) and script output only.
 - Hand off to a fresh thread every 6 chapters (chapter log + last state file are the whole handoff). Every tool call re-reads the thread's context, so a 300k-token thread costs ~10× a 30k one per step.
-- At each Part end, record the threads' measured usage in `04-chapter-log.md` (not helper estimates).
+- Log tokens as you go with `python tools/usage_log.py` (helper rows from the Agent result; a thread row at every handoff and Part end from the session's own readout, or `unmeasured` if none is exposed; never estimate). At each Part end paste `usage_log.py summary --part N` into `04-chapter-log.md` and report the Part-over-Part change; if the thread rows are `unmeasured`, say so and ask T for the readout.
 
 **Chapter packet (the ONLY context for a drafting call, ~6–8k tokens)**
 style-guide-short · craft-guardrails · glossary · both voice cards (with samples) · this chapter's outline block · this chapter's beats block · `state/chNN-state.md` from the previous chapter (≤300 words) · the canon facts this chapter touches · the bible entries (`universe/canon.yaml` → `universes.nyc_prescott.characters/places`) for every character and place in the chapter. Never earlier chapter text.

@@ -35,3 +35,13 @@ Every major choice now points to an earlier chapter: Reed's loan and stepping of
 - Ch.24: the closing Chinatown takeout (also in Ch.21) becomes a bakery or corner market stop. Reason: avoid a repeat.
 - Ch.22 and Ch.24 both at Prescott Capital: split into morning boardroom + corner office, and evening hallway + Paul's office.
 - Ch.16 answers Ch.10's open "who died" thread from ledger facts only.
+
+## Part 3 beats (2026-12-13)
+- Ch.25: set at the loft, not the apartment or a coffee table: Ch.24's locked last page sends Reed to the loft.
+- Ch.27: intimate scene at the penthouse work desk, not a Midtown study (bible has no study). Pays off the collarbone-scar story (canon commit before the chapter).
+- Ch.33: Claire straightening Reed's tie is a deliberate mirror of Ch.30 (Reed straightens her collar).
+- Ch.34: the "Prescott Holdings board" meets in the Prescott Capital partners' boardroom (same room as Ch.22).
+- Ch.35: the terrace is where the weekend began (Ch.6); the pact was written in the study (Ch.7), mentioned in passing.
+- Dated-sketchbook mention cap lifted for Part 3 by plan (Ch.26, 27, 32, 35/epilogue).
+- Sealed showcase prompt: written and sealed by Meridian's story department on Thu 29 Oct; nobody, Brennan included, has read it (Ch.29, 31).
+- Process (T approved "yes to all" after Part 2): readability gate, Facts line, enforced Avoid phrases, measured ledger; see commits 1a64398, f0dbec3, e682215. Avoid items "looks at me for a long" and "like a man" are on every Part 3 list.
