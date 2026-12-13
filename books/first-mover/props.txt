@@ -1,0 +1,3 @@
+# word cap (per chapter)
+cufflinks 3
+sketchbook 4
