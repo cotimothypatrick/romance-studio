@@ -99,35 +99,6 @@ CHECK 5 (reader interest). Now read the outline as the reader in the profile, lo
 Then: the 3 changes that would most raise her interest, ranked, each in two sentences. Under 450 words.
 ```
 
-## Check 4: logic (same fresh chat as check 3)
-```
-CHECK 4 (logic). Now test the outline as a plot machine. Strict; no praise. Same table form: | Test | PASS / FIX | Chapters | One-line reason |
-1. Antagonist: what does the villain want, what is their plan step by step, and does each step work with what they know at that point?
-2. Shortcuts: for each big obstacle, why don't the leads (or the villain) take the obvious easier route? Any "why didn't they just..." is FIX.
-3. Knowledge: list each secret, who learns it and in which chapter. Does anyone act on knowledge they don't have yet, or forget something they learned?
-4. Coincidence: any rescue, discovery or timing that depends on luck rather than a character's choice?
-5. Plausibility at lay level: money, law, medicine, business. Would a normal reader say "that's not how that works"? (Keep it simple: the fix should remove the need for detail, not add it.)
-6. Time: travel, deadlines and how long things take. Anything impossible in the dates given?
-7. Payoffs: everything set up (an object, a skill, a secret, a threat) pays off; every payoff was set up.
-8. Ending: the final win comes from the leads' own choices and skills, not luck or a rescue by someone else.
-Then: the 3 worst logic holes, ranked, each with the smallest fix. Under 450 words.
-```
-
-## Check 5: reader interest (same fresh chat)
-```
-CHECK 5 (reader interest). Now read the outline as the reader in the profile, looking for where she would lose interest. Strict. Same table form.
-1. Ch.1 hook: by the end of Ch.1, does she know what each lead wants, what stands in the way, and why she should care? Is there a spark between them?
-2. Chapter endings: list any chapter that ends flat, with no question, turn or pull into the next chapter.
-3. Escalation: do the stakes rise across Part 1 (Ch.1-12), Part 2 (Ch.13-24) and Part 3 (Ch.25-35)? Any Part where they level off?
-4. Swoon map: list the chapters with a protective, devoted or publicly-backing-her moment. Any gap longer than 4 chapters?
-5. Banter: chapters with no room for dry, deadpan exchanges between the leads?
-6. Emotional peaks: the 5 biggest emotional moments, by chapter. Are they spaced out, or bunched together?
-7. Side cast: are there warm found-family characters she'll remember, each with a moment of their own?
-8. Put-down risk: the 3 chapters where she is most likely to stop reading, and why.
-9. Comparison: next to the comp titles in her profile, what is this story's most memorable, talk-about-it moment? If you can't name one, that is a FIX.
-Then: the 3 changes that would most raise her interest, ranked, each in two sentences. Under 450 words.
-```
-
 ## Check 6: format
 ```
 CHECK 6 (format). Re-read your final output and verify, without rewriting anything yet:
