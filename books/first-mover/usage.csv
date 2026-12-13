@@ -33,3 +33,7 @@ ch,who,tokens,source
 35,drafter,61257,agent-result
 35,checker,43610,agent-result
 35,skimmer,35494,agent-result
+epilogue,drafter,52884,agent-result
+epilogue,checker,41694,agent-result
+epilogue,skimmer,36500,agent-result
+epilogue,skimmer,34917,agent-result (failed run: wrong page path)
