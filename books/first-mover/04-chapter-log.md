@@ -26,4 +26,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 2 | 3,004 | 198902f | PASS | PASS after 4 line fixes | 3,011 words, 56% dialogue. Warren cufflinks, Paul suit on page. |
 | 3 | 3,057 | af37724 | PASS | PASS after 1 line fix | 3,054 words, 53% dialogue. Showcase set in the Chelsea hall (canon), outline updated. |
 | 4 | 2,960 | e6268f4 | PASS | PASS after 6 line fixes | 2,960 words, 56% dialogue. Rule re-mentioned (1 left). Claire takes the train. |
-| 5 | 2,769 | 126c99a | PASS | PASS after 9 line fixes | 2,8xx words, ~60% dialogue. Warren moved the sofas; sketchbook cap kept. |
+| 5 | 2,769 | 126c99a | PASS | PASS after 9 line fixes | 2,769 words (a little under the 2,800 floor), 60% dialogue. Warren moved the sofas; sketchbook cap kept. |
