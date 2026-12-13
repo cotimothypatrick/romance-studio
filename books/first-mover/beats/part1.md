@@ -23,7 +23,7 @@ Reader note: every block opens with weekday, date, week and time of day so a pho
 **Bible:** Reed, Warren, Paul; prescott_midtown_offices.
 
 ## Ch.3
-**Claire POV. Thu 17 Sep 2026 (Wk1), early evening, film-studio buyers' showcase in Midtown. Two days after the texts.**
+**Claire POV. Thu 17 Sep 2026 (Wk1), early evening, film-studio buyers' showcase in the Chelsea hall (the same hall as the Oct 29 flagship; canon showcase_venue). Two days after the texts.**
 1. Ballroom floor, 6:15 p.m. Claire works the room with Omar's demo laptop; Scott Brennan of Meridian leans in. Turn: he asks the one question that matters (will it work on my footage). Lead: she answers by showing, not telling, and reads his tired eyes.
 2. Derek arrives with practiced charm, hints Kestrel "isn't stable", and offers Omar a job in front of Brennan. Turn: Brennan's interest cools. Lead: she speaks flat and polite, takes the hit herself, does not blame Omar.
 3. Omar slips off. Claire finds him in a service hallway; she tells him to eat something and go home.
