@@ -24,7 +24,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 ## 0. Story in Gemini (no Claude usage)
 - Get the prompt: run `python tools/intake_gemini.py --prompt`, or ask Claude for "the Gemini prompt". It fills in the names already used in her books.
 - Fill in the three `<<...>>` lines and paste it into Gemini. Do all the creative back-and-forth there: premise, leads, twists, chapter order. This is the cheapest place to change your mind.
-- Run the checks in `gemini-checks.md` at the end of each stage: premise picked (1), leads done (2), outline drafted (3 development, 5 logic, 6 reader interest, back to back in a new chat), final output (4).
+- Run the checks in `gemini-checks.md` at the end of each stage: premise picked (1), leads done (2), outline drafted (3 development, 4 logic, 5 reader interest, back to back in a new chat), final output (6).
 - When you're happy, say **"Now output the final version in the exact format."** Save the reply as one file (or copy it) and upload it to the project chat with "start a new book: <title>".
 
 ## 1. Intake (zero tokens, then one short Sonnet step)
