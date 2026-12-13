@@ -18,3 +18,6 @@ ch,who,tokens,source
 30,checker,40783,agent-result
 30,skimmer,35818,agent-result
 25-30,thread,unmeasured,not exposed in this session; ask T for the session usage readout
+31,drafter,55677,agent-result
+31,checker,40298,agent-result
+31,skimmer,35525,agent-result
