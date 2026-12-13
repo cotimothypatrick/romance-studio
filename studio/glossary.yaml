@@ -390,6 +390,12 @@ craft_terms:
     book: watchmakers-wager
     gloss: The instruction you give an AI tool, telling it what to make. Tonight it is a scene idea sealed in an envelope so nobody can practice it in advance.
 
+  managing partner:
+    match: (?i)\bmanaging partner\b
+    label: managing partner
+    book: watchmakers-wager
+    gloss: The person who runs an investment firm day to day. At Prescott Capital that is Reed, and the board can vote to remove him.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
