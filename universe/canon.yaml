@@ -29,6 +29,204 @@ universes:
   nyc_prescott:
     books: [first_mover]
     status: active
+    # Character-and-setting bible (from Gemini's seed looks, filled in setup 2026-12-13).
+    # The prose never lists traits: one detail at a time, in the narrator's voice, when a scene calls for it.
+    characters:
+      Claire_Donovan:
+        names: [Claire, Donovan, "Ms. Donovan", Claire Donovan]
+        role: "heroine, narrator (odd chapters) in first_mover"
+        age: {first_mover: 30}
+        eyes: "dark hazel"
+        also_ok: {eyes: [hazel, green-brown], hair: [brown]}
+        hair: "chestnut bob, tucked behind one ear"
+        height: "5'6\"; Reed has eight inches on her"
+        build: "lean, poised"
+        marks: ["faint ink smudge, often near the right thumb (her notebooks)"]
+        voice: "quick, low and dry; goes flat and very polite when angry"
+        hands: "short unpainted nails, ink on the right side of the hand"
+        signature: ["sharp blazers over worn crewnecks", "hand-dated paper sketchbooks"]
+        family: "father Frank Donovan runs a diner in Queens; mother Ellen teaches high-school art"
+        never: ["glasses", "high heels at the loft", "cries in front of rivals", "codes on the page or lectures about code"]
+      Reed_Prescott:
+        names: [Reed, Prescott, "Mr. Prescott", Reed Prescott]
+        role: "hero, narrator (even chapters and epilogue) in first_mover"
+        age: {first_mover: 38}
+        eyes: "cool slate gray"
+        also_ok: {eyes: [gray, grey, slate]}
+        hair: "dark brown, neatly cut"
+        height: "6'2\""
+        build: "broad-shouldered, runner's frame"
+        marks: ["thin scar above the left collarbone, seen only when his collar is open"]
+        voice: "low, even, never raised; gets quieter when angry"
+        hands: "large, still; no rings; plain steel watch"
+        signature: ["charcoal bespoke suits, collar unbuttoned after dark", "black diner coffee", "heavy cream business cards"]
+        never: ["smirks", "raises his voice", "whines or self-pities", "flirts with anyone but Claire", "smokes"]
+      Jenna_Miller:
+        names: [Jenna, Miller]
+        role: "Kestrel co-founder, Claire's best friend"
+        age: {first_mover: 31}
+        eyes: "warm brown"
+        hair: "shoulder-length dark waves"
+        height: "5'4\""
+        build: "athletic"
+        marks: []
+        voice: "warm, fast, laughs easily"
+        signature: ["oversized cardigans", "twin iced coffees, one for Claire"]
+        never: ["betrays Claire", "romance subplot that pulls focus"]
+      Hannah_Prescott:
+        names: [Hannah, "Hannah Prescott"]
+        role: "Reed's younger sister"
+        age: {first_mover: 32}
+        eyes: "blue-gray"
+        hair: "honey blonde"
+        height: "5'8\""
+        build: "slender"
+        marks: []
+        voice: "dry, amused, teases Reed"
+        signature: ["effortless silk blouses", "dry smiles"]
+        never: ["sides with Warren"]
+      Diana_Prescott:
+        names: [Diana, "Mrs. Prescott", Grandmother]
+        role: "Prescott matriarch, swing vote on the board"
+        age: {first_mover: 74}
+        eyes: "sharp steel gray"
+        also_ok: {eyes: [gray, grey], hair: [white]}
+        hair: "silver chignon"
+        height: "5'5\""
+        build: "trim, very upright"
+        marks: []
+        voice: "clipped, precise, rarely raised"
+        signature: ["single strand of pearls", "silver tea service"]
+        never: ["frail", "a cane", "sentimental speeches"]
+      Warren_Prescott:
+        names: [Warren, "Warren Prescott"]
+        role: "Reed's older brother, antagonist"
+        age: {first_mover: 41}
+        eyes: "pale gray"
+        also_ok: {eyes: [gray, grey]}
+        hair: "slicked light brown"
+        height: "6'0\""
+        build: "softening executive"
+        marks: []
+        voice: "smooth, friendly on the surface"
+        signature: ["flashy gold cufflinks"]
+        never: ["physical violence"]
+      Derek_Hale:
+        names: [Derek, Hale, "Derek Hale"]
+        role: "Claire's ex-fiance and former co-founder; Mirage CEO"
+        age: {first_mover: 33}
+        eyes: "bright hazel"
+        hair: "styled dark blond"
+        also_ok: {hair: [blond, blonde]}
+        height: "5'11\""
+        build: "gym-polished"
+        marks: []
+        voice: "warm, practiced charm; gets loud when cornered"
+        signature: ["open-collar designer shirts"]
+        never: ["sympathetic POV", "physical threat to Claire"]
+      Scott_Brennan:
+        names: [Scott, Brennan, "Scott Brennan"]
+        role: "Head of Production, Meridian Studios"
+        age: {first_mover: 48}
+        eyes: "tired dark brown"
+        also_ok: {eyes: [brown], hair: [gray, grey]}
+        hair: "salt-and-pepper crew cut"
+        height: "5'10\""
+        build: "stocky"
+        marks: []
+        voice: "blunt, few words"
+        signature: ["rumpled navy jacket", "blunt stares"]
+        never: ["flatters anyone"]
+      Paul_Dawson:
+        names: [Paul, Dawson]
+        role: "Reed's head of operations and security"
+        age: {first_mover: 44}
+        eyes: "watchful dark brown"
+        also_ok: {eyes: [brown], hair: [gray, grey, dark]}
+        hair: "short, gray-flecked"
+        height: "6'0\""
+        build: "solid"
+        marks: []
+        voice: "deadpan, quiet"
+        signature: ["plain dark suits", "quiet efficiency"]
+        never: ["chatty", "gun on the page"]
+      Omar_Haddad:
+        names: [Omar, Haddad]
+        role: "Kestrel's lead engineer"
+        age: {first_mover: 26}
+        eyes: "brown"
+        hair: "black, always slightly in need of a cut"
+        height: "5'9\""
+        build: "lanky"
+        marks: []
+        voice: "soft, apologetic when tired, funny when rested"
+        signature: ["hoodie", "headphones around his neck"]
+        never: ["blamed by Claire in public"]
+
+    places:
+      kestrel_soho_loft:
+        names: ["the loft", "Kestrel's loft", "the office"]
+        where: "fourth floor, SoHo; freight elevator that sticks"
+        layout: "freight elevator -> open floor of six desks -> Claire's corner desk by the window -> glass whiteboard wall -> tiny kitchen nook"
+        fixed_objects: ["glass whiteboard covered in Claire's layouts", "dented espresso machine", "big demo monitor on a rolling stand"]
+        light: "tall dusty windows; fluorescent strips at night"
+        smell: "burnt espresso, warm electronics, takeout"
+        sound: "radiator knock, fans, Canal Street traffic below"
+        never: ["a receptionist", "a view of the river"]
+      claire_soho_apartment:
+        names: ["my apartment", "her place", "the walk-up"]
+        where: "small one-bedroom fifth-floor walk-up, SoHo"
+        layout: "door -> galley kitchen -> living room with a two-seat sofa and a drafting table by the window -> bedroom"
+        fixed_objects: ["clanking cast-iron radiators", "takeout menus on the fridge", "stack of dated notebooks on the drafting table"]
+        light: "one window to the fire escape; a cheap gooseneck lamp"
+        smell: "radiator dust, lo mein, pencil shavings"
+        sound: "radiators clanking, neighbor's TV through the wall"
+        never: ["a doorman", "an elevator"]
+      prescott_midtown_offices:
+        names: ["Prescott Capital", "the office", "Reed's office"]
+        where: "high floor of a Midtown tower over Park Avenue"
+        layout: "elevator -> glass doors -> reception -> long hall -> Reed's corner office; the partners' boardroom at the far end"
+        fixed_objects: ["walnut walls and desks", "the boardroom's long walnut table", "Reed's bare desk"]
+        light: "floor-to-ceiling glass, cold daylight"
+        smell: "cold air, coffee, carpet"
+        sound: "hush; thick carpet swallows footsteps"
+        never: ["clutter on Reed's desk", "family photos in Reed's office"]
+      reed_tribeca_penthouse:
+        names: ["the penthouse", "Reed's place", "my apartment"]
+        where: "top floor, Tribeca, river side"
+        layout: "private elevator -> wide open living room -> dark oak bar -> kitchen with cast-iron pans -> terrace over the Hudson"
+        fixed_objects: ["vinyl turntable and a wall of jazz records", "dark oak bar", "cast-iron skillet on the stove"]
+        light: "river light by day; low lamps at night"
+        smell: "coffee, cedar, seared steak"
+        sound: "old jazz on vinyl, the river traffic far below"
+        never: ["a TV on in the background", "staff living in"]
+      prescott_hamptons_estate:
+        names: ["the Hamptons house", "the estate", "Southampton"]
+        where: "shingled oceanfront estate, Southampton"
+        layout: "gravel drive -> front hall -> long living room -> French doors -> stone terrace -> lawn down to the dunes; balcony suite upstairs facing the water"
+        fixed_objects: ["stone terrace with a low wall", "white lawn chairs", "balcony suite over the water"]
+        light: "bright salt light by day; lanterns on the terrace at night"
+        smell: "salt air, cut grass"
+        sound: "surf, wind in the dune grass, glasses on stone"
+        never: ["a pool scene", "a boat"]
+      diana_ues_townhome:
+        names: ["Diana's townhouse", "the townhouse", "East Seventies"]
+        where: "limestone townhome, Upper East Side"
+        layout: "front steps -> hall -> front parlor where she pours tea -> study"
+        fixed_objects: ["silver tea service", "framed family portraits", "upright chairs"]
+        light: "tall windows, afternoon light through sheer curtains"
+        smell: "black tea, beeswax polish"
+        sound: "a mantel clock, traffic muffled by the stone"
+        never: ["a portrait of Warren in the center"]
+      showcase_venue:
+        names: ["the gallery", "the Chelsea hall", "the showcase"]
+        where: "industrial-chic gallery hall, Chelsea"
+        layout: "street doors -> lobby -> main hall with a towering screen and stage -> velvet-draped wings either side -> backstage corridor"
+        fixed_objects: ["towering main screen", "dim velvet-draped wings", "rows of folding chairs"]
+        light: "dark hall, the screen's glow, stage spots"
+        smell: "dust, warm projector, cold brew"
+        sound: "crowd murmur, mic feedback, applause"
+        never: ["a window", "daylight inside"]
 
 # --------------------------------------------------------------------------
 # Book: The Watchmaker's Wager
@@ -212,7 +410,7 @@ first_mover:
   narrators: {odd: Claire, even: Reed}
 
   characters:
-    claire_bennett: {age: 30, role: "Founder and CEO of Kestrel, a visual AI tool for film studios", pov: odd_chapters, status: locked}
+    claire_donovan: {age: 30, role: "Founder and CEO of Kestrel, a visual AI tool for film studios", pov: odd_chapters, status: locked}
     reed_prescott: {age: 38, role: "Managing Partner, Prescott Capital", pov: even_chapters_and_epilogue, status: locked}
     jenna_miller: {age: 31, role: "Kestrel co-founder; Claire's best friend", status: locked}
     hannah_prescott: {age: 32, role: "Reed's younger sister", status: locked}
@@ -223,8 +421,8 @@ first_mover:
     scott_brennan: {age: 48, role: "Head of Production, Meridian Studios; Kestrel's anchor buyer", status: locked}
     # Minor roles named in setup (proposed; rename freely before Ch.1):
     omar_haddad: {age: 26, role: "Kestrel's lead engineer (the exhausted engineer Claire shields in Ch.3)"}
-    frank_bennett: {role: "Claire's father; owns a diner in Queens"}
-    ellen_bennett: {role: "Claire's mother; high-school art teacher"}
+    frank_donovan: {role: "Claire's father; owns a diner in Queens"}
+    ellen_donovan: {role: "Claire's mother; high-school art teacher"}
     lena_ross: {role: "tech reporter who covers the Mirage trailer and the smear"}
 
   entities:
@@ -236,7 +434,7 @@ first_mover:
     shell_llc: {name: "Gowanus Ridge LLC (fictional)", role: "Warren's shell company that paid the Brooklyn shop"}
 
   props:
-    dated_sketchbooks: {owner: claire_bennett, key_fact: "Claire's hand-dated early concept notebooks proving Kestrel's workflow predates Mirage"}
+    dated_sketchbooks: {owner: claire_donovan, key_fact: "Claire's hand-dated early concept notebooks proving Kestrel's workflow predates Mirage"}
     reed_business_card: {owner: reed_prescott, key_fact: "Heavy cream card with Reed's private cell number, left on Claire's desk in Ch.1"}
     meridian_pilot_letter: {owner: scott_brennan, key_fact: "One-page Meridian pilot letter kept ready after Ch.14 and signed backstage in Ch.32"}
     shell_llc_ledger: {owner: warren_prescott, key_fact: "Unredacted Mirage vendor ledger inside Warren's Ch.22 board packet linking his shell LLC to the Brooklyn shop"}
@@ -297,7 +495,7 @@ name_registry:
   Bastien: watchmakers_wager
   Sabine: watchmakers_wager
   # first_mover
-  Claire: first_mover (Claire Bennett)
+  Claire: first_mover (Claire Donovan)
   Reed: first_mover (Reed Prescott)
   Jenna: first_mover (Jenna Miller)
   Hannah: first_mover (Hannah Prescott)
@@ -307,6 +505,6 @@ name_registry:
   Derek: first_mover (Derek Hale)
   Scott: first_mover (Scott Brennan)
   Omar: first_mover (Omar Haddad)
-  Frank: first_mover (Frank Bennett)
-  Ellen: first_mover (Ellen Bennett)
+  Frank: first_mover (Frank Donovan)
+  Ellen: first_mover (Ellen Donovan)
   Lena: first_mover (Lena Ross)
