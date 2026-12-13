@@ -38,8 +38,8 @@ universes:
         age: {first_mover: 30}
         eyes: "dark hazel"
         also_ok: {eyes: [hazel, green-brown], hair: [brown]}
-        hair: "chestnut bob, tucked behind one ear"
-        height: "5'6\"; Reed has eight inches on her"
+        hair: "chestnut, long, past her shoulder blades; loose or in a low knot at work, a strand tucked behind one ear"
+        height: "5'4\"; Reed has ten inches on her"
         build: "lean, poised"
         marks: ["faint ink smudge, often near the right thumb (her notebooks)"]
         voice: "quick, low and dry; goes flat and very polite when angry"
@@ -67,7 +67,7 @@ universes:
         age: {first_mover: 31}
         eyes: "warm brown"
         hair: "shoulder-length dark waves"
-        height: "5'4\""
+        height: "5'6\""
         build: "athletic"
         marks: []
         voice: "warm, fast, laughs easily"
