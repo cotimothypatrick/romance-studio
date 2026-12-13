@@ -57,7 +57,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
   4. Too much, too little or just right: banter, description, heat?
 
 ## 7. Draft Parts 1–3
-- One thread per 6 chapters, on Sonnet. Per chapter: packet → Opus drafter (self-lints) → Sonnet checker (continuity, next two beats) → Haiku state-keeper (state file, glossary entries) → `scan_repeats.py` → commit + save point.
+- One thread per 6 chapters, on Sonnet. Per chapter (drafter writes one scene per Write, ~800 words, checks `dlg.py --min-words 700` after each, assembles, then one seam-smoothing pass; beats carry 6-8 `Spoken:` exchanges each, because the beats set the chapter length): packet → Opus drafter (self-lints) → Sonnet checker (continuity, next two beats) → Haiku state-keeper (state file, glossary entries) → `scan_repeats.py` → commit + save point.
 - Each Part stop runs the structural audit, a readability read, the blind POV test and a measured usage log, and merges to main.
 - **T:** say "go" (or tap) at Ch.12, Ch.24 and the end. If you can, send the reader a Part's reader page at each stop; her notes then fix the next Part's beats instead of finished prose.
 
