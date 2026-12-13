@@ -4,7 +4,7 @@ The starter kit for every new book. Follow the steps in order; each ends at a ga
 
 T's short version: `GUIDE.md`. When Gemini writes the premise and outline, start with `gemini-prompt.md` and `python tools/intake_gemini.py <reply> <slug>` (zero tokens); it fills steps 1, 2 (seed) and 4 (original outline), so those steps become checks. It also writes `books/<slug>/06-banter-images.yaml` (banter bank and per-place image palette) and checks that every chapter carries a 3-4 scene `scene_list`.
 
-Kit files in this folder: `GUIDE.md`, `gemini-prompt.md`, `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`, plus the intake's `06-banter-images.yaml`.
+Kit files in this folder: `GUIDE.md`, `bans.yaml` (studio-wide ban list), `gemini-prompt.md`, `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`, plus the intake's `06-banter-images.yaml`.
 Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (Opus; drafts, lints, fixes its own flagged lines), `chapter-checker` (Sonnet; continuity check) and `state-keeper` (Haiku; next state file + glossary entries). Books already mid-draft may keep `chapter-checker` writing the state file as before.
 
 ## 1. Premise and lead profiles
@@ -37,6 +37,14 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
   `pattern` names the choreography and shape in a few snake_case words. Two scenes of one type sharing 3 elements fail the gate, so plan intimate scenes, ambushes and boundary arguments to differ on purpose. Scene types and caps: `SCENE_CAPS` in `tools/check_outline.py`.
 - **Motive and setup pass (Sonnet, one call, outline + premise only):** for every major choice a lead makes (stakes money, lies, forgives, leaves), name the earlier chapter that shows the reason on the page. Any choice with no setup gets a seed added to an earlier block. (Book 1: Henri staking his family's majority in Ch.2 had no on-page reason; the reader caught it after the book was finished, and fixing it took three revision rounds.)
 - **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md` → PASS, with every WARN either fixed or noted in the changelog, and the motive pass has no open item.
+
+## 3b. Ban list (studio-wide, from `bans.yaml`)
+- Source of truth: `studio/new-book/bans.yaml` (props, cliché gestures, dialogue templates, structural tics, banned names/companies, plot and backstory bans). Found by Gemini's scan of all four books; each book then adds its own.
+- Create `books/<slug>/bans.on` (empty file) to switch it on for the book. Then three layers run without further effort:
+  1. **Prevent:** `build_packet.py` puts the compact NEVER LIST (each group paired with an "Instead" line) in every drafting packet, next to the place palettes and the narrator's banter, which are the positive alternatives.
+  2. **Backstop:** `mk.py` adds `--bans` to the drafter's lint call. `lint_prose.py --bans` fails any hard ban (`hard:`), any soft tic over its cap (`caps:`, normally 1 per chapter and 2 per book) and the two structural checks (`special:`: one-word last line, exact clock time in the opening).
+  3. **Intake:** `intake_gemini.py --prompt` fills the Gemini prompt with the banned first names, surnames, companies and the plot/backstory bans (`plot_bans:`); the reply is rejected if it reuses a banned surname, company or prop image.
+- Why caps for the soft phrases: "says nothing" or "goes still" is normal English once or twice; the fingerprint is eight a book. Banning them outright makes the drafter invent a new tic.
 
 ## 4b. Banter bank and image palette (from Gemini, free)
 - `books/<slug>/06-banter-images.yaml`: running jokes, pet phrases and 10-15 sample lines per lead; 5-6 details and an `avoid` note per place. Intake validates the counts and rejects `radiator`/`boiler`.
@@ -72,6 +80,13 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 ## After Ch.1
 After the Ch.1 pilot also run `python tools/scan_repeats.py --cross-book` (motif words shared with earlier books' opening chapters; reader feedback on three books flagged radiators). The lint caps `radiator`/`boiler` studio-wide.
 Same pipeline per chapter, plus `python tools/scan_repeats.py books/<slug>/chapters` after each lock. **Readability gate per chapter (before lock):** `python tools/readability.py books/<slug>/chapters/chNN.md --page /tmp/wk/skim/chNN.txt` (zero tokens: long sentences, jargon, stacked terms, stray numbers; fix flagged lines), then the `phone-skimmer` agent (Haiku) reads that one page from `tools/pipeline/skim_prompt.txt`; SCORE under 4 or any LOST item means fix and re-run. Stop at each Part end (Ch.12, Ch.24, final chapter + epilogue): structural audit, scene-variety re-check (update `scenes.pattern` lines to what was actually drafted, log it in the changelog, rerun the gate), POV blind test, a readability read in the audit (where would the reader drift? which passages need full focus?), measured thread usage logged, merge to main, and wait for T's go.
+
+## Tic watch, every 4 chapters (with the voice test)
+New tics replace the banned ones, so the list is a running ledger, not a one-time scan.
+1. After Ch.4, 8, 12, ... run `python tools/tic_watch.py books/<slug>/chapters` (zero tokens). It lists phrases repeated in 3+ chapters of this book, phrases shared with the other books, and the caps already used.
+2. The checker (Sonnet) reads that report only, picks the real tics (not ordinary English) and sends T a short list: phrase, where it repeats, proposed `cap` or `hard`.
+3. **Only with T's yes**: `python tools/tic_watch.py --add cap|hard <id> '<regex>'`, add one line to `packet_never` in `bans.yaml`, and commit it alone. The next packet and lint pick it up; locked chapters stay as they are. Phrases that recur in the next chapters' beats go in as Avoid items too.
+4. At each Part end, report how many tics were added and which gate caught them first (packet, lint, or tic watch). Tics added during a book go into `studio/new-book/bans.yaml` itself, so the next book inherits them.
 
 ## Added after Book 2 Part 3 (approved)
 - Per book: write `props.txt` (word and per-chapter cap, e.g. `cufflinks 3`) and `formal.txt` (`Name|tag-regex` for the lead who speaks without contractions); the checker runs `check_props.py` each chapter.

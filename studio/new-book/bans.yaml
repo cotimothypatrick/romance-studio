@@ -1,0 +1,106 @@
+# Studio-wide ban list (source of truth). Built from Gemini's scan of all four books (T, Dec 2026).
+# New books opt in by creating `books/<slug>/bans.on` (empty file). Then:
+#   - tools/pipeline/build_packet.py adds `packet_never` below to every drafting packet (prevention);
+#   - studio/lint_prose.py --bans checks `hard`, `caps` and `special` (backstop, zero tokens);
+#   - tools/intake_gemini.py --prompt fills the Gemini prompt from `names` and `plot_bans`, and rejects
+#     replies that reuse a banned name, company or prop image.
+# Additions come from tools/tic_watch.py and need T's yes (see checklist, "Every 4 chapters").
+# Regex notes: \x27 is an apostrophe; flags are case-insensitive; narration_only skips lines that start with a quote mark.
+
+packet_never: |-
+  PROPS AND SET: no radiators, pipes, heaters or steam that knock, bang, hiss or rattle; no canes or walking sticks; no wheezing or coughing; no espresso-machine trouble; no office ferns, betting whiteboards, or fridges holding only sparkling water and limes; no cedar scent; no pearls; no gold cufflinks catching light; no pocketed dress as a character beat. Instead: take details from this chapter's place palette.
+  GESTURES: no capping, chewing or sharpening pens; no coat or jacket draped on shoulders; no straightening a collar or tie; no ink, dust or paint smudges on skin; no quarter-turning a glass or cup; no squaring objects to a desk edge; no counting exits, seconds or blocks; no "low knot" or tucking a strand behind an ear; no plain steel or heirloom watch; no door "a hand's width" open. Instead: give the hands a job the scene needs (cooking, carrying, texting, pouring, fixing), in the narrator's own domain.
+  STRUCTURE: no "Not X. Y." contrast pairs; open with weekday and part of day, never a clock time; late nights are not "two in the morning"; end the chapter on an image or a spoken line, never a one-word sentence ("Kept." "Done."); no ledger, column or clause metaphors for the relationship; no server-log or timestamp reveals; no "of a man who has..."; no "the way someone..." similes; no millimetre-exact measurements.
+  DIALOGUE: never "I'll handle it", "Those aren't the same thing", "For the record", "You're impossible", "I'm not asking, I'm informing", "Is that a X or a Y?", the "Did you eat?" / "That's not a meal" loop, or a speech about not shrinking. Instead: use this narrator's pet phrases and sample lines.
+  RATIONED (max 1 per chapter, 2 per book): corner of the mouth, breath out through the nose, behind the ribs, throat works, for a long moment, goes still, says nothing, doesn't move, small sound, very quietly, half a beat. Instead: show the reaction as an action or a line.
+
+# ---- HARD BANS: any hit fails the chapter ------------------------------------------------
+hard:
+  # 1. props and set dressing (images: true = also rejected in 06-banter-images.yaml and the outline)
+  - {id: radiator_noise, images: true, pattern: '\b(?:radiators?|boilers?|steam pipes?|space heaters?|heating pipes?)\b'}
+  - {id: pipe_knock_hiss, images: true, pattern: '\b(?:pipes?|vents?|heater|heating|steam)\W+(?:\w+\W+){0,3}(?:knock\w*|bang\w*|hiss\w*|rattl\w*|clank\w*|clunk\w*)'}
+  - {id: cane, images: true, pattern: '\b(?:canes?|walking sticks?)\b'}
+  - {id: wheeze, images: true, pattern: '\bwheez\w*'}
+  - {id: espresso_trouble, images: true, pattern: '(?:broken|dead|busted|jammed|out of order|temperamental)\W+(?:\w+\W+){0,2}espresso|espresso machine\W+(?:\w+\W+){0,5}(?:broken|dead|jammed|gurgl\w*|sputter\w*|wheez\w*|hiss\w*|died)'}
+  - {id: dress_pockets, images: true, pattern: 'dress(?:es)? (?:with|has|had|have) pockets|pockets? (?:on|in) (?:her|the|a|my) (?:\w+ )?(?:dress|skirt)'}
+  - {id: pearls, images: true, pattern: '\bpearls?\b'}
+  - {id: cufflinks_light, images: true, pattern: 'gold cufflinks?|cufflinks?\W+(?:\w+\W+){0,4}(?:catch\w*|caught|glint\w*|gleam\w*|flash\w*)'}
+  - {id: office_fern, images: true, pattern: '\bferns?\b'}
+  - {id: betting_whiteboard, images: true, pattern: 'whiteboard\W+(?:\w+\W+){0,6}(?:bet\w*|pool|odds)|(?:betting|bet|pool|odds)\W+(?:\w+\W+){0,6}whiteboard'}
+  - {id: empty_fridge, images: true, pattern: 'fridge\W+(?:\w+\W+){0,10}(?:sparkling water|limes?|lemons?)'}
+  - {id: cedar, images: true, pattern: '\bcedar\w*'}
+  # 2. cliche usages of normal objects
+  - {id: heirloom_watch, images: true, pattern: '\b(?:plain|brushed(?:-steel)?|steel|vintage|mechanical|heirloom|antique)\s+(?:\w+\s+){0,2}watch(?:es)?\b'}
+  - {id: coat_on_shoulders, pattern: '(?:drap\w+|settl\w+|slip\w+|lay\w*|laid|put|puts|plac\w+|wrap\w*|wrapped)\s+(?:\w+\s+){0,4}(?:coat|jacket|overcoat|blazer)\s+(?:\w+\s+){0,2}(?:over|around|across|on)\s+(?:my|her|his)\s+shoulders?|(?:coat|jacket|overcoat|blazer)\W+(?:\w+\W+){0,3}(?:over|around|across) (?:my|her|his) shoulders'}
+  - {id: pen_fidget, pattern: '(?:caps?|capped|capping|uncaps?|uncapped|uncapping|chews?|chewed|chewing|sharpens?|sharpened|sharpening)\s+(?:\w+\s+){0,2}(?:pen|pencil)\b|(?:pen|pencil)\W+(?:\w+\W+){0,3}behind (?:his|her|my) ear'}
+  - {id: low_knot, pattern: '\blow knot\b|(?:tucks?|tucked|tucking)\s+(?:a|the|one)\s+(?:loose\s+)?(?:strand|lock|wisp|piece)\s+(?:of hair\s+)?behind\s+(?:her|his|my)\s+ear'}
+  - {id: door_hands_width, pattern: 'hand(?:\x27|’)?s[- ](?:width|breadth)'}
+  - {id: freight_walkup, pattern: 'freight elevator|walk-?ups?\b|\b(?:four|five|4|5)[- ]flights?\b'}
+  - {id: locked_drawer_notebook, pattern: 'locked\s+(?:\w+\s+){0,2}drawers?|bottom drawers?|black notebooks?|recipe tins?'}
+  - {id: work_smudge, pattern: '\b(?:ink|dust|paint|flour|chalk|graphite|charcoal|grease|clay|plaster)\s+(?:\w+\s+){0,2}(?:on|along|across|at)\s+(?:his|her|my|the|a)\s+(?:\w+\s+){0,2}(?:hands?|fingers?|knuckles?|collarbone|wrists?|cheek|jaw|forearms?|thumb|temple|chin|neck)\b|smudges? of (?:ink|dust|paint|flour|chalk|graphite|charcoal|grease|clay)'}
+  - {id: straighten_collar_tie, pattern: '(?:straighten\w*|adjust\w*|fix\w*|smooth\w*)\s+(?:\w+\s+){0,1}(?:his|her|my|the)\s+(?:crooked\s+|loosened\s+)?(?:collar|tie|lapels?)\b'}
+  # 3. structural tics
+  - {id: not_x_y, narration_only: true, pattern: '(?m)(?:^|[.!?][ \t]+)Not [a-z][a-z\x27’ -]{1,35}\.[ \t]+[A-Z]'}
+  - {id: accounting_minutes, pattern: 'for the minutes\b'}
+  - {id: server_log_reveal, pattern: '\b(?:server|access|audit|system) logs?\b|\baudit trail\b|\bforensic\w*'}
+  # 4. micro-gestures that are hard-banned
+  - {id: quarter_turn, pattern: 'quarter[- ]turn'}
+  - {id: square_to_edge, pattern: 'squar(?:es|ed|ing)\s+(?:\w+\s+){1,4}(?:to|with|against|on)\s+(?:the\s+)?(?:edge|desk|corner)'}
+  - {id: counting_tic, pattern: '\bcount(?:s|ed|ing)\s+(?:the\s+|my\s+|her\s+|his\s+)?(?:exits|seconds|blocks|breaths)\b'}
+  # 5. dialogue templates
+  - {id: handled, pattern: 'it(?:\x27|’)s handled|i(?:\x27|’)ll handle it'}
+  - {id: not_the_same_thing, pattern: 'those aren(?:\x27|’)t the same thing'}
+  - {id: is_that_a_x_or_y, pattern: 'is that an? \w+ or an? \w+\?'}
+  - {id: not_asking_informing, pattern: 'i(?:\x27|’)m not asking\W+i(?:\x27|’)m informing'}
+  - {id: youre_impossible, pattern: 'you(?:\x27|’)re impossible|i(?:\x27|’)ve been told'}
+  - {id: for_the_record, pattern: 'for the record'}
+  - {id: room_goes_still, pattern: 'the room (?:goes|went) (?:still|quiet|silent)'}
+  - {id: no_shrinking, pattern: 'shrink(?:ing)?\s+(?:myself|herself|yourself|to fit|small)|make (?:myself|herself) small|(?:won|wouldn)(?:\x27|’)?t shrink'}
+  - {id: did_you_eat_loop, pattern: 'half a granola bar|that(?:\x27|’)s not a meal|did you eat\b'}
+
+# ---- CAPS: over the cap fails. Soft tics: normal English once in a while, a fingerprint at 8 a book. ----
+caps:
+  - {id: corner_of_mouth, chapter: 1, book: 2, pattern: 'corner of (?:his|her|my) mouth'}
+  - {id: breath_through_nose, chapter: 1, book: 2, pattern: '(?:breathes?|breathed|exhales?|exhaled|breath)\s+(?:\w+\s+){0,2}through (?:his|her|my) nose'}
+  - {id: ribs_sternum, chapter: 1, book: 2, pattern: '(?:behind|under|beneath) (?:my|his|her) (?:ribs|sternum)'}
+  - {id: throat_works, chapter: 1, book: 2, pattern: 'throat works'}
+  - {id: small_of_back, chapter: 1, book: 2, pattern: 'small of (?:her|my|his) back'}
+  - {id: long_moment, chapter: 1, book: 2, pattern: 'for a long (?:moment|time)|quiet for a moment'}
+  - {id: half_beat, chapter: 1, book: 2, pattern: 'half a beat|\b(?:two|three|four|five|six) full seconds\b'}
+  - {id: goes_still, chapter: 1, book: 2, pattern: '\b(?:goes|went|going|gone) still\b'}
+  - {id: says_nothing, chapter: 1, book: 2, pattern: '(?:doesn(?:\x27|’)t|didn(?:\x27|’)t) say anything|\bsays? nothing\b|\bsaid nothing\b'}
+  - {id: doesnt_move, chapter: 1, book: 2, pattern: '(?:doesn(?:\x27|’)t|didn(?:\x27|’)t) move\b'}
+  - {id: small_sound, chapter: 1, book: 2, pattern: 'small sound|very quietly'}
+  - {id: stacked_without, chapter: 1, book: 2, pattern: 'without (?:looking up|blinking|turning|answering)'}
+  - {id: cough, chapter: 1, book: 1, pattern: '\bcough(?:s|ed|ing)?\b'}
+  - {id: tuck_behind_ear, chapter: 1, book: 2, pattern: 'tuck\w*\s+(?:\w+\s+){0,4}behind (?:her|his|my) ear'}
+  - {id: bare_hiss_clank, chapter: 1, book: 2, pattern: '\b(?:hiss(?:es|ed|ing)?|clank(?:s|ed|ing)?|bang(?:s|ed|ing)? (?:on|against))\b'}
+  - {id: small_hours, chapter: 1, book: 1, pattern: '\b(?:two|three|2|3)(?::00)?\s*(?:a\.?m\.?|in the morning)'}
+  - {id: ledger_clause, chapter: 1, book: 1, pattern: '\b(?:ledgers?|clauses?)\b'}
+  - {id: timestamp, chapter: 1, book: 2, pattern: '\btimestamps?\b'}
+  - {id: of_a_man_who, chapter: 1, book: 1, pattern: '\bof an? (?:man|woman|person)\s+who\b'}
+  - {id: the_way_simile, chapter: 1, book: 2, pattern: '\bthe way (?:a|an|someone|somebody|one)\b'}
+  - {id: exact_noun, chapter: 1, book: 3, pattern: '\bthe exact\b'}
+  - {id: hyper_precise, chapter: 1, book: 1, pattern: '\b(?:a|one) millimet(?:er|re)\b|hundredths? of a millimet'}
+
+# ---- SPECIAL (coded in lint_prose.py) ----------------------------------------------------
+special:
+  one_word_ending: "last line of the chapter is a single word (Kept. Barely. Done.)"
+  clock_opener: "an exact clock time (6:40, at six, at 6 a.m.) in the first 60 words after the header"
+
+# ---- NAMES (merged with name_registry; the intake prompt and checks use these) -----------
+names:
+  surnames: [Abernathy, Ames, Ashworth, Avelar, Bennett, Brandt, Brennan, Brooks, Chen, Cho, Cole, Crane, Dawson, Delacroix, Donovan, Doyle, Fairley, Ferrand, Finch, Gerber, Hale, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Imboden, Keller, Kessler, Kim, Laurent, Lawson, Lindholm, Lowe, Lyle, Marchand, Marsh, Mendez, Mercer, Miller, Park, Patel, Pell, Penn, Prescott, Ramirez, Reed, Rochat, Ross, Shaw, Sinclair, Sterling, Vance, von Berg, Webb, Whitmore]
+  first_names: [Afonso, Agnes, Alistair, Anselm, Arthur, Bart, Bastien, Bernadette, Brenda, Brett, Camille, Catherine, Charles, Chloe, Claire, Clive, Constance, Cornelia, Daniel, David, Derek, Diana, Doris, Eddie, Édouard, Edward, Eléonore, Evelyn, Frank, Gordon, Grace, Graham, Grant, Gus, Hannah, Helena, Henri, Henry, Hollis, Howard, Hugh, Isabel, James, Jenna, Julian, Kate, Laura, Lena, Lenny, Linda, Lukas, Malik, Margaret, Marisol, Martin, Mireille, Nadia, Nora, Olivier, Omar, Owen, Paul, Paulo, Peter, Philip, Philippe, Rachel, Rafael, Ray, Reed, Richard, Rosa, Sabine, Sal, Sam, Sarah, Scott, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Viktor, Vivienne, Walter, Warren]
+  companies: [Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Atlantic Yard Pictures, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Gowanus Ridge LLC, Hargrove Capital, Kensington Global, Kestrel, Lakefront Medical Center, Laurent Group, Lémanique Assurances, Lennox Club, Madison Room, Maison Delacroix, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, Meridian Studios, Mirage, New York Chronicle, Prescott Capital, Prescott Holdings, Queens General, Sinclair Hotels, Sinclair House, TechWire, Vance Capital]
+
+# ---- PLOT, BACKSTORY, FAMILY (decided at the Gemini premise stage; too late to ban in drafting) ----
+plot_bans:
+  - 'No "dead father + iron-fisted matriarch grandmother + scheming older brother or uncle" inheritance-coup dynasty.'
+  - 'No hero who secretly fixes the heroine''s life, debts or family problems behind her back (which triggers a "you decided without asking me" blowup).'
+  - 'No heroine carrying an indebted working-class family shop (diner, dry cleaner, atelier) while working invisibly under someone else''s name or credit.'
+  - 'Do not default both leads to "parent died or walked out before age 20" trauma. Keep at least one lead''s parents alive and intact.'
+  - 'Vary the heroine''s core fear away from "autonomy under threat from a powerful man" and "refusing to shrink".'
+  - 'No wise, observant blue-collar doorman or lobby security guard who quietly clocks the romance before the leads do.'
+  - 'No boardroom climax built on a forensic timestamp or server-log reveal.'
+  - 'Give the leads different offices, homes and neighbourhoods from earlier books: no stuck freight elevator, no four-or-five-flight walk-up as a forced-proximity or class prop.'

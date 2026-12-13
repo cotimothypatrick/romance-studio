@@ -97,16 +97,47 @@ CAP_RULES: Dict[str, Dict[str, object]] = {
         "max_per_book": 2,
     },
     "dialogue_crutches": {
-        "pattern": r'(?i)"(?:For the record|Fair enough|Let me guess|Understood|Lead the way)[,.]',
+        "pattern": r'(?i)"(?:Fair enough|Let me guess|Understood|Lead the way)[,.]',
         "max_per_chapter": 1,
         "max_per_book": 5,
     },
 }
 
 
-def find_matches_with_lines(text: str, pattern: str) -> List[Tuple[int, str]]:
+BANS_PATH = os.path.join(STUDIO_DIR, "new-book", "bans.yaml")
+# Older cap rules that studio/new-book/bans.yaml replaces with stricter versions when --bans is on.
+SUPERSEDED = {"radiator_motif", "rib_sternum_emotion", "mouth_corner_smile", "throat_works", "exact_second_counts"}
+
+
+def load_bans() -> Dict[str, object]:
+    if yaml is None or not os.path.isfile(BANS_PATH):
+        sys.exit("ERROR: --bans needs PyYAML and studio/new-book/bans.yaml")
+    with open(BANS_PATH, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
+
+
+def check_special(text: str) -> List[str]:
+    """Structural checks that a regex cannot do: a one-word last line, an exact clock time in the opening."""
+    out: List[str] = []
+    lines = [l.strip() for l in text.splitlines() if l.strip() and not l.strip().startswith("#")]
+    lines = [l for l in lines if not re.fullmatch(r"[-*_ ]{3,}", l)]
+    if lines:
+        last = re.sub(r"[*_\"\u201c\u201d]", "", lines[-1]).strip()
+        if re.fullmatch(r"[A-Za-z\u00c0-\u00ff'-]+[.!]?", last):
+            out.append(f"[SPECIAL: one_word_ending] Last line is a single word: \"{last}\" (end on an image or a spoken line).")
+    opening = " ".join(lines[:4]).split()
+    head = " ".join(opening[:60])
+    m = re.search(r"\b\d{1,2}:\d{2}\b|\bat (?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d{1,2})(?:\s+o.clock|\s+(?:a|p)\.?m\.?)\b|\b\d{1,2}\s*(?:a|p)\.?m\.?\b", head, re.I)
+    if m:
+        out.append(f"[SPECIAL: clock_opener] Opening uses an exact clock time: \"{m.group(0)}\" (use weekday + part of day).")
+    return out
+
+
+def find_matches_with_lines(text: str, pattern: str, narration_only: bool = False) -> List[Tuple[int, str]]:
     matches: List[Tuple[int, str]] = []
     regex = re.compile(pattern)
+    if narration_only:  # blank out dialogue lines so "Not yet. Ask me later." in speech is not flagged
+        text = "\n".join("" if l.lstrip().startswith(("\"", "\u201c")) else l for l in text.split("\n"))
     for match in regex.finditer(text):
         line_num = text.count("\n", 0, match.start()) + 1
         matches.append((line_num, match.group(0).strip()))
@@ -240,7 +271,7 @@ def check_bible(text: str, narrator: str = "") -> List[str]:
     return failures
 
 
-def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "") -> int:
+def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "", bans: bool = False) -> int:
     if not os.path.isfile(chapter_path):
         print(f"ERROR: File not found: {chapter_path}", file=sys.stderr)
         return 2
@@ -249,16 +280,30 @@ def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "") -> i
         text = f.read()
 
     failures: List[str] = []
+    hard_bans = list(HARD_BANS)
+    cap_rules = dict(CAP_RULES)
+    narr_only = set()
+    if bans:
+        b = load_bans()
+        for e in b.get("hard") or []:
+            hard_bans.append((e["id"], "(?i)" + e["pattern"]))
+            if e.get("narration_only"):
+                narr_only.add(e["id"])
+        for k in SUPERSEDED:
+            cap_rules.pop(k, None)
+        for e in b.get("caps") or []:
+            cap_rules[e["id"]] = {"pattern": "(?i)" + e["pattern"], "max_per_chapter": e["chapter"], "max_per_book": e["book"]}
+        failures.extend(check_special(text))
 
     # 1. Check Hard Bans
-    for name, pattern in HARD_BANS:
-        hits = find_matches_with_lines(text, pattern)
+    for name, pattern in hard_bans:
+        hits = find_matches_with_lines(text, pattern, name in narr_only)
         for line_num, snippet in hits:
             failures.append(f"[HARD BAN: {name}] Line {line_num}: \"{snippet}\"")
 
     # 2. Check Per-Chapter Caps
     chapter_counts: Dict[str, int] = {}
-    for name, cfg in CAP_RULES.items():
+    for name, cfg in cap_rules.items():
         pattern = str(cfg["pattern"])
         max_ch = int(cfg["max_per_chapter"])
         hits = find_matches_with_lines(text, pattern)
@@ -282,7 +327,7 @@ def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "") -> i
         if target_abs not in [os.path.abspath(p) for p in chapter_files]:
             chapter_files.append(chapter_path)
 
-        for name, cfg in CAP_RULES.items():
+        for name, cfg in cap_rules.items():
             if chapter_counts.get(name, 0) == 0:
                 continue  # Only fail this chapter if it actually adds to the count
             pattern = str(cfg["pattern"])
@@ -319,8 +364,13 @@ def main() -> None:
         default="",
         help="This chapter's narrator (a bible name), so 'my eyes' is checked against their entry.",
     )
+    parser.add_argument(
+        "--bans",
+        action="store_true",
+        help="Also enforce studio/new-book/bans.yaml (hard bans, caps, one-word endings, clock-time openers). On for books with books/<slug>/bans.on.",
+    )
     args = parser.parse_args()
-    sys.exit(lint_chapter(args.chapter_file, args.book_dir, args.narrator))
+    sys.exit(lint_chapter(args.chapter_file, args.book_dir, args.narrator, args.bans))
 
 
 if __name__ == "__main__":

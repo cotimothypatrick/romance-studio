@@ -40,7 +40,12 @@ STUDIO RULES (format and lessons from her last book)
 - SCENES: every chapter is 3-4 scenes (the epilogue 2-4). Each scene gets its own place, what the narrator wants in it, the turn, and one key spoken exchange. Do not give a chapter one big scene and a summary.
 - DIALOGUE LIFE: the leads banter. Give them running jokes and pet phrases that return and change as they grow closer. The hero's lines stay dry and composed, not cruel.
 - IMAGES: every place that recurs gets its own small palette of 5-6 different concrete details. Never lean on one object for atmosphere (her last three books were flagged for radiators; do not use radiators or boilers at all), and never use the same object in more than two places.
-- Do NOT use these first names (already used in her other books): {USED_NAMES}
+- Do NOT use these first names (already used in her other books, or banned studio-wide): {USED_NAMES}
+- Do NOT use these surnames: {BANNED_SURNAMES}
+- Do NOT use these company, venue or media names: {BANNED_COMPANIES}
+- PLOT, BACKSTORY AND FAMILY BANS (her four books all leaned on these; give this one a different shape):
+{PLOT_BANS}
+- PROPS: the banter and image palettes never use canes, pearls, cedar, ferns, radiators or pipes that knock, wheezing or coughing, broken espresso machines, gold cufflinks catching light, or an empty fridge of sparkling water and limes. The intake script rejects them.
 
 OUTPUT FORMAT (final version only)
 

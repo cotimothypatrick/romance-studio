@@ -12,6 +12,8 @@ Per chapter N:
 5. `python tools/pipeline/lock.py N "<continuity note>" "<notes>"` commits the chapter, then logs its SHA as the save point.
 Select the book with `BOOK=<slug>` (default watchmakers-wager; settings in `books.py`). Run every script with the same BOOK, e.g. `BOOK=first-mover python tools/pipeline/build_packet.py 1`.
 
+Ban list (new books): if `books/<slug>/bans.on` exists, `build_packet.py` adds a NEVER LIST section (from `studio/new-book/bans.yaml`) and `mk.py` appends `--bans` to the drafter's lint call. Every 4 chapters run `python tools/tic_watch.py books/<slug>/chapters`.
+
 Gates inside the drafting call (zero tokens): `avoid_check.py N` fails the chapter if it contains any quoted phrase from an `**Avoid phrases:**` line in the beats (Part-wide or the chapter's own); `dlg.py` exits 1 under 50% dialogue or 2,800 words; `check_continuity.py` fails banned words (radiator/boiler), clock times running backwards in a scene, and times/distances that contradict `books/<slug>/continuity.yaml`; it prints a FACTS list the checker reuses. Beats blocks list `Spoken:` exchanges per beat; `check_outline.py --beats` fails a block without them in any beats file that uses them.
 
 Added after Part 3 (approved by T): `check_props.py N|epilogue` (per-chapter prop caps from books/<slug>/props.txt; warns on contractions in the formal lead's speech from books/<slug>/formal.txt; the checker runs it and now has Bash); mk.py handles the epilogue's avoid-check and skim paths; the drafter prompt forbids sed/python edits. Copy check_props.py to /tmp/wk with the other scripts.

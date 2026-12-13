@@ -10,8 +10,8 @@ ASSEMBLE the chapter at /home/user/romance-studio/books/{SLUG}/chapters/ch{NN}.m
 FIRST-DRAFT CHECKLIST (per T: no extra dialogue floor beyond the standard 50-65%; Ch.1's level is the target):
   [ ] Aim for about 3,000-3,200 words and a dialogue share like Ch.1 (50-56%) BEFORE you Write.
   [ ] Every scene is mostly spoken lines with one-line narrator beats between them; no summarized conversations.
-  [ ] Open with weekday, place and time in the first lines (phone reader).
-  [ ] No banned motifs: radiator, boiler. No voice-sample sentences reused.
+  [ ] Open with weekday, place and part of day in the first lines (phone reader). If the packet has a NEVER LIST, never an exact clock time ("6:40", "at six").
+  [ ] No banned motifs: radiator, boiler. If the packet has a NEVER LIST section, follow it (it is checked by the lint with --bans) and use its "Instead" lines. No voice-sample sentences reused.
   [ ] Props and tells within the caps in the chapter-log section of the packet.
   [ ] Run dlg.py and lint before replying; if either misses, fix and re-run twice (not once) before reporting.
 
@@ -28,7 +28,7 @@ Requirements:
 GLOSSARY: For every craft term or foreign word/phrase you used that is NOT in the packet's "Already registered" list, write it to /tmp/wk/packets/ch{NN}-gloss.yaml as YAML with top-level keys craft_terms and/or foreign_phrases, each entry: key: {match: '<python regex>', label: '<name>', gloss: '<1-2 plain sentences for {GLOSSFOR}>'}. Skip this file if nothing is new.
 
 LINT: Then run, in one Bash call:
-  cd /home/user/romance-studio && python /tmp/wk/merge_gloss.py {NN} && python /tmp/wk/dlg.py books/{SLUG}/chapters/ch{NN}.md && BOOK={SLUG} python /tmp/wk/check_continuity.py books/{SLUG}/chapters/ch{NN}.md && BOOK={SLUG} python /tmp/wk/avoid_check.py {N} && python studio/lint_prose.py books/{SLUG}/chapters/ch{NN}.md --book-dir books/{SLUG}/chapters
+  cd /home/user/romance-studio && python /tmp/wk/merge_gloss.py {NN} && python /tmp/wk/dlg.py books/{SLUG}/chapters/ch{NN}.md && BOOK={SLUG} python /tmp/wk/check_continuity.py books/{SLUG}/chapters/ch{NN}.md && BOOK={SLUG} python /tmp/wk/avoid_check.py {N} && python studio/lint_prose.py books/{SLUG}/chapters/ch{NN}.md --book-dir books/{SLUG}/chapters{BANS}
 dlg.py auto-fails under 50% dialogue or 2,800 words (exit 1, the chain stops): do not report until it prints DLG PASS. If any check fails, fix only what is needed (flagged lines; narrated exchanges turned into the beat's 'Spoken:' lines; banned words; an AVOID line (rewrite it in different words, never just delete the beat); a clock time or distance that contradicts the beats), then re-run. The beats block lists the spoken exchanges per beat: write each one as actual lines.
 
 Check the beats block's **Facts:** line before replying: every time, date, count and who-knows-what in your chapter must match it. Do not commit. Reply in under 80 words: final word count, lint result, glossary keys added, intimacy beat as blocked (if any), prop re-mentions / credential phrases, anything in the outline you could not fit, any invented fact later chapters must respect, and any 'not yet on page' bible trait you put on the page.

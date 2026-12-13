@@ -74,8 +74,16 @@ parts=[
  ('CANON (universe/canon.yaml, this book + name registry)', book_canon),
  ('CHAPTER LOG CAPS (used beats, props, credentials)', log),
 ]
+def never_list():
+    # New books (books/<slug>/bans.on): a compact never-list with 'Instead' lines, from studio/new-book/bans.yaml.
+    if not os.path.exists(B+'/bans.on'): return None
+    import yaml
+    d=yaml.safe_load(open(R+'/studio/new-book/bans.yaml',encoding='utf-8'))
+    return d['packet_never'].strip()+'\n(Checked after drafting by the lint; a hit fails the chapter. Banter and the place palette are your alternatives.)'
 bi=banter_images(n)
 if bi: parts.insert(-3,('BANTER BANK AND IMAGE PALETTE (optional seasoning from the outline stage; the beats and voice card win)',bi))
+nv=never_list()
+if nv: parts.insert(-3,('NEVER LIST (studio-wide bans, with what to do instead)',nv))
 # XML-tagged sections: Claude separates instructions from story data more reliably this way.
 out='\n\n'.join('<section name="%s">\n%s\n</section>'%(h,t) for h,t in parts)
 os.makedirs('/tmp/wk/packets',exist_ok=True)
