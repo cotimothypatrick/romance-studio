@@ -1,0 +1,5 @@
+# Zero-token facts for tools/pipeline/check_continuity.py (per-book; add a fact when canon fixes a time or distance)
+banned: [radiator, boiler]
+facts:
+  - {name: warren_vendor_lock, when: 'lock(ed)? .*(invoice|folder|Mirage)|9:52', allow_times: ['9:52'], allow_dist: null}
+distances: {}

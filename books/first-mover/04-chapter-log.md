@@ -3,6 +3,7 @@
 One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gate reads only the last entry plus the lists below.
 
 ## used_intimacy_beats
+<!-- Part 2 used: Ch.24 none (no touch); Ch.23 none (no touch); Ch.22 none (no touch); Ch.21 noodle fed off chopsticks; Ch.20 sheet tent, cold feet on shins, sleeve over bandage, scar tap, fade (morning, playful); Ch.19 chin on top of her head at stove; Ch.14 shoulder against shoulder in elevator; Ch.15 hand in arm, coat over shoulders; Ch.16 lapel grab, kiss, jacket to floor, cufflink, zipper, fade at bedroom door (first intimate scene); Ch.17 ankles hooked on stools. Ch.20 must differ from Ch.16. -->
 <!-- one line per physical beat, with chapter. Planned in Part 1: Ch.6 hand at small of back (USED, Ch.6); Ch.7 handshake (USED, Ch.7); Ch.9 marker taken from hand (USED, Ch.9); Ch.11 thumb over knuckles, hand rising to jaw (USED, Ch.11). Mark (USED) once drafted. -->
 
 ## prop_mentions  (full description once, then max 2 more)
@@ -14,8 +15,8 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## credential_mentions  (max 2 after intro)
 | phrase | chapters |
 |---|---|
-| Claire tell: caps and uncaps the pen (max 3) | Ch.7 (1) |
-| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1), Ch.8 (2) |
+| Claire tell: caps and uncaps the pen (max 3) | Ch.7 (1), Ch.23 (1) |
+| Reed tell: turns his watch a quarter turn (max 3) | Ch.2 (1), Ch.8 (2); none in Part 2, keep the last for Part 3 |
 | Reed's rule: back the product, never the pitch | Ch.2 (intro), Ch.4, Ch.8 (cap reached) |
 
 ## locked_chapters
@@ -40,3 +41,23 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Scene variety Ch.7-12: Hamptons guest room, Prescott boardroom, SoHo loft, restaurant, Tribeca kitchen, Central Park and car. No repeats; outline patterns unchanged.
 - scan_repeats: load max 4.7 (Ch.2), none over cap. "looks at me for a long" 6x and "like a man" 6x flagged TRIM for later beats Avoid lists.
 - Measured usage, Ch.7-12 helper agents only: about 620k tokens (drafters ~330k, checkers ~240k, blind test 40k). Thread-level tokens are not exposed to this thread, so they are not recorded.
+| 13 | 2,814 | c6d7abb | PASS | PASS (checker could not run script; script PASS) | 2,820 words, 59% dialogue. No touch. Lock revealed by Diana. Black sketchbook 2 of 2 used. Invented: Diana's analysts, hall payment plan. |
+| 14 | 2,831 | 33a664f | PASS | PASS after 1 line fix | 2,828 words, 59% dialogue. Touch: shoulder against shoulder in elevator (USED). Invented: Brennan's scotch after Reed's vendor tip. |
+| 15 | 2,837 | 8ab8297 | PASS | PASS after 5 line fixes | Public defense 2 of 2 (cap). Touch: hand in his arm; his coat over her shoulders. Invented: Gordon Ames; Frank's laminated A grade. |
+| 16 | 2,824 | 0d302f8 | PASS | PASS after 1 line fix | First intimate scene (Level 2.5): lapel grab, kiss, jacket to floor, cufflink laugh, zipper at record wall, fade at bedroom door (USED). Answers Ch.10 'who died'. Scar seen once. |
+| 17 | 3,005 | 34b2b05 | PASS | PASS after 1 line fix | 52% dialogue. Touch: ankles hooked on stools (USED). Invented: LIC camera-rental and Varick color-grading sponsors; Reed tells Hannah; scar story owed. |
+| 18 | 2,884 | b1d4412 | PASS | PASS after 4 line fixes | 56% dialogue. No touch beat. Warren at reservoir, gives nothing on Brooklyn/lock. Invented: board question draft. |
+| 19 | 2,822 | d5e85a3 | PASS | PASS (checker no shell; scripts PASS) | 58% dialogue. Touch: chin on her head at the stove (USED). Invented: Reed learned steak from Hamptons cook; Frank's Saturday meatloaf; a woman board member called Hannah. |
+| 20 | 3,064 | 7b8c450 | PASS | PASS after 1 line fix | 50% dialogue. Intimate scene 2 (morning, USED). Invented: Reed sent car home; trailer was announced for Sun 25 Oct (moved up a week); Hannah has a dog. |
+| 21 | 2,876 | 431b528 | PASS | PASS after 2 line fixes | 59% dialogue. Touch: noodle off chopsticks (USED). Glossary: pre-rendered. Invented: Frank's mop Gary; trailer proof kept secret until Thursday. |
+| 22 | 2,849 | 8ec5220 | PASS | PASS after 2 line fixes | 52% dialogue. No touch. Glossary: managing_partner, vendor_ledger. Invented: Lena story runs 4 p.m.; five signatures on notice; courier 9:40; Claire offers to wait in lobby Friday. |
+| 23 | 3,007 | c2ab5d3 | PASS | PASS (checker fix declined: Claire wrote the original email, only the doctored version is new to her) | 51% dialogue. No touch. Pen tell 2 of 3. Trial prompt: first draft 2,554 words / 49%. Invented: real email said lease files / make the kitchen look like mine; nine guests confirmed. |
+| 24 | 2,897 | 827f061 | PASS | PASS after 4 line fixes | 51% dialogue. No touch. Glossary: llc, retainer. Gowanus Ridge LLC named; Paul keeps lawyer and locked copies. Corner market, not takeout. Part 2 ends. |
+
+## Part 2 end (Ch.13-24): audit
+- Blind test (Haiku, Ch.19-24 mid-chapter excerpts, names masked): 6/6 correct on narrator, but weak on Reed's chapters. Ch.20 confidence 2; Ch.24 confidence 1 (a guess, excerpt had no running/jazz/weather image). Ch.19, 21, 22, 23: 4-5. Haiku swapped the labels of its Ch.22 and Ch.23 lines in its report; the decisive phrases ("trio", "dad's diner") show both read correctly.
+- Scene variety Ch.19-24: walk-up kitchen, her bedroom, SoHo loft, Prescott boardroom + corner office, loft again (Ch.23, second loft chapter after Ch.21, but an afternoon of phone calls and a window, not a work session), Prescott hall + Paul's office + corner market. Ch.22 and Ch.24 share the Prescott building (planned; boardroom/office vs hall/Paul's office). No outline change.
+- scan_repeats: no load over cap. TRIM flags now at 8x: "looks at me for a long", "like a man", "okay she says", "doesn't say anything", "that's the whole", "it's the only", "neither of us". Put as Avoid items in Part 3 beats.
+- Intimacy: Ch.16 and Ch.20 both on page, blocking differs (entryway vs daylight bed).
+- Measured usage, Ch.19-24 helper agents only: drafters about 305k tokens, checkers about 240k, blind test about 39k (total about 585k). Thread-level tokens are not exposed to this thread, so they are not recorded. Part 1 comparison (Ch.7-12): about 620k.
+- First-draft numbers (the rewrite problem): Ch.21 3,448 words / 42%; Ch.22 2,457 words; Ch.23 (trial prompt, 3,200 target, scene budgets) 2,554 words / 49%. Target wording did not move the result; beats size does.

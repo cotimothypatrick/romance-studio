@@ -323,6 +323,61 @@ craft_terms:
     book: first-mover
     gloss: When a person making a decision has a personal stake in the outcome. People in that spot are expected to step aside from the decision.
 
+  demo:
+    match: \bdemos?\b
+    label: demo
+    book: watchmakers-wager
+    gloss: A live showing of a product doing its job in front of people. For Kestrel, it means turning a rough sketch into a finished scene on screen while the room watches.
+  vendor_invoices:
+    match: \bvendor invoices?\b
+    label: vendor invoices
+    book: watchmakers-wager
+    gloss: The bills a company receives from the outside businesses it pays for work. They show who was paid, how much, and for what.
+  partner_only:
+    match: \bpartner-only\b
+    label: partner-only
+    book: watchmakers-wager
+    gloss: Locked so that only the senior owners of the firm can open it. Staff and outside reviewers are kept out.
+
+  optics:
+    match: \boptics\b
+    label: optics
+    book: watchmakers-wager
+    gloss: How a decision looks to the public and to the people in charge, whatever the facts are. Bad optics means it looks bad, even if nothing wrong happened.
+  line_item:
+    match: \bline item\b
+    label: line item
+    book: watchmakers-wager
+    gloss: A single entry on a budget or a list of costs. Calling a person a line item means treating them as one small expense among many.
+
+  pre-rendered:
+    match: \b[Pp]re-rendered\b
+    label: pre-rendered
+    book: watchmakers-wager
+    gloss: Made ahead of time and saved as finished video, instead of being created live on the spot. A pre-rendered demo can look impressive while hiding what the tool really does.
+
+  managing_partner:
+    match: '[Mm]anaging partner'
+    label: managing partner
+    book: watchmakers-wager
+    gloss: The person who runs an investment firm day to day and has the final say on its decisions. At Prescott Capital, that is Reed.
+  vendor_ledger:
+    match: '[Vv]endor (?:ledger|records)'
+    label: vendor ledger
+    book: watchmakers-wager
+    gloss: The list of outside companies a business has paid, with names, amounts and dates. It shows where the money actually went.
+
+  llc:
+    match: \bLLC\b
+    label: LLC
+    book: watchmakers-wager
+    gloss: Short for limited liability company, a common kind of small business registration. It can be set up with no staff or office at all.
+  retainer:
+    match: \bretainer\b
+    label: retainer
+    book: watchmakers-wager
+    gloss: Money paid up front to hire an outside firm or adviser for future work.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'

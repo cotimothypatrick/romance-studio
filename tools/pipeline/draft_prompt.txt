@@ -1,8 +1,8 @@
 You are drafting Chapter {N} ("# Chapter {WORD}", POV {POV}) of the slow-burn romance novel {TITLE}, in the git repo at /home/user/romance-studio.
 
-CONTEXT RULE: Your ONLY context is the packet at /tmp/wk/packets/ch{NN}.md. Read it once, in full. Do not open, list, grep or search any other file. Work in as few tool calls as possible: one Read (packet), one Write (chapter), one Write (glossary additions, only if any), one Bash (merge + lint), and at most one Edit + one Bash if lint fails. Compose the whole chapter before writing it (at least 2,900 words in that first Write); do not draft in pieces or extend it afterwards.
+CONTEXT RULE: Your ONLY context is the packet at /tmp/wk/packets/ch{NN}.md. Read it once, in full. Do not open, list, grep or search any other file. Work in as few tool calls as possible, but write ONE SCENE PER WRITE (one scene per numbered beat, about 800 words each, 3,000-3,200 in all): (1) Read the packet once. (2) For each beat in order: Write /tmp/wk/scenes/chNN-sK.md (K = beat number; Chapter and POV header only in scene 1), then run `python /tmp/wk/dlg.py /tmp/wk/scenes/chNN-sK.md --min-dlg 50 --min-words 700`. Plan each scene from its `Spoken:` exchanges: write those lines out as quoted speech first (6-8 exchanges, short lines), then add one-line narrator beats between them. If a scene fails, rewrite that scene file whole (it is small) before starting the next; never carry a short or narrated scene forward. (3) Assemble: `cat /tmp/wk/scenes/chNN-s*.md > the chapter file` (blank line between scenes), then one smoothing pass: Read the assembled chapter once, and fix seams with Edit (repeated openers, time or place jumps between scenes, a detail introduced twice, tense or voice drift), at most 6 Edits. (4) Glossary Write if needed, then the single merge + lint Bash below. Do not patch-extend a chapter that passes scene by scene.
 
-WRITE the chapter to /home/user/romance-studio/books/{SLUG}/chapters/ch{NN}.md, starting exactly:
+ASSEMBLE the chapter at /home/user/romance-studio/books/{SLUG}/chapters/ch{NN}.md, starting exactly:
 # Chapter {WORD}
 
 ## {POV}
@@ -28,7 +28,7 @@ Requirements:
 GLOSSARY: For every craft term or foreign word/phrase you used that is NOT in the packet's "Already registered" list, write it to /tmp/wk/packets/ch{NN}-gloss.yaml as YAML with top-level keys craft_terms and/or foreign_phrases, each entry: key: {match: '<python regex>', label: '<name>', gloss: '<1-2 plain sentences for {GLOSSFOR}>'}. Skip this file if nothing is new.
 
 LINT: Then run, in one Bash call:
-  cd /home/user/romance-studio && python /tmp/wk/merge_gloss.py {NN} && python /tmp/wk/dlg.py books/{SLUG}/chapters/ch{NN}.md && python studio/lint_prose.py books/{SLUG}/chapters/ch{NN}.md --book-dir books/{SLUG}/chapters
-If lint fails, or words < 2,800, or dialogue < 50%, fix only what is needed (flagged lines, or turn narrated exchanges into spoken lines), then re-run once.
+  cd /home/user/romance-studio && python /tmp/wk/merge_gloss.py {NN} && python /tmp/wk/dlg.py books/{SLUG}/chapters/ch{NN}.md && BOOK={SLUG} python /tmp/wk/check_continuity.py books/{SLUG}/chapters/ch{NN}.md && python studio/lint_prose.py books/{SLUG}/chapters/ch{NN}.md --book-dir books/{SLUG}/chapters
+dlg.py auto-fails under 50% dialogue or 2,800 words (exit 1, the chain stops): do not report until it prints DLG PASS. If any check fails, fix only what is needed (flagged lines; narrated exchanges turned into the beat's 'Spoken:' lines; banned words; a clock time or distance that contradicts the beats), then re-run. The beats block lists the spoken exchanges per beat: write each one as actual lines.
 
 Do not commit. Reply in under 80 words: final word count, lint result, glossary keys added, intimacy beat as blocked (if any), prop re-mentions / credential phrases, anything in the outline you could not fit, any invented fact later chapters must respect, and any 'not yet on page' bible trait you put on the page.
