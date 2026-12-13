@@ -7,8 +7,8 @@ WRITE the chapter to /home/user/romance-studio/books/{SLUG}/chapters/ch{NN}.md, 
 
 ## {POV}
 
-FIRST-DRAFT CHECKLIST (both pilot chapters missed these on the first try, costing a fix pass each):
-  [ ] Aim for 3,100-3,300 words and 55-60% dialogue BEFORE you Write, so lint fixes cannot push you under 2,900 / 52%.
+FIRST-DRAFT CHECKLIST (per T: no extra dialogue floor beyond the standard 50-65%; Ch.1's level is the target):
+  [ ] Aim for about 3,000-3,200 words and a dialogue share like Ch.1 (50-56%) BEFORE you Write.
   [ ] Every scene is mostly spoken lines with one-line narrator beats between them; no summarized conversations.
   [ ] Open with weekday, place and time in the first lines (phone reader).
   [ ] No banned motifs: radiator, boiler. No voice-sample sentences reused.

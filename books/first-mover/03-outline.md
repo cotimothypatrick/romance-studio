@@ -319,7 +319,7 @@ new_information_introduced: true
 repeats_prior_argument_from: null
 tags: []
 ```
-Claire hosts a loud, warm Saturday dinner in her small SoHo apartment with Jenna and Hannah, clanking radiators and all. Watching New York's most intimidating investor squeeze into her tiny kitchen to sear cast-iron steaks and trade deadpan jokes with Jenna cracks open the last piece of Claire's old guard. As the plates clear, Hannah pulls Reed and Claire aside with a serious warning: Warren has been privately polling conservative Prescott board members all week, using Reed's Gala speech as his wedge.
+Claire hosts a loud, warm Saturday dinner in her small SoHo apartment with Jenna and Hannah, thin walls and all. Watching New York's most intimidating investor squeeze into her tiny kitchen to sear cast-iron steaks and trade deadpan jokes with Jenna cracks open the last piece of Claire's old guard. As the plates clear, Hannah pulls Reed and Claire aside with a serious warning: Warren has been privately polling conservative Prescott board members all week, using Reed's Gala speech as his wedge.
 
 ```yaml
 chapter: 20
