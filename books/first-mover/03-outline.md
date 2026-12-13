@@ -1,4 +1,4 @@
-# First Mover — Locked Outline v2 (audited)
+# First Mover — Locked Outline v2 (audited, approved by T 2026-12-13)
 
 > Source: `02-outline-original.md` (Gemini, premise approved by T 2026-12-13). This v2 applies the audit fixes in `05-outline-changelog.md`. Every chapter header is checked by `tools/check_outline.py` before drafting.
 >
