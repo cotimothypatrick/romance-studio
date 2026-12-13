@@ -367,6 +367,17 @@ craft_terms:
     book: watchmakers-wager
     gloss: The list of outside companies a business has paid, with names, amounts and dates. It shows where the money actually went.
 
+  llc:
+    match: \bLLC\b
+    label: LLC
+    book: watchmakers-wager
+    gloss: Short for limited liability company, a common kind of small business registration. It can be set up with no staff or office at all.
+  retainer:
+    match: \bretainer\b
+    label: retainer
+    book: watchmakers-wager
+    gloss: Money paid up front to hire an outside firm or adviser for future work.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'

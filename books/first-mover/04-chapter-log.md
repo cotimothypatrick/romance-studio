@@ -3,7 +3,7 @@
 One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gate reads only the last entry plus the lists below.
 
 ## used_intimacy_beats
-<!-- Part 2 used: Ch.23 none (no touch); Ch.22 none (no touch); Ch.21 noodle fed off chopsticks; Ch.20 sheet tent, cold feet on shins, sleeve over bandage, scar tap, fade (morning, playful); Ch.19 chin on top of her head at stove; Ch.14 shoulder against shoulder in elevator; Ch.15 hand in arm, coat over shoulders; Ch.16 lapel grab, kiss, jacket to floor, cufflink, zipper, fade at bedroom door (first intimate scene); Ch.17 ankles hooked on stools. Ch.20 must differ from Ch.16. -->
+<!-- Part 2 used: Ch.24 none (no touch); Ch.23 none (no touch); Ch.22 none (no touch); Ch.21 noodle fed off chopsticks; Ch.20 sheet tent, cold feet on shins, sleeve over bandage, scar tap, fade (morning, playful); Ch.19 chin on top of her head at stove; Ch.14 shoulder against shoulder in elevator; Ch.15 hand in arm, coat over shoulders; Ch.16 lapel grab, kiss, jacket to floor, cufflink, zipper, fade at bedroom door (first intimate scene); Ch.17 ankles hooked on stools. Ch.20 must differ from Ch.16. -->
 <!-- one line per physical beat, with chapter. Planned in Part 1: Ch.6 hand at small of back (USED, Ch.6); Ch.7 handshake (USED, Ch.7); Ch.9 marker taken from hand (USED, Ch.9); Ch.11 thumb over knuckles, hand rising to jaw (USED, Ch.11). Mark (USED) once drafted. -->
 
 ## prop_mentions  (full description once, then max 2 more)
