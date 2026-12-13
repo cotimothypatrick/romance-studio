@@ -22,3 +22,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 <!-- commit = the chapter's own commit SHA: the save point. No tags. Revisions branch from it. -->
 | ch | words | commit (save point) | lint | continuity | notes |
 |---|---|---|---|---|---|
+| 1 | 2,916 | b63bcdc | PASS | PASS after 2 line fixes | Pilot. 2,916 words, 52% dialogue. No tells used. |
