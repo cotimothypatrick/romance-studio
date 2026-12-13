@@ -339,6 +339,17 @@ craft_terms:
     book: watchmakers-wager
     gloss: Locked so that only the senior owners of the firm can open it. Staff and outside reviewers are kept out.
 
+  optics:
+    match: \boptics\b
+    label: optics
+    book: watchmakers-wager
+    gloss: How a decision looks to the public and to the people in charge, whatever the facts are. Bad optics means it looks bad, even if nothing wrong happened.
+  line_item:
+    match: \bline item\b
+    label: line item
+    book: watchmakers-wager
+    gloss: A single entry on a budget or a list of costs. Calling a person a line item means treating them as one small expense among many.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
