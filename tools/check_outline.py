@@ -150,6 +150,9 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
             continue
         if "Lead:" not in blk:
             fails.append(f"Beats Ch.{ch}: no 'Lead:' line (which beat the narrator leads)")
+        spoken_file = any("Spoken:" in f.read_text(encoding="utf-8") and re.search(rf"^## Ch\.?\s*{ch}\b", f.read_text(encoding="utf-8"), re.M) for f in beats_dir.glob("part*.md"))
+        if spoken_file and "Spoken:" not in blk:
+            fails.append(f"Beats Ch.{ch}: no 'Spoken:' line (spoken exchanges per beat)")
         if "Canon check:" not in blk:
             fails.append(f"Beats Ch.{ch}: no 'Canon check:' line")
         if "intimate_scene" in (b.get("tags") or []) and not ("Heat:" in blk and "Avoid" in blk):

@@ -1,6 +1,6 @@
 # Drafting pipeline helpers (used by the drafting thread)
 
-Scratch output goes to /tmp/wk (packets, prompts); create it first: `mkdir -p /tmp/wk/packets /tmp/wk/prompts && cp tools/pipeline/*_prompt.txt /tmp/wk/`.
+Scratch output goes to /tmp/wk (packets, prompts); create it first: `mkdir -p /tmp/wk/packets /tmp/wk/prompts && cp tools/pipeline/*_prompt.txt tools/pipeline/*.py /tmp/wk/`.
 
 Per chapter N:
 1. `python tools/pipeline/build_packet.py N` -> /tmp/wk/packets/chNN.md (style summary, guardrails, relevant glossary, voice cards, heat, outline block, scene beats from books/<slug>/beats/, previous state, book canon, chapter-log caps).
@@ -9,3 +9,5 @@ Per chapter N:
 4. Checker (chapter-checker agent, Sonnet): "Read /tmp/wk/prompts/contNN.txt ..." checks continuity and writes state/chNN-state.md. Apply its FIXES, update the chapter log lists.
 5. `python tools/pipeline/lock.py N "<continuity note>" "<notes>"` commits the chapter, then logs its SHA as the save point.
 Select the book with `BOOK=<slug>` (default watchmakers-wager; settings in `books.py`). Run every script with the same BOOK, e.g. `BOOK=first-mover python tools/pipeline/build_packet.py 1`.
+
+Gates inside the drafting call (zero tokens): `dlg.py` exits 1 under 50% dialogue or 2,800 words; `check_continuity.py` fails banned words (radiator/boiler), clock times running backwards in a scene, and times/distances that contradict `books/<slug>/continuity.yaml`; it prints a FACTS list the checker reuses. Beats blocks list `Spoken:` exchanges per beat; `check_outline.py --beats` fails a block without them in any beats file that uses them.
