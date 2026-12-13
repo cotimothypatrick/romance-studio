@@ -5,6 +5,13 @@ A sharp, discerning slow-burn romance reader who loves **grounded competence por
 
 ---
 
+## Reading Conditions
+- **How she reads (confirmed for First Mover, 2026-12-13):** on her phone, often without full focus. In Book 1 she found craft and legal detail hard going.
+- **Rule:** keep jargon light. In First Mover that means AI, venture-capital and board jargon: show what a thing does in plain words, gloss a term once (glossary tap-to-define), never stack two terms in a sentence.
+- **Big choices need visible setup:** every major decision a lead makes points back to an earlier scene that shows the reason on the page.
+
+---
+
 ## Non-Negotiable Must-Haves
 - **POV & Voice:** Alternating **first-person ("I")** with punchy momentum, cinematic drama, and clean, tight prose.
 - **Signature Swoon Trigger:** **Public, high-leverage territorial defense**—a hero who calmly and decisively claims and backs up the heroine in front of a room (*"She's with me. And if she's not welcome at this table, neither is Ashworth's endowment"*).
