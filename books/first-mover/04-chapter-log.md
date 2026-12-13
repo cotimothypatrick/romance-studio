@@ -29,3 +29,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 5 | 2,769 | 126c99a | PASS | PASS after 9 line fixes | 2,769 words (a little under the 2,800 floor), 60% dialogue. Warren moved the sofas; sketchbook cap kept. |
 | 6 | 2,777 | cca56d9 | PASS | PASS after 12 line fixes | 2,781 words, 54% dialogue (just under the 2,800 floor). Public defense #1 of 2. Hand at small of back used. |
 | 7 | 2,871 | 3741a62 | PASS | PASS after 1 line fix | Handshake used. Pen tell 1 of 3. Pact on back of train ticket. |
+| 8 | 2,856 | 5f78f35 | PASS | PASS after 1 line fix | 56% dialogue. Reed rule cap reached; watch tell 2 of 3. No touch beat. |
