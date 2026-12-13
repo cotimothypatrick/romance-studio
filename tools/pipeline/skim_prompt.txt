@@ -1,0 +1,5 @@
+Read /tmp/wk/skim/ch{NN}.txt (one page from Chapter {N}). You are skimming on a phone, half paying attention, with no background in AI, startups, boards or money. Reply in under 70 words, exactly:
+GIST: <what happened, one sentence>
+LOST: <every word, number or step you did not follow, or "none">
+SKIPPABLE: <any stretch you would skim past, or "none">
+SCORE: <1-5, 5 = effortless>

@@ -1,6 +1,6 @@
 # Drafting pipeline helpers (used by the drafting thread)
 
-Scratch output goes to /tmp/wk (packets, prompts); create it first: `mkdir -p /tmp/wk/packets /tmp/wk/prompts && cp tools/pipeline/*_prompt.txt tools/pipeline/*.py /tmp/wk/`.
+Scratch output goes to /tmp/wk (packets, prompts); create it first: `mkdir -p /tmp/wk/packets /tmp/wk/prompts /tmp/wk/scenes /tmp/wk/skim && cp tools/pipeline/*_prompt.txt tools/pipeline/*.py /tmp/wk/`.
 
 Per chapter N:
 1. `python tools/pipeline/build_packet.py N` -> /tmp/wk/packets/chNN.md (style summary, guardrails, relevant glossary, voice cards, heat, outline block (incl. scene_list), banter + image palette from books/<slug>/06-banter-images.yaml when it exists, scene beats from books/<slug>/beats/, previous state, book canon, chapter-log caps).
@@ -8,6 +8,7 @@ Per chapter N:
 3. Drafter (chapter-drafter agent, Opus; since Part 3 it writes one scene per Write to /tmp/wk/scenes/chNN-sK.md, runs `dlg.py <scene> --min-words 700` after each, assembles the file, then does one smoothing pass for seams; create /tmp/wk/scenes first): "Read /tmp/wk/prompts/draftNN.txt and follow it exactly." It merges glossary additions (merge_gloss.py), counts dialogue (dlg.py) and lints.
 4. Checker (chapter-checker agent, Sonnet): "Read /tmp/wk/prompts/contNN.txt ..." checks continuity and writes state/chNN-state.md. Apply its FIXES, update the chapter log lists.
 4b. New books: the checker only checks; the `state-keeper` agent (Haiku) runs `/tmp/wk/prompts/stateNN.txt` to write the state file and glossary entries (mk.py already generates it).
+4c. Readability gate (approved after Part 2): `python tools/readability.py books/<slug>/chapters/chNN.md --page /tmp/wk/skim/chNN.txt` (zero tokens: long sentences, jargon, stray numbers, stacked terms; exit 1 fails; fix the flagged lines) then the `phone-skimmer` agent (Haiku, ~2k tokens) runs `/tmp/wk/prompts/skimNN.txt` on that one page. SCORE under 4 or any LOST item: fix those lines with the drafter, re-run the script.
 5. `python tools/pipeline/lock.py N "<continuity note>" "<notes>"` commits the chapter, then logs its SHA as the save point.
 Select the book with `BOOK=<slug>` (default watchmakers-wager; settings in `books.py`). Run every script with the same BOOK, e.g. `BOOK=first-mover python tools/pipeline/build_packet.py 1`.
 
