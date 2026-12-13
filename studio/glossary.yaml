@@ -378,6 +378,12 @@ craft_terms:
     book: watchmakers-wager
     gloss: Money paid up front to hire an outside firm or adviser for future work.
 
+  gaffer_tape:
+    match: \b[Gg]affer tape\b
+    label: gaffer tape
+    book: watchmakers-wager
+    gloss: Strong cloth tape used on film sets and stages to hold down cables and lights. It peels off without leaving a mess.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
