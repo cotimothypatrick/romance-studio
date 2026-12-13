@@ -8,8 +8,8 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## prop_mentions  (full description once, then max 2 more)
 | prop | intro ch | later mentions |
 |---|---|---|
-| dated sketchbooks | | |
-| Reed's cream card | | |
+| dated sketchbooks | 1 | 413, 593 (cap reached) |
+| Reed cream card | 1 | 559-579 (cap reached) |
 
 ## credential_mentions  (max 2 after intro)
 | phrase | chapters |
