@@ -29,6 +29,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 - When you're happy, say **"Now output the final version in the exact format."** Save the reply as one file (or copy it) and upload it to the project chat with "start a new book: <title>".
 
 ## 1. Intake (zero tokens, then one short Sonnet step)
+- The prompt now carries the **plot ledger**: every past book's building blocks and props. Gemini's 5 pitches keep her tropes but must differ from the past books on most blocks, and each pitch ends with a `Plot blocks:` line. You can check pitches for free with `python tools/ledger_check.py <file>`.
 - `python tools/intake_gemini.py <reply> <slug>` splits the reply into `books/<slug>/01-premise.md`, `02-outline-original.md`, `06-banter-images.yaml` and `drafts/<slug>-canon-seed.yaml`, and checks every field: scene counts per chapter, 10-15 banter lines per lead, 5-6 image details per place, no radiators.
 - On FAIL, Claude gives you the FAIL lines to paste back to Gemini ("fix these and output the final version again"). That costs nothing on Claude's side. Small fixes Claude makes itself.
 

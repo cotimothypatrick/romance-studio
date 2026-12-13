@@ -1,0 +1,95 @@
+# Plot ledger: the building blocks and signature props of every finished book.
+# Why: her favourite tropes (grumpy protector, fake dating, public defence) are why she reads these books.
+# What gives the models away is the SPECIFIC MACHINERY repeating: a family coup, a secret debt-fixer, the same
+# kind of grand gesture. So a new book keeps the tropes and changes the machinery.
+#
+# Used three ways:
+#   1. `python tools/intake_gemini.py --prompt` pastes the ledger and the props list into the Gemini prompt, so each of the
+#      5 pitches must differ from past books on most blocks.
+#   2. `python tools/ledger_check.py <file>` (zero tokens) compares a pitch or the final canon-seed `plot_blocks:` to every
+#      earlier book and fails when 5 or more of the 10 blocks match one book.
+#   3. At book close: `python tools/ledger_check.py --add <slug>` appends the new book (blocks from its canon-seed, props too).
+#
+# Blocks are short snake_case tags (up to 3 per block) so they can be compared for free. Prefer the vocabulary below; a new tag
+# is fine when nothing fits. Two books "match" on a block when they share a tag.
+# Backfill note: Books 1-2 were backfilled from the lessons-learned report and Gemini's scan, so T should correct any tag that is wrong.
+
+blocks: [industry, setting, heroine_type, second_trope, couple_barrier, midpoint_twist, villain_type, grand_gesture, ending_setting, family_shape]
+
+vocab:
+  industry: [hospitality, medical_finance, luxury_craft, ai_startup, venture_capital, law, architecture, publishing, music, film, restaurant, fashion, politics, sports, shipping, wine, aviation, museum_art]
+  setting: [new_york, geneva, paris, london, chicago, los_angeles, small_town, island, mountain_resort, rural]
+  heroine_type: [quiet_observant, bold_sharp_tongued, underdog, steady_caretaker, rule_bending_fixer]
+  second_trope: [forced_proximity_security, fake_dating, marriage_of_convenience, road_trip, stuck_in_storm, shared_house, bodyguard_cover, rival_to_partner]
+  couple_barrier: [hero_secretly_fixes_her_life, heroine_refuses_to_share_the_weight, hero_protectiveness_overrides_her, career_conflict_of_interest, class_gap, secret_identity, contract_end_date, family_loyalty_split]
+  midpoint_twist: [leak_inside_team, stolen_idea, faked_demo_exposed, hero_hides_a_file, financial_hold_confrontation, rival_offer_to_hero, hidden_ownership, past_betrayal_resurfaces]
+  villain_type: [scheming_brother_or_uncle, ex_partner_rival, rival_firm_exec, family_board_vote, smug_institutional_gatekeepers, wealthy_collector_or_client, leaking_employee]
+  grand_gesture: [hero_stakes_shares_and_claims_her_publicly, hero_declines_job_for_her, handwritten_cards, hero_gives_up_board_seat, public_claim_at_party, hero_testifies, heroine_chooses_him_freely]
+  ending_setting: [family_estate_terrace, home_workshop_at_dusk, wedding, city_rooftop, awards_night, small_town_main_street, foreign_airport, restaurant_opening]
+  family_shape: [dead_father_matriarch_scheming_relative, indebted_family_shop, old_money_dynasty_with_brother, estranged_father, grandfather_master, both_parents_alive_and_intact, found_family_only, large_loud_family]
+
+books:
+  unnoticed:
+    title: Unnoticed
+    leads: [Kate Shaw, Grant Ashworth]
+    status: archived (close third-person, 37 chapters)
+    blocks:
+      industry: [hospitality]
+      setting: [new_york]
+      heroine_type: [quiet_observant]
+      second_trope: [marriage_of_convenience]
+      couple_barrier: [hero_secretly_fixes_her_life]
+      midpoint_twist: [hero_hides_a_file]
+      villain_type: [scheming_brother_or_uncle]
+      grand_gesture: [handwritten_cards]
+      ending_setting: [wedding]
+      family_shape: [dead_father_matriarch_scheming_relative, indebted_family_shop]
+    props: [dry-cleaning tickets in small capitals, handle turned to four o'clock, door open a hand's width, pen tray, index cards ("Still asking"), pearls (matriarch), reading it twice, Lisbon elevator, Avelar Palace laundry]
+  after_hours_v2:
+    title: After Hours
+    leads: [Chloe Bennett, Theo Lawson]
+    status: archived (first person, 36 chapters; spinoff of Unnoticed)
+    blocks:
+      industry: [medical_finance]
+      setting: [new_york, london]
+      heroine_type: [bold_sharp_tongued]
+      second_trope: [rival_to_partner]
+      couple_barrier: [heroine_refuses_to_share_the_weight, hero_protectiveness_overrides_her]
+      midpoint_twist: [financial_hold_confrontation]
+      villain_type: [smug_institutional_gatekeepers]
+      grand_gesture: [hero_declines_job_for_her, public_claim_at_party]
+      ending_setting: [city_rooftop]
+      family_shape: [estranged_father]
+    props: [luminous pearls, spotless white sneakers, neon-green running shoes, 1968 brushed-steel pulsometer watch, hands in pockets, copy-room betting whiteboard, stoop and doorman (Sal), 64 bpm, velvet rope at the Lennox Club]
+  watchmakers_wager:
+    title: The Watchmaker's Wager
+    leads: [Camille Rochat, Henri Laurent]
+    status: drafted (first person, 35 chapters + epilogue)
+    blocks:
+      industry: [luxury_craft]
+      setting: [geneva, paris]
+      heroine_type: [quiet_observant]
+      second_trope: [forced_proximity_security]
+      couple_barrier: [hero_protectiveness_overrides_her, contract_end_date]
+      midpoint_twist: [stolen_idea, leak_inside_team]
+      villain_type: [rival_firm_exec, family_board_vote, wealthy_collector_or_client]
+      grand_gesture: [hero_stakes_shares_and_claims_her_publicly]
+      ending_setting: [home_workshop_at_dusk, awards_night]
+      family_shape: [grandfather_master, indebted_family_shop]
+    props: [1984 notebook in a locked drawer, brushed-steel watch, cane, shop bell, loupe, knuckle nick, radiator, suspended acoustic ring, quarter-turn of a glass, "priced/pricing"]
+  first_mover:
+    title: First Mover
+    leads: [Claire Donovan, Reed Prescott]
+    status: in drafting (first person, 35 chapters + epilogue)
+    blocks:
+      industry: [ai_startup, venture_capital]
+      setting: [new_york]
+      heroine_type: [bold_sharp_tongued]
+      second_trope: [fake_dating]
+      couple_barrier: [heroine_refuses_to_share_the_weight, career_conflict_of_interest]
+      midpoint_twist: [faked_demo_exposed, hidden_ownership]
+      villain_type: [scheming_brother_or_uncle, ex_partner_rival, family_board_vote]
+      grand_gesture: [hero_gives_up_board_seat, public_claim_at_party]
+      ending_setting: [family_estate_terrace]
+      family_shape: [old_money_dynasty_with_brother, indebted_family_shop]
+    props: [dated sketchbooks, plain steel watch, gold cufflinks, pearls (Diana), Prescott silver tea service, black diner coffee, vinyl jazz, SoHo loft radiators, low knot with a strand behind the ear, Hamptons terrace]

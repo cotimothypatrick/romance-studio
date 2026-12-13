@@ -10,7 +10,7 @@
 packet_never: |-
   PROPS AND SET: no radiators, pipes, heaters or steam that knock, bang, hiss or rattle; no canes or walking sticks; no wheezing or coughing; no espresso-machine trouble; no office ferns, betting whiteboards, or fridges holding only sparkling water and limes; no cedar scent; no pearls; no gold cufflinks catching light; no pocketed dress as a character beat. Instead: take details from this chapter's place palette.
   GESTURES: no capping, chewing or sharpening pens; no coat or jacket draped on shoulders; no straightening a collar or tie; no ink, dust or paint smudges on skin; no quarter-turning a glass or cup; no squaring objects to a desk edge; no counting exits, seconds or blocks; no "low knot" or tucking a strand behind an ear; no plain steel or heirloom watch; no door "a hand's width" open. Instead: give the hands a job the scene needs (cooking, carrying, texting, pouring, fixing), in the narrator's own domain.
-  STRUCTURE: no "Not X. Y." contrast pairs; open with weekday and part of day, never a clock time; late nights are not "two in the morning"; end the chapter on an image or a spoken line, never a one-word sentence ("Kept." "Done."); no ledger, column or clause metaphors for the relationship; no server-log or timestamp reveals; no "of a man who has..."; no "the way someone..." similes; no millimetre-exact measurements.
+  STRUCTURE: no "Not X. Y." contrast pairs; open with weekday and part of day, never a clock time; late nights are not "two in the morning"; end the chapter on an image or a spoken line, never a one-word sentence ("Kept." "Done."); no ledger, column or clause metaphors for the relationship; no server-log or timestamp reveals; no "of a man who has..."; no "the way someone..." or "like a man who..." similes; no millimetre-exact measurements.
   DIALOGUE: never "I'll handle it", "Those aren't the same thing", "For the record", "You're impossible", "I'm not asking, I'm informing", "Is that a X or a Y?", the "Did you eat?" / "That's not a meal" loop, or a speech about not shrinking. Instead: use this narrator's pet phrases and sample lines.
   RATIONED (max 1 per chapter, 2 per book): corner of the mouth, breath out through the nose, behind the ribs, throat works, for a long moment, goes still, says nothing, doesn't move, small sound, very quietly, half a beat. Instead: show the reaction as an action or a line.
 
@@ -80,6 +80,7 @@ caps:
   - {id: timestamp, chapter: 1, book: 2, pattern: '\btimestamps?\b'}
   - {id: of_a_man_who, chapter: 1, book: 1, pattern: '\bof an? (?:man|woman|person)\s+who\b'}
   - {id: the_way_simile, chapter: 1, book: 2, pattern: '\bthe way (?:a|an|someone|somebody|one)\b'}
+  - {id: like_a_man, chapter: 1, book: 2, pattern: '\blike an? (?:man|woman|person)\b'}
   - {id: exact_noun, chapter: 1, book: 3, pattern: '\bthe exact\b'}
   - {id: hyper_precise, chapter: 1, book: 1, pattern: '\b(?:a|one) millimet(?:er|re)\b|hundredths? of a millimet'}
 

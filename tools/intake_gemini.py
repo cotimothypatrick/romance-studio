@@ -35,6 +35,9 @@ LEAD_FIELDS = ["Job and expertise", "Upbringing and languages", "Temperament", "
                "Wound", "Humor", "Flaw the plot tests", "Life outside work"]
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ledger_check  # noqa: E402
+
 BANS = ROOT / "studio/new-book/bans.yaml"
 
 
@@ -93,6 +96,7 @@ def print_prompt():
               .replace("{BANNED_SURNAMES}", ", ".join(nm.get("surnames") or []))
               .replace("{BANNED_COMPANIES}", ", ".join(nm.get("companies") or []))
               .replace("{PLOT_BANS}", plot_bans_text())
+              .replace("{PLOT_LEDGER}", ledger_check.text_ledger(ledger_check.load()))
               .replace("{READER_PROFILE}", profile))
 
 
@@ -239,6 +243,9 @@ def main(reply_path, slug):
         if first.lower() in taken:
             fails.append(f"name reused from an earlier book: {first} ({key})")
     check_bans(files, seed, fails, warns)
+    lf, lw = ledger_check.compare(seed.get("title") or "this book", seed.get("plot_blocks") or {}, ledger_check.load())
+    fails += lf
+    warns += lw
 
     # premise
     prem = files["01-premise.md"]

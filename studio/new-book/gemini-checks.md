@@ -30,6 +30,7 @@ CHECK 1 (premise). Before we go further, audit the premise we chose against the 
 5. Does the central conflict avoid needing a miscommunication or a third-act breakup?
 6. Is there a natural place for him to publicly back her in front of a room?
 7. Any trope or element on her DNF list?
+8. Plot ledger: list this premise's 10 plot blocks (tags), and name every block it shares with a past book. It must differ from each past book on at least 6 of 10, with no used prop or banned name, backstory or plot cliché.
 
 Then: the single biggest risk in this premise, and one change that fixes it. Under 250 words.
 ```
