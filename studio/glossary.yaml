@@ -317,6 +317,12 @@ craft_terms:
     book: first-mover
     gloss: A short, polished video showing off a product. Unlike a live demo, it is recorded, so nothing can go wrong on camera.
 
+  conflict_of_interest:
+    match: '[Cc]onflicts? of interest'
+    label: conflict of interest
+    book: first-mover
+    gloss: When a person making a decision has a personal stake in the outcome. People in that spot are expected to step aside from the decision.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
