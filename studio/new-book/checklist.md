@@ -2,10 +2,10 @@
 
 The starter kit for every new book. Follow the steps in order; each ends at a gate. Lessons behind each step: `studio/reference/lessons-learned.md` §5 (reference only, never in a drafting prompt).
 
-T's short version: `GUIDE.md`. When Gemini writes the premise and outline, start with `gemini-prompt.md` and `python tools/intake_gemini.py <reply> <slug>` (zero tokens); it fills steps 1, 2 (seed) and 4 (original outline), so those steps become checks.
+T's short version: `GUIDE.md`. When Gemini writes the premise and outline, start with `gemini-prompt.md` and `python tools/intake_gemini.py <reply> <slug>` (zero tokens); it fills steps 1, 2 (seed) and 4 (original outline), so those steps become checks. It also writes `books/<slug>/06-banter-images.yaml` (banter bank and per-place image palette) and checks that every chapter carries a 3-4 scene `scene_list`.
 
-Kit files in this folder: `GUIDE.md`, `gemini-prompt.md`, `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`.
-Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (Opus; drafts, lints, fixes its own flagged lines) and `chapter-checker` (Sonnet; continuity check + writes the next state file).
+Kit files in this folder: `GUIDE.md`, `gemini-prompt.md`, `bible-template.yaml`, `voice-card-template.md`, `beats-template.md`, `chapter-log-template.md`, `project-instructions-template.md`, plus the intake's `06-banter-images.yaml`.
+Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (Opus; drafts, lints, fixes its own flagged lines), `chapter-checker` (Sonnet; continuity check) and `state-keeper` (Haiku; next state file + glossary entries). Books already mid-draft may keep `chapter-checker` writing the state file as before.
 
 ## 1. Premise and lead profiles
 - `books/<slug>/01-premise.md`: the locked premise, tropes, heroine archetype (vary it from the last book; see `studio/reader-profile.md`), plus a `## Leads` section with one profile per narrator: age, job and expertise, upbringing and languages, temperament, what they notice first, wound, source of humor, and the flaw the plot will test.
@@ -38,13 +38,18 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 - **Motive and setup pass (Sonnet, one call, outline + premise only):** for every major choice a lead makes (stakes money, lies, forgives, leaves), name the earlier chapter that shows the reason on the page. Any choice with no setup gets a seed added to an earlier block. (Book 1: Henri staking his family's majority in Ch.2 had no on-page reason; the reader caught it after the book was finished, and fixing it took three revision rounds.)
 - **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md` → PASS, with every WARN either fixed or noted in the changelog, and the motive pass has no open item.
 
+## 4b. Banter bank and image palette (from Gemini, free)
+- `books/<slug>/06-banter-images.yaml`: running jokes, pet phrases and 10-15 sample lines per lead; 5-6 details and an `avoid` note per place. Intake validates the counts and rejects `radiator`/`boiler`.
+- Sonnet reads it once, alongside the voice cards: lines that break a voice card's off-limits list or metaphor domain are fixed in the file (not in the voice card). Places added to the bible later need a palette entry too.
+- `tools/pipeline/build_packet.py` puts this chapter's narrator's banter and the palettes of its places into the drafting packet automatically.
+
 ## 5. Voice cards with samples
 - Metaphor domains come from everyday life the reader shares (food, weather, family, music), not from the job. The job shows as results and habits, not as images she must decode. (Book 1 gave Camille a watch-part domain and Henri a balance-sheet domain; the reader review found ~30 shop similes and Henri's "position/walls/pricing" images throughout.)
 - One card per narrator in `voice-cards/`, from `voice-card-template.md`, in its three passes: (1) derive the voice from the `## Leads` profile, (2) fill the card, then T approves; (3) only then write the three sample passages, lint them, and run the Haiku blind test.
 - **Gate:** samples lint PASS, blind test ≥90% on all six, T approves the cards.
 
 ## 6. Scene beats for the whole book
-- `beats/part1.md`, `part2.md`, `part3.md` from `beats-template.md`: one Sonnet pass per Part, from the outline, canon (with the bible) and voice cards. Every beat block names what the narrator **leads** (on The Watchmaker's Wager, beats arrived only at Ch.16; Ch.6, 8, 9 and 10 needed a voice pass after the Part 1 blind test, and Ch.9 was misattributed because its middle was mostly the other lead talking).
+- `beats/part1.md`, `part2.md`, `part3.md` from `beats-template.md`: one Sonnet pass per Part, from the outline (each chapter's `scene_list` is the skeleton: one or more beats per scene, none dropped), canon (with the bible), voice cards and `06-banter-images.yaml`. Every beat block names what the narrator **leads** (on The Watchmaker's Wager, beats arrived only at Ch.16; Ch.6, 8, 9 and 10 needed a voice pass after the Part 1 blind test, and Ch.9 was misattributed because its middle was mostly the other lead talking).
 - Each pass ends with a `## Conflicts` list. Resolve each one before drafting (canon first, own commit; outline fixes logged in the changelog).
 - Beats are written per Part but **refreshed rolling**: when a chapter locks, the checker's same call updates the next two chapters' beats from the new state file and the `scan_repeats.py` report (new Avoid items, a reveal that moved). When a chapter fails for a structural reason (wrong lead voice, missing setup, flat scene), rewrite its beats block and redraft that stretch instead of patching prose. (Book 1: Ch.9 and Ch.29 each took two prose passes for a problem that was in the beats: the other lead carried the middle.)
 - **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md --beats` → PASS.
@@ -59,7 +64,7 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 
 ## 9. Ch.1 voice pilot
 - Packet: `studio/style-guide-short.md`, `studio/craft-guardrails.md`, glossary, both voice cards (with samples), Ch.1's outline block, Ch.1's beats block, the canon facts it touches, and the bible entries for every character and place in the chapter. No reference files.
-- `chapter-drafter` drafts and self-lints (`python studio/lint_prose.py books/<slug>/chapters/ch01.md --book-dir books/<slug>/chapters --narrator <Ch.1 narrator>`) → `chapter-checker` checks continuity, including every physical description against the bible, and writes `state/ch01-state.md` (≤300 words) → apply fixes and re-lint → register glossary terms → build the reader page.
+- `chapter-drafter` drafts and self-lints (`python studio/lint_prose.py books/<slug>/chapters/ch01.md --book-dir books/<slug>/chapters --narrator <Ch.1 narrator>`) → `chapter-checker` (Sonnet) checks continuity, including every physical description against the bible → apply fixes and re-lint → `state-keeper` (Haiku) writes `state/ch01-state.md` (≤300 words, from `state_prompt.txt`) and registers the chapter's new glossary terms → build the reader page. (Book 2 onward: summarising and glossary entries are cheap work, so Haiku does them; Sonnet only judges. Opus stays on prose.)
 - T reads Ch.1 as the voice pilot. Adjust the cards only with T.
 - **Lock:** commit the chapter (with its state file and glossary changes), then add its SHA to `locked_chapters` in a second commit (`Log Ch.1 save point <sha>`). No tags.
 

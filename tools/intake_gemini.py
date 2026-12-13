@@ -7,8 +7,10 @@
 Split mode writes:
     books/<slug>/01-premise.md
     books/<slug>/02-outline-original.md
+    books/<slug>/06-banter-images.yaml   (banter bank + per-place image palette; read by build_packet.py)
     drafts/<slug>-canon-seed.yaml   (merged into universe/canon.yaml in setup step 2, own commit)
-and checks every field the outline gate and the kit need, before any model is called.
+and checks every field the outline gate and the kit need (per-chapter scene lists, banter bank,
+image palettes included), before any model is called.
 It never touches universe/canon.yaml. Exit 1 if anything must be fixed (ask Gemini, quoting the
 FAIL lines, or fix by hand); WARN lines are notes for the Sonnet outline audit.
 """
@@ -21,11 +23,14 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 PROMPT = ROOT / "studio/new-book/gemini-prompt.md"
-FILES = ("01-premise.md", "canon-seed.yaml", "02-outline-original.md")
+FILES = ("01-premise.md", "canon-seed.yaml", "02-outline-original.md", "banter-images.yaml")
 REQUIRED = ["chapter", "pov", "weeks", "timeline_anchor", "conflict_type", "relationship_delta",
             "active_decision", "new_information_introduced", "repeats_prior_argument_from", "tags"]
 TAGS = {"near_miss", "breakthrough", "intimate_scene", "ambush", "loses_round", "public_defense",
         "climax", "resolution", "epilogue", "c_plot_climax", "climax_setup", "signing", "board_meeting"}
+SCENE_KEYS = ("where", "wants", "turn", "exchange")
+BANNED_IMAGES = ("radiator", "boiler")   # studio-wide tics (lint_prose.py caps them)
+STOP = {"light", "window", "table", "their", "there", "where", "which", "while", "about", "under", "other", "behind"}
 LEAD_FIELDS = ["Job and expertise", "Upbringing and languages", "Temperament", "Notices first",
                "Wound", "Humor", "Flaw the plot tests", "Life outside work"]
 
@@ -48,6 +53,89 @@ def split(reply):
     return out
 
 
+def check_scene_list(h, tag, narr_names, fails, warns):
+    """3-4 scenes per chapter (2-4 for the epilogue); each: where, wants, turn, exchange (2-4 'Name: line')."""
+    sl = h.get("scene_list")
+    epi = h.get("chapter") == "epilogue"
+    lo, hi = (2, 4) if epi else (3, 4)
+    if not isinstance(sl, list):
+        fails.append(f"{tag}: missing scene_list ({lo}-{hi} scenes)")
+        return
+    if not lo <= len(sl) <= hi:
+        fails.append(f"{tag}: scene_list has {len(sl)} scenes (need {lo}-{hi})")
+    for j, sc in enumerate(sl, 1):
+        if not isinstance(sc, dict):
+            fails.append(f"{tag} scene {j}: not a mapping")
+            continue
+        for k in SCENE_KEYS:
+            if not sc.get(k):
+                fails.append(f"{tag} scene {j}: empty or missing '{k}'")
+        ex = sc.get("exchange")
+        if ex and not (isinstance(ex, list) and 2 <= len(ex) <= 4 and all(isinstance(x, str) and re.match(r"^[A-Z][\w' -]{1,24}:\s*\S", x) for x in ex)):
+            fails.append(f"{tag} scene {j}: exchange must be 2-4 lines, each 'Name: spoken line'")
+        elif ex and narr_names and not any(x.split(":")[0].strip() in narr_names for x in ex):
+            warns.append(f"{tag} scene {j}: exchange has no line from either lead")
+
+
+def check_banter(bi, narr, fails, warns):
+    """banter-images.yaml: running_jokes 2-4, pet_phrases 2-5 per lead, lines 10-15 per lead."""
+    b = bi.get("banter") or {}
+    leads = [n for n in (narr.get("odd"), narr.get("even")) if n]
+    jokes = b.get("running_jokes")
+    if not isinstance(jokes, list) or not 2 <= len(jokes) <= 4:
+        fails.append("banter: running_jokes needs 2-4 entries")
+    else:
+        for i, jk in enumerate(jokes, 1):
+            if not (isinstance(jk, dict) and jk.get("joke") and jk.get("first_use")
+                    and re.fullmatch(r"Ch\.\d+", str(jk.get("first_use")))):
+                fails.append(f"banter: running_jokes[{i}] needs 'joke' and 'first_use: Ch.N'")
+    for key, lo, hi, hard in (("pet_phrases", 2, 5, False), ("lines", 10, 15, True)):
+        sec = b.get(key) or {}
+        for lead in leads:
+            v = sec.get(lead)
+            if not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v or []):
+                fails.append(f"banter.{key}: no list for {lead}")
+                continue
+            if len(v) < lo:
+                fails.append(f"banter.{key}.{lead}: {len(v)} entries (need {lo}-{hi})")
+            elif len(v) > hi:
+                warns.append(f"banter.{key}.{lead}: {len(v)} entries (asked {lo}-{hi})")
+            if len({x.strip().lower() for x in v}) < len(v):
+                fails.append(f"banter.{key}.{lead}: duplicate entries")
+    for lead in leads:
+        for ln in (b.get("lines") or {}).get(lead) or []:
+            if isinstance(ln, str) and len(ln.split()) > 30:
+                warns.append(f"banter.lines.{lead}: over 30 words, too long for a quip: {ln[:50]}...")
+
+
+def check_palette(bi, seed, fails, warns):
+    """image_palette: every seed place has 5-6 details and an 'avoid' note; no tic object across places."""
+    pal = bi.get("image_palette") or {}
+    places = set((seed.get("places") or {}).keys())
+    for pl in sorted(places - set(pal)):
+        fails.append(f"image_palette: no entry for place '{pl}'")
+    for pl in sorted(set(pal) - places):
+        warns.append(f"image_palette: '{pl}' is not a place in canon-seed")
+    words = {}
+    for pl, ent in pal.items():
+        det = (ent or {}).get("details") if isinstance(ent, dict) else None
+        if not isinstance(det, list) or not 5 <= len(det) <= 6:
+            fails.append(f"image_palette.{pl}: needs 5-6 details (has {len(det) if isinstance(det, list) else 0})")
+            det = det if isinstance(det, list) else []
+        if not (isinstance(ent, dict) and ent.get("avoid")):
+            fails.append(f"image_palette.{pl}: needs an 'avoid' note (the one-object tic to keep out of this place)")
+        for d in det:
+            low = str(d).lower()
+            for bad in BANNED_IMAGES:
+                if bad in low:
+                    fails.append(f"image_palette.{pl}: '{bad}' is a studio-wide tic, replace: {d}")
+            for w in set(re.findall(r"[a-z]{5,}", low)) - STOP:
+                words.setdefault(w, set()).add(pl)
+    for w, pls in sorted(words.items()):
+        if len(pls) >= 3:
+            warns.append(f"image_palette: '{w}' appears in {len(pls)} places ({', '.join(sorted(pls))}); one-object tic risk")
+
+
 def main(reply_path, slug):
     fails, warns = [], []
     files = split(Path(reply_path).read_text(encoding="utf-8"))
@@ -64,6 +152,13 @@ def main(reply_path, slug):
     except yaml.YAMLError as e:
         return report([f"canon-seed.yaml is not valid YAML: {e}"], warns)
     narr = seed.get("narrators") or {}
+    bi_txt = re.sub(r"^```(?:yaml)?\s*$", "", files["banter-images.yaml"], flags=re.M)
+    try:
+        bi = yaml.safe_load(bi_txt) or {}
+    except yaml.YAMLError as e:
+        return report([f"banter-images.yaml is not valid YAML: {e}"], warns)
+    check_banter(bi, narr, fails, warns)
+    check_palette(bi, seed, fails, warns)
     try:
         week1 = dt.date.fromisoformat(str(seed["calendar"]["week_1_starts"]))
         if week1.weekday() != 0:
@@ -123,6 +218,7 @@ def main(reply_path, slug):
                 fails.append(f"{tag}: pov {h.get('pov')} (want {want})")
             if not h.get("active_decision"):
                 fails.append(f"{tag}: empty active_decision")
+        check_scene_list(h, tag, {narr.get("odd"), narr.get("even")} - {None}, fails, warns)
         if h.get("repeats_prior_argument_from") is not None:
             fails.append(f"{tag}: repeats_prior_argument_from must be null")
         if "motive_setup" not in h:
@@ -150,8 +246,9 @@ def main(reply_path, slug):
     bdir.mkdir(parents=True, exist_ok=True)
     (bdir / "01-premise.md").write_text(prem, encoding="utf-8")
     (bdir / "02-outline-original.md").write_text(files["02-outline-original.md"], encoding="utf-8")
+    (bdir / "06-banter-images.yaml").write_text(bi_txt.strip() + "\n", encoding="utf-8")
     (ROOT / "drafts" / f"{slug}-canon-seed.yaml").write_text(seed_txt.strip() + "\n", encoding="utf-8")
-    print(f"Wrote books/{slug}/01-premise.md, books/{slug}/02-outline-original.md, drafts/{slug}-canon-seed.yaml")
+    print(f"Wrote books/{slug}/01-premise.md, 02-outline-original.md, 06-banter-images.yaml, drafts/{slug}-canon-seed.yaml")
     print(f"Parsed {len(nums)} chapters + {len(heads) - len(nums)} other; breakthrough Ch.{bt}")
     return report(fails, warns)
 

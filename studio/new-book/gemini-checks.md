@@ -1,6 +1,6 @@
 # Gemini brainstorm checks
 
-Six short check prompts for T to run in Gemini while brainstorming, one at the end of each stage. They catch, before any Claude usage, the problems Book 1 only found after drafting: technical prose, an unmotivated hero choice, repetition, and contradictions.
+Seven short check prompts for T to run in Gemini while brainstorming, one at the end of each stage. They catch, before any Claude usage, the problems Book 1 only found after drafting: technical prose, an unmotivated hero choice, repetition, and contradictions.
 
 **When to run each one**
 
@@ -11,9 +11,10 @@ Six short check prompts for T to run in Gemini while brainstorming, one at the e
 | 3 | The chapter-by-chapter outline is drafted, before "output the final version" | **New chat** (paste the reader profile and the outline) | Gemini grades its own work leniently in the chat where it wrote it. A fresh chat reads like a stranger, which is what an outline check needs. This is where Henri's missing motive would have been caught. |
 | 4 | Right after check 3, same fresh chat | Fresh chat from check 3 | **Logic:** the plot has to work as a machine (villain's plan, who knows what, why nobody takes the obvious shortcut). Book 1 needed 20 chapters of continuity fixes after the reader review; most were logic slips like these. |
 | 5 | Right after check 4, same fresh chat | Fresh chat from check 3 | **Reader interest:** a plot can be logical and still dull. This checks the pull: hooks, rising stakes, swoon moments and where she might put the book down. |
-| 6 | Right after Gemini outputs the final format | Same chat as the final output | It catches format slips (missing fields, wrong narrator, dates) before you send it to Claude, so the intake script passes first time. |
+| 6 | Right after Gemini drafts the banter bank and image palettes, before the final output | Same chat | Thin dialogue and repeated objects (radiators, in three books) are cheap to fix here and expensive in prose. |
+| 7 | Right after Gemini outputs the final format | Same chat as the final output | It catches format slips (missing fields, wrong narrator, dates) before you send it to Claude, so the intake script passes first time. |
 
-Checks 1, 2 and 6 take a minute each. Checks 3, 4 and 5 are the important ones; run them back to back in the same fresh chat, then take all the fixes to the main chat in one message. Check 6 is optional, since the intake script finds the same errors, but it saves a round-trip.
+Checks 1, 2 and 6 take a minute each. Checks 3, 4 and 5 are the important ones; run them back to back in the same fresh chat, then take all the fixes to the main chat in one message. Check 7 is optional, since the intake script finds the same errors, but it saves a round-trip.
 
 ---
 
@@ -99,10 +100,24 @@ CHECK 5 (reader interest). Now read the outline as the reader in the profile, lo
 Then: the 3 changes that would most raise her interest, ranked, each in two sentences. Under 450 words.
 ```
 
-## Check 6: format
+## Check 6: scenes, banter, images
+```
+CHECK 6 (scenes, banter, images). Audit what you have so far. Strict. Table form: | Test | PASS / FIX | Chapters | One-line reason |
+1. Scene counts: every chapter has 3-4 scenes (epilogue 2-4), each with its own place, a narrator want, a turn and one spoken exchange. List any chapter with one big scene plus summary.
+2. Scene turns: does every scene change something? List scenes that are only travel, thinking or explaining.
+3. Place variety: the same place in 3 chapters in a row, or a place that carries more than a quarter of all scenes.
+4. Banter: do the running jokes return in later chapters and change as the leads grow closer? Are the 10-15 lines per lead distinct in voice (read them with the names removed), each under 30 words, and free of job jargon?
+5. Images: does each place have 5-6 different concrete details? Any object used in more than two places, or radiators/boilers anywhere?
+6. Readability: any scene exchange that needs technical, legal or financial knowledge to follow?
+Then list every problem as "Ch.N: problem" or "place: problem", and output the corrected bank and scene lists in full, or nothing if OK.
+```
+
+## Check 7: format
 ```
 CHECK 6 (format). Re-read your final output and verify, without rewriting anything yet:
-- Exactly three sections headed "=== FILE: 01-premise.md ===", "=== FILE: canon-seed.yaml ===", "=== FILE: 02-outline-original.md ===".
+- Exactly four sections headed "=== FILE: 01-premise.md ===", "=== FILE: canon-seed.yaml ===", "=== FILE: banter-images.yaml ===", "=== FILE: 02-outline-original.md ===".
+- banter-images.yaml: 2-4 running_jokes with first_use, 2-5 pet_phrases and 10-15 lines per lead, and an image_palette entry with 5-6 details and an avoid note for every place in canon-seed.yaml.
+- Every chapter header has a scene_list of 3-4 scenes (epilogue 2-4), each with where, wants, turn and exchange (2-4 lines, each "Name: line").
 - Premise has "## Leads" with all eight fields for each lead.
 - Every chapter 1-35 and the epilogue has a yaml block with: chapter, pov, weeks, timeline_anchor, conflict_type, relationship_delta, active_decision, motive_setup, new_information_introduced, repeats_prior_argument_from (null), tags.
 - Odd chapters are the heroine's POV; even chapters and the epilogue are the hero's.

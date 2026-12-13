@@ -15,7 +15,7 @@ Why this format: every field below is something a gate checks or a drafting pack
 ## The prompt (paste everything between the lines)
 
 ----------------------------------------------------------------
-You are outlining a slow-burn romance novel for ONE specific reader. Work with me on the story first. When I say "Now output the final version in the exact format", reply with ONLY the three files below, in this order, with no commentary before, between or after them.
+You are outlining a slow-burn romance novel for ONE specific reader. Work with me on the story first. When I say "Now output the final version in the exact format", reply with ONLY the four files below, in this order, with no commentary before, between or after them.
 
 MY IDEA:
 <<one paragraph: setting, the two leads, their jobs, the hook. Or "surprise me within the brief">>
@@ -37,6 +37,9 @@ STUDIO RULES (format and lessons from her last book)
 - She reads on her phone, often without full focus. Keep the plot followable without specialist knowledge. The leads' expertise should show as results and reactions, not explanations, and avoid plot points that need numbers, specs or legal procedure to follow.
 - Give every major choice a lead makes (staking money, lying, forgiving, leaving) a reason the reader has SEEN in an earlier chapter, and name that chapter.
 - Vary repeated scene types on purpose: two intimate scenes, ambushes or arguments must not share blocking, setting or rhythm.
+- SCENES: every chapter is 3-4 scenes (the epilogue 2-4). Each scene gets its own place, what the narrator wants in it, the turn, and one key spoken exchange. Do not give a chapter one big scene and a summary.
+- DIALOGUE LIFE: the leads banter. Give them running jokes and pet phrases that return and change as they grow closer. The hero's lines stay dry and composed, not cruel.
+- IMAGES: every place that recurs gets its own small palette of 5-6 different concrete details. Never lean on one object for atmosphere (her last three books were flagged for radiators; do not use radiators or boilers at all), and never use the same object in more than two places.
 - Do NOT use these first names (already used in her other books): {USED_NAMES}
 
 OUTPUT FORMAT (final version only)
@@ -80,9 +83,26 @@ knowledge_ledger:                  # who learns each secret, and in which chapte
   - {fact: "", <name>_from: "Ch.N"}
 ```
 
+=== FILE: banter-images.yaml ===
+```yaml
+banter:
+  running_jokes:                   # 2-4; each returns in later chapters and shifts as the leads close in
+    - {joke: "<the bit, one line>", first_use: "Ch.N"}
+  pet_phrases:                     # 2-5 per lead: phrases that mark each lead's mouth
+    <Heroine first name>: ["", ""]
+    <Hero first name>: ["", ""]
+  lines:                           # 10-15 per lead: sample quips in their voice, each under 30 words, usable as seeds, not fixed script
+    <Heroine first name>: ["", ...]
+    <Hero first name>: ["", ...]
+image_palette:                     # one entry for EVERY place in canon-seed.yaml
+  <place key>:
+    details: ["", "", "", "", ""]  # 5-6 concrete sensory details, all different (sound, light, smell, texture, a small object, a human trace)
+    avoid: "<the one-object tic for this place to keep out, e.g. 'don't reach for the window every time'>"
+```
+
 === FILE: 02-outline-original.md ===
 # <Title> — Outline
-Then, for EVERY chapter 1-35 and the epilogue, exactly this block: a fenced yaml header, then 3-5 plain sentences.
+Then, for EVERY chapter 1-35 and the epilogue, exactly this block: a fenced yaml header, then 3-5 plain sentences. The scene_list is the skeleton of the chapter; the sentences below it give the arc.
 
 ```yaml
 chapter: 1                         # integer; the epilogue uses: chapter: epilogue
@@ -96,6 +116,11 @@ motive_setup: "<for a major choice: the earlier chapter that shows the reason, e
 new_information_introduced: true
 repeats_prior_argument_from: null  # always null
 tags: []                           # from: near_miss, breakthrough, intimate_scene, ambush, loses_round, public_defense, climax, resolution, epilogue
+scene_list:                        # EVERY chapter: 3-4 scenes (epilogue 2-4), in story order
+  - where: "<place key from canon-seed, plus time of day>"
+    wants: "<what the narrator wants in this scene>"
+    turn: "<what changes by the end of the scene>"
+    exchange: ["<Name>: <one key line>", "<Name>: <reply line>"]   # 2-4 lines of spoken dialogue, each 'Name: line'
 scenes:                            # only for intimate_scene, ambush, near_miss, boundary_argument, rescue, public_defense
   - type: intimate_scene
     pattern: [who_initiates, setting, one_physical_move, how_it_ends]   # 3-6 snake_case words; must differ from every other scene of that type

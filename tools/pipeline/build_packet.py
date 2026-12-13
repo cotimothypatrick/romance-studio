@@ -26,6 +26,28 @@ def gloss(text):
             keys.append(c.get('label',k))
             if re.search(c['match'],text,re.I): ent.append('- %s: %s'%(c.get('label',k),c['gloss']))
     return 'Already registered (do not re-add): '+', '.join(keys)+'\n\nRelevant definitions:\n'+('\n'.join(ent) or '(none matched)')
+def banter_images(n):
+    # Optional (books started from the Gemini kit have books/<slug>/06-banter-images.yaml): this chapter's
+    # narrator's banter, the running jokes, and the palettes of the places named on the Bible: line of its beats.
+    import yaml
+    f=B+'/06-banter-images.yaml'
+    if not os.path.exists(f): return None
+    d=yaml.safe_load(open(f,encoding='utf-8')) or {}
+    b=d.get('banter') or {}; pal=d.get('image_palette') or {}
+    pov=CFG['odd'] if (n%2 and not EPI) else CFG['even']
+    bt=beats(n); out=[]
+    out.append('Running jokes (use at most one, only if the scene invites it; let it change as the leads close in):')
+    out+=['- %s (first used %s)'%(j.get('joke'),j.get('first_use')) for j in b.get('running_jokes') or []]
+    out.append('%s pet phrases: %s'%(pov,'; '.join((b.get('pet_phrases') or {}).get(pov,[]))))
+    out.append('%s sample lines (seeds for tone, never copy verbatim):'%pov)
+    out+=['- '+x for x in (b.get('lines') or {}).get(pov,[])]
+    out.append('Image palettes for the places in this chapter (pick fresh details; never one object twice in a chapter):')
+    hit=[k for k in pal if re.search(r'\b%s\b'%re.escape(k),bt) or k.replace('_',' ') in bt.lower()]
+    for k in hit or ['(no place key matched the beats; use the bible entries)']:
+        e=pal.get(k) or {}
+        if e: out.append('- %s: %s. AVOID: %s'%(k,'; '.join(e.get('details') or []),e.get('avoid','')))
+        else: out.append(k)
+    return '\n'.join(out)
 canon=rd(R+'/universe/canon.yaml')
 i=canon.index(CFG['canon_marker'])
 j=canon.find('\n# ----',i+len(CFG['canon_marker']))
@@ -50,6 +72,8 @@ parts=[
  ('CANON (universe/canon.yaml, this book + name registry)', book_canon),
  ('CHAPTER LOG CAPS (used beats, props, credentials)', log),
 ]
+bi=banter_images(n)
+if bi: parts.insert(-3,('BANTER BANK AND IMAGE PALETTE (optional seasoning from the outline stage; the beats and voice card win)',bi))
 # XML-tagged sections: Claude separates instructions from story data more reliably this way.
 out='\n\n'.join('<section name="%s">\n%s\n</section>'%(h,t) for h,t in parts)
 os.makedirs('/tmp/wk/packets',exist_ok=True)
