@@ -7,9 +7,14 @@ You are working in a romance novel studio for one reader. Repo: cotimothypatrick
 
 **Models**
 - Prose drafting and prose fixes: Opus (the `chapter-drafter` agent), one chapter per call.
-- Orchestration, outline gates, continuity check + next state file: Sonnet (the `chapter-checker` agent).
+- Orchestration, outline gates, continuity check + next state file: Sonnet (the `chapter-checker` agent). **Start every drafting, review and revision thread on Sonnet**; Opus runs only inside `chapter-drafter`. (Book 1 ran its threads on Opus: ~95% of all tokens were the thread itself, not the chapters.)
 - POV blind test: Haiku.
 - Linting and outline checks: the Python scripts in the repo (zero tokens). Run them before any model check.
+
+**Thread hygiene (where most tokens go)**
+- The orchestrating thread never reads chapter prose or full helper output. It reads helper reports (≤80 words) and script output only.
+- Hand off to a fresh thread every 6 chapters (chapter log + last state file are the whole handoff). Every tool call re-reads the thread's context, so a 300k-token thread costs ~10× a 30k one per step.
+- At each Part end, record the threads' measured usage in `04-chapter-log.md` (not helper estimates).
 
 **Chapter packet (the ONLY context for a drafting call, ~6–8k tokens)**
 style-guide-short · craft-guardrails · glossary · both voice cards (with samples) · this chapter's outline block · this chapter's beats block · `state/chNN-state.md` from the previous chapter (≤300 words) · the canon facts this chapter touches · the bible entries (`universe/canon.yaml` → `universes.<u>.characters/places`) for every character and place in the chapter. Never earlier chapter text.
@@ -18,8 +23,9 @@ style-guide-short · craft-guardrails · glossary · both voice cards (with samp
 1. `python tools/check_outline.py books/<slug>/03-outline.md --beats` passes.
 2. `chapter-drafter` drafts, runs `studio/lint_prose.py ... --narrator <narrator>` (includes the bible colour check), and fixes only its own flagged lines until PASS.
 3. `chapter-checker` checks continuity vs canon, outline, beats and state, checks every physical description of a recurring character or place against the bible, and writes the next state file in the same call. Apply its fixes, re-lint.
-4. Register new craft terms and foreign phrases in the glossary; update the chapter-log lists; rebuild the reader page.
-5. Commit the chapter, then record its SHA in `04-chapter-log.md` as the save point. No tags. The drafting thread merges its own work to main at each Part boundary.
+4. `python tools/scan_repeats.py books/<slug>/chapters` (zero tokens). LOAD over cap fails: fix the flagged chapter's heaviest passages. Real tics in REPEATS go into the next chapters' beats as Avoid items (fix beats, not prose).
+5. Register new craft terms and foreign phrases in the glossary; update the chapter-log lists; rebuild the reader page.
+6. Commit the chapter, then record its SHA in `04-chapter-log.md` as the save point. No tags. The drafting thread merges its own work to main at each Part boundary.
 
 **Hard rules**
 - One drafting thread at a time.
@@ -27,5 +33,6 @@ style-guide-short · craft-guardrails · glossary · both voice cards (with samp
 - Change canon first, in its own commit, before a chapter that depends on it. The bible is canon: never describe a recurring character or place against it.
 - Stop at the end of each Part for the structural audit, scene-variety check and POV blind test, and wait for T's go.
 - Escalate to T only when a gate fails twice.
+- Readability: the reader skims on a phone. Craft and legal detail shows as a result someone can hear or see; a non-expert in the scene stands in for her; no mechanism explanations, no numbers that don't matter again.
 - Heat: Level <x> for <Book title> (see reader-profile). Fade before explicit anatomy, always.
 - Don't create files outside the repo layout in `README.md`.
