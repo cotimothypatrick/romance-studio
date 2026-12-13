@@ -45,3 +45,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 15 | 2,837 | 8ab8297 | PASS | PASS after 5 line fixes | Public defense 2 of 2 (cap). Touch: hand in his arm; his coat over her shoulders. Invented: Gordon Ames; Frank's laminated A grade. |
 | 16 | 2,824 | 0d302f8 | PASS | PASS after 1 line fix | First intimate scene (Level 2.5): lapel grab, kiss, jacket to floor, cufflink laugh, zipper at record wall, fade at bedroom door (USED). Answers Ch.10 'who died'. Scar seen once. |
 | 17 | 3,005 | 34b2b05 | PASS | PASS after 1 line fix | 52% dialogue. Touch: ankles hooked on stools (USED). Invented: LIC camera-rental and Varick color-grading sponsors; Reed tells Hannah; scar story owed. |
+| 18 | 2,884 | b1d4412 | PASS | PASS after 4 line fixes | 56% dialogue. No touch beat. Warren at reservoir, gives nothing on Brooklyn/lock. Invented: board question draft. |
