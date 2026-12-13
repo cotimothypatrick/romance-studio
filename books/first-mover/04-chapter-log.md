@@ -1,0 +1,24 @@
+# Chapter Log — First Mover
+
+One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gate reads only the last entry plus the lists below.
+
+## used_intimacy_beats
+<!-- one line per physical beat, with chapter. Planned in Part 1: Ch.6 hand at small of back; Ch.7 handshake; Ch.9 marker taken from hand; Ch.11 thumb over knuckles, hand rising to jaw. Mark (USED) once drafted. -->
+
+## prop_mentions  (full description once, then max 2 more)
+| prop | intro ch | later mentions |
+|---|---|---|
+| dated sketchbooks | | |
+| Reed's cream card | | |
+
+## credential_mentions  (max 2 after intro)
+| phrase | chapters |
+|---|---|
+| Claire tell: caps and uncaps the pen (max 3) | |
+| Reed tell: turns his watch a quarter turn (max 3) | |
+| Reed's rule: back the product, never the pitch | |
+
+## locked_chapters
+<!-- commit = the chapter's own commit SHA: the save point. No tags. Revisions branch from it. -->
+| ch | words | commit (save point) | lint | continuity | notes |
+|---|---|---|---|---|---|
