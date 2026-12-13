@@ -1,0 +1,103 @@
+# Gemini intake: premise + outline in the studio's format
+
+Use this when Gemini writes the premise and outline. Gemini's answer then drops straight into the repo with `tools/intake_gemini.py` and goes through the outline gate with little or no rework.
+
+**How to use it**
+1. Get the prompt with the current used-names list filled in. Either run `python tools/intake_gemini.py --prompt` or ask Claude "give me the Gemini prompt". Both are free.
+2. Fill in the `<<...>>` lines at the top and paste the whole prompt into Gemini. Iterate with Gemini on the story until you like it. That's where the creative back-and-forth belongs, and it costs no Claude usage.
+3. When you're happy, tell Gemini: **"Now output the final version in the exact format."** Save the whole reply as one text file and upload it to the project, or paste it to Claude.
+4. Claude runs `python tools/intake_gemini.py <file> <slug>`, which splits the reply into files and checks every field, at zero token cost.
+
+Why this format: every field below is something a gate checks or a drafting packet needs. A free-form outline costs one Sonnet pass plus fixes to convert. This one costs nothing.
+
+---
+
+## The prompt (paste everything between the lines)
+
+----------------------------------------------------------------
+You are outlining a slow-burn romance novel for ONE specific reader. Work with me on the story first. When I say "Now output the final version in the exact format", reply with ONLY the three files below, in this order, with no commentary before, between or after them.
+
+MY IDEA:
+<<one paragraph: setting, the two leads, their jobs, the hook. Or "surprise me within the brief">>
+HEAT LEVEL: <<2 or 2.5>>
+HEROINE TYPE THIS TIME: <<bold and sharp-tongued / quiet and observant / underdog; the last book was quiet and observant>>
+
+READER BRIEF (hard rules)
+- Alternating first-person present tense: heroine narrates ODD chapters, hero narrates EVEN chapters and the epilogue.
+- 35 chapters plus a short epilogue, in three Parts: Ch.1-12, Ch.13-24, Ch.25-35 + epilogue. About 3,000 words per chapter.
+- Hero: decisive, protective, composed, faithful, never whiny, never cruel without an earned grovel. Heroine: genuinely competent, grounded, never smug.
+- Workplace or high-stakes career setup; forced proximity, fake dating or a trip are fine as a second setup. External stakes they fight together, plus inner pining.
+- Slow burn: near-misses in about Ch.9 and Ch.11 (at most two before the breakthrough), breakthrough (first real kiss and commitment) at about Ch.16.
+- Signature moment: the hero publicly and calmly backs her in front of a room, at least once.
+- NO manufactured miscommunication or third-act breakup that one adult conversation would solve. NO cheating by the leads. NO explicit anatomy: intimate scenes fade before it.
+- At most two "smug antagonist ambush" sequences, and in at least one the leads lose the first round.
+- She reads on her phone, often without full focus. Keep the plot followable without specialist knowledge. The leads' expertise should show as results and reactions, not explanations, and avoid plot points that need numbers, specs or legal procedure to follow.
+- Give every major choice a lead makes (staking money, lying, forgiving, leaving) a reason the reader has SEEN in an earlier chapter, and name that chapter.
+- Vary repeated scene types on purpose: two intimate scenes, ambushes or arguments must not share blocking, setting or rhythm.
+- Do NOT use these first names (already used in her other books): {USED_NAMES}
+
+OUTPUT FORMAT (final version only)
+
+=== FILE: 01-premise.md ===
+# <Title> — Premise
+<One paragraph, 120-200 words: setup, stakes, what each lead wants and risks.>
+
+**Tropes:** <comma list>
+**Heroine archetype:** <one line>
+**Heat:** Level <2 or 2.5>
+
+## Leads
+### <Heroine full name> (<age>), odd chapters
+- **Job and expertise:**
+- **Upbringing and languages:**
+- **Temperament:**
+- **Notices first in a room:**
+- **Wound:**
+- **Humor:**
+- **Flaw the plot tests:**
+- **Life outside work (family, food, place, hobby):**
+### <Hero full name> (<age>), even chapters + epilogue
+(same eight fields)
+
+=== FILE: canon-seed.yaml ===
+```yaml
+calendar:
+  week_1_starts: "YYYY-MM-DD"      # a Monday
+  key_dates: {<event>: "YYYY-MM-DD", ...}
+narrators: {odd: <Heroine first name>, even: <Hero first name>}
+characters:                        # every named person, leads included
+  <first_last>: {age: <n>, role: "<one line>"}
+places:                            # every place used in 2+ chapters
+  <key>: "<one line: what it is, layout, one sensory detail>"
+looks:                             # recurring characters only
+  <first_last>: {eyes: "", hair: "", height: "", build: "", marks: "", signature: ""}
+props:
+  <key>: {owner: "", key_fact: ""}
+knowledge_ledger:                  # who learns each secret, and in which chapter
+  - {fact: "", <name>_from: "Ch.N"}
+```
+
+=== FILE: 02-outline-original.md ===
+# <Title> — Outline
+Then, for EVERY chapter 1-35 and the epilogue, exactly this block: a fenced yaml header, then 3-5 plain sentences.
+
+```yaml
+chapter: 1                         # integer; the epilogue uses: chapter: epilogue
+pov: <Heroine first name>          # odd = heroine, even + epilogue = hero
+weeks: [1]                         # story week(s), counted from week_1_starts
+timeline_anchor: "YYYY-MM-DD"      # a date inside those weeks
+conflict_type: <snake_case, e.g. career_survival, family_corporate, external_security>
+relationship_delta: "<how the relationship changes in this chapter, one sentence>"
+active_decision: "<the choice the POV character makes on the page>"   # never empty, except the epilogue (null)
+motive_setup: "<for a major choice: the earlier chapter that shows the reason, e.g. 'Ch.1: ...'; else null>"
+new_information_introduced: true
+repeats_prior_argument_from: null  # always null
+tags: []                           # from: near_miss, breakthrough, intimate_scene, ambush, loses_round, public_defense, climax, resolution, epilogue
+scenes:                            # only for intimate_scene, ambush, near_miss, boundary_argument, rescue, public_defense
+  - type: intimate_scene
+    pattern: [who_initiates, setting, one_physical_move, how_it_ends]   # 3-6 snake_case words; must differ from every other scene of that type
+```
+<3-5 sentences: what happens, the turn, how the chapter ends.>
+
+Rules for the headers: exactly one chapter tagged breakthrough; at most two near_miss before it; chapters in an ambush sequence also carry `ambush_number: 1` or `2`; tag the final confrontation chapters climax and allow at most one resolution chapter after them, then the epilogue; dates never run backwards.
+----------------------------------------------------------------
