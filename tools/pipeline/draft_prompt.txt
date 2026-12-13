@@ -7,6 +7,14 @@ WRITE the chapter to /home/user/romance-studio/books/{SLUG}/chapters/ch{NN}.md, 
 
 ## {POV}
 
+FIRST-DRAFT CHECKLIST (both pilot chapters missed these on the first try, costing a fix pass each):
+  [ ] Aim for 3,100-3,300 words and 55-60% dialogue BEFORE you Write, so lint fixes cannot push you under 2,900 / 52%.
+  [ ] Every scene is mostly spoken lines with one-line narrator beats between them; no summarized conversations.
+  [ ] Open with weekday, place and time in the first lines (phone reader).
+  [ ] No banned motifs: radiator, boiler. No voice-sample sentences reused.
+  [ ] Props and tells within the caps in the chapter-log section of the packet.
+  [ ] Run dlg.py and lint before replying; if either misses, fix and re-run twice (not once) before reporting.
+
 Requirements:
 - ~3,000 words (2,800 to 3,400). First person, present tense, {POV}'s voice card exactly (metaphor domain, syntax, humor, off-limits list). The other narrator's metaphor domain must never leak in, including in dialogue. Every 500-word stretch, even dialogue-heavy ones, must carry clear narrator markers: give the narrator short beats between the other character's lines.
 - Hit every beat of the outline block: relationship_delta, the active_decision shown on the page as a choice, the new information, any hook, cost or tag (ambush, breakthrough, intimate_scene, loses_round). Use the date in timeline_anchor and reconcile the time gap from the previous state in a line or two. Do not advance plot beyond the block or pull in later-chapter events.
