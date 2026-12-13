@@ -65,3 +65,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 ## usage (per Part, measured)
 Part 1 (Ch.7-12, helpers only): ~620k. Part 2 (Ch.19-24, helpers only): ~585k. Thread rows not measured so far. From Part 3 on: `python tools/usage_log.py` (ledger in books/first-mover/usage.csv).
 | 25 | 3,108 | df5e58b | PASS | PASS after 2 line fixes | 56% dialogue. Palm on chest (USED). Skim score 4. Glossary: llc (dup). Invented: white KESTREL mug; Reed buys a vase Saturday; Omar in early Wed; promise: Reed silent beside her if Derek moves. |
+| 26 | 3,029 | 288b95c | PASS | PASS (checker no shell; scripts PASS) | 51% dialogue. No touch. Sketchbooks handed to Reed (cap lifted). Skim 4. Lawyers' sealed set signed for Wed 9 a.m.; first page a falcon, Jan 2024. |
