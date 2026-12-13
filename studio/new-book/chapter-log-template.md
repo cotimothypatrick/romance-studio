@@ -22,3 +22,6 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 
 ## part_1_audit (after Ch.12)
 <!-- structural audit, POV blind test, scene-variety result, carry-forwards -->
+
+## usage (per Part, measured)
+<!-- `python tools/usage_log.py add books/<slug> ...` after every helper call (tokens from the Agent result) and at every thread handoff / Part end (the session's own readout). `python tools/usage_log.py summary books/<slug> --part N` prints per-role totals and flags unmeasured thread rows. Paste the summary here at Part end. Book 1's lesson: ~95% of tokens were the thread itself, so a helper-only total hides the real cost. -->

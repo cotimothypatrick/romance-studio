@@ -61,3 +61,6 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - Intimacy: Ch.16 and Ch.20 both on page, blocking differs (entryway vs daylight bed).
 - Measured usage, Ch.19-24 helper agents only: drafters about 305k tokens, checkers about 240k, blind test about 39k (total about 585k). Thread-level tokens are not exposed to this thread, so they are not recorded. Part 1 comparison (Ch.7-12): about 620k.
 - First-draft numbers (the rewrite problem): Ch.21 3,448 words / 42%; Ch.22 2,457 words; Ch.23 (trial prompt, 3,200 target, scene budgets) 2,554 words / 49%. Target wording did not move the result; beats size does.
+
+## usage (per Part, measured)
+Part 1 (Ch.7-12, helpers only): ~620k. Part 2 (Ch.19-24, helpers only): ~585k. Thread rows not measured so far. From Part 3 on: `python tools/usage_log.py` (ledger in books/first-mover/usage.csv).
