@@ -23,3 +23,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | ch | words | commit (save point) | lint | continuity | notes |
 |---|---|---|---|---|---|
 | 1 | 2,903 | cf1a29e | PASS | PASS after 2 line fixes | Pilot. Radiator mentions cut 5 to 0 after reader feedback (first save point b63bcdc). No tells used. |
+| 2 | 3,004 | d019cf2 | PASS | PASS after 4 line fixes | 3,011 words, 56% dialogue. Warren cufflinks, Paul suit on page. |
