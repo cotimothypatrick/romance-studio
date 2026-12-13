@@ -32,3 +32,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 8 | 2,856 | 5f78f35 | PASS | PASS after 1 line fix | 56% dialogue. Reed rule cap reached; watch tell 2 of 3. No touch beat. |
 | 9 | 2,797 | 6cd60c4 | PASS | PASS after 3 line fixes | 50% dialogue. Near-miss 1 of 2 (marker from hand). Notebook re-mention. |
 | 10 | 3,018 | 6d7fe0e | PASS | PASS after 1 line fix | 56% dialogue after dialogue rewrite. No touch beat. |
+| 11 | 2,849 | e7b7110 | PASS | PASS after 2 line fixes | 58% dialogue. Near-miss 2 of 2 (thumb over knuckles, palm to jaw). |
