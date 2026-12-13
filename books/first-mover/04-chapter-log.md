@@ -41,3 +41,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 - scan_repeats: load max 4.7 (Ch.2), none over cap. "looks at me for a long" 6x and "like a man" 6x flagged TRIM for later beats Avoid lists.
 - Measured usage, Ch.7-12 helper agents only: about 620k tokens (drafters ~330k, checkers ~240k, blind test 40k). Thread-level tokens are not exposed to this thread, so they are not recorded.
 | 13 | 2,814 | c6d7abb | PASS | PASS (checker could not run script; script PASS) | 2,820 words, 59% dialogue. No touch. Lock revealed by Diana. Black sketchbook 2 of 2 used. Invented: Diana's analysts, hall payment plan. |
+| 14 | 2,831 | 33a664f | PASS | PASS after 1 line fix | 2,828 words, 59% dialogue. Touch: shoulder against shoulder in elevator (USED). Invented: Brennan's scotch after Reed's vendor tip. |
