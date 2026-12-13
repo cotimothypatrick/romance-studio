@@ -30,3 +30,8 @@ Every major choice now points to an earlier chapter: Reed's loan and stepping of
 
 ## Drafting notes
 - Ch.3 (and Ch.4, Ch.2 mention): the Thu 17 Sep buyers' showcase is set in the Chelsea hall, canon's `showcase_venue`, not "Midtown". The same hall hosts the Oct 29 flagship, so the reader meets it early. Outline and beats text updated to match. (Claude, 2026-12-13)
+
+## Part 2 beats (2026-12-13)
+- Ch.24: the closing Chinatown takeout (also in Ch.21) becomes a bakery or corner market stop. Reason: avoid a repeat.
+- Ch.22 and Ch.24 both at Prescott Capital: split into morning boardroom + corner office, and evening hallway + Paul's office.
+- Ch.16 answers Ch.10's open "who died" thread from ledger facts only.
