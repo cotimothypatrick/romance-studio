@@ -384,6 +384,12 @@ craft_terms:
     book: watchmakers-wager
     gloss: Strong cloth tape used on film sets and stages to hold down cables and lights. It peels off without leaving a mess.
 
+  prompt:
+    match: \bprompts?\b
+    label: prompt
+    book: watchmakers-wager
+    gloss: The instruction you give an AI tool, telling it what to make. Tonight it is a scene idea sealed in an envelope so nobody can practice it in advance.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
