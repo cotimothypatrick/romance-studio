@@ -1,5 +1,4 @@
 # Zero-token facts for tools/pipeline/check_continuity.py
 banned: [radiator, boiler]
-facts:
-  - {name: day_30_cutoff, when: 'day 30|October (20|twentieth)', allow_times: [], allow_dist: null}
+facts: []
 distances: {}
