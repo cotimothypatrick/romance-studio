@@ -1,0 +1,4 @@
+# word cap (per chapter)
+umbrella 3
+scarf 3
+charter 3

@@ -103,7 +103,8 @@ plot_blocks:                       # the 10 building blocks of THIS book, 1-3 sn
   ending_setting: [<tag>]
   family_shape: [<tag>]
 knowledge_ledger:                  # who learns each secret, and in which chapter
-  - {fact: "", <name>_from: "Ch.N"}
+  - {fact: "", <name>_from: "Ch.N", <other>_from: "Ch.M", via: {<other>: "Ch.M: the scene where they find out"}, tell: "<regex of words that only appear once the secret is in play>"}
+    # every later learner needs a `via` (how, in which scene): no one knows a thing with no paper trail
 ```
 
 === FILE: banter-images.yaml ===
@@ -140,6 +141,12 @@ relationship_delta: "<how the relationship changes in this chapter, one sentence
 active_decision: "<the choice the POV character makes on the page>"   # never empty, except the epilogue (null)
 motive_setup: "<for a major choice: the earlier chapter that shows the reason, e.g. 'Ch.1: ...'; else null>"
 new_information_introduced: true
+plants: []                         # snake_case ids of objects, skills, secrets or threats set up in this chapter
+pays_off: []                       # ids planted in an EARLIER chapter and paid off here; every plant pays off, every payoff was planted
+once: []                           # ids of one-time events that happen in this chapter (a first strike, a confrontation, a reveal); never repeated in another chapter
+closeness: 0                       # 0 strangers, 1 wary respect, 2 warmth and banter, 3 charged (near-miss, first real confidence), 4 a couple, 5 committed; rises by 1 at most per chapter
+firsts: []                         # first_name, first_touch, first_confidence, shared_space, first_kiss, first_i_love_you, first_night: only in the chapter where it first happens
+rapport: {}                        # named secondary characters' warmth 0-5, e.g. {mireille: 1}; a jump of 2+ needs a motive_setup
 repeats_prior_argument_from: null  # always null
 tags: []                           # from: near_miss, breakthrough, intimate_scene, ambush, loses_round, public_defense, climax, resolution, epilogue
 scene_list:                        # EVERY chapter: 3-4 scenes (epilogue 2-4), in story order

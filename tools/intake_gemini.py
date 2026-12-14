@@ -310,6 +310,13 @@ def main(reply_path, slug):
             last_week = max(weeks)
     if bt is None:
         fails.append("no chapter tagged breakthrough")
+    # ledger fields (see checklist 4a): Gemini should supply them; the outline gate enforces them once present
+    for fld in ("plants", "pays_off", "once", "closeness", "firsts"):
+        if not any(fld in h for h in heads):
+            warns.append(f"outline has no '{fld}' field in any chapter header (checklist 4a); ask Gemini to add it, or Claude adds it at the outline audit")
+    kl = (seed.get("knowledge_ledger") or []) if isinstance(seed, dict) else []
+    if kl and not any(isinstance(e, dict) and e.get("via") for e in kl):
+        warns.append("knowledge_ledger entries have no `via` (how each later learner finds out)")
 
     # write files (even on FAIL, so fixes can be made in place)
     bdir = ROOT / "books" / slug

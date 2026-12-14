@@ -1,0 +1,198 @@
+plot_blocks:
+  industry: [law]
+  setting: [london]
+  heroine_type: [bold_sharp_tongued, underdog]
+  second_trope: [forced_proximity_security]
+  couple_barrier: [career_conflict_of_interest, class_gap]
+  midpoint_twist: [past_betrayal_resurfaces]
+  villain_type: [scheming_brother_or_uncle, family_board_vote]
+  grand_gesture: [hero_testifies, public_claim_at_party]
+  ending_setting: [restaurant_opening]
+  family_shape: [both_parents_alive_and_intact]
+
+calendar:
+  week_1_starts: "2026-09-21"
+  key_dates:
+    probate_opens: "2026-09-21"
+    autumn_window_gala: "2026-10-01"
+    oxfordshire_storm_trip: "2026-10-13"
+    belgravia_charity_dinner: "2026-10-16"
+    day_30_interim_cutoff: "2026-10-20"
+    chambers_freeze_hearing: "2026-10-21"
+    consignment_boardroom_review: "2026-10-29"
+    formal_disclosure_signed: "2026-10-30"
+    day_60_checkpoint: "2026-11-19"
+    oxfordshire_strongbox_trip: "2026-11-27"
+    day_90_department_vote: "2026-12-18"
+    high_court_injunction_filed: "2026-12-21"
+    high_court_hearing: "2026-12-30"
+    epilogue_pastry_counter_launch: "2027-06-18"
+
+narrators:
+  odd: Alice
+  even: Benedict
+
+characters:
+  alice_fletcher:
+    age: 29
+    role: "Six-year executive legal secretary at Marlowe & Bell; transitions to Head of Private-Client Operations"
+  benedict_marlowe:
+    age: 37
+    role: "Third-generation Managing Partner of Marlowe & Bell"
+  poppy_fletcher:
+    age: 23
+    role: "Alice's little sister; South London pastry chef running a Borough Market stall"
+  lawrence_marlowe:
+    age: 68
+    role: "Benedict's father; retired barrister living in Belgravia, dryly pragmatic and quietly observant"
+  penelope_marlowe:
+    age: 65
+    role: "Benedict's mother; retired botanical illustrator living in Belgravia, sharp-eyed and warm beneath Belgravia polish"
+  edgar_bell:
+    age: 68
+    role: "Retiring senior partner at Marlowe & Bell and Alice's mentor of six years"
+  charlotte_hartwell:
+    age: 31
+    role: "Overlooked Hartwell niece who runs operations and buying at Hartwell's of Piccadilly"
+  desmond_rowe:
+    age: 61
+    role: "Longtime floor director at Hartwell's of Piccadilly; fiercely loyal to Alice"
+  rupert_hartwell:
+    age: 39
+    role: "Entitled eldest Hartwell sibling pushing to break the trust and sell the flagship"
+  lydia_hartwell:
+    age: 34
+    role: "Debt-pressured middle Hartwell sister coerced by Rupert into signing a Thornton proxy"
+  miles_thornton:
+    age: 44
+    role: "Suave private-equity buyer attempting to acquire and strip Hartwell's of Piccadilly"
+  malcolm_marlowe:
+    age: 66
+    role: "Benedict's retired uncle; pompous minor guest at his parents' Belgravia dinner"
+  beatrice_hartwell:
+    age: 82
+    role: "Late matriarch of Hartwell's of Piccadilly (deceased before Ch.1)"
+
+places:
+  marlowe_and_bell_office: "Georgian townhouse law offices on Lincoln's Inn Fields"
+  hartwells_piccadilly: "180-year-old heritage department store on Piccadilly with tea, food, silver, and stationery halls"
+  borough_market_stall: "Poppy Fletcher's corner pastry stall under the green Victorian railway arches in Southwark"
+  benedict_chelsea_townhouse: "Benedict's quiet, immaculate red-brick Georgian townhouse off Cheyne Walk in Chelsea"
+  alice_southwark_flat: "Alice's warm top-floor flat above a Southwark side street with a pitched skylight"
+  hartwell_oxfordshire_estate: "Beatrice Hartwell's limestone country house and locked library annex in Oxfordshire"
+  royal_courts_of_justice: "Gothic stone courtrooms and vaulted halls on the Strand"
+
+looks:
+  alice_fletcher:
+    eyes: "warm hazel with gold flecks"
+    hair: "chestnut brown, shoulder-length, usually pinned up in a neat twist at work"
+    height: "5'5\""
+    build: "slender, upright posture"
+    marks: "tiny silver-pale scar along the side of her left thumb from a sewing needle"
+    signature: "tailored wool skirts and thrift-altered dresses; carries a battered folding umbrella"
+  benedict_marlowe:
+    eyes: "cool slate-grey"
+    hair: "dark brown, neatly cut, slightly silvered at the temples"
+    height: "6'2\""
+    build: "broad-shouldered, lean runner's frame"
+    marks: "small pale scar along his left knuckle from a school rugby match"
+    signature: "charcoal Savile Row suits, crisp white cuffs, charcoal cashmere scarf in winter"
+  poppy_fletcher:
+    eyes: "bright hazel"
+    hair: "auburn curls piled into a messy bun"
+    height: "5'4\""
+    build: "petite and energetic"
+    marks: "light flour dusting on her apron"
+    signature: "striped canvas baker's apron and mismatched knit mittens"
+  lawrence_marlowe:
+    eyes: "slate-grey like Benedict's"
+    hair: "neatly parted silver"
+    height: "6'1\""
+    build: "lean, upright carriage"
+    marks: "creased laugh lines at the corners of his eyes"
+    signature: "navy cashmere blazer and tortoiseshell reading glasses"
+  penelope_marlowe:
+    eyes: "bright green"
+    hair: "silver-blond, swept into a soft chignon"
+    height: "5'6\""
+    build: "graceful, poised"
+    marks: "faint freckles across her wrists from gardening"
+    signature: "botanical-print silk scarves and tailored wool cardigans"
+  edgar_bell:
+    eyes: "keen pale blue"
+    hair: "thick white hair"
+    height: "5'11\""
+    build: "slightly stooped, distinguished"
+    marks: "half-moon spectacles perched low on his nose"
+    signature: "three-piece tweed waistcoats and silk pocket squares"
+  charlotte_hartwell:
+    eyes: "dark brown"
+    hair: "espresso bob cut cleanly to her jaw"
+    height: "5'7\""
+    build: "poised, slender"
+    marks: "none"
+    signature: "structured cream blouses and small gold studs"
+  desmond_rowe:
+    eyes: "sharp dark grey"
+    hair: "steel-grey, combed neatly back"
+    height: "6'0\""
+    build: "barrel-chested, erect carriage"
+    marks: "weathered laugh lines around his eyes"
+    signature: "double-breasted charcoal store blazer with brass lapel pin"
+  rupert_hartwell:
+    eyes: "pale watery blue"
+    hair: "sandy blond, slicked back"
+    height: "6'0\""
+    build: "soft-edged, expensively tailored"
+    marks: "flushed cheeks when cornered"
+    signature: "flashy patterned silk ties and loud signet ring"
+  lydia_hartwell:
+    eyes: "dark hazel"
+    hair: "ash-brown chignon"
+    height: "5'6\""
+    build: "tense, narrow-shouldered"
+    marks: "faint shadows under her eyes from stress"
+    signature: "camel trench coat and clutched leather handbag"
+  miles_thornton:
+    eyes: "polished dark brown"
+    hair: "salt-and-pepper, salon-cut"
+    height: "6'1\""
+    build: "athletic, gym-honed"
+    marks: "practiced, symmetrical smile"
+    signature: "bespoke midnight-blue suits and gleaming monk-strap shoes"
+  malcolm_marlowe:
+    eyes: "pale grey"
+    hair: "thinning silver"
+    height: "6'1\""
+    build: "gaunt, rigid posture"
+    marks: "deep frown lines between his brows"
+    signature: "dark burgundy velvet jacket at dinners"
+
+props:
+  battered_folding_umbrella:
+    owner: "alice_fletcher"
+    key_fact: "Slightly crooked metal rib; appears in Ch.2 (rainy cab) and Ch.35 (Chelsea move-in)"
+  cashmere_scarf:
+    owner: "benedict_marlowe"
+    key_fact: "Charcoal cashmere; Benedict hands it to Alice in Ch.6 and carries her spare in Ch.35"
+  supplier_charter:
+    owner: "hartwells_piccadilly"
+    key_fact: "Beatrice's supplier charter stored in the sub-basement archive, unlocking consignment credit in Ch.11"
+  framed_firm_charter:
+    owner: "benedict_marlowe"
+    key_fact: "Founding Marlowe & Bell charter naming Hartwell's as anchor client, hanging in Benedict's Chelsea study"
+  heirloom_ring:
+    owner: "benedict_marlowe"
+    key_fact: "Understated antique sapphire-and-gold band Benedict slips onto Alice's finger in the Epilogue"
+
+knowledge_ledger:
+  - {fact: "Hartwell's of Piccadilly is Marlowe & Bell's founding anchor client", alice_fletcher_from: "Ch.1", benedict_marlowe_from: "Ch.1"}
+  - {fact: "Rupert has been showing Miles Thornton's team around Hartwell's after hours", alice_fletcher_from: "Ch.3", benedict_marlowe_from: "Ch.3"}
+  - {fact: "Beatrice's supplier charter allows consignment credit during a budget freeze", alice_fletcher_from: "Ch.11", benedict_marlowe_from: "Ch.12"}
+  - {fact: "Benedict ended his past engagement because his ex-fiancee treated him like a merger", benedict_marlowe_from: "Ch.2", alice_fletcher_from: "Ch.8"}
+  - {fact: "Alice paused her solicitor qualification to put Poppy through pastry school", alice_fletcher_from: "Ch.1", benedict_marlowe_from: "Ch.17"}
+  - {fact: "Rupert coerced and forged Lydia's proxy signature on an early Thornton term sheet", alice_fletcher_from: "Ch.15", benedict_marlowe_from: "Ch.15"}
+  - {fact: "Alice and Benedict filed a dated written disclosure and transferred Alice's reporting line on Day 40", alice_fletcher_from: "Ch.15", benedict_marlowe_from: "Ch.15"}
+  - {fact: "Beatrice's sealed Oxfordshire strongbox holds the signed 1998 trust addendum", alice_fletcher_from: "Ch.21", benedict_marlowe_from: "Ch.21"}
+  - {fact: "Thornton hired a private investigator to watch Chelsea and Lydia's coffee meeting", benedict_marlowe_from: "Ch.24", alice_fletcher_from: "Ch.24"}
+  - {fact: "The notary clerk witnessed Rupert pre-attaching Lydia's signature page to a blank Thornton proxy", alice_fletcher_from: "Ch.31", benedict_marlowe_from: "Ch.31"}

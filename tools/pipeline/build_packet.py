@@ -55,11 +55,16 @@ i=canon.index(CFG['canon_marker'])
 j=canon.find('\n# ----',i+len(CFG['canon_marker']))
 j=canon.find('\n# ----',j+5) if j!=-1 and canon[j:j+400].count('# Studio-wide')==0 else j
 book_canon=canon[:canon.index('# Universe 1')]+canon[canon.rfind('# ---',0,i):(j if j!=-1 else len(canon))]
-bible=canon[canon.index('universes:'):]
-import re as _re
-bible=_re.search(r'  nyc_prescott:.*?(?=\n# ----)',canon,_re.S)
-bible=bible.group(0) if bible and BOOK=='first-mover' else ''
-if bible: book_canon+='\n\n# Universe bible (characters and places)\nuniverses:\n'+bible
+import yaml as _y
+_u=CFG.get('universe')
+bible=''
+if _u:
+    _d=_y.safe_load(canon)['universes'][_u]
+    _bt=beats(n); _m=re.search(r'\*\*Bible:\*\*(.*)',_bt)
+    _keys=set(re.findall(r'[A-Za-z_]+',_m.group(1))) if _m else set()
+    _sel={sec:{k:v for k,v in (_d.get(sec) or {}).items() if (not _keys or k in _keys)} for sec in ('characters','places')}
+    bible=_y.safe_dump({'universes':{_u:_sel}},sort_keys=False,allow_unicode=True,width=200)
+if bible: book_canon+='\n\n# Universe bible (characters and places on page this chapter)\n'+bible
 log=rd(B+'/04-chapter-log.md'); log=log[:log.index('## locked_chapters')].strip()
 parts=[
  ('STYLE GUIDE (drafting summary)', rd(R+'/studio/style-guide-short.md')),

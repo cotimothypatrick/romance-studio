@@ -43,6 +43,15 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 - **Motive and setup pass (Sonnet, one call, outline + premise only):** for every major choice a lead makes (stakes money, lies, forgives, leaves), name the earlier chapter that shows the reason on the page. Any choice with no setup gets a seed added to an earlier block. (Book 1: Henri staking his family's majority in Ch.2 had no on-page reason; the reader caught it after the book was finished, and fixing it took three revision rounds.)
 - **Gate:** `python tools/check_outline.py books/<slug>/03-outline.md` → PASS, with every WARN either fixed or noted in the changelog, and the motive pass has no open item.
 
+## 4a. World-state, knowledge and pacing gates (added after the Watchmaker's Wager consistency audit; all zero-token)
+Why: Gemini's audit of Book 1 found a bench that moved twice, a case built twice, a ring cut once and shown twice, a flight that never happened, secrets used before anyone could know them, instant intimacy, a climax replayed three chapters running, and six threads that vanished. The causes were missing *state*, not missing prose skill.
+- **Outline header fields** (Gemini writes them, `check_outline.py` enforces; a gate switches on when any chapter uses its field): `plants`/`pays_off` (no orphan plant or payoff, payoff later than plant), `once` (a one-time event appears in one chapter only), `closeness` 0-5 (+1 per chapter at most, not before its minimum day from Ch.1; defaults in `DEFAULT_MIN_DAY`, override with `pacing: {min_day: {3: 20}}` in the book's canon block, T's call), `firsts` (each first once, in the usual order), `rapport` (a secondary character's jump of 2+ needs a `motive_setup`).
+- **Knowledge ledger** entries carry `via` (the scene where each later learner finds out) and `tell` (regex). `python tools/check_knowledge.py <slug> --ledger` at the outline gate; `python tools/check_knowledge.py <slug> N` after each chapter fails a `tell` that appears before anyone knows it.
+- **State ledger:** every state file ends with a `## Ledger` yaml block (`studio/new-book/state-template.md`: leads' where/how, objects with count, spent events, threads). After the state file is written, run `python tools/check_state.py books/<slug> N`: nothing drops silently, a one-copy object cannot gain a copy, a spent event is never re-scheduled, a lead who changes place has a `how`. The state's 300-word limit counts the prose only.
+- **Seed the ledger at Ch.1** from the outline: every `plants` id becomes a thread with `opened`, the book's one-of-a-kind objects become `objects` with `count: 1`.
+- **At each Part end** the audit lists threads open longer than 8 chapters (`check_state.py` WARN) and any plant whose payoff chapter is near.
+- The packet already carries the previous state, so the ledger (spent events, objects, threads) reaches the drafter and the checker without a new step.
+
 ## 3b. Ban list (studio-wide, from `bans.yaml`)
 - Source of truth: `studio/new-book/bans.yaml` (props, cliché gestures, dialogue templates, structural tics, banned names/companies, plot and backstory bans). Found by Gemini's scan of all four books; each book then adds its own.
 - Create `books/<slug>/bans.on` (empty file) to switch it on for the book. Then three layers run without further effort:
@@ -97,6 +106,9 @@ New tics replace the banned ones, so the list is a running ledger, not a one-tim
 2. The checker (Sonnet) reads that report only, picks the real tics (not ordinary English) and sends T a short list: phrase, where it repeats, proposed `cap` or `hard`.
 3. **Only with T's yes**: `python tools/tic_watch.py --add cap|hard <id> '<regex>'`, add one line to `packet_never` in `bans.yaml`, and commit it alone. The next packet and lint pick it up; locked chapters stay as they are. Phrases that recur in the next chapters' beats go in as Avoid items too.
 4. At each Part end, report how many tics were added and which gate caught them first (packet, lint, or tic watch). Tics added during a book go into `studio/new-book/bans.yaml` itself, so the next book inherits them.
+
+## Book close: tell Gemini what not to reuse (defined step)
+After the last Part audit, run `python tools/close_book.py <slug>` (dry run), read it, then `--apply`. It writes the book's plot blocks, props and one-time set pieces to `studio/new-book/plot-ledger.yaml`, its first names to `name_registry`, its surnames to `bans.yaml`; `intake_gemini.py --prompt` then hands all of it to the next Gemini run (names, props, set pieces, plot blocks, plot bans). Add company/venue names to `bans.yaml` by hand (the script lists candidates), and put the printed tic report to T: only T's yes adds a ban. Commit alone: "Close <slug>: ledger, names, bans".
 
 ## Added after Book 2 Part 3 (approved)
 - Per book: write `props.txt` (word and per-chapter cap, e.g. `cufflinks 3`) and `formal.txt` (`Name|tag-regex` for the lead who speaks without contractions); the checker runs `check_props.py` each chapter.
