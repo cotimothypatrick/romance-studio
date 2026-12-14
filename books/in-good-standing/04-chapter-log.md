@@ -13,7 +13,7 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | phrase | chapters |
 |---|---|
 | Lead A tell (max 3) | |
-| Lead B tell (max 3) | |
+| Lead B tell (max 3) | Ch.2 (1) |
 
 ## locked_chapters
 <!-- commit = the chapter's own commit SHA: the save point. No tags. Revisions branch from it. -->
@@ -25,3 +25,5 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 
 ## usage (per Part, measured)
 <!-- `python tools/usage_log.py add books/<slug> ...` after every helper call (tokens from the Agent result) and at every thread handoff / Part end (the session's own readout). `python tools/usage_log.py summary books/<slug> --part N` prints per-role totals and flags unmeasured thread rows. Paste the summary here at Part end. Book 1's lesson: ~95% of tokens were the thread itself, so a helper-only total hides the real cost. -->
+| 1 | 2,920 | e09883e | PASS | PASS (bible: Poppy's hair fixed) | Pilot. Alice. No tells used. Building leased (invented). |
+| 2 | 2,835 | e09883e | PASS | PASS | Benedict. Cuff tell used 1 of 3. Charter at cap (3). Voice test 5/5 both. Image gate PASS. |
