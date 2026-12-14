@@ -299,6 +299,8 @@ def main(reply_path, slug):
         if "breakthrough" in (h.get("tags") or []):
             bt = bt or ch
         weeks = h.get("weeks") or []
+        if isinstance(weeks, int):        # accept `weeks: 3` as `weeks: [3]`
+            weeks = [weeks]
         anchor = str(h.get("timeline_anchor", ""))
         if week1 and weeks and re.fullmatch(r"\d{4}-\d{2}-\d{2}", anchor):
             w = (dt.date.fromisoformat(anchor) - week1).days // 7 + 1
