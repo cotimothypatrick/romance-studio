@@ -185,7 +185,7 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
 # 4 a couple, 5 committed) and the earliest day (counted from Ch.1's anchor) each may be reached. Override per book with
 # `pacing: {min_day: {3: 20, 4: 35}}` under the book block in canon.yaml (T's call).
 DEFAULT_MIN_DAY = {1: 0, 2: 5, 3: 14, 4: 28, 5: 42}
-FIRSTS_ORDER = ["first_name", "first_touch", "first_confidence", "shared_space", "first_kiss", "first_i_love_you", "first_night"]
+FIRSTS_RANK = {"first_name": 0, "first_touch": 1, "first_confidence": 2, "shared_space": 3, "first_kiss": 4, "first_i_love_you": 5, "first_night": 5}
 
 
 def _day(anchor, first):
@@ -245,7 +245,7 @@ def check_ledgers(beats, book, fails, warns):
             if f in seen:
                 fails.append(f"Ch.{b['chapter']}: '{f}' happens for the first time twice (also Ch.{seen[f]})")
             seen[f] = b["chapter"]
-    order = [(seen[f], FIRSTS_ORDER.index(f), f) for f in seen if f in FIRSTS_ORDER]
+    order = [(seen[f], FIRSTS_RANK[f], f) for f in seen if f in FIRSTS_RANK]
     for (ca, ia, fa) in order:
         for (cb, ib, fb) in order:
             if ca < cb and ia > ib:
