@@ -29,22 +29,75 @@ REQUIRED = ["chapter", "pov", "weeks", "timeline_anchor", "conflict_type", "rela
 TAGS = {"near_miss", "breakthrough", "intimate_scene", "ambush", "loses_round", "public_defense",
         "climax", "resolution", "epilogue", "c_plot_climax", "climax_setup", "signing", "board_meeting"}
 SCENE_KEYS = ("where", "wants", "turn", "exchange", "words")
-BANNED_IMAGES = ("radiator", "boiler")   # studio-wide tics (lint_prose.py caps them)
+BANNED_IMAGES = ("radiator", "boiler")   # studio-wide tics (full list: studio/new-book/bans.yaml)
 STOP = {"light", "window", "table", "their", "there", "where", "which", "while", "about", "under", "other", "behind"}
 LEAD_FIELDS = ["Job and expertise", "Upbringing and languages", "Temperament", "Notices first",
                "Wound", "Humor", "Flaw the plot tests", "Life outside work"]
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ledger_check  # noqa: E402
+
+BANS = ROOT / "studio/new-book/bans.yaml"
+
+
+def load_bans():
+    return yaml.safe_load(BANS.read_text(encoding="utf-8")) if BANS.exists() else {}
+
+
 def used_names():
+    """First names already used in the registry plus studio-wide banned first names (bans.yaml)."""
     canon = yaml.safe_load((ROOT / "universe/canon.yaml").read_text(encoding="utf-8"))
-    return sorted((canon.get("name_registry") or {}).keys())
+    names = set((canon.get("name_registry") or {}).keys())
+    names |= set(((load_bans().get("names") or {}).get("first_names")) or [])
+    return sorted(names, key=str.lower)
+
+
+def check_bans(files, seed, fails, warns):
+    """Zero-token: banned surnames/companies/prop images and plot clichés (studio/new-book/bans.yaml)."""
+    b = load_bans()
+    if not b:
+        return
+    names = b.get("names") or {}
+    sur = {str(x).lower().replace(" ", "_") for x in names.get("surnames") or []}
+    for key in (seed.get("characters") or {}):
+        parts = str(key).lower().split("_")[1:]
+        if any(p in sur for p in parts) or "_".join(parts) in sur:
+            fails.append(f"banned surname from earlier books: {key}")
+    alltext = "\n".join(files.values())
+    for c in names.get("companies") or []:
+        if re.search(r"(?<!\w)" + re.escape(str(c)) + r"(?!\w)", alltext, re.I):
+            fails.append(f"banned company/venue/media name: {c}")
+    for e in b.get("hard") or []:
+        if not e.get("images"):
+            continue
+        for fname in ("06-banter-images.yaml", "banter-images.yaml", "canon-seed.yaml"):
+            if fname in files and re.search(e["pattern"], files[fname], re.I):
+                fails.append(f"{fname}: banned prop/image ({e['id']}); replace it")
+        for fname in ("01-premise.md", "02-outline-original.md"):
+            m = re.search(e["pattern"], files.get(fname, ""), re.I)
+            if m:
+                warns.append(f"{fname}: banned prop/image ({e['id']}): \"{m.group(0)[:40]}\"")
+    if re.search(r"\b(?:doorman|lobby (?:guard|security)|security desk)\b", alltext, re.I):
+        warns.append("a doorman / lobby-security character appears: banned 'Greek chorus' role unless he does not quietly clock the romance")
+
+
+def plot_bans_text():
+    b = load_bans()
+    return "\n".join("- " + x for x in b.get("plot_bans") or [])
 
 
 def print_prompt():
     text = PROMPT.read_text(encoding="utf-8")
     body = text.split("-" * 64)[1].strip()
     profile = (ROOT / "studio/reader-profile.md").read_text(encoding="utf-8").strip()
-    print(body.replace("{USED_NAMES}", ", ".join(used_names())).replace("{READER_PROFILE}", profile))
+    nm = load_bans().get("names") or {}
+    print(body.replace("{USED_NAMES}", ", ".join(used_names()))
+              .replace("{BANNED_SURNAMES}", ", ".join(nm.get("surnames") or []))
+              .replace("{BANNED_COMPANIES}", ", ".join(nm.get("companies") or []))
+              .replace("{PLOT_BANS}", plot_bans_text())
+              .replace("{PLOT_LEDGER}", ledger_check.text_ledger(ledger_check.load()))
+              .replace("{READER_PROFILE}", profile))
 
 
 def split(reply):
@@ -189,6 +242,10 @@ def main(reply_path, slug):
         first = str(key).split("_")[0]
         if first.lower() in taken:
             fails.append(f"name reused from an earlier book: {first} ({key})")
+    check_bans(files, seed, fails, warns)
+    lf, lw = ledger_check.compare(seed.get("title") or "this book", seed.get("plot_blocks") or {}, ledger_check.load())
+    fails += lf
+    warns += lw
 
     # premise
     prem = files["01-premise.md"]

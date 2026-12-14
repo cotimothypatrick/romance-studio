@@ -29,6 +29,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 - When you're happy, say **"Now output the final version in the exact format."** Save the reply as one file (or copy it) and upload it to the project chat with "start a new book: <title>".
 
 ## 1. Intake (zero tokens, then one short Sonnet step)
+- The prompt now carries the **plot ledger**: every past book's building blocks and props. Gemini's 5 pitches keep her tropes but must differ from the past books on most blocks, and each pitch ends with a `Plot blocks:` line. You can check pitches for free with `python tools/ledger_check.py <file>`.
 - `python tools/intake_gemini.py <reply> <slug>` splits the reply into `books/<slug>/01-premise.md`, `02-outline-original.md`, `06-banter-images.yaml` and `drafts/<slug>-canon-seed.yaml`, and checks every field: scene counts per chapter, 10-15 banter lines per lead, 5-6 image details per place, no radiators.
 - On FAIL, Claude gives you the FAIL lines to paste back to Gemini ("fix these and output the final version again"). That costs nothing on Claude's side. Small fixes Claude makes itself.
 
@@ -57,7 +58,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
   4. Too much, too little or just right: banter, description, heat?
 
 ## 7. Draft Parts 1–3
-- One thread per 6 chapters, on Sonnet. Per chapter (drafter writes one scene per Write, ~800 words, checks `dlg.py --min-words 700` after each, assembles, then one seam-smoothing pass; beats carry 6-8 `Spoken:` exchanges each, because the beats set the chapter length): packet → Opus drafter (self-lints) → Sonnet checker (continuity, next two beats) → Haiku state-keeper (state file, glossary entries) → `scan_repeats.py` → commit + save point.
+- One thread per 6 chapters, on Sonnet. Per chapter (drafter writes one scene per Write, ~800 words, checks `dlg.py --min-words 700` after each, assembles, then one seam-smoothing pass; beats carry 6-8 `Spoken:` exchanges each, because the beats set the chapter length): packet → Opus drafter (self-lints) → Sonnet checker (continuity, next two beats) → Haiku state-keeper (state file, glossary entries) → `scan_repeats.py` → commit + save point. Every 4 chapters `tools/tic_watch.py` reports new recurring tics; Claude proposes them and only your yes adds them to the studio-wide ban list (`bans.yaml`).
 - Each Part stop runs the structural audit, a readability read, the blind POV test and a measured usage log, and merges to main.
 - **T:** say "go" (or tap) at Ch.12, Ch.24 and the end. If you can, send the reader a Part's reader page at each stop; her notes then fix the next Part's beats instead of finished prose.
 

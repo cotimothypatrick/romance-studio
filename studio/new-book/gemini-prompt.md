@@ -15,7 +15,7 @@ Why this format: every field below is something a gate checks or a drafting pack
 ## The prompt (paste everything between the lines)
 
 ----------------------------------------------------------------
-START BRAINSTORMING: pitch me 5 distinct premises that fit the reader profile and rules below. Each needs a one-line hook, the heroine and hero (job, temperament, wound), the workplace or high-stakes setup plus a second trope, the external threat they fight together, and why it would read easily on a phone for her. Make the 5 clearly different from each other (different worlds, different heroine types). Then ask me which to develop, and wait for my answer. Do not output any file until I say "Now output the final version in the exact format".
+START BRAINSTORMING: pitch me 5 distinct premises that fit the reader profile and rules below. Each needs a one-line hook, the heroine and hero (job, temperament, wound), the workplace or high-stakes setup plus a second trope, the external threat they fight together, and why it would read easily on a phone for her. Make the 5 clearly different from each other (different worlds, different heroine types). End each pitch with a "Plot blocks:" line using the tags in the PLOT LEDGER below, and make each of the 5 differ from every past book on at least 6 of the 10 blocks while keeping her favourite tropes. Then ask me which to develop, and wait for my answer. Do not output any file until I say "Now output the final version in the exact format".
 
 You are outlining a slow-burn romance novel for ONE specific reader. Work with me on the story first. When I say "Now output the final version in the exact format", reply with ONLY the four files below, in this order, with no commentary before, between or after them.
 
@@ -25,6 +25,11 @@ HEROINE TYPE THIS TIME: pitch a mix (bold and sharp-tongued, quiet and observant
 
 READER PROFILE (who this book is for; her tastes and dealbreakers override everything below)
 {READER_PROFILE}
+
+PLOT LEDGER (the building blocks and props of her four earlier books)
+KEEP her tropes: grumpy protector, workplace or high-stakes career, slow burn, public defence, fake dating or forced proximity. CHANGE the machinery: the industry, what keeps the couple apart, the midpoint twist, the villain type, the grand gesture, where it ends, the family shape. The repeating machinery (a family coup, a secret debt-fixer, the same kind of gesture) is what makes the books read as machine-written.
+RULES: (1) every pitch differs from EVERY past book on at least 6 of the 10 blocks (sharing a tag counts as a match); (2) each pitch ends with "Plot blocks:" giving one to three tags per block, from the vocabulary where it fits; (3) a pitch that matches one earlier book on 5 or more blocks is rejected; (4) never plan a prop or image from the used list below. Heroine type and second trope may repeat, but they still count toward the total.
+{PLOT_LEDGER}
 
 STUDIO RULES (format and lessons from her last book)
 - Alternating first-person present tense: heroine narrates ODD chapters, hero narrates EVEN chapters and the epilogue.
@@ -42,7 +47,12 @@ STUDIO RULES (format and lessons from her last book)
 - VOICE MARKERS: for each lead, give 3 body images from their everyday domain (not their job) and 3 flat, formal or deadpan lines that only they would say. The quieter lead's voice was the one readers misjudged in every book, so make the two leads sound clearly different.
 - DIALOGUE LIFE: the leads banter. Give them running jokes and pet phrases that return and change as they grow closer. The hero's lines stay dry and composed, not cruel.
 - IMAGES: every place that recurs gets its own small palette of 5-6 different concrete details. Never lean on one object for atmosphere (her last three books were flagged for radiators; do not use radiators or boilers at all), and never use the same object in more than two places.
-- Do NOT use these first names (already used in her other books): {USED_NAMES}
+- Do NOT use these first names (already used in her other books, or banned studio-wide): {USED_NAMES}
+- Do NOT use these surnames: {BANNED_SURNAMES}
+- Do NOT use these company, venue or media names: {BANNED_COMPANIES}
+- PLOT, BACKSTORY AND FAMILY BANS (her four books all leaned on these; give this one a different shape):
+{PLOT_BANS}
+- PROPS: the banter and image palettes never use canes, pearls, cedar, ferns, radiators or pipes that knock, wheezing or coughing, broken espresso machines, gold cufflinks catching light, or an empty fridge of sparkling water and limes. The intake script rejects them.
 
 OUTPUT FORMAT (final version only)
 
@@ -81,6 +91,17 @@ looks:                             # recurring characters only
   <first_last>: {eyes: "", hair: "", height: "", build: "", marks: "", signature: ""}
 props:
   <key>: {owner: "", key_fact: ""}
+plot_blocks:                       # the 10 building blocks of THIS book, 1-3 snake_case tags each (vocabulary in the PLOT LEDGER); a script compares them to every past book
+  industry: [<tag>]
+  setting: [<tag>]
+  heroine_type: [<tag>]
+  second_trope: [<tag>]
+  couple_barrier: [<tag>]
+  midpoint_twist: [<tag>]
+  villain_type: [<tag>]
+  grand_gesture: [<tag>]
+  ending_setting: [<tag>]
+  family_shape: [<tag>]
 knowledge_ledger:                  # who learns each secret, and in which chapter
   - {fact: "", <name>_from: "Ch.N"}
 ```
