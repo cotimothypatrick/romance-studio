@@ -14,3 +14,10 @@ Every major choice points to an earlier chapter. No open items. Watch in beats: 
 
 ## Villain note
 A scheming brother is the villain in 4 of 5 books. Execution here is kept different: Rupert is loud, entitled and process-minded, working through court filings and a forged proxy, never a physical or secretly-brilliant schemer; Thornton is the strategist; Lydia flips. No board coup, no shell company.
+
+## Ledger adoption (2026-12-14, after the Watchmaker's Wager consistency audit)
+- Added header fields to every chapter: `closeness` (0-5 arc: couple at Ch.14, committed at Ch.22; passes the default minimum days), `plants`/`pays_off`, `once` (one-time events), `firsts`, and `rapport` for Lydia. No story text changed.
+- Gate result: `check_outline.py` now FAILS on two dropped threads that were already in the outline: `codicil_draft` (Ch.7, never mentioned again) and `archive_1984_inventory` (Ch.2, never mentioned again). Proposed fixes, awaiting T: codicil draft confirmed by the 1998 addendum in Ch.21; the 1984 volumes cross-checked by Alice in Ch.11 when she finds the supplier charter. Or cut both plants.
+- `solicitor_paused` is planted in Ch.17 (first on-page mention) and paid off in Ch.27; there is no earlier seed for it on the page.
+- Knowledge ledger: `via` added for the four entries with a later learner; `tell` regexes added for nine entries. Ch.1-2 pass `check_knowledge.py`.
+- State files Ch.1-2 migrated to the ledger block; Poppy corrected to Alice's sister (canon), the state files had said friend.

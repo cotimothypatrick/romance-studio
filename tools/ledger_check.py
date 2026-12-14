@@ -72,13 +72,18 @@ def text_ledger(led):
     for bk in led["books"].values():
         out.append(f"- {bk['title']}: {'; '.join(map(str, bk.get('props') or []))}")
     out.append("")
+    out.append("SET PIECES AND ONE-TIME EVENTS ALREADY USED (never restage these, even renamed):")
+    for bk in led["books"].values():
+        if bk.get("set_pieces"):
+            out.append(f"- {bk['title']}: {'; '.join(map(str, bk['set_pieces']))}")
+    out.append("")
     out.append("TAG VOCABULARY (use these tags where they fit, add your own when nothing does):")
     for b in led["blocks"]:
         out.append(f"- {b}: {', '.join(led['vocab'].get(b) or [])}")
     return "\n".join(out)
 
 
-def add_book(slug):
+def add_book(slug, extra_props=(), set_pieces=()):
     led = load()
     seed = yaml.safe_load(Path(ROOT, "drafts", f"{slug}-canon-seed.yaml").read_text(encoding="utf-8"))
     pb = seed.get("plot_blocks")
@@ -94,14 +99,16 @@ def add_book(slug):
         "leads": [narr.get("odd"), narr.get("even")],
         "status": "drafted",
         "blocks": {b: sorted(tags(pb.get(b))) for b in led["blocks"]},
-        "props": sorted((seed.get("props") or {}).keys()),
+        "props": sorted({*(seed.get("props") or {}).keys(), *extra_props}),
     }
+    if set_pieces:
+        entry["set_pieces"] = sorted(set(set_pieces))
     text = LEDGER.read_text(encoding="utf-8").rstrip("\n") + "\n"
     chunk = yaml.safe_dump({key: entry}, sort_keys=False, allow_unicode=True, default_flow_style=None, width=200)
     text += "".join("  " + l + "\n" if l else "\n" for l in chunk.splitlines())
     LEDGER.write_text(text, encoding="utf-8")
     yaml.safe_load(text)
-    print(f"added {key} to the ledger; add the book's recurring props to its `props:` line by hand (the seed only lists plot props)")
+    print(f"added {key} to the ledger (props and set pieces included when run through tools/close_book.py)")
     return 0
 
 

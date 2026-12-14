@@ -11,7 +11,7 @@
 - Rupert: Beatrice's nephew. Bluffing; filing a motion; wants a sale before Christmas. Signet ring.
 - Lydia: Rupert's sister, unsure of her own view, checks her phone. Alice asked Benedict to check on her.
 - Charlotte: third heir; signs the Christmas orders.
-- Desmond Rowe: holds the archive key. Poppy: Alice's friend.
+- Desmond Rowe: holds the archive key. Poppy Fletcher: Alice's sister.
 
 ## Facts
 - Lease review deadline 20 October (para 14, amended 2019).
@@ -31,3 +31,27 @@
 ## Intimacy beats used
 - Ch.1: a held door and a hug from Poppy.
 - Ch.2: umbrella offered and refused; shared cab with boxes between them; no touch.
+
+## Ledger
+```yaml
+ledger:
+  leads:
+    Alice: {where: "off page after the shared cab with the file boxes", how: "cab from Hartwell's front entrance"}
+    Benedict: {where: "Chelsea townhouse study, evening", how: "same cab, then home"}
+  objects:
+    - {id: archive_key, where: "Desmond Rowe", status: held, count: 1}
+    - {id: trust_charter_annotated, where: "Benedict's Chelsea study", status: "Alice's pencil in the margins", count: 1}
+    - {id: exfiancee_dinner_card, where: "Benedict's hall, face down", status: unanswered, count: 1}
+    - {id: alice_umbrella, where: "Alice", status: "bent rib, folding", count: 1}
+  spent: [rupert_insult_shut_down]
+  threads:
+    - {id: lease_review_deadline, opened: 1, status: open}
+    - {id: friday_verdict, opened: 1, status: open}
+    - {id: lease_history_walkthrough, opened: 1, status: open}
+    - {id: poppy_pastry, opened: 1, status: open}
+    - {id: exfiancee_invitation, opened: 2, status: open}
+    - {id: archive_1984_inventory, opened: 2, status: open}
+    - {id: rupert_motion, opened: 2, status: open}
+    - {id: lydia_welfare, opened: 2, status: open}
+  retired: []
+```
