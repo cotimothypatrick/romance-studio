@@ -577,7 +577,7 @@ relationship_delta: "Shared loss strips away pride and proves Benedict's steady 
 active_decision: "Alice uncovers the consignment-credit terms in Beatrice's supplier charter to counter the budget freeze."
 motive_setup: "Ch.5 (Desmond's sub-basement archive) and Ch.10 (Ambush #1)."
 new_information_introduced: "The referee freezes Charlotte's buying budget for fourteen days; Beatrice's supplier charter permits consignment credit."
-pays_off: [supplier_charter]
+pays_off: [supplier_charter, archive_1984_inventory]
 closeness: 3
 repeats_prior_argument_from: null
 tags:
@@ -618,7 +618,7 @@ scene_list:
   - where: "marlowe_and_bell_office"
     wants: "Find a lawful bypass around the fourteen-day cash-buying freeze."
     words: 800
-    turn: "Benedict takes the loss cleanly without blaming anyone, and Alice spots the consignment-credit terms in Beatrice's supplier charter."
+    turn: "Benedict takes the loss cleanly without blaming anyone, and Alice spots the consignment-credit terms in Beatrice's supplier charter, then confirms the makers' terms against the 1984 tea-inventory volumes Desmond keeps in the sub-basement archive."
     exchange:
       - "Benedict: 'I should have caught the deputy signature before four-fifty-five. That's on me.'"
       - "Alice: 'Stop beating yourself up and look at page twelve of Beatrice's supplier charter.'"
@@ -1147,7 +1147,7 @@ relationship_delta: "Triumphant teamwork in Oxfordshire sets up an unguarded eve
 active_decision: "Alice unlocks Beatrice's strongbox inventory and stays overnight with Benedict to seal the record."
 motive_setup: "Ch.7 (locked annex strongbox awaiting probate keys) and Ch.15 (Lydia's proxy retraction)."
 new_information_introduced: "Beatrice's original signed 1998 trust addendum is recovered from the strongbox; Lydia stands up to Rupert by phone."
-pays_off: [annex_strongbox]
+pays_off: [annex_strongbox, codicil_draft]
 once: [strongbox_opened]
 closeness: 4
 rapport: {lydia: 3}
@@ -1157,7 +1157,7 @@ scene_list:
   - where: "hartwell_oxfordshire_estate"
     wants: "Open Beatrice's sealed annex strongbox with Charlotte, Lydia, and the newly released probate keys."
     words: 750
-    turn: "The heavy iron strongbox yields Beatrice's original signed 1998 trust addendum confirming Charlotte's operational path."
+    turn: "The heavy iron strongbox yields Beatrice's original signed 1998 trust addendum confirming Charlotte's operational path; it matches the codicil draft from the Ch.7 morning room word for word, so the draft is proven to be Beatrice's own intent."
     exchange:
       - "Charlotte: 'That's Beatrice's seal. And her signature—witnessed by Edgar Bell.'"
       - "Alice: 'Right next to Beatrice's supplier charter terms. Rupert's challenge just lost its legs.'"
