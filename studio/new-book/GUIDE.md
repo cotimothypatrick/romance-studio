@@ -79,6 +79,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 - **T:** confirm the blurb.
 
 ## 10. Close
+- `python tools/close_book.py <slug> --apply` (zero tokens): the book's plot blocks, props, one-time set pieces, names and surnames go into the files that build the next Gemini prompt. **T:** say yes or no to the new-tic list it prints (only a yes adds a ban).
 - Log measured usage per thread in `04-chapter-log.md` and add the lessons to `studio/reference/lessons-learned.md`. Note what the reader said about heat for the next book.
 
 ## Habits that save the most

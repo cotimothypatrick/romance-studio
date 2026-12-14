@@ -21,6 +21,8 @@ Tags that name a scene type (ambush, near_miss, intimate_scene, ...) count too.
 Over-cap counts and scenes that share 3+ pattern elements FAIL; near-repeats WARN.
 Caps can be overridden per book with `scene_caps:` in its canon block.
 
+Ledger fields (all optional; a gate switches on once any chapter uses its field; see check_ledgers):
+    plants: [id]  pays_off: [id]  once: [id]  closeness: 0-5  firsts: [first_touch]  rapport: {name: 0-5}
 Exit 0 = PASS (warnings allowed), 1 = FAIL.
 Needs PyYAML:  pip install pyyaml
 """
@@ -179,6 +181,87 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
     return len(blocks)
 
 
+# Closeness stages (0 professional strangers, 1 wary respect, 2 warmth and banter, 3 charged: near-miss or first real confidence,
+# 4 a couple, 5 committed) and the earliest day (counted from Ch.1's anchor) each may be reached. Override per book with
+# `pacing: {min_day: {3: 20, 4: 35}}` under the book block in canon.yaml (T's call).
+DEFAULT_MIN_DAY = {1: 0, 2: 5, 3: 14, 4: 28, 5: 42}
+FIRSTS_ORDER = ["first_name", "first_touch", "first_confidence", "shared_space", "first_kiss", "first_i_love_you", "first_night"]
+
+
+def _day(anchor, first):
+    try:
+        return (dt.date.fromisoformat(str(anchor)) - first).days
+    except ValueError:
+        return None
+
+
+def check_ledgers(beats, book, fails, warns):
+    """Zero-token gates for fields Gemini/Claude add to the header (all optional; each gate switches on when any chapter uses it):
+    plants/pays_off (every plant pays off later, every payoff was planted), once (a one-time event appears once),
+    closeness 0-5 (+1 per chapter at most, not before its minimum day), firsts (each first once, in a sensible order),
+    rapport {name: 0-5} for secondary cast (a jump of 2+ needs a motive_setup)."""
+    chs = [b for b in beats if isinstance(b.get("chapter"), int)]
+    plants, pays, once = {}, {}, {}
+    for b in chs:
+        ch = b["chapter"]
+        for x in b.get("plants") or []:
+            if x in plants:
+                fails.append(f"Ch.{ch}: plant '{x}' already planted in Ch.{plants[x]}")
+            plants[x] = ch
+        for x in b.get("pays_off") or []:
+            pays.setdefault(x, ch)
+        for x in b.get("once") or []:
+            if x in once:
+                fails.append(f"Ch.{ch}: one-time event '{x}' already happens in Ch.{once[x]} (a spent beat replayed)")
+            once[x] = ch
+    for x, ch in plants.items():
+        if x not in pays:
+            fails.append(f"Ch.{ch}: plant '{x}' never pays off (dropped thread)")
+        elif pays[x] <= ch:
+            fails.append(f"plant '{x}' (Ch.{ch}) pays off in Ch.{pays[x]}, not later")
+    for x, ch in pays.items():
+        if x not in plants:
+            fails.append(f"Ch.{ch}: payoff '{x}' was never planted")
+    if any("closeness" in b for b in chs):
+        first = next((dt.date.fromisoformat(str(b["timeline_anchor"])) for b in chs
+                      if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(b.get("timeline_anchor", "")))), None)
+        floor = {**DEFAULT_MIN_DAY, **((book.get("pacing") or {}).get("min_day") or {})}
+        prev = 0
+        for b in chs:
+            ch = b["chapter"]
+            c = b.get("closeness")
+            if not isinstance(c, int) or not 0 <= c <= 5:
+                fails.append(f"Ch.{ch}: closeness must be an integer 0-5 (got {c!r})")
+                continue
+            if c > prev + 1:
+                fails.append(f"Ch.{ch}: closeness jumps {prev} -> {c} (max +1 per chapter; pacing acceleration)")
+            d = _day(b.get("timeline_anchor"), first) if first else None
+            if d is not None and d < floor.get(c, 0):
+                fails.append(f"Ch.{ch}: closeness {c} on day {d}, earliest allowed day {floor[c]}")
+            prev = c
+    seen = {}
+    for b in chs:
+        for f in b.get("firsts") or []:
+            if f in seen:
+                fails.append(f"Ch.{b['chapter']}: '{f}' happens for the first time twice (also Ch.{seen[f]})")
+            seen[f] = b["chapter"]
+    order = [(seen[f], FIRSTS_ORDER.index(f), f) for f in seen if f in FIRSTS_ORDER]
+    for (ca, ia, fa) in order:
+        for (cb, ib, fb) in order:
+            if ca < cb and ia > ib:
+                warns.append(f"firsts out of the usual order: {fa} (Ch.{ca}) before {fb} (Ch.{cb})")
+    rap = {}
+    for b in chs:
+        has_setup = str(b.get("motive_setup") or "").strip().lower() not in ("", "none", "null")
+        for who, v in (b.get("rapport") or {}).items():
+            if isinstance(v, int):
+                if who in rap and v - rap[who] >= 2 and not has_setup:
+                    fails.append(f"Ch.{b['chapter']}: {who} warms {rap[who]} -> {v} with no motive_setup (instant best-friend turn)")
+                rap[who] = v
+    used = [k for k, v in (("plants", plants), ("once", once), ("firsts", seen)) if v]
+    return used + (["closeness"] if any("closeness" in b for b in chs) else [])
+
+
 def main(path, want_beats=False, start=1):
     canon = yaml.safe_load((ROOT / "universe/canon.yaml").read_text(encoding="utf-8"))
     key = Path(path).resolve().parent.name.replace("-", "_")
@@ -277,10 +360,13 @@ def main(path, want_beats=False, start=1):
     caps = {**SCENE_CAPS, **(book.get("scene_caps") or {})}
     tally = check_scene_variety(beats, caps, fails, warns)
 
+    gates = check_ledgers(beats, book, fails, warns)
+
     nb = check_beats(path, beats if start > 1 else chapters, fails, warns, start) if want_beats else None
 
     print(f"Checked {n} chapters + {len(beats) - n} other.")
     print(f"Scene types: {tally or 'none declared'}")
+    print(f"Ledger gates active: {gates or 'none (outline has no plants/once/closeness/firsts fields yet)'}")
     if nb is not None:
         print(f"Beats blocks found: {nb}")
     for w in warns:
