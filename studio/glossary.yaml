@@ -426,6 +426,23 @@ craft_terms:
     label: "notary"
     gloss: "An official who watches a person sign and certifies the signature is real."
 
+  rent_review:
+    match: \b(?:rent|lease) review\b
+    label: rent review
+    book: in-good-standing
+    gloss: A date written into a lease when the rent can be reset. If nobody acts by then, the lease says what happens next.
+
+  motion:
+    match: \bmotions?\b
+    label: motion
+    book: watchmakers-wager
+    gloss: A formal written request asking a court to make a decision or order. Rupert wants to bring one to force the sale.
+  schedule:
+    match: \bschedules?\b
+    label: schedule
+    book: watchmakers-wager
+    gloss: A numbered list attached to a legal document that sets out the details, such as property, money or rules. Here, the detailed sections of Beatrice's trust.
+
 foreign_phrases:
   atelier:
     match: '\batelier\b'
