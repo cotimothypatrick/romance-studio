@@ -1,0 +1,130 @@
+banter:
+  running_jokes:
+    - joke: "Benedict's alarmingly neat habits versus his catastrophic toast-making skills"
+      first_use: "Ch.14"
+    - joke: "Poppy rating Benedict's boyfriend performance strictly in cardamom-bun privileges"
+      first_use: "Ch.5"
+    - joke: "Alice's refusal to abandon her battered folding umbrella despite Benedict's luxury cars"
+      first_use: "Ch.2"
+
+  voice_markers:
+    Alice:
+      body_images:
+        - "Stitches pulling taut along a wool seam before it gives way"
+        - "Cold Borough Market paving stones seeping straight through thin shoe soles"
+        - "Kettle steam fogging a kitchen window two seconds before the whistle"
+      flat_lines:
+        - "That is a bold interpretation of the calendar."
+        - "He can shout at the ceiling if it makes him feel taller."
+        - "I have survived worse than a man in an expensive tie."
+    Benedict:
+      body_images:
+        - "Thames towpath frost biting sharp at the lungs during a six a.m. run"
+        - "Cold brass stair rails under a bare palm in a quiet hallway"
+        - "Cold river wind slicing across Waterloo Bridge at dusk"
+      flat_lines:
+        - "You are remarkably bad at pretending to be intimidated."
+        - "Take the car, Alice, before I argue with you on the pavement."
+        - "He mistook courtesy for weakness. That is an expensive habit."
+
+  pet_phrases:
+    Alice:
+      - "Let's be honest"
+      - "Spare me the theater"
+      - "Let's look at the actual paper"
+    Benedict:
+      - "Noted"
+      - "Strictly speaking"
+      - "Come here"
+
+  lines:
+    Alice:
+      - "If Rupert wants the keys, he can start by learning which floor sells the tea."
+      - "You look like a man about to cross-examine a croissant."
+      - "I don't need rescuing. I need a pen that doesn't leak."
+      - "That's the second time today you've tried to out-stare a teacup."
+      - "Edgar warned me you were formidable. He left out the part about the terrible toast."
+      - "Let's be honest—I don't want your surname. I just like your company."
+      - "If Thornton smiles any wider, his jaw is going to unhinge."
+      - "My umbrella has character. Yours looks like it has a trust fund."
+      - "You're hovering like a barrister who lost his favorite binder."
+      - "Hide me in a back room and I'll cross-examine you myself."
+      - "Poppy says you're trainable. That's high praise in Southwark."
+      - "Let's finish the file first, then you can look smug."
+    Benedict:
+      - "You corrected my timeline in ninety seconds. I was not about to let you leave."
+      - "If you shiver one more time, I am commandeering your commute."
+      - "Rupert thinks volume replaces preparation. He is about to learn otherwise."
+      - "You are the only person in Belgravia who tells me I'm wrong without apologizing."
+      - "Take the scarf, Alice. It is not a marriage proposal."
+      - "I have never enjoyed a Friday evening covered in pastry flour until tonight."
+      - "My uncle confuses an old surname with an interesting life."
+      - "Sit beside me in that courtroom. Nobody puts you in the back row."
+      - "You burned through six years of my armor in three weeks."
+      - "Strictly speaking, the second batch of toast was entirely edible."
+      - "Tell Poppy my cardamom-bun standing is non-negotiable."
+      - "Stop reaching for the door and let me kiss you properly."
+
+image_palette:
+  marlowe_and_bell_office:
+    details:
+      - "Tall Georgian sash windows overlooking the plane trees of Lincoln's Inn Fields"
+      - "Polished mahogany partner desks stacked with cream ribbon-tied briefs"
+      - "Green bankers' lamps casting warm pools across legal pads at dusk"
+      - "Worn brass nameplate beside the heavy black front door"
+      - "Faint scent of beeswax polish, fresh ink, and strong black coffee"
+    avoid: "green bankers' lamps repeated in more than two scenes"
+
+  hartwells_piccadilly:
+    details:
+      - "Gleaming mahogany display counters lined with hand-painted tea caddies"
+      - "Grand curved staircase carpeted in deep forest green with brass stair rods"
+      - "Crisp fragrance of Earl Grey, beeswax, and heavy cotton stationery"
+      - "Vaulted food hall glowing with amber glass pendants and marble counters"
+      - "Quiet sub-basement archive smelling of old paper and floor polish"
+    avoid: "hand-painted tea caddies repeated in more than two scenes"
+
+  borough_market_stall:
+    details:
+      - "Cast-iron green Victorian railway arches rumbling softly as trains pass overhead"
+      - "Warm drift of cardamom, browned butter, and toasted almonds in cold morning air"
+      - "Chalkboard menu propped against stacked wooden pastry crates"
+      - "Canvas awning snapping lightly in the Southwark breeze"
+      - "Steam curling from paper coffee cups along damp cobblestones"
+    avoid: "chalkboard menu repeated in more than two scenes"
+
+  benedict_chelsea_townhouse:
+    details:
+      - "Red-brick Georgian facade with black iron railings off Cheyne Walk"
+      - "Tall bookcases in the quiet study framing the Marlowe & Bell founding charter"
+      - "Pale limestone hallway floors that echo cleanly under leather heels"
+      - "Crisp white linen bedding and dark walnut bedside tables"
+      - "Deep marble fireplace hearth with stacked birch logs"
+    avoid: "stacked birch logs repeated in more than two scenes"
+
+  alice_southwark_flat:
+    details:
+      - "Pitched roof skylight pouring pale morning light across a patchwork quilt"
+      - "Secondhand sewing machine tucked neatly on a pine desk by the window"
+      - "Mismatched stoneware mugs hanging from brass hooks over a narrow counter"
+      - "Stacks of paperbacks and neatly labeled fabric swatches along painted shelves"
+      - "Distant chime of Southwark Cathedral bells drifting over the slate rooftops"
+    avoid: "stoneware mugs repeated in more than two scenes"
+
+  hartwell_oxfordshire_estate:
+    details:
+      - "Honey-colored Cotswold limestone walls darkened by autumn rain"
+      - "Tall mullioned casement windows overlooking wet yew hedges and gravel drives"
+      - "Crackling applewood fire in the paneled morning room and library annex"
+      - "Heavy iron probate strongbox resting on a scarred oak library table"
+      - "Scent of damp wool, old paper, and woodsmoke"
+    avoid: "applewood fire repeated in more than two scenes"
+
+  royal_courts_of_justice:
+    details:
+      - "Soaring vaulted limestone hall on the Strand echoing with brisk footsteps"
+      - "Carved oak benches and green-baize solicitors' tables stacked with lever-arch bundles"
+      - "Tall Gothic lancet windows filtering pale December winter light"
+      - "Crisp rustle of barristers' gowns and hushed whispers echoing off stone arches"
+      - "Wide stone front steps overlooking the red buses along the Strand"
+    avoid: "green-baize table repeated in more than two scenes"

@@ -458,6 +458,69 @@ first_mover:
 
 
 # --------------------------------------------------------------------------
+# Book: In Good Standing
+# --------------------------------------------------------------------------
+in_good_standing:
+  universe: london_marlowe
+  heat: "Level 2.5 (see studio/reader-profile.md)"
+  calendar:
+    status: proposed
+    story_year: 2026
+    week_1_starts: "2026-09-21"        # Monday. Week N starts week_1 + 7*(N-1) days.
+    key_dates:
+      probate_opens: "2026-09-21"
+      autumn_window_gala: "2026-10-01"
+      oxfordshire_storm_trip: "2026-10-13"
+      belgravia_charity_dinner: "2026-10-16"
+      day_30_interim_cutoff: "2026-10-20"
+      chambers_freeze_hearing: "2026-10-21"
+      consignment_boardroom_review: "2026-10-29"
+      formal_disclosure_signed: "2026-10-30"
+      day_60_checkpoint: "2026-11-19"
+      oxfordshire_strongbox_trip: "2026-11-27"
+      day_90_department_vote: "2026-12-18"
+      high_court_injunction_filed: "2026-12-21"
+      high_court_hearing: "2026-12-30"
+      epilogue_pastry_counter_launch: "2027-06-18"
+  narrators: {odd: Alice, even: Benedict}
+
+  characters:
+    alice_fletcher: {age: 29, role: Six-year executive legal secretary at Marlowe & Bell; transitions to Head of Private-Client Operations}
+    benedict_marlowe: {age: 37, role: Third-generation Managing Partner of Marlowe & Bell}
+    poppy_fletcher: {age: 23, role: Alice's little sister; South London pastry chef running a Borough Market stall}
+    lawrence_marlowe: {age: 68, role: 'Benedict''s father; retired barrister living in Belgravia, dryly pragmatic and quietly observant'}
+    penelope_marlowe: {age: 65, role: 'Benedict''s mother; retired botanical illustrator living in Belgravia, sharp-eyed and warm beneath Belgravia polish'}
+    edgar_bell: {age: 68, role: Retiring senior partner at Marlowe & Bell and Alice's mentor of six years}
+    charlotte_hartwell: {age: 31, role: Overlooked Hartwell niece who runs operations and buying at Hartwell's of Piccadilly}
+    desmond_rowe: {age: 61, role: Longtime floor director at Hartwell's of Piccadilly; fiercely loyal to Alice}
+    rupert_hartwell: {age: 39, role: Entitled eldest Hartwell sibling pushing to break the trust and sell the flagship}
+    lydia_hartwell: {age: 34, role: Debt-pressured middle Hartwell sister coerced by Rupert into signing a Thornton proxy}
+    miles_thornton: {age: 44, role: Suave private-equity buyer attempting to acquire and strip Hartwell's of Piccadilly}
+    malcolm_marlowe: {age: 66, role: Benedict's retired uncle; pompous minor guest at his parents' Belgravia dinner}
+    beatrice_hartwell: {age: 82, role: Late matriarch of Hartwell's of Piccadilly (deceased before Ch.1)}
+    reginald_pike: {role: "former clerk to Rupert's notary; witness in the forged-proxy plot (Ch.31)"}
+
+  props:
+    battered_folding_umbrella: {key_fact: Slightly crooked metal rib; appears in Ch.2 (rainy cab) and Ch.35 (Chelsea move-in), owner: alice_fletcher}
+    cashmere_scarf: {key_fact: Charcoal cashmere; Benedict hands it to Alice in Ch.6 and carries her spare in Ch.35, owner: benedict_marlowe}
+    supplier_charter: {key_fact: 'Beatrice''s supplier charter stored in the sub-basement archive, unlocking consignment credit in Ch.11', owner: hartwells_piccadilly}
+    framed_firm_charter: {key_fact: 'Founding Marlowe & Bell charter naming Hartwell''s as anchor client, hanging in Benedict''s Chelsea study', owner: benedict_marlowe}
+    heirloom_ring: {key_fact: Understated antique sapphire-and-gold band Benedict slips onto Alice's finger in the Epilogue, owner: benedict_marlowe}
+
+  knowledge_ledger:
+    - {alice_fletcher_from: Ch.1, benedict_marlowe_from: Ch.1, fact: Hartwell's of Piccadilly is Marlowe & Bell's founding anchor client}
+    - {alice_fletcher_from: Ch.3, benedict_marlowe_from: Ch.3, fact: Rupert has been showing Miles Thornton's team around Hartwell's after hours}
+    - {alice_fletcher_from: Ch.11, benedict_marlowe_from: Ch.12, fact: Beatrice's supplier charter allows consignment credit during a budget freeze}
+    - {alice_fletcher_from: Ch.8, benedict_marlowe_from: Ch.2, fact: Benedict ended his past engagement because his ex-fiancee treated him like a merger}
+    - {alice_fletcher_from: Ch.1, benedict_marlowe_from: Ch.17, fact: Alice paused her solicitor qualification to put Poppy through pastry school}
+    - {alice_fletcher_from: Ch.15, benedict_marlowe_from: Ch.15, fact: Rupert coerced and forged Lydia's proxy signature on an early Thornton term sheet}
+    - {alice_fletcher_from: Ch.15, benedict_marlowe_from: Ch.15, fact: Alice and Benedict filed a dated written disclosure and transferred Alice's reporting line on Day 40}
+    - {alice_fletcher_from: Ch.21, benedict_marlowe_from: Ch.21, fact: Beatrice's sealed Oxfordshire strongbox holds the signed 1998 trust addendum}
+    - {alice_fletcher_from: Ch.24, benedict_marlowe_from: Ch.24, fact: Thornton hired a private investigator to watch Chelsea and Lydia's coffee meeting}
+    - {alice_fletcher_from: Ch.31, benedict_marlowe_from: Ch.31, fact: The notary clerk witnessed Rupert pre-attaching Lydia's signature page to a blank Thornton proxy}
+
+
+# --------------------------------------------------------------------------
 # Studio-wide name registry (first names). Check before naming ANYONE.
 # --------------------------------------------------------------------------
 name_registry:
@@ -519,3 +582,18 @@ name_registry:
   Lena: first_mover (Lena Ross)
   James: first_mover (James Prescott, Reed's late father)
   Gordon: first_mover (Gordon Ames, rival investor at the Ch.15 gala head table)
+  # in_good_standing
+  Alice: in_good_standing (Alice Fletcher)
+  Benedict: in_good_standing (Benedict Marlowe)
+  Poppy: in_good_standing (Poppy Fletcher)
+  Lawrence: in_good_standing (Lawrence Marlowe)
+  Penelope: in_good_standing (Penelope Marlowe)
+  Edgar: in_good_standing (Edgar Bell)
+  Charlotte: "in_good_standing (Charlotte Hartwell) - near-duplicate of Charles (Unnoticed), shares 'Charl'; keep unless T objects"
+  Desmond: in_good_standing (Desmond Rowe)
+  Rupert: in_good_standing (Rupert Hartwell)
+  Lydia: in_good_standing (Lydia Hartwell)
+  Miles: in_good_standing (Miles Thornton)
+  Malcolm: in_good_standing (Malcolm Marlowe)
+  Beatrice: in_good_standing (Beatrice Hartwell, deceased)
+  Reginald: in_good_standing (Reginald Pike)
