@@ -23,3 +23,107 @@ Checks: her domain (cloth, buses, tea) does not overlap Benedict's (gardens, map
 **Wound:** six years invisible behind senior men's signatures.
 **Benedict, through her eyes:** Ch.1-5 a cold expensive suit who has not said three words to her; by Ch.8 she notices what he carries for others; by Ch.14 she is the one who closes the gap.
 **Off-limits:** "let's be honest" more than once per five chapters; "razor"; "my jaw tightened"; Benedict's vocabulary (leverage, exit routes, Strictly speaking); explaining a legal mechanism.
+
+## 3. Samples
+
+### (a) Everyday banter: delayed train at Clapham Junction
+
+"Forty minutes," Benedict says, reading the departures board as if it owes him money.
+
+"Signal failure. It's not personal."
+
+"It feels personal."
+
+He's holding my bag of thrift coats because I made the mistake of putting it down. Three wool coats, smelling of someone's attic.
+
+"You can give that back."
+
+"I can. I am choosing not to."
+
+"They're not valuable."
+
+"Then nobody will mind if I carry them."
+
+The board still says forty. On the 343 you'd at least get a seat and a man eating crisps for company.
+
+"There's a tea kiosk," I say.
+
+"Is the tea any good?"
+
+"No. That's not what it's for."
+
+He considers this the way I'd look at a hem someone else pinned.
+
+"What is it for, then?"
+
+"Holding. Something warm while the timetable lies to you."
+
+"Then I will buy two," he says, "and you will let me carry the coats."
+
+"That's a terrible negotiation."
+
+"It is working."
+
+### (b) Under pressure: the letting agent in the doorway
+
+"The new rate starts in March," the letting agent says. He hasn't taken his coat off. Rain drips from its hem onto my rug.
+
+"Which page?"
+
+"Sorry?"
+
+"Of my tenancy. Which page lets you do that in March."
+
+He opens his folder. Flicks. Flicks again. I watch his hands, because hands know before the mouth does.
+
+"It's standard practice."
+
+"That's not a page."
+
+"You don't have to make this difficult."
+
+"I'm not. I'm reading."
+
+"Miss Fletcher, the market has moved—"
+
+"Page four, second paragraph. Read it out to me. Slowly, if it helps."
+
+He shuts the folder. Behind him the rain keeps on, steady as a bus that won't stop for you.
+
+"I'll need to check with the office."
+
+"Do. I'll put the kettle on while you ring them."
+
+"I don't want tea."
+
+"It isn't for you."
+
+I fill it anyway. My hands are steady. I'll shake later, after he's gone, with the tap running.
+
+### (c) Quiet and true: hospital waiting room
+
+The vending machine has eaten Benedict's pound coin and he's let it, which tells me how tired he is.
+
+"She will be fine," he says. "It is a wrist."
+
+"I know."
+
+"Then sit down."
+
+I sit. Behind the curtain Poppy is asking a nurse for a biscuit.
+
+"I wasn't there," I say.
+
+"You were at work."
+
+"I'm always at work. That's the thing." There's a loose thread on my cuff. I leave it alone. "I paused my exams to keep the job. One year, I said. Then it was Edgar's year. Then the next one."
+
+He doesn't answer. He waits, the way a night bus waits when the driver's seen you running.
+
+"I'm frightened I'll look up one day and I'll have been very useful to everyone," I say. "And that's all."
+
+"Alice."
+
+"Don't fix it. Please. Just sit here."
+
+He sits.
