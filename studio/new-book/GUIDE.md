@@ -80,6 +80,7 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 
 ## 10. Close
 - Log measured usage per thread in `04-chapter-log.md` and add the lessons to `studio/reference/lessons-learned.md`. Note what the reader said about heat for the next book.
+- **Ban-list check in Gemini (free):** follow `gemini-banlist-check.md`. Claude gives you the filled prompt and the book as one `.md`; you run it in a fresh Gemini chat and bring the YAML back. A script recounts every finding in the real text, and **T** picks what joins the ban list (one card).
 
 ## Habits that save the most
 - **Put the creative iteration in Gemini, and the building, checking and fixing in Claude.**

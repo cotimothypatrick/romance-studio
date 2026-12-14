@@ -10,7 +10,7 @@ Helper agents (book-agnostic, already in `.claude/agents/`): `chapter-drafter` (
 ## 0. Plot ledger (before the premise is locked)
 - `studio/new-book/plot-ledger.yaml` records every finished book's 10 building blocks (industry, setting, heroine type, second trope, what keeps the couple apart, midpoint twist, villain type, grand gesture, ending setting, family shape) and its signature props. `intake_gemini.py --prompt` pastes it into the Gemini prompt, so the 5 pitches keep her tropes but must differ from every past book on at least 6 of the 10 blocks, and no used prop is planned again.
 - Free checks: `python tools/ledger_check.py <pitches.yaml>` for the pitches, and the same check runs inside `intake_gemini.py` on the final canon-seed's `plot_blocks:` (FAIL when 5 or more blocks match one earlier book; WARN for each single match).
-- **At book close:** `python tools/ledger_check.py --add <slug>` appends the book to the ledger; add its recurring props to `props:` by hand. The next book inherits it.
+- **At book close:** `python tools/ledger_check.py --add <slug>` appends the book to the ledger; add its recurring props to `props:` by hand. The next book inherits it. Then run the Gemini ban-list check (`gemini-banlist-check.md`): `tools/banlist_check.py --prompt/--export <slug>` for T, `--check` on Gemini's reply, `--apply --ids` only for what T approved.
 
 ## 1. Premise and lead profiles
 - `books/<slug>/01-premise.md`: the locked premise, tropes, heroine archetype (vary it from the last book; see `studio/reader-profile.md`), plus a `## Leads` section with one profile per narrator: age, job and expertise, upbringing and languages, temperament, what they notice first, wound, source of humor, and the flaw the plot will test.
