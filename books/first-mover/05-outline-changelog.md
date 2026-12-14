@@ -45,3 +45,6 @@ Every major choice now points to an earlier chapter: Reed's loan and stepping of
 - Dated-sketchbook mention cap lifted for Part 3 by plan (Ch.26, 27, 32, 35/epilogue).
 - Sealed showcase prompt: written and sealed by Meridian's story department on Thu 29 Oct; nobody, Brennan included, has read it (Ch.29, 31).
 - Process (T approved "yes to all" after Part 2): readability gate, Facts line, enforced Avoid phrases, measured ledger; see commits 1a64398, f0dbec3, e682215. Avoid items "looks at me for a long" and "like a man" are on every Part 3 list.
+
+## Ch.34 revision (2026-12-14, approved by T)
+- Gemini flagged that Warren's arc ended like Unnoticed's villain: an exposed hidden file and the matriarch's deciding vote. Ch.34 now wins the vote on Meridian's letter alone (Ch.2 rule: the product, never the pitch), keeps the shell trail out of the room (Ch.33's promise), and ends with Reed handing Warren the trail privately and making him resign by Monday (Ch.27 rip-current debt). Diana votes with the room. Canon commit d2f71e1. Revised from Ch.34's logged commit f34b243 (file identical on main).
