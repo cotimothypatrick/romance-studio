@@ -28,7 +28,7 @@ REQUIRED = ["chapter", "pov", "weeks", "timeline_anchor", "conflict_type", "rela
             "active_decision", "new_information_introduced", "repeats_prior_argument_from", "tags"]
 TAGS = {"near_miss", "breakthrough", "intimate_scene", "ambush", "loses_round", "public_defense",
         "climax", "resolution", "epilogue", "c_plot_climax", "climax_setup", "signing", "board_meeting"}
-SCENE_KEYS = ("where", "wants", "turn", "exchange")
+SCENE_KEYS = ("where", "wants", "turn", "exchange", "words")
 BANNED_IMAGES = ("radiator", "boiler")   # studio-wide tics (lint_prose.py caps them)
 STOP = {"light", "window", "table", "their", "there", "where", "which", "while", "about", "under", "other", "behind"}
 LEAD_FIELDS = ["Job and expertise", "Upbringing and languages", "Temperament", "Notices first",
@@ -54,7 +54,7 @@ def split(reply):
 
 
 def check_scene_list(h, tag, narr_names, fails, warns):
-    """3-4 scenes per chapter (2-4 for the epilogue); each: where, wants, turn, exchange (2-4 'Name: line')."""
+    """3-4 scenes per chapter (2-4 for the epilogue); each: where, wants, turn, words (700-900, summing 2,900-3,300 per chapter), exchange (4-6 'Name: line')."""
     sl = h.get("scene_list")
     epi = h.get("chapter") == "epilogue"
     lo, hi = (2, 4) if epi else (3, 4)
@@ -70,11 +70,17 @@ def check_scene_list(h, tag, narr_names, fails, warns):
         for k in SCENE_KEYS:
             if not sc.get(k):
                 fails.append(f"{tag} scene {j}: empty or missing '{k}'")
+        w = sc.get("words")
+        if w is not None and not (isinstance(w, int) and 700 <= w <= 900):
+            fails.append(f"{tag} scene {j}: words must be a whole number from 700 to 900 (this scene's word budget)")
         ex = sc.get("exchange")
-        if ex and not (isinstance(ex, list) and 2 <= len(ex) <= 4 and all(isinstance(x, str) and re.match(r"^[A-Z][\w' -]{1,24}:\s*\S", x) for x in ex)):
-            fails.append(f"{tag} scene {j}: exchange must be 2-4 lines, each 'Name: spoken line'")
+        if ex and not (isinstance(ex, list) and 4 <= len(ex) <= 6 and all(isinstance(x, str) and re.match(r"^[A-Z][\w' -]{1,24}:\s*\S", x) for x in ex)):
+            fails.append(f"{tag} scene {j}: exchange must be 4-6 lines, each 'Name: spoken line'")
         elif ex and narr_names and not any(x.split(":")[0].strip() in narr_names for x in ex):
             warns.append(f"{tag} scene {j}: exchange has no line from either lead")
+    ws = [sc.get("words") for sc in sl if isinstance(sc, dict)]
+    if ws and all(isinstance(x, int) for x in ws) and not epi and not 2900 <= sum(ws) <= 3300:
+        fails.append(f"{tag}: scene word budgets sum to {sum(ws)} (need 2,900-3,300)")
 
 
 def check_banter(bi, narr, fails, warns):
@@ -89,6 +95,13 @@ def check_banter(bi, narr, fails, warns):
             if not (isinstance(jk, dict) and jk.get("joke") and jk.get("first_use")
                     and re.fullmatch(r"Ch\.\d+", str(jk.get("first_use")))):
                 fails.append(f"banter: running_jokes[{i}] needs 'joke' and 'first_use: Ch.N'")
+    vm = b.get("voice_markers") or {}
+    for lead in leads:
+        m = vm.get(lead) or {}
+        for k in ("body_images", "flat_lines"):
+            v = m.get(k)
+            if not (isinstance(v, list) and len(v) == 3 and all(isinstance(x, str) and x.strip() for x in v)):
+                fails.append(f"banter.voice_markers.{lead}.{k}: need exactly 3 non-empty entries")
     for key, lo, hi, hard in (("pet_phrases", 2, 5, False), ("lines", 10, 15, True)):
         sec = b.get(key) or {}
         for lead in leads:

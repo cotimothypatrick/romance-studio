@@ -164,6 +164,16 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
         sl = b.get("scene_list")
         if isinstance(sl, list) and sl:
             steps = len(re.findall(r"^\s*\d+\.\s", blk, re.M))
+            # Bigger beats (approved after Book 3): an outline whose scenes carry `words:` budgets needs 6+ beats,
+            # each with a Words: budget, so a thin first draft is caught before drafting.
+            if any(isinstance(x, dict) and x.get("words") for x in sl):
+                if steps < max(6, len(sl)):
+                    fails.append(f"Beats Ch.{ch}: {steps} numbered beats (need 6+ when the scenes carry word budgets)")
+                budgets = [int(m) for m in re.findall(r"Words:\s*~?(\d{2,4})", blk)]
+                if len(budgets) < steps:
+                    fails.append(f"Beats Ch.{ch}: {len(budgets)} 'Words:' budgets for {steps} beats")
+                elif not 2900 <= sum(budgets) <= 3300:
+                    fails.append(f"Beats Ch.{ch}: beat word budgets sum to {sum(budgets)} (need 2,900-3,300)")
             if steps < len(sl):
                 fails.append(f"Beats Ch.{ch}: {steps} numbered beats for {len(sl)} scenes in scene_list (one or more beats per scene)")
     return len(blocks)

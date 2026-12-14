@@ -4,7 +4,7 @@ Use this when Gemini writes the premise and outline. Gemini's answer then drops 
 
 **How to use it**
 1. Get the prompt with her full reader profile (`studio/reader-profile.md`) and the current used-names list filled in. Either run `python tools/intake_gemini.py --prompt` or ask Claude "give me the Gemini prompt". Both are free.
-2. Fill in the `<<...>>` lines at the top and paste the whole prompt into Gemini. Iterate with Gemini on the story until you like it. That's where the creative back-and-forth belongs, and it costs no Claude usage.
+2. Paste the whole prompt into Gemini. It opens by pitching you 5 distinct premises and asking which to develop. Optionally edit the two optional lines (heat, heroine type) first; they default to "pitch a mix". Iterate with Gemini on the chosen premise until you like it. That's where the creative back-and-forth belongs, and it costs no Claude usage.
 3. When you're happy, tell Gemini: **"Now output the final version in the exact format."** Save the whole reply as one text file and upload it to the project, or paste it to Claude.
 4. Claude runs `python tools/intake_gemini.py <file> <slug>`, which splits the reply into files and checks every field, at zero token cost.
 
@@ -15,12 +15,13 @@ Why this format: every field below is something a gate checks or a drafting pack
 ## The prompt (paste everything between the lines)
 
 ----------------------------------------------------------------
+START BRAINSTORMING: pitch me 5 distinct premises that fit the reader profile and rules below. Each needs a one-line hook, the heroine and hero (job, temperament, wound), the workplace or high-stakes setup plus a second trope, the external threat they fight together, and why it would read easily on a phone for her. Make the 5 clearly different from each other (different worlds, different heroine types). Then ask me which to develop, and wait for my answer. Do not output any file until I say "Now output the final version in the exact format".
+
 You are outlining a slow-burn romance novel for ONE specific reader. Work with me on the story first. When I say "Now output the final version in the exact format", reply with ONLY the four files below, in this order, with no commentary before, between or after them.
 
-MY IDEA:
-<<one paragraph: setting, the two leads, their jobs, the hook. Or "surprise me within the brief">>
-HEAT LEVEL: <<2 or 2.5>>
-HEROINE TYPE THIS TIME: <<bold and sharp-tongued / quiet and observant / underdog; the last book was quiet and observant>>
+OPTIONAL (leave as is to get a mix):
+HEAT LEVEL: pitch a mix
+HEROINE TYPE THIS TIME: pitch a mix (bold and sharp-tongued, quiet and observant, underdog); do not clone the last book's heroine
 
 READER PROFILE (who this book is for; her tastes and dealbreakers override everything below)
 {READER_PROFILE}
@@ -37,7 +38,8 @@ STUDIO RULES (format and lessons from her last book)
 - She reads on her phone, often without full focus. Keep the plot followable without specialist knowledge. The leads' expertise should show as results and reactions, not explanations, and avoid plot points that need numbers, specs or legal procedure to follow.
 - Give every major choice a lead makes (staking money, lying, forgiving, leaving) a reason the reader has SEEN in an earlier chapter, and name that chapter.
 - Vary repeated scene types on purpose: two intimate scenes, ambushes or arguments must not share blocking, setting or rhythm.
-- SCENES: every chapter is 3-4 scenes (the epilogue 2-4). Each scene gets its own place, what the narrator wants in it, the turn, and one key spoken exchange. Do not give a chapter one big scene and a summary.
+- SCENES: every chapter is 3-4 scenes (the epilogue 2-4). Each scene gets its own place, what the narrator wants in it, the turn, a word budget (700-900, so a chapter's scenes sum to 2,900-3,300) and a spoken exchange of 4-6 lines. Do not give a chapter one big scene and a summary. Thin scenes are the main cause of short first drafts, so make each one big enough to carry its budget: a want, an obstacle, a reversal and a closing line.
+- VOICE MARKERS: for each lead, give 3 body images from their everyday domain (not their job) and 3 flat, formal or deadpan lines that only they would say. The quieter lead's voice was the one readers misjudged in every book, so make the two leads sound clearly different.
 - DIALOGUE LIFE: the leads banter. Give them running jokes and pet phrases that return and change as they grow closer. The hero's lines stay dry and composed, not cruel.
 - IMAGES: every place that recurs gets its own small palette of 5-6 different concrete details. Never lean on one object for atmosphere (her last three books were flagged for radiators; do not use radiators or boilers at all), and never use the same object in more than two places.
 - Do NOT use these first names (already used in her other books): {USED_NAMES}
@@ -88,6 +90,9 @@ knowledge_ledger:                  # who learns each secret, and in which chapte
 banter:
   running_jokes:                   # 2-4; each returns in later chapters and shifts as the leads close in
     - {joke: "<the bit, one line>", first_use: "Ch.N"}
+  voice_markers:                   # 3 per lead
+    <Heroine first name>: {body_images: ["", "", ""], flat_lines: ["", "", ""]}
+    <Hero first name>: {body_images: ["", "", ""], flat_lines: ["", "", ""]}
   pet_phrases:                     # 2-5 per lead: phrases that mark each lead's mouth
     <Heroine first name>: ["", ""]
     <Hero first name>: ["", ""]
@@ -119,8 +124,9 @@ tags: []                           # from: near_miss, breakthrough, intimate_sce
 scene_list:                        # EVERY chapter: 3-4 scenes (epilogue 2-4), in story order
   - where: "<place key from canon-seed, plus time of day>"
     wants: "<what the narrator wants in this scene>"
+    words: 800                       # this scene's word budget, 700-900; a chapter's scenes sum to 2,900-3,300
     turn: "<what changes by the end of the scene>"
-    exchange: ["<Name>: <one key line>", "<Name>: <reply line>"]   # 2-4 lines of spoken dialogue, each 'Name: line'
+    exchange: ["<Name>: <one key line>", "<Name>: <reply line>"]   # 4-6 lines of spoken dialogue, each 'Name: line'
 scenes:                            # only for intimate_scene, ambush, near_miss, boundary_argument, rescue, public_defense
   - type: intimate_scene
     pattern: [who_initiates, setting, one_physical_move, how_it_ends]   # 3-6 snake_case words; must differ from every other scene of that type

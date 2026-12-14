@@ -11,12 +11,13 @@ Every beat carries a Spoken: line and every chapter a **Facts:** line (gate: che
 -->
 
 ## Ch.<n>
-<!-- The outline header carries a `scene_list` (3-4 scenes: where, wants, turn, exchange). Write at least one numbered beat per scene, in the same order, and keep each scene's `turn` and key exchange. Add the fine detail (what is said, what is seen) but never drop or merge a scene. Pull sensory details from 06-banter-images.yaml (image_palette for each place, banter for each lead) instead of inventing the same object again; log used details so the next chapters avoid them. The gate checks the beat count. -->
+<!-- The outline header carries a `scene_list` (3-4 scenes: where, wants, turn, exchange). Write at least one numbered beat per scene, in the same order, and keep each scene's `turn` and key exchange. Add the fine detail (what is said, what is seen) but never drop or merge a scene. Pull sensory details from 06-banter-images.yaml (image_palette for each place, banter for each lead) instead of inventing the same object again; log used details so the next chapters avoid them. The gate checks the beat count: 6+ beats per chapter, each with a Words: budget, summing 2,900-3,300 (added after Book 3: thin first drafts of 2,450-2,550 words came from 4-beat blocks, and changing the target wording did not help). -->
 **<Narrator> POV. <Weekday> <d Mon yyyy> (Wk<w>), <time of day>, <place>. <Gap since previous chapter and why.>**
-1. <Place.> <What happens.> Spoken: <the 6-8 exchanges that carry this beat, as speaker: gist, e.g. "Diana: tests her; Claire: refuses the flattery"; about 50% of the chapter's words must be dialogue, so the beat's lines are the chapter's dialogue budget>. Turn: <what changes in the scene>. Lead: <what the NARRATOR decides, notices or drives here, so the chapter reads in their voice and not the other lead's>. For the lead whose chapters the blind test misreads, add a body image from their domain and one flat formal line of their own in each beat.
-2. … Spoken: …
-3. … Spoken: … Active decision lands here.
-4. … Spoken: … Hook: <last beat>.
+1. <Place.> <What happens.> Words: <budget, 400-550; all beats sum to 2,900-3,300>. Spoken: <the 6-8 exchanges that carry this beat, as speaker: gist, e.g. "Diana: tests her; Claire: refuses the flattery"; about 50% of the chapter's words must be dialogue, so the beat's lines are the chapter's dialogue budget>. Turn: <what changes in the scene>. Lead: <what the NARRATOR decides, notices or drives here, so the chapter reads in their voice and not the other lead's>. For the lead whose chapters the blind test misreads, add a body image from their domain and one flat formal line of their own in each beat.
+2. … Words: … Spoken: …
+3. … Words: … Spoken: … Active decision lands here.
+4–5. … (at least six beats in all)
+6. … Words: … Spoken: … Hook: <last beat>.
 **Banter:** <running joke or pet phrase planned here, or "none"; which 1-2 palette details per place>.
 **Touch:** <planned beat, or "none">. Avoid: <every earlier blocking from 04-chapter-log.md used_intimacy_beats that this could echo>.
 **Heat:** <level, intimate chapters only>. Avoid: <earlier intimate scenes' blocking, settings and lines>.

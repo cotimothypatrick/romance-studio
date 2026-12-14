@@ -66,6 +66,13 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 - Structural fixes rewrite the beats and redraft that stretch. Line fixes patch only the flagged lines. Lint and the checker run after each pass.
 - **T:** pick the plan on one card.
 
+## Added after Book 3 (T approved all five)
+1. Thread tokens: at each handoff and Part end, T pastes the `/usage` readout; Claude logs it with `usage_log.py add ... --who thread`.
+2. Bigger beats: Gemini's outline carries a `words:` budget per scene and 4-6 line exchanges; beats have 6+ beats with `Words:` budgets. Gate in `check_outline.py --beats`.
+3. Early voice test on Ch.1 and Ch.2, then every 4th chapter (`blind_prep.py`, one Sonnet call).
+4. `precheck.py` runs the scripts before the checker, now with relative-time and count checks; the checker only judges.
+5. Image gate after Ch.2 (`scan_repeats.py --cross-book --opening 2 --book <slug> --fail`) plus the reader's read of Ch.1-2.
+
 ## 9. Deliver
 - Full-book `.md` export, reader page with tap-to-define words, and a new shelf entry in Her Library with a spoiler-free blurb.
 - **T:** confirm the blurb.
