@@ -8,7 +8,7 @@
 ## Who knows what
 - Claire signed the full Meridian contract Fri 13 Nov; her lawyer's edits stand; one change won: "Kestrel" named in the credits, same size type.
 - Jenna, Hannah, Diana (and caterers) know about the credit; Omar knows.
-- Board knows the shell trail; Warren removed; Mirage buyout dead (Ch.34).
+- Board never saw the shell trail; Warren resigned privately by Mon 2 Nov (no contact with Claire; lawyers keep sealed copies); Mirage buyout dead (Ch.34).
 - Paul not present at the estate.
 
 ## Props and promises
@@ -20,7 +20,6 @@
 ## Open threads
 - Derek silent; Mirage fallout off-page.
 - Claire's parents meeting Reed: "After."
-- Warren's call to Diana unresolved.
 - Dated sketchbooks: one line left (Ch.35 skipped it; epilogue).
 
 ## Intimacy beats used

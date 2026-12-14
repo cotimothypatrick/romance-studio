@@ -454,6 +454,7 @@ first_mover:
     - {fact: "Warren locked Mirage's vendor invoices behind partner-only access", paul_from: "Ch.12", reed_from: "Ch.12", diana_from: "Ch.13", claire_from: "Ch.13"}
     - {fact: "Mirage's hyped public trailer is pre-rendered CGI, not live AI", claire_from: "Ch.21", reed_from: "Ch.21", scott_from: "Ch.32"}
     - {fact: "Warren paid the Brooklyn CGI shop through a shell LLC to fake Mirage's demo", reed_from: "Ch.24", paul_from: "Ch.24", claire_from: "Ch.25", diana_from: "Ch.28"}
+    - {fact: "The shell-LLC trail never goes before the board: Reed keeps Warren's name out of the vote on Reed's conduct (Ch.33) and hands the trail to Warren privately in the glass hallway; Warren resigns his board seat by Monday 2 Nov; outside lawyers keep the sealed copies, opened only if Warren contacts Claire or touches Kestrel", reed_from: "Ch.33", claire_from: "Ch.33", warren_from: "Ch.34", paul_from: "Ch.34", diana_from: "Ch.34"}
 
 
 # --------------------------------------------------------------------------

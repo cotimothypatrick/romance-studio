@@ -19,7 +19,7 @@
 
 ## Open threads
 - Derek and Mirage fallout off-page; Claire's parents meeting Reed: not shown.
-- Warren's call to Diana unresolved; nothing new plotted.
+- Warren resigned (Ch.34); nothing new plotted.
 
 ## Intimacy beats used
 - Ch.6 back; 7 handshake; 9 marker; 11 thumb, jaw; 14 shoulder; 15 arm, coat; 16 lapel kiss; 17 ankles; 19 chin on head; 20 sheet tent, cold feet; 21 noodle; 25 palm on chest; 27 desk chair, scar kiss; 30 collar, temple kiss; 32 hand across a gap; 33 tie, knee; 35 carried upstairs, sweater, hand over phone; epilogue none (hands on the rail, a foot apart).

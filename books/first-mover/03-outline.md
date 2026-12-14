@@ -555,14 +555,14 @@ pov: Reed
 weeks: [7]
 timeline_anchor: "2026-10-30"
 conflict_type: family_corporate
-relationship_delta: "Reed wins the boardroom on his own strength, severs Warren's leverage for good, and walks out to Claire completely free."
-active_decision: "Reed lays Warren's Brooklyn CGI payment trail and Meridian's signed letter before the board, then cuts off Warren's leverage permanently."
-motive_setup: "Ch.24: Reed traced Warren's shell-LLC payment himself. Ch.28: Diana reviewed the proof. Ch.32: Brennan signed Meridian's pilot letter."
+relationship_delta: "Reed wins the boardroom on the product alone, ends Warren's threat privately instead of publicly, and walks out to Claire completely free."
+active_decision: "Reed puts only Meridian's signed letter before the board, keeps Warren's name out of the room, then hands Warren the payment trail in private and makes him resign by Monday."
+motive_setup: "Ch.2: Reed backs the product, never the pitch. Ch.27: Warren, at twelve, pulled Reed out of the rip current. Ch.32: Brennan signed Meridian's pilot letter. Ch.33: Reed told Claire the sealed copies stay with the lawyers this morning."
 new_information_introduced: false
 repeats_prior_argument_from: null
 tags: [climax]
 ```
-Inside the Prescott Holdings boardroom at 9:00 AM, Warren tries to salvage his coup strictly on Reed's Gala conflict-of-interest charge—until Reed calmly lays Meridian's signed pilot letter beside the unredacted shell-LLC payment linking Warren to the Brooklyn CGI shop. The room goes dead silent as Diana casts the decisive vote stripping Warren of his board authority and cementing Reed's leadership. Outside in the glass hallway, Reed delivers one final, ice-cold boundary severing Warren's leverage for good, then takes the elevator straight down to Claire waiting in the lobby with zero threats left between them.
+Inside the Prescott partners' boardroom at 9:00 AM, Warren tries to salvage his coup strictly on Reed's Gala conflict-of-interest charge. Reed answers with one page: Meridian's signed pilot letter. The product he backed is the one the studio bought, and the board votes to keep him on that result alone; Diana votes with the room and asks him only whether there is anything else they should see. "Not in a vote about me." Out in the glass hallway, Warren says Reed could have finished him in there. Reed hands him the Brooklyn payment trail in a plain folder, the brother who pulled him out of the rip current getting the only mercy he will get: resign the board seat by Monday in his own words, never contact Claire, and the sealed copies stay sealed. Warren takes the folder. Reed takes the elevator down to Claire waiting in the lobby with zero threats left between them.
 
 ```yaml
 chapter: 35

@@ -39,3 +39,5 @@ epilogue,skimmer,36500,agent-result
 epilogue,skimmer,34917,agent-result (failed run: wrong page path)
 31-epilogue,blindtest,42484,agent-result
 31-epilogue,thread,unmeasured,not exposed in this session; no transcript or usage file found on the container
+34-rev,drafter,66798,agent-result
+34-rev,checker,45119,agent-result
