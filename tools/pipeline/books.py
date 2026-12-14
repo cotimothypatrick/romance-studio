@@ -14,6 +14,13 @@ BOOKS = {
            "- Domains: Claire (diner, kitchen; never radiators) never uses running, jazz, river or leverage/exit words; Reed (running, jazz, river, weather) never uses diner/kitchen/ink words and never prices people.\n"
            "- READER: she reads on her phone without full focus. Keep AI, venture-capital and board words plain: show what a thing does, never stack two terms in a sentence, gloss via the glossary not inline. Every big choice a lead makes must be visibly set up in the scene. Start each chapter by orienting the reader (weekday, place, time) within the first lines.\n"),
     gloss_for="a reader new to AI, startups and venture capital", tellnote="narrator tells are rationed (max 3 per book)"),
+ 'in-good-standing': dict(title="In Good Standing", canon_key='in_good_standing', canon_marker="# Book: In Good Standing",
+    odd='Alice', even='Benedict', cards=('alice', 'benedict'), heat='2.5',
+    extra=("- Narrator tells are rationed (max 3 uses in the whole book, per the voice card); use one only if the scene earns it, and log it.\n"
+           "- Domains: Alice (cloth and sewing, South London buses, rain, tea; never gardens, maps, biography, whisky) ; Benedict (gardens and growing, old maps and campaigns, peat and cask; never sewing, buses, running, rivers, jazz, weather). Neither uses radiators or boilers.\n"
+           "- Benedict speaks without contractions. Villain execution: Rupert is loud, entitled and legal-process minded, never a physical or secretly-brilliant schemer; Thornton is the real strategist. Do not copy Warren's (First Mover) board-coup beats.\n"
+           "- READER: she reads on her phone without full focus. Legal, trust and probate detail shows as a result someone can see or hear; plain phrase first, the term at most once; a non-lawyer in the scene stands in for her; no mechanism explanations. Start each chapter by orienting the reader (weekday, place, part of day) within the first lines.\n"),
+    gloss_for="a reader new to English trusts, probate and courts", tellnote="narrator tells are rationed (max 3 per book)"),
 }
 BOOK = os.environ.get('BOOK', 'watchmakers-wager')
 CFG = BOOKS[BOOK]

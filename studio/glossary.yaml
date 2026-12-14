@@ -395,6 +395,36 @@ craft_terms:
     label: managing partner
     book: watchmakers-wager
     gloss: The person who runs an investment firm day to day. At Prescott Capital that is Reed, and the board can vote to remove him.
+  probate:
+    match: '\bprobate\b'
+    book: in-good-standing
+    label: "probate"
+    gloss: "The legal process that confirms a dead person's will so their estate can be handled."
+  trust:
+    match: '\b(?:operational )?trusts?\b'
+    book: in-good-standing
+    label: "trust"
+    gloss: "A legal arrangement where named people must follow set rules to run something for others. Here, the rules Beatrice left for running the store."
+  solicitor:
+    match: '\bsolicitors?\b'
+    book: in-good-standing
+    label: "solicitor"
+    gloss: "A British lawyer who prepares cases and advises clients. A barrister is the one who argues in the High Court."
+  injunction:
+    match: '\binjunctions?\b'
+    book: in-good-standing
+    label: "injunction"
+    gloss: "A court order that forces someone to do, or stop doing, something."
+  proxy:
+    match: '\bproxy\b'
+    book: in-good-standing
+    label: "proxy"
+    gloss: "A signed paper that lets someone else vote or sign for you."
+  notary:
+    match: '\bnotar(?:y|ies)\b'
+    book: in-good-standing
+    label: "notary"
+    gloss: "An official who watches a person sign and certifies the signature is real."
 
 foreign_phrases:
   atelier:
