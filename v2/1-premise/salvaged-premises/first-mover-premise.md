@@ -1,77 +1,49 @@
-# First Mover — Salvaged premise and main plot
+# First Mover — Premise
 
-Reboot source. Keeps the premise and main plot of the first version; closes its plot holes. No chapter text carries over.
+Claire Donovan built Kestrel, a small Manhattan AI company whose tool turns a film studio's rough sketch into a finished-looking scene in seconds. She built it from a cramped SoHo loft after her ex-fiancé and co-founder, Derek Hale, tried to push her out, then walked off with her early clients and launched a flashy copy called Mirage.
 
-## Premise
+Reed Prescott, managing partner of the investment firm Prescott Capital, walks into her loft with a lowball offer to see whether Mirage's only rival will fold. She hands it back with a joke and runs a ninety-second live demo that stops him cold. When his own team can't make Mirage's demo work, Reed sees that his older brother Warren is pushing the firm to buy a hollow company. He steps off the vote and lends Claire money from his own pocket.
 
-Claire Donovan (30) built Kestrel, a small Manhattan AI company whose tool turns a film studio's rough sketch into a finished-looking scene in seconds, out of a cramped SoHo loft. She built it after her ex-fiancé and co-founder, Derek Hale, tried to push her out, then walked off with her early client list and launched a flashy copy called Mirage.
+At the Prescott family's Hamptons house, Derek tries to humiliate Claire as a bitter ex, and Reed says in front of everyone that she's with him. They agree to keep up the pretence for a few weeks. **If Claire can't prove at her showcase that Kestrel is real and Mirage is a fake, she loses her company, and Reed loses his seat to his brother.**
 
-Derek is telling the press that Prescott Capital is about to buy Mirage. The deal is being pushed by Warren Prescott, older brother of the firm's managing partner, Reed Prescott (38). Reed visits Claire's loft as routine homework on Mirage's only rival, with a lowball offer to see if she will fold. She hands it back with a joke and runs a ninety-second live demo that stops him cold.
+**Tropes:** startup rivalry, stoic billionaire, fake dating, public defence, ex-fiancé takedown, slow burn
+**Heroine type:** bold, sharp-tongued, grounded founder
+**Heat:** 2.5
+**Setting:** Manhattan (SoHo loft, Claire's small apartment, Reed's Tribeca penthouse, Midtown offices), the Prescott house in the Hamptons; September to November
 
-Reed goes back and has his team try to reproduce Mirage's demo. They can't. **Mirage is hollow, and Warren is pushing it anyway.** Reed steps off the firm's Mirage vote and lends Kestrel money from his own pocket. When Derek tries to humiliate Claire as a bitter ex at the Prescott family's Hamptons house, Reed says, in front of everyone, that she is there with him. The next morning they agree to keep up the pretence for a few weeks. It turns real.
+## Heroine: Claire Donovan (30), narrates odd chapters
+- Job and what she's brilliant at: founder of Kestrel; her live demos silence rooms full of film executives.
+- Temperament and humour: quick, brisk, loyal to her tiny team; deadpan, self-deprecating when the stakes spike.
+- Family and life outside work: Queens-raised, daughter of a diner owner and an art teacher; best friends with her co-founder Jenna; lives on late-night Chinatown takeout; sketches in dated paper notebooks.
+- Wound: the man she was going to marry tried to take her company and laughed when she left.
+- Flaw the story tests: she won't let anyone share the weight, even when trusting an ally is the only way to win.
+- What she wants: Kestrel to win on its own merits, owing no man anything.
 
-**Tropes:** startup rivalry, stoic billionaire, fake dating, public defence, ex-fiancé takedown, slow burn.
-**Heroine:** bold, sharp-tongued, grounded founder. **Heat:** 2.5, fade before anatomy.
-**Setting:** Manhattan (SoHo loft, Claire's small apartment, Reed's Tribeca penthouse, Prescott's Midtown office), the Prescott house in the Hamptons. September to November.
+## Hero: Reed Prescott (38), narrates even chapters and the epilogue
+- Job and what he's brilliant at: managing partner of Prescott Capital; spots a hollow pitch in two minutes.
+- Temperament and humour: cool, clipped, territorial, rarely smiles; economical deadpan.
+- Family and life outside work: old-money family; close to his younger sister Hannah and his grandmother Diana; runs Central Park before dawn, cooks simple steaks, plays old jazz records.
+- Wound: watched his brother turn family ties into weapons, so he keeps everyone at arm's length.
+- Flaw the story tests: he thinks he must fight every family war alone.
+- What he wants: one person who isn't working an angle.
 
-## The leads
+## Why they want each other
+He has only ever met flatterers and schemers, and she refuses to fold. She swore never to give a backer leverage again, and he is the one backer who won't take it.
 
-**Claire Donovan (30), odd chapters.** Queens-raised, quick, deadpan, loyal to her tiny team. Competence shows in live demos that silence rooms, never in code talk. Wound: Derek tried to take her company and laughed when she left. Flaw tested: she won't let anyone share the weight, even when trusting an ally is the only way to win. Wants: Kestrel to win on its own merits, owing no man anything.
+## Supporting cast
+- Derek Hale: Claire's ex-fiancé and ex-co-founder, Mirage's charming front man.
+- Warren Prescott: Reed's older brother and partner at the firm, in debt, desperate for the Mirage deal.
+- Hannah Prescott: Reed's warm younger sister and ally.
+- Diana Prescott: their grandmother, head of the family board, sharp as glass.
+- Jenna Miller: Claire's best friend and co-founder.
+- Paul: Reed's trusted analyst.
+- Scott Brennan: production chief at Meridian Studios, the buyer Kestrel needs.
 
-**Reed Prescott (38), even chapters + epilogue.** Old-money Manhattan, clipped, cool, territorial, rarely smiles. Watched Warren turn family ties into weapons. Wound: keeps everyone at arm's length so nothing he loves can be used against him. Flaw tested: he thinks he must fight every family war alone. Wants: one person who isn't working an angle.
+## The external plot
+- What's at stake (one sentence): if Kestrel's showcase fails, Claire loses her company and Warren uses the scandal to vote Reed out.
+- The villain and their one trick: Derek's "live" AI demos are secretly pre-rendered by an outside animation shop, which Warren pays for through a front company.
+- What keeps the leads apart at first: he walked in as the enemy's backer with an insulting offer; she has sworn off letting any backer close.
+- The proof or moment that wins at the end: at the showcase Claire has the studio chief open a sealed brief and builds it live in under a minute, while Reed stands silently between Derek and the stage.
 
-**Why they want each other.** He has only met flatterers and schemers, and she refuses to fold. She swore never to give a backer leverage again, and he is the one backer who won't take it.
-
-## Cast
-
-- **Derek Hale:** Claire's ex-fiancé and ex-co-founder, Mirage's charming front man.
-- **Warren Prescott:** Reed's older brother, partner at the firm, in personal debt, needs the Mirage deal.
-- **Hannah Prescott:** their warm younger sister, Reed's ally.
-- **Diana Prescott:** their grandmother, head of the family board, sharp as glass.
-- **Jenna Miller:** Claire's best friend and co-founder.
-- **Paul:** Reed's trusted analyst.
-- **Scott Brennan:** production chief at Meridian Studios, the buyer Kestrel needs.
-
-## Main plot
-
-### Act 1 — The test (September)
-1. Reed's lowball visit; Claire's live demo. She sends him a joke invoice for wasting her time. He likes it more than he should.
-2. Paul can't make Mirage's demo work. Reed sees Warren pushing a hollow company and starts asking why.
-3. At a buyers' showcase, Derek charms Brennan and hints Kestrel is unstable. Claire takes the hit gracefully. Reed watches from the back of the room.
-4. Reed steps off the Mirage vote and offers a personal loan with no strings. She accepts on her own terms.
-5. Hamptons weekend. Warren has invited Derek. On the terrace Derek calls Claire a bitter ex who followed him there. Reed crosses the terrace and says she's with him.
-6. Next morning, behind closed doors, Claire demands to know what game he started. He offers to undo it. She weighs it: if they end it now, Derek's story wins. They agree to keep the pretence until the showcase, with ground rules.
-
-### Act 2a — The pretence (late September to October)
-7. Warren plants a press story that Kestrel's tool isn't really hers. Meridian freezes its pilot. Reed helps her rebuild the pitch instead of writing a cheque.
-8. Dinner with Hannah, who sees through Reed in five minutes and adores Claire.
-9. Near-miss at Reed's penthouse after she cuts her thumb. Claire stops it: she won't mix this up with the money he lent her.
-10. Diana invites Claire to lunch alone to test her. Claire answers honestly and asks for nothing. Diana drops a hint: Warren wouldn't let her analysts see Mirage's books.
-11. Reed calls in a favour; Claire gets ten minutes with Brennan and builds his hardest scene live. Brennan agrees to sit in the front row at Kestrel's showcase.
-
-### Midpoint — It's real (mid-October)
-12. At a black-tie gala, an investor repeats Derek's rumour aloud. Reed shuts it down quietly. That night Claire kisses him first. The pretence is over for them; they keep it quiet from the world.
-
-### Act 2b — Closing in (October)
-13. Reed doesn't take Warren's bait and keeps his own digging secret from his brother.
-14. Claire's apartment dinner with Jenna and Hannah. Hannah warns that Warren is lining up board votes against Reed.
-15. Going frame by frame through Mirage's trailer, Claire spots the same studio lighting in two "different" scenes. **Derek's live AI demos are pre-rendered by an outside animation shop.**
-16. Warren calls a board vote to remove Reed, on the grounds that Reed is funding his girlfriend's rival company. Derek leaks a doctored email claiming Claire stole his work. Sponsors pull out.
-17. Reed finds the proof in Warren's own papers: Warren has been paying the animation shop through a front company.
-18. Claire expects Reed to keep his distance until the vote. He turns up at her door instead: they're not splitting up to survive this. She hands him her old dated sketchbooks, the proof that Kestrel came first and the one thing she swore she'd never trust a backer with.
-
-### Act 3 — The showcase and the vote (late October)
-19. Reed visits Diana, shows her the payment trail, and says he'll stand behind Claire even if he loses his seat.
-20. Showcase. Claire tells the room anyone can fake a trailer, so she'll work live, and asks Brennan to open a sealed scene brief nobody has seen. Kestrel builds it in under a minute. Derek jumps up shouting about stolen work. Reed walks to the end of Derek's row and just stands there, between Derek and the stage. Claire answers Derek from the microphone with the dated sketchbook pages on the big screen. Mirage collapses.
-21. Board vote. Warren argues only the conflict charge. Reed answers with one page, Meridian's signed pilot letter. The board keeps him. In the hallway Reed gives Warren the payment trail privately; Warren resigns.
-
-### Ending
-Two weeks later Claire signs with Meridian on her own terms, and they celebrate at the Hamptons house on the same terrace where the pretence began. **Epilogue (Reed):** six months on, Kestrel is in a bright new office, her sketchbooks sit on a shelf beside his records in the penthouse they share, and at a launch dinner he watches her hold a room of studio chiefs, sure that walking into her loft was the best move he ever made.
-
-## Fixed facts (reboot must not contradict)
-
-- Reed's turn is caused by Paul's failed test of Mirage, not by a single look at Claire.
-- One trick per villain: Derek fakes his demos; Warren hides the money that pays for the fakes.
-- The fake dating starts after the terrace and ends privately at the gala; publicly it simply becomes true.
-- Reed's loan is personal, never Prescott Capital's money.
-- Kestrel is always shown by what appears on screen, never explained.
+## Ending
+Mirage collapses, the board keeps Reed on the strength of the studio's signed deal, and Warren resigns. Claire signs with Meridian on her own terms and celebrates on the same Hamptons terrace where the pretence began; six months later they share a home and he still thinks walking into her loft was his best move.

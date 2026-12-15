@@ -1,82 +1,50 @@
-# In Good Standing — Salvaged premise and main plot
+# In Good Standing — Premise
 
-Reboot source. Keeps the premise and main plot of the first version, with the legal machinery cut down to what the reader can see. No chapter text carries over.
+Marlowe & Bell is a discreet London law firm for old families, and its oldest client is Hartwell's of Piccadilly, a 180-year-old department store. When senior partner Edgar Bell retires, the Hartwell's file goes to the third-generation managing partner, Benedict Marlowe, along with Edgar's legal secretary of six years, Alice Fletcher.
 
-## Premise
+The store's late owner left it to her overlooked niece Charlotte on one condition: Charlotte runs the store for 90 days, then its twelve department heads vote on whether she keeps it. Charlotte's brother Rupert and sister Lydia want the vote to fail so they can sell the building to a private-equity buyer, Miles Thornton.
 
-Marlowe & Bell is a discreet London law firm for old families. Its first and oldest client is Hartwell's of Piccadilly, a 180-year-old department store. When senior partner Edgar Bell retires, the Hartwell's file goes to the third-generation managing partner, Benedict Marlowe (37), and so does Edgar's legal secretary of six years, Alice Fletcher (29).
+Benedict expects a quiet secretary. He gets a sharp-tongued South Londoner who knows every supplier, lease and floor worker at Hartwell's by name, and who wants nothing from his surname. **If the department heads vote no, the store is sold and broken up, and the firm loses the client it was founded on.**
 
-The store's late owner, Beatrice Hartwell, left it to her overlooked niece Charlotte on one condition: **Charlotte runs the store for 90 days, and at the end the twelve department heads vote on whether she keeps it.** If they vote no, the family may sell. Charlotte's brother Rupert and sister Lydia want to sell the building to private-equity buyer Miles Thornton, and they will do almost anything to make the vote fail.
+**Tropes:** boss and legal secretary (disclosed cleanly), composed alpha × sharp underdog, slow burn, forced proximity, public defence, old money × working class, found family, succession battle
+**Heroine type:** grounded underdog with a dry tongue and a formidable memory
+**Heat:** 2.5
+**Setting:** London (the firm, Hartwell's, Alice's Southwark flat, Borough Market, Benedict's Chelsea house, his parents in Belgravia, the Royal Courts of Justice), plus the late owner's Oxfordshire house; late September to Christmas
 
-Benedict expects a quiet secretary. He gets a sharp-tongued South Londoner who knows every supplier, every lease and every floor worker at Hartwell's by name, and who wants nothing from his surname. When Thornton finally drags the firm into the High Court and uses their relationship to try to throw them off the case, they stand side by side in court.
+## Heroine: Alice Fletcher (29), narrates odd chapters
+- Job and what she's brilliant at: legal secretary with six years of memory of the store's suppliers, leases and people; knows who really does the work.
+- Temperament and humour: dry, quick, unflappable; deadpan British understatement.
+- Family and life outside work: lost her parents at 22; close to her sister Poppy, a pastry chef with a Borough Market stall; sunny top-floor flat in Southwark; alters thrift-shop coats on a secondhand sewing machine.
+- Wound: paused her own training as a solicitor to put Poppy through pastry school, then spent six years as the invisible backbone behind senior men's signatures.
+- Flaw the story tests: proud self-reliance, and the reflex that powerful men will drop her when things turn public.
+- What she wants: to be seen for what she is, and to finish what she paused.
 
-**Tropes:** boss / legal secretary (handled cleanly and disclosed), composed alpha × sharp underdog, slow burn, forced proximity, public defence, old money × working class, found family, succession battle.
-**Heroine:** grounded underdog, dry tongue, formidable memory. **Heat:** 2.5, fade before anatomy.
-**Setting:** London (the firm, Hartwell's, Alice's Southwark flat, Borough Market, Benedict's Chelsea house, his parents in Belgravia, the Royal Courts of Justice), Beatrice's Oxfordshire house. Late September to Christmas.
+## Hero: Benedict Marlowe (37), narrates even chapters and the epilogue
+- Job and what he's brilliant at: managing partner of Marlowe & Bell, expert in family inheritances; calm and devastating when finally pushed.
+- Temperament and humour: composed, glacial with strangers, decisive; bone-dry humour saved mostly for Alice.
+- Family and life outside work: Belgravia-raised, parents Lawrence and Penelope nearby; Georgian house in Chelsea; early runs, black coffee, historical biographies; learning, badly, to cook.
+- Wound: a broken engagement taught him that women in his circle treat him like an asset to lock down.
+- Flaw the story tests: he carries everything alone behind polished armour, even when that means sidelining her.
+- What he wants: someone who wants him without an angle.
 
-## The leads
+## Why they want each other
+She wants nothing from his name. He is the first senior man who says out loud, in a room that matters, that the work was hers.
 
-**Alice Fletcher (29), odd chapters.** Southwark born. Lost her parents at 22 and paused her own training as a solicitor to keep a steady wage and put her sister Poppy through pastry school. Dry, quick, unflappable. Notices who does the work and who takes the credit. Wound: six years as the invisible backbone behind senior men's signatures. Flaw tested: proud self-reliance, and the reflex that powerful men will drop her when things turn public. Wants: to be seen as what she is, and to finish what she paused.
+## Supporting cast
+- Poppy Fletcher: Alice's sister, 23, a pastry chef.
+- Edgar Bell: the retiring partner, Alice's mentor and Benedict's conscience.
+- Charlotte Hartwell: the overlooked niece, quiet, good at the store, unsure of herself.
+- Rupert Hartwell: Charlotte's entitled brother.
+- Lydia Hartwell: Charlotte's sister, in debt and pushed around by Rupert; she turns.
+- Miles Thornton: the private-equity buyer.
+- Desmond Rowe: the longest-serving department head, gruff and loyal to Alice.
+- Lawrence and Penelope Marlowe: Benedict's parents, warmer than he expects.
 
-**Benedict Marlowe (37), even chapters + epilogue.** Belgravia, Winchester, Oxford. Composed, glacial with strangers, bone-dry humour mostly saved for Alice. A broken engagement taught him women in his circle treat him like an asset to lock down. Flaw tested: carries everything alone behind polished armour, even when that means sidelining her. Wants: someone who wants him without an angle.
+## The external plot
+- What's at stake (one sentence): if the department heads vote against Charlotte on day 90, Hartwell's is sold and broken up.
+- The villain and their one trick: Rupert forges Lydia's signature to hand her vote to Thornton, then bullies and bribes the department heads.
+- What keeps the leads apart at first: he is her new boss and a stranger who never said three words to her in six years; she expects to be treated like furniture.
+- The proof or moment that wins at the end: Alice tracks down the notary's clerk who saw Rupert's forgery, and in court she hands Benedict the sworn statement at the decisive moment.
 
-**Why they want each other.** She wants nothing from his name; he is the first senior man who says out loud, in a room that matters, that the work was hers.
-
-## Cast
-
-- **Poppy Fletcher (23):** Alice's sister, pastry chef with a Borough Market stall.
-- **Edgar Bell:** the retiring partner, Alice's mentor and Benedict's conscience.
-- **Charlotte Hartwell:** the overlooked niece, quiet, good at the store, unsure of herself.
-- **Rupert Hartwell:** her entitled brother. The forger.
-- **Lydia Hartwell:** her sister, in debt, pushed around by Rupert; turns.
-- **Miles Thornton:** the private-equity buyer.
-- **Desmond Rowe:** longest-serving department head, gruff, loyal to Alice.
-- **Lawrence and Penelope Marlowe:** Benedict's parents, warmer than he expects.
-
-## Main plot
-
-### Act 1 — The handover (late September to October)
-1. Edgar's farewell. Benedict inherits the file and Alice. In their first meeting she corrects a wrong date in his reading of the file. He notices.
-2. Benedict meets the Hartwells. Rupert is rude to Alice in front of everyone; Benedict cuts him off with one line. Rupert and Lydia make clear they want to sell.
-3. Alice catches Rupert walking Thornton's people through the store after hours.
-4. Rupert, who sits on the store's board, freezes Charlotte's buying budget so the shelves run empty before Christmas.
-5. Alice remembers that Beatrice signed a charter with the store's oldest suppliers years ago. She finds it in the store's basement archive: those suppliers may stock the shelves now and be paid when goods sell.
-6. Alice and Charlotte win three heritage suppliers on Alice's personal relationships. The shelves fill. Benedict sees what six years of her memory is worth.
-
-### Act 2a — Working closely (October to November)
-7. A weekend at Beatrice's Oxfordshire house to sort her papers. A storm, a long night, a near-miss in a corridor. Alice steps back.
-8. Benedict asks her to a charity dinner among his own circle, and refuses a side deal Thornton offers through his old friends. Later he tells her why his engagement ended.
-9. Lydia, over tea, hints that Rupert has a private agreement with Thornton.
-10. At the trustees' meeting, Charlotte's plan works and the freeze is lifted. Rupert publicly accuses Alice and Benedict of sleeping together. Benedict takes him apart in front of the room. In the lift afterward, Alice takes his hand.
-
-### Midpoint — Together, and in the open (November)
-11. They become a couple. The next morning Alice insists they tell Edgar at once. Edgar moves her reporting line to himself and records it. No secrets for anyone to use.
-12. Lydia confesses: Rupert forged her signature on a document handing her vote to Thornton. Benedict finds her an independent lawyer.
-13. Benedict joins Alice's life: Poppy's Friday-night pastry prep, Southwark. She tells him why she paused her training.
-
-### Act 2b — Closing in (November to December)
-14. Rupert tries to bully and then bribe department heads. Alice and Desmond keep a record of every attempt.
-15. Benedict's parents welcome Alice warmly; he shuts down an uncle's lecture about "suitable" marriages.
-16. Edgar offers Alice a new senior role. She says she'll answer after the vote, so it stands on the work.
-17. In Beatrice's strongbox they find the original signed trust document, which confirms her wishes. Lydia stands up to Rupert.
-18. Benedict tells her he loves her. Charlotte tastes Poppy's lemon tarts and wants them in the food hall.
-19. Thornton tries to buy Benedict off and has his house watched. Benedict tells Alice everything the same day.
-20. **Day 90.** Eleven of twelve department heads vote for Charlotte. The store is hers.
-
-### Act 3 — The court (December)
-21. Thornton goes to the High Court to overturn the result, naming Alice personally: he claims she pressured Lydia and hid a conflict.
-22. Benedict's old instinct: he tries to take her off the case to protect her. Alice refuses to be hidden like a liability. Their one real fight.
-23. He apologises without excuses and puts her beside him at the solicitors' table.
-24. Alice remembers the notary's clerk who witnessed Rupert's papers years ago, finds him, and gets a sworn statement: Rupert attached Lydia's signature page to a blank document.
-25. In court she hands Benedict the statement at the decisive moment. The judge throws out Thornton's case and rebukes Rupert.
-
-### Ending
-In a quiet courtyard outside the court, Benedict tells her he wants her for good. She accepts the senior role, signs up to finish her qualification, and moves into Chelsea, where he has already cleared half the study shelves. Hartwell's unveils its Christmas windows under Charlotte, with Poppy's tarts in the food hall.
-
-## Fixed facts (reboot must not contradict)
-
-- The test is one thing the reader can see: the department heads' vote on Day 90.
-- One villain trick: Rupert's forged signature page. Thornton's moves are money and pressure, not paperwork.
-- Only one court case, at the end.
-- They disclose the relationship to Edgar the morning after it starts; it is never a secret.
-- Legal detail shows as a result in a room, never as procedure.
+## Ending
+The department heads back Charlotte, the judge throws out Thornton's challenge, and Hartwell's unveils its Christmas windows with Poppy's tarts in the food hall. Alice takes a senior role at the firm, signs up to finish her qualification, and moves into Chelsea, where Benedict has already cleared half the study shelves.
