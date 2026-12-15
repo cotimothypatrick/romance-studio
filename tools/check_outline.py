@@ -158,6 +158,20 @@ def check_beats(outline_path, chapters, fails, warns, start=1):
         facts_file = any("**Facts:**" in f.read_text(encoding="utf-8") and re.search(rf"^## Ch\.?\s*{ch}\b", f.read_text(encoding="utf-8"), re.M | re.I) for f in beats_dir.glob("part*.md"))
         if facts_file and "**Facts:**" not in blk:
             fails.append(f"Beats Ch.{ch}: no '**Facts:**' line (times, dates, counts, who knows what the drafter must not contradict)")
+        # Reasons on the page (approved Dec 2026 after reader notes on In Good Standing Ch.1-2: scenes showed actions with no
+        # why). New books (bans.on) and any beats file that already uses the fields: every beat carries Why here / Payoff / Reader gets.
+        reasons_on = (beats_dir.parent / "bans.on").exists() or "Why here:" in text
+        if reasons_on:
+            beat_lines = re.findall(r"^\s*(\d+)\.\s(.*?)(?=^\s*\d+\.\s|^\*\*|\Z)", blk, re.S | re.M)
+            for field in ("Why here:", "Payoff:", "Reader gets:"):
+                miss = [n for n, t in beat_lines if field not in t]
+                if miss:
+                    fails.append(f"Beats Ch.{ch}: beat(s) {', '.join(miss)} have no '{field}' (the on-page reason, what the beat gives the story, the one plain fact the reader needs)")
+            sl0 = b.get("scene_list")
+            if isinstance(sl0, list) and (beats_dir.parent / "bans.on").exists():
+                nowhy = [i + 1 for i, x in enumerate(sl0) if isinstance(x, dict) and not (x.get("why") or x.get("reader_gets"))]
+                if nowhy and int(ch) >= 13 if ch.isdigit() else False:
+                    warns.append(f"Outline Ch.{ch}: scene(s) {nowhy} carry no why/reader_gets")
         if "Canon check:" not in blk:
             fails.append(f"Beats Ch.{ch}: no 'Canon check:' line")
         if "intimate_scene" in (b.get("tags") or []) and not ("Heat:" in blk and "Avoid" in blk):
