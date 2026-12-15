@@ -740,15 +740,15 @@ in_good_standing:
 
   knowledge_ledger:
     - {alice_fletcher_from: Ch.1, benedict_marlowe_from: Ch.1, fact: Hartwell's of Piccadilly is Marlowe & Bell's founding anchor client}
-    - {alice_fletcher_from: Ch.3, benedict_marlowe_from: Ch.3, fact: Rupert has been showing Miles Thornton's team around Hartwell's after hours}
-    - {alice_fletcher_from: Ch.11, benedict_marlowe_from: Ch.12, fact: Beatrice's supplier charter allows consignment credit during a budget freeze}
-    - {alice_fletcher_from: Ch.8, benedict_marlowe_from: Ch.2, fact: Benedict ended his past engagement because his ex-fiancee treated him like a merger}
-    - {alice_fletcher_from: Ch.1, benedict_marlowe_from: Ch.17, fact: Alice paused her solicitor qualification to put Poppy through pastry school}
-    - {alice_fletcher_from: Ch.15, benedict_marlowe_from: Ch.15, fact: Rupert coerced and forged Lydia's proxy signature on an early Thornton term sheet}
-    - {alice_fletcher_from: Ch.15, benedict_marlowe_from: Ch.15, fact: Alice and Benedict filed a dated written disclosure and transferred Alice's reporting line on Day 40}
-    - {alice_fletcher_from: Ch.21, benedict_marlowe_from: Ch.21, fact: Beatrice's sealed Oxfordshire strongbox holds the signed 1998 trust addendum}
-    - {alice_fletcher_from: Ch.24, benedict_marlowe_from: Ch.24, fact: Thornton hired a private investigator to watch Chelsea and Lydia's coffee meeting}
-    - {alice_fletcher_from: Ch.31, benedict_marlowe_from: Ch.31, fact: The notary clerk witnessed Rupert pre-attaching Lydia's signature page to a blank Thornton proxy}
+    - {alice_fletcher_from: Ch.3, benedict_marlowe_from: Ch.3, fact: Rupert has been showing Miles Thornton's team around Hartwell's after hours, tell: 'Thornton'}
+    - {alice_fletcher_from: Ch.11, benedict_marlowe_from: Ch.12, via: {benedict_marlowe: 'Ch.12: Alice lays out the consignment-credit play'}, fact: Beatrice's supplier charter allows consignment credit during a budget freeze, tell: 'consignment'}
+    - {alice_fletcher_from: Ch.8, benedict_marlowe_from: Ch.2, via: {alice_fletcher: 'Ch.8: Benedict tells her himself at the Belgravia charity dinner'}, fact: Benedict ended his past engagement because his ex-fiancee treated him like a merger, tell: 'like a merger'}
+    - {alice_fletcher_from: Ch.1, benedict_marlowe_from: Ch.17, via: {benedict_marlowe: 'Ch.17: Alice tells him in her flat'}, fact: Alice paused her solicitor qualification to put Poppy through pastry school, tell: 'paused (?:her )?(?:solicitor|qualification)'}
+    - {alice_fletcher_from: Ch.15, benedict_marlowe_from: Ch.15, fact: Rupert coerced and forged Lydia's proxy signature on an early Thornton term sheet, tell: 'forg(?:ed|ery)'}
+    - {alice_fletcher_from: Ch.15, benedict_marlowe_from: Ch.15, fact: Alice and Benedict filed a dated written disclosure and transferred Alice's reporting line on Day 40, tell: 'Day 40'}
+    - {alice_fletcher_from: Ch.21, benedict_marlowe_from: Ch.21, fact: Beatrice's sealed Oxfordshire strongbox holds the signed 1998 trust addendum, tell: '1998 (?:trust )?addendum'}
+    - {alice_fletcher_from: Ch.24, benedict_marlowe_from: Ch.24, fact: Thornton hired a private investigator to watch Chelsea and Lydia's coffee meeting, tell: 'investigator'}
+    - {alice_fletcher_from: Ch.31, benedict_marlowe_from: Ch.31, fact: The notary clerk witnessed Rupert pre-attaching Lydia's signature page to a blank Thornton proxy, tell: 'notary clerk'}
 
 
 # --------------------------------------------------------------------------

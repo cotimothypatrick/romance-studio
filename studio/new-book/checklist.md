@@ -113,3 +113,10 @@ After the last Part audit, run `python tools/close_book.py <slug>` (dry run), re
 ## Added after Book 2 Part 3 (approved)
 - Per book: write `props.txt` (word and per-chapter cap, e.g. `cufflinks 3`) and `formal.txt` (`Name|tag-regex` for the lead who speaks without contractions); the checker runs `check_props.py` each chapter.
 - Beats: every beat narrated by the quieter-voiced lead needs one body image from their domain and one flat, formal line, because the blind test misreads that lead's chapters first (Part 3: Ch.34 read as the other lead, Ch.31 and 32 at confidence 2).- Skim gate (approved): one batched phone-skimmer call per Part (`skim_batch.py`), not one per chapter; the zero-token readability.py still runs on every chapter.
+
+## Added after In Good Standing Ch.1-2 reader notes (approved by T, 2026-12-15)
+- **Beats carry reasons:** every beat has `Why here:`, `Payoff:` and `Reader gets:` (template and `check_outline.py --beats` gate; the outline's `scene_list` scenes carry `why:` and `reader_gets:`). Ask of every scene: why is this person here, what do they get, what must the reader now know? The reader's complaint on Book 4: "the scenes have actions without explanation".
+- **Scene changes are marked:** `---` between scenes, each scene opening with a line that names time and place; `python tools/check_scenes.py <slug>` (zero tokens) fails a chapter with too few breaks and warns on an opening line with no time or place cue.
+- **Speaker is clear:** self-talk, thought spoken aloud and phone calls say who speaks to whom (draft prompt rule; checker reader audit).
+- **Comprehension check at the pilot and each Part end:** `BOOK=<slug> python tools/pipeline/compre_prep.py 1 2` then ONE phone-skimmer call on `/tmp/wk/prompts/compre.txt` (whole chapters, about 25k tokens). The one-page skim cannot see missing setup. Pass: no UNCLEAR, no confusing scene change or speaker, score 4+.
+- `BOOK=<slug>` is now required by every pipeline script (no default); the skim prompt takes its story line from `skim_story` in `tools/pipeline/books.py`.

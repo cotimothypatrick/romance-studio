@@ -36,3 +36,15 @@ beside  # in-good-standing: ordinary word or plot term (90-day trust); pencil: A
 counter  # in-good-standing: ordinary word or plot term (90-day trust); pencil: Alice's note, vary in Ch.3-4
 brought  # in-good-standing: ordinary word or plot term (90-day trust); pencil: Alice's note, vary in Ch.3-4
 pencil  # in-good-standing: ordinary word or plot term (90-day trust); pencil: Alice's note, vary in Ch.3-4
+phone  # ordinary word (in-good-standing revision)
+someone  # ordinary word (in-good-standing revision)
+stays  # ordinary word (in-good-standing revision)
+month  # ordinary word (in-good-standing revision)
+money  # ordinary word (in-good-standing revision)
+leave  # ordinary word (in-good-standing revision)
+folder  # ordinary word (in-good-standing revision)
+across  # ordinary word (in-good-standing revision)
+whether  # ordinary word (in-good-standing revision)
+carry  # ordinary word (in-good-standing revision)
+wants  # ordinary word (in-good-standing revision)
+though  # ordinary word (in-good-standing revision)

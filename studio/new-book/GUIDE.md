@@ -74,6 +74,12 @@ Budget (estimate): Book 1 measured ~184M tokens processed, about $116 at API pri
 4. `precheck.py` runs the scripts before the checker, now with relative-time and count checks; the checker only judges.
 5. Image gate after Ch.2 (`scan_repeats.py --cross-book --opening 2 --book <slug> --fail`) plus the reader's read of Ch.1-2.
 
+## Added after In Good Standing Ch.1-2 (T approved 2026-12-15)
+1. Every beat states why the character is there, what it gives the story and what the reader must know (`Why here`, `Payoff`, `Reader gets`); gate in `check_outline.py --beats`.
+2. Scene breaks (`---`) and an opening line with time and place; `tools/check_scenes.py`.
+3. Whole-chapter comprehension check after Ch.1-2 and each Part (`compre_prep.py`, one Haiku call).
+4. Self-talk and calls name who speaks to whom.
+
 ## 9. Deliver
 - Full-book `.md` export, reader page with tap-to-define words, and a new shelf entry in Her Library with a spoiler-free blurb.
 - **T:** confirm the blurb.

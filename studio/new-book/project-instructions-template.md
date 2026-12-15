@@ -35,6 +35,7 @@ style-guide-short · craft-guardrails · glossary · both voice cards (with samp
 - Voice test early: after Ch.1 and Ch.2, and after every 4th chapter, run `blind_prep.py` and one Sonnet call; image gate `scan_repeats.py --cross-book --opening 2 --book <slug> --fail` after Ch.2.
 - Stop at the end of each Part for the structural audit, scene-variety check and POV blind test, and wait for T's go.
 - Escalate to T only when a gate fails twice.
+- Reasons on the page: every beat has Why here / Payoff / Reader gets; scenes are separated by `---` and open with time and place; self-talk says who speaks to whom. After Ch.1-2 and each Part: `compre_prep.py` and one phone-skimmer call, plus `check_scenes.py`.
 - Readability: the reader skims on a phone. Craft and legal detail shows as a result someone can hear or see; a non-expert in the scene stands in for her; no mechanism explanations, no numbers that don't matter again.
 - Heat: Level <x> for <Book title> (see reader-profile). Fade before explicit anatomy, always.
 - Don't create files outside the repo layout in `README.md`.
