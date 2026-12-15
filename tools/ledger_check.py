@@ -43,6 +43,14 @@ def compare(title, blocks, led):
     missing = [b for b in names if not tags((blocks or {}).get(b))]
     if missing:
         fails.append(f"{title}: plot_blocks missing {', '.join(missing)}")
+    vocab = led.get("vocab") or {}
+    for b in names:
+        given, known = tags((blocks or {}).get(b)), {str(x).lower() for x in vocab.get(b) or []}
+        if given and known and not given & known:
+            fails.append(f"{title}: {b} has no tag from the ledger vocabulary ({', '.join(sorted(given))}); "
+                         f"use one of: {', '.join(sorted(known))} (extra new tags are fine alongside)")
+        elif given - known and known:
+            warns.append(f"{title}: {b} has tags outside the vocabulary ({', '.join(sorted(given - known))}); they match nothing")
     per_block = {b: [] for b in names}
     print(f"\n{title}")
     for slug, bk in led["books"].items():
