@@ -12,6 +12,7 @@ read_model: opus        # the editor's read-through
 
 pilot: 3                # chapters she reads before the rest is drafted
 read_every: 5           # chapters per read-through after the pilot
+max_open_threads: 4     # open questions allowed at once before the drafter is told to close one
 
 lint_bans: true         # v2/tools/new-book/bans.yaml on top of the base prose lint
 allow_bans: []          # ban ids this book may use, e.g. [locked_drawer_notebook] for a Watchmaker's Wager reboot

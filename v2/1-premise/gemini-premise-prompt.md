@@ -17,7 +17,7 @@ FIRST: pitch me 5 clearly different premises (different worlds, industries and h
 WHILE WE DEVELOP IT, hold the premise to these rules:
 1. **Cause and effect.** Every big choice a character makes has a reason we could show on the page. No one knows something they haven't learned. If the hero backs the heroine, he has a concrete reason he saw for himself, not instinct.
 2. **Earned closeness.** The leads start as guarded strangers or adversaries with a real reason to keep their distance. Nothing in the premise should require them to be close, protective or intimate early.
-3. **One external mechanism.** One thing at stake, one villain trick, one proof at the end. Avoid plots that run on trusts, share structures, contracts, court procedure, server logs or numbers. Everything at stake must be something you can see happen in a room: a vote, a showing, a performance, a launch, a door that opens or closes.
+3. **The romance is the main plot.** The outside conflict (a company, a family, a rival) is simpler, and exists to push the leads together or test them. One main outside conflict that climbs in 3 or 4 stages, each ending in a visible win or loss; at most two subplots besides the love story, each feeding the main plot or the romance. **One simple engine per thread**: one thing at stake, one villain trick, one proof at the end. Avoid plots that run on trusts, share structures, contracts, court procedure, server logs or numbers. Everything at stake must be something you can see happen in a room: a vote, a showing, a performance, a launch, a door that opens or closes.
 4. **Plain to follow on a phone.** She reads half-focused. Their expertise shows as results and reactions, never explanations.
 5. **Her must-haves:** a decisive, composed, faithful hero who is never whiny; a competent, grounded heroine who is never smug; dry, warm banter; found family; a moment where the hero calmly backs her in front of a room; slow burn with a real near-miss before the breakthrough; heat {HEAT} (open door, fades before explicit anatomy).
 6. **No** manufactured misunderstanding, no third-act breakup one adult conversation would fix, no cheating.
@@ -135,11 +135,15 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 ## Supporting cast
 - <name>: <one line> (5 to 9 people)
 
-## The external plot
+## The outside conflict
 - What's at stake (one sentence):
 - The villain and their one trick:
 - What keeps the leads apart at first:
+- Stages (3 or 4): for each, one line on what goes wrong, the win or loss that ends it, and what it does to the relationship
 - The proof or moment that wins at the end:
+
+## Subplots (at most two)
+- <name>: whose it is; the question it asks; how it feeds the main plot or the romance; how it resolves
 
 ## Ending
 <2 sentences>

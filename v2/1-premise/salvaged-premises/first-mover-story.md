@@ -32,6 +32,17 @@ Reed goes back and has his team try to reproduce Mirage's demo. They can't. **Mi
 - **Paul:** Reed's trusted analyst.
 - **Scott Brennan:** production chief at Meridian Studios, the buyer Kestrel needs.
 
+## Outside conflict in stages
+
+1. The bitter-ex story (about Ch.1-7): Derek tells buyers and the Prescotts that Claire is a bitter ex; ends with a win when Reed claims her on the Hamptons terrace and they agree to the pretence. Relationship: enemies become a fake couple with rules.
+2. The frozen pilot (about Ch.8-14): Warren plants a press story and Meridian freezes the pilot; ends with a win when Claire builds Brennan's hardest scene live and he commits to the showcase. Relationship: a near-miss she stops, then at the gala she kisses him first and the pretence becomes real.
+3. Proving the fake (about Ch.15-22): Warren calls a vote to remove Reed, a doctored email costs Kestrel its sponsors; ends with a win when they find Warren paying the animation shop. Relationship: he refuses to keep his distance; she trusts him with her sketchbooks.
+4. The showcase and the vote (about Ch.23-28): ends when Claire's live build exposes Derek and the board keeps Reed. Relationship: he stands between Derek and the stage without a word; she answers Derek herself.
+
+## Subplots 
+- Reed's family: Reed's; will he let Hannah and Diana stand with him against Warren instead of fighting alone? Feeds the romance (his flaw) and the main plot (the board vote); engine: the board vote; resolves at the vote.
+- Kestrel's team: Claire's; can her tiny team hold together when Derek tries to poach her lead engineer? Feeds the main plot (the showcase needs them) and the romance (she learns to share the weight); engine: the poaching offer; resolves at the showcase.
+
 ## Main plot
 
 ### Act 1 — The test (September)

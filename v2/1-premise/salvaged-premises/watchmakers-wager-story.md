@@ -32,6 +32,17 @@ When billionaire collector Viktor von Berg offers to commission a thirteenth Roc
 - **Mireille Favre:** Henri's housekeeper of twenty years. Dry, warm, runs the house. **Lukas Brandt:** Henri's head of security. Deadpan.
 - **Anselm Gerber:** the old Zurich wire-maker who supplies chime wire.
 
+## Outside conflict in stages
+
+1. The commission and the break-in (about Ch.1-8): the shop is broken into and the notebook may have been copied; ends with a win when Camille passes Viktor's test in Monaco. Relationship: forced under one roof, adversaries become wary allies; Henri speaks for her once.
+2. The stolen design (about Ch.9-16): Delacroix has the 1984 design, so Camille proposes her own ring in secret; ends with a win when she, not Henri, wins over Philippe's boardroom. Relationship: a near-miss she stops, then he steps back to let her speak, and she chooses him.
+3. Building it under sabotage (about Ch.17-23): Olivier stalls the ring's metal; ends with a win when the bare movement sings and Olivier is caught and fired. Relationship: "you spoke for me" in Paris, he owns it, trust deepens.
+4. Paris (about Ch.24-28): Delacroix launches its copy and the board moves against Henri; ends at Place Vendôme when her watch wins the room. Relationship: he backs her in public ("I'm hers").
+
+## Subplots 
+- Édouard's legacy: Camille's; can she build her own chime without erasing her grandfather's? Feeds the main plot (it is why she hides the switch) and the romance (Henri sees what her name costs her); engine: the 1984 notebook; resolves when Édouard hears the first strike and gives his blessing.
+- Henri and his father: Henri's; will Philippe ever see his son as more than leverage? Feeds the romance (it is Henri's wound) and the main plot (the board vote); engine: the board vote; resolves after Paris when Philippe votes for him.
+
 ## Main plot
 
 ### Act 1 — The commission (March to April)

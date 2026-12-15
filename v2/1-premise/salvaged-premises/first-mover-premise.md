@@ -39,11 +39,20 @@ He has only ever met flatterers and schemers, and she refuses to fold. She swore
 - Paul: Reed's trusted analyst.
 - Scott Brennan: production chief at Meridian Studios, the buyer Kestrel needs.
 
-## The external plot
+## The outside conflict
 - What's at stake (one sentence): if Kestrel's showcase fails, Claire loses her company and Warren uses the scandal to vote Reed out.
 - The villain and their one trick: Derek's "live" AI demos are secretly pre-rendered by an outside animation shop, which Warren pays for through a front company.
 - What keeps the leads apart at first: he walked in as the enemy's backer with an insulting offer; she has sworn off letting any backer close.
+- Stages:
+  1. The bitter-ex story (about Ch.1-7): Derek tells buyers and the Prescotts that Claire is a bitter ex; ends with a win when Reed claims her on the Hamptons terrace and they agree to the pretence. Relationship: enemies become a fake couple with rules.
+  2. The frozen pilot (about Ch.8-14): Warren plants a press story and Meridian freezes the pilot; ends with a win when Claire builds Brennan's hardest scene live and he commits to the showcase. Relationship: a near-miss she stops, then at the gala she kisses him first and the pretence becomes real.
+  3. Proving the fake (about Ch.15-22): Warren calls a vote to remove Reed, a doctored email costs Kestrel its sponsors; ends with a win when they find Warren paying the animation shop. Relationship: he refuses to keep his distance; she trusts him with her sketchbooks.
+  4. The showcase and the vote (about Ch.23-28): ends when Claire's live build exposes Derek and the board keeps Reed. Relationship: he stands between Derek and the stage without a word; she answers Derek herself.
 - The proof or moment that wins at the end: at the showcase Claire has the studio chief open a sealed brief and builds it live in under a minute, while Reed stands silently between Derek and the stage.
+
+## Subplots (at most two)
+- Reed's family: Reed's; will he let Hannah and Diana stand with him against Warren instead of fighting alone? Feeds the romance (his flaw) and the main plot (the board vote); engine: the board vote; resolves at the vote.
+- Kestrel's team: Claire's; can her tiny team hold together when Derek tries to poach her lead engineer? Feeds the main plot (the showcase needs them) and the romance (she learns to share the weight); engine: the poaching offer; resolves at the showcase.
 
 ## Ending
 Mirage collapses, the board keeps Reed on the strength of the studio's signed deal, and Warren resigns. Claire signs with Meridian on her own terms and celebrates on the same Hamptons terrace where the pretence began; six months later they share a home and he still thinks walking into her loft was his best move.
