@@ -27,17 +27,12 @@ AVOID (used in her earlier books):
 - Surnames: Abernathy, Ames, Ashworth, Avelar, Bennett, Brandt, Brennan, Brooks, Chen, Cho, Cole, Crane, Dawson, Delacroix, Donovan, Doyle, Fairley, Ferrand, Finch, Gerber, Hale, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Imboden, Keller, Kessler, Kim, Laurent, Lawson, Lindholm, Lowe, Lyle, Marchand, Marsh, Mendez, Mercer, Miller, Park, Patel, Pell, Penn, Prescott, Ramirez, Reed, Rochat, Ross, Shaw, Sinclair, Sterling, Vance, von Berg, Webb, Whitmore
 - Companies and venues: Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Atlantic Yard Pictures, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Gowanus Ridge LLC, Hargrove Capital, Kensington Global, Kestrel, Lakefront Medical Center, Laurent Group, Lémanique Assurances, Lennox Club, Madison Room, Maison Delacroix, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, Meridian Studios, Mirage, New York Chronicle, Prescott Capital, Prescott Holdings, Queens General, Sinclair Hotels, Sinclair House, TechWire, Vance Capital
 - Plot shapes:
-- No "dead father + iron-fisted matriarch grandmother + scheming older brother or uncle" inheritance-coup dynasty.
-- No hero who secretly fixes the heroine's life, debts or family problems behind her back (which triggers a "you decided without asking me" blowup).
-- No heroine carrying an indebted working-class family shop (diner, dry cleaner, atelier) while working invisibly under someone else's name or credit.
-- Do not default both leads to "parent died or walked out before age 20" trauma. Keep at least one lead's parents alive and intact.
+- No inheritance-coup dynasty built on this exact combination: a dead father, an iron-fisted matriarch grandmother, and a scheming older brother or uncle. (Any one of these alone is fine.)
 - Vary the heroine's core fear away from "autonomy under threat from a powerful man" and "refusing to shrink".
 - No wise, observant blue-collar doorman or lobby security guard who quietly clocks the romance before the leads do.
-- No boardroom climax built on a forensic timestamp or server-log reveal.
-- Give the leads different offices, homes and neighbourhoods from earlier books: no stuck freight elevator, no four-or-five-flight walk-up as a forced-proximity or class prop.
 
 OPTIONAL (edit before pasting, or leave as is):
-HEAT: 2.5
+HEAT: 2.5 (the default; change it only if you want a different level)
 HEROINE TYPE: pitch a mix (bold and sharp-tongued, quiet and observant, underdog)
 
 READER PROFILE (her tastes and dealbreakers override everything above):
