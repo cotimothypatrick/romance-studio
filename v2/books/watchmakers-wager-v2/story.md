@@ -4,7 +4,7 @@ Reboot source. Keeps the premise and main plot of the first version and closes i
 
 ## Premise
 
-In 1984 Édouard Rochat built twelve chiming watches, famous across Geneva for their clear, lingering sound. Now he is 78, his eyes are failing, and Rochat Atelier is a small repair shop months from closing. Nobody outside the shop knows that his granddaughter Camille (29) has done the master work at his bench for five years, or that she has spent three years quietly building her own invention: a ring hung inside the case that lets a thin watch chime clearer and longer than anyone thought possible.
+Between 1978 and 1984 Édouard Rochat built twelve chiming watches, famous across Geneva for their clear, lingering sound. Now he is 78, his eyes are failing, and Rochat Atelier is a small repair shop months from closing. Nobody outside the shop knows that his granddaughter Camille (29) has done the master work at his bench for five years, or that she has spent three years quietly building her own invention: a ring hung inside the case that lets a thin watch chime clearer and longer than anyone thought possible.
 
 Fifteen years ago Édouard stopped taking private clients and made a deal with Laurent Group: Laurent deals with the collectors, and Rochat quietly does Laurent's hardest repairs. Henri Laurent (36), Laurent's cold, exacting CEO, has met Édouard twice, always in the front room. He has seen in the service records that Rochat's work got better five years ago, but he does nothing about it until Viktor von Berg, a billionaire collector and Laurent's best client, asks him who has been working on his Rochat chime. Henri goes to the shop to find out. He finds Camille.
 
@@ -24,7 +24,7 @@ Viktor owns four of the twelve Rochat chimes, and the one Camille repaired sound
 
 ## Cast
 
-- **Édouard Rochat (78):** her grandfather, the heart of the book. Proud, failing eyes, still the best ear in Geneva. Loves her, cannot let go of his 1984 design.
+- **Édouard Rochat (78):** her grandfather, the heart of the book. Proud, failing eyes, still the best ear in Geneva. Loves her, cannot let go of his 1984 design, the last and best of the twelve.
 - **Viktor von Berg:** the collector. Sharp, testing, fair. **Eléonore von Berg:** his daughter, runs his affairs, notices everything.
 - **Philippe Laurent:** Henri's father, chairman. Cold, not evil; comes round when he hears the watch.
 - **Olivier Marchand:** Laurent's head of operations; runs the parts supply and the security systems Laurent installs in its workshops, Rochat's included. *Reference only, hidden from the reader until step 15:* he is the traitor. He sells a copy of the 1984 notebook to Delacroix, and he wants Henri out so that Philippe, who favours him, takes the company back.
