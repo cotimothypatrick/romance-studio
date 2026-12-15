@@ -29,3 +29,4 @@ One entry per LOCKED chapter, appended by the drafting thread. The pre-draft gat
 | 2 | 2,835 | e09883e | PASS | PASS | Benedict. Cuff tell used 1 of 3. Charter at cap (3). Voice test 5/5 both. Image gate PASS. |
 | 1 rev | 2,999 | fc7d567 | PASS | PASS after 2 line fixes | Revised after reader notes: store, Poppy as sister, and every scene's reason now on the page. Comprehension check: all 11 scene reasons clear. Replaces e09883e. |
 | 2 rev | 3,004 | fc7d567 | PASS | PASS after 4 line fixes | Revised: Chelsea scene is now a call with Penelope. Blind test 5/4 correct. Replaces e09883e. |
+| 1-2 rev2 | 2,999 / 3,004 | (below) | PASS | PASS | Reader note 2: scene breaks (---) added between every scene; Ch.2 final self-talk line now says he speaks aloud to the empty study. |
