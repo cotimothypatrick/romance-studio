@@ -1,0 +1,470 @@
+# Studio glossary: every craft term and foreign phrase the reader may not know.
+# tools/build_reader.py makes each match tappable in the reader page, with `gloss` as the pop-up.
+# studio/lint_prose.py fails a chapter that uses a foreign word/phrase not registered here.
+#
+#   match: regex (case-insensitive, Python syntax) for the term in the prose
+#   label: name shown at the top of the pop-up (defaults to the key)
+#   gloss: the pop-up text, written for the reader (one or two plain sentences)
+#
+# Rule of thumb: if a term will appear only once, use plain words instead of adding it here.
+
+craft_terms:
+  movement:
+    match: '\bmovements?\b'
+    book: watchmakers-wager
+    label: "movement"
+    gloss: "The working insides of a watch: all the wheels and springs, before it goes into its case."
+  minute_repeater:
+    match: '\b(?:minute )?repeaters?\b'
+    book: watchmakers-wager
+    label: "minute repeater"
+    gloss: "A watch that chimes the time out loud on tiny hammers when you slide a lever: hours, then quarter hours, then minutes."
+  gong:
+    match: '\bgongs?\b'
+    book: watchmakers-wager
+    label: "gong"
+    gloss: "The thin coil of steel wire inside a repeater. A tiny hammer strikes it to make each note."
+  pegwood:
+    match: '\bpegwood\b'
+    book: watchmakers-wager
+    label: "pegwood"
+    gloss: "A sharpened stick of soft wood. Watchmakers use it to nudge and clean tiny parts without scratching them."
+  regulator_clock:
+    match: '\bregulator\b'
+    book: watchmakers-wager
+    label: "regulator"
+    gloss: "A tall, very accurate pendulum clock. A workshop sets all its other clocks by it."
+  loupe:
+    match: '\bloupes?\b'
+    book: watchmakers-wager
+    label: "loupe"
+    gloss: "A small magnifying lens that watchmakers hold in one eye."
+  lathe:
+    match: '\blathes?\b'
+    book: watchmakers-wager
+    label: "lathe"
+    gloss: "A tabletop machine that spins a part very fast so it can be cut and shaped by hand."
+  ultrasonic_cleaner:
+    match: '\bultrasonic\b'
+    book: watchmakers-wager
+    label: "ultrasonic cleaner"
+    gloss: "A small steel bath that shakes dirt off watch parts using sound waves."
+  out_of_true:
+    match: '\b(?:out of true|runs? true|running true)\b'
+    book: watchmakers-wager
+    label: "out of true"
+    gloss: "Watchmaker's talk. 'True' means perfectly straight and exact; 'out of true' means it wobbles or is slightly off."
+  perpetual_calendar:
+    match: '\bperpetual(?: calendar)?\b'
+    book: watchmakers-wager
+    label: "perpetual calendar"
+    gloss: "A watch that shows the right date by itself, even in short months and leap years."
+  date_wheel:
+    match: '\bdate wheel\b'
+    book: watchmakers-wager
+    label: "date wheel"
+    gloss: "The toothed wheel that moves the date forward at midnight."
+  balance_wheel:
+    match: '\bbalance wheels?\b'
+    book: watchmakers-wager
+    label: "balance wheel"
+    gloss: "The tiny wheel that swings back and forth inside a watch to keep time. The watch's heartbeat."
+  hairspring:
+    match: '\bhairsprings?\b'
+    book: watchmakers-wager
+    label: "hairspring"
+    gloss: "A spiral spring finer than a hair. It makes the balance wheel swing back and forth."
+  bridge:
+    match: '\bbridges?\b(?! of (?:his|her|my|your|their) nose)'
+    book: watchmakers-wager
+    label: "bridge"
+    gloss: "The small shaped metal plates that hold a watch's wheels in place."
+  bevel:
+    match: '\bbevel(?:s|ed|led|ing)?\b'
+    book: watchmakers-wager
+    label: "bevel"
+    gloss: "A smooth, slanted edge polished by hand onto a part. It catches the light."
+  rack:
+    match: '\bracks?\b'
+    book: watchmakers-wager
+    label: "rack"
+    gloss: "The small toothed lever in a repeater that counts out how many times the hammer should strike."
+  black_polish:
+    match: '\bblack[- ]polish'
+    book: watchmakers-wager
+    label: "black polish"
+    gloss: "A polish so perfectly flat that the steel looks black from one angle and like a mirror from another."
+  case_blank:
+    match: '\bcase blanks?\b'
+    book: watchmakers-wager
+    label: "case blank"
+    gloss: "A rough, unfinished watch case, shaped from metal but not yet polished or fitted to the watch inside."
+  governor:
+    match: '\bgovernors?\b'
+    book: watchmakers-wager
+    label: "governor"
+    gloss: "A tiny spinning brake inside a repeater. It sets how fast the hammers strike, so the chime never rushes."
+  four_year_wheel:
+    match: '\bfour-year wheel\b'
+    book: watchmakers-wager
+    label: "four-year wheel"
+    gloss: "The wheel in a perpetual calendar that turns once every four years. Notches of different depths tell the watch how long each month is, leap years included."
+  going_train:
+    match: '\bgoing train\b'
+    book: watchmakers-wager
+    label: "going train"
+    gloss: "The chain of wheels that carries power from the mainspring to the hands. It is what keeps the watch running."
+  corrector:
+    match: '\bcorrectors?\b'
+    book: watchmakers-wager
+    label: "corrector"
+    gloss: "A tiny recessed button on the side of a calendar watch, pressed with a pin to set the date or month by hand."
+  gauge:
+    match: '\bgauges?\b'
+    book: watchmakers-wager
+    label: "gauge"
+    gloss: "The exact thickness of a wire. For a repeater's gong, a tiny change in thickness changes the note."
+  wire_drawing:
+    match: '\b(?:draw|draws|drew|drawn|drawing) (?:that |the )?wire\b'
+    book: watchmakers-wager
+    label: "drawing wire"
+    gloss: "Making wire by pulling metal through smaller and smaller holes until it is exactly the thickness you want."
+  tuning_fork:
+    match: '\btuning forks?\b'
+    book: watchmakers-wager
+    label: "tuning fork"
+    gloss: "A small two-pronged steel fork that rings one exact, steady note when struck. Watchmakers use it as a fixed reference when tuning a repeater's gongs."
+
+  draw_plate:
+    match: '\bdraw (?:plates?|bench(?:es)?)\b'
+    book: watchmakers-wager
+    label: "draw plate"
+    gloss: "A hard steel plate pierced with a row of ever-smaller holes. Wire is pulled through them one after another, on a long draw bench, to make it thinner."
+  taper:
+    match: '\btaper(?:s|ed)?\b'
+    book: watchmakers-wager
+    label: "taper"
+    gloss: "Wire drawn so it gets gradually thinner from one end to the other, instead of staying the same thickness all along."
+  suspended_ring:
+    match: '\bsuspended(?: inner)?(?: acoustic)? rings?\b'
+    book: watchmakers-wager
+    label: "suspended ring"
+    gloss: "Camille's own design: a small metal ring that floats inside the case on three tiny posts, with the gongs fixed to it. Because the case barely touches it, the chime rings clearer and longer and the case can be made thin."
+  regulation:
+    match: '\bregulation\b'
+    book: watchmakers-wager
+    label: "regulation"
+    gloss: "The last, slow job on a finished watch: adjusting it over days until it keeps time accurately in every position."
+  carve_out:
+    match: '\bcarve-outs?\b'
+    book: watchmakers-wager
+    label: "carve-out"
+    gloss: "A legal document that sets one thing aside from a larger deal. Here, it confirms that Camille's ring design belongs only to her, not to Laurent or Viktor."
+  key_person_clause:
+    match: '\bkey-person clause\b'
+    book: watchmakers-wager
+    label: "key-person clause"
+    gloss: "A line in a contract that names one person as essential. Here, it names Camille as lead watchmaker: if she is taken off the job, Viktor may cancel the whole commission the same day."
+
+  suspension frame:
+    match: \bsuspension frames?\b
+    book: watchmakers-wager
+    label: suspension frame
+    gloss: The small holder that cradles a sounding ring so it can vibrate freely. Every point where it touches the ring can deaden the note.
+  node:
+    match: \bnodes?\b
+    book: watchmakers-wager
+    label: node
+    gloss: A spot on a vibrating part that stays almost still while the rest of it sounds. Holding a part only at its nodes lets it ring longest.
+  chime wire:
+    match: \bchime[- ]wire\b
+    book: watchmakers-wager
+    label: chime wire
+    gloss: Hardened steel wire drawn to an exact thickness for the sounding parts of a chiming watch. Its thickness and stiffness decide the note.
+
+  spark_erosion:
+    match: \bspark erosion\b
+    book: watchmakers-wager
+    label: spark erosion
+    gloss: A way of cutting metal with tiny electrical sparks instead of a blade. It is slow, but it puts almost no heat or force into the part.
+  annealed:
+    match: \banneal(?:ed|ing)?\b
+    book: watchmakers-wager
+    label: annealing
+    gloss: Heating metal and letting it cool slowly so it softens and loses the stresses left by earlier work.
+
+  feeler_blade:
+    match: (?i)\bfeeler blades?\b
+    book: watchmakers-wager
+    label: feeler blade
+    gloss: A thin strip of steel made to an exact thickness, slid into a gap to measure how wide it is.
+  pivot:
+    match: (?i)\bpivots?\b
+    book: watchmakers-wager
+    label: pivot
+    gloss: The fine polished tip of a wheel's axle that turns in its bearing. A rough edge on it slows the watch.
+
+  inner_frame:
+    match: \binner frame\b
+    book: watchmakers-wager
+    label: inner frame
+    gloss: The internal framework that holds the chiming parts in place inside the case. It has to sit exactly right, or the whole watch suffers.
+  seat:
+    match: \bseats?\b(?= (?:at|re-cut))|\bstoned the seat\b|\bFour seats\b
+    book: watchmakers-wager
+    label: seat
+    gloss: A small cut shoulder or recess where one part rests against another. Watchmakers adjust seats by tiny amounts so parts fit cleanly.
+  blued_screw:
+    match: \bblued\b
+    book: watchmakers-wager
+    label: blued screw
+    gloss: A steel screw heated until it turns a deep blue. It looks beautiful and resists rust, and it is a sign of careful hand finishing.
+
+  hammer:
+    match: \bhammers?\b
+    book: watchmakers-wager
+    label: hammer
+    gloss: The small steel arm inside a chiming watch that swings to strike the gong or ring and make the note.
+  masters_punch:
+    match: \bpunch(?:es)?\b
+    book: watchmakers-wager
+    label: master's punch
+    gloss: A small steel tool with a maker's mark cut into its face, tapped to stamp that mark into a watch plate. Handing it on is a sign of trust between generations of watchmakers.
+
+  graver:
+    match: \bgravers?\b
+    book: watchmakers-wager
+    label: graver
+    gloss: A small, sharp hand tool for cutting lines and letters into metal. Engravers push it by hand under magnification.
+  oiler:
+    match: \boilers?\b
+    book: watchmakers-wager
+    label: oiler
+    gloss: A tiny needle-like tool used to place a single drop of oil on a watch part.
+
+  rider:
+    match: \brider\b
+    book: watchmakers-wager
+    label: rider
+    gloss: An extra clause attached to a contract. Viktor's lets him cancel the commission for any real departure from the design he ordered.
+  checksum:
+    match: \bchecksums?\b
+    book: watchmakers-wager
+    label: checksum
+    gloss: A short code calculated from a computer file. If the file is changed or deleted, the code no longer matches, which shows that someone tampered with it.
+
+  burnisher:
+    match: \bburnishers?\b
+    book: watchmakers-wager
+    label: burnisher
+    gloss: A hard, polished steel tool rubbed against metal to smooth and harden it rather than cut it. Watchmakers use it to finish pivots and edges to a shine.
+
+  # --- First Mover (AI, startup and board words; shown only in that book) ---
+  nda:
+    match: '\bNDA\b|non-disclosure'
+    label: "NDA"
+    book: first-mover
+    gloss: "A signed promise not to share what you are shown. Mirage only lets buyers who sign one see its demo."
+  pilot:
+    match: '\bpilots?\b'
+    label: "pilot"
+    book: first-mover
+    gloss: "A small paid trial. A studio tries the product on one project before it commits to the real deal."
+  buyout:
+    match: '\bbuy-?outs?\b'
+    label: "buyout"
+    book: first-mover
+    gloss: "One company buying another outright, so the founder is paid and the product is no longer hers."
+  recusal:
+    match: '\brecus(?:al|e|ed|ing)\b'
+    label: "recuse"
+    book: first-mover
+    gloss: "To step out of a decision because you have a conflict. Reed will not vote on a company he is backing himself."
+  bridge_funding:
+    match: '\bbridge (?:funding|loan|check)\b'
+    label: "bridge funding"
+    book: first-mover
+    gloss: "A short-term loan that keeps a company running until the real deal or the next round of money arrives."
+  diligence:
+    match: '\bdiligence\b'
+    label: "diligence"
+    book: first-mover
+    gloss: "The background check before money changes hands: reading the files to see if the claims are true."
+  shell_llc:
+    match: '\bshell (?:company|LLC)\b'
+    label: "shell company"
+    book: first-mover
+    gloss: "A company that exists on paper only, used to move money without anyone seeing whose it is."
+  routing_number:
+    match: '\brouting numbers?\b'
+    label: "routing number"
+    book: first-mover
+    gloss: "The number that names a bank. On a payment it shows which bank the money came from."
+  prescott_holdings:
+    match: '\bPrescott Holdings\b'
+    label: "Prescott Holdings"
+    book: first-mover
+    gloss: "The family company that owns Prescott Capital. Its board decides the big votes, and Diana holds the swing vote."
+
+  pitch:
+    match: \bpitch(es)?\b
+    label: pitch
+    book: first-mover
+    gloss: A startup's sales presentation to people who might invest. Reed trusts what a product does over how well it is sold.
+  reel:
+    match: \breel\b
+    label: reel
+    book: first-mover
+    gloss: A short, polished video showing off a product. Unlike a live demo, it is recorded, so nothing can go wrong on camera.
+
+  conflict_of_interest:
+    match: '[Cc]onflicts? of interest'
+    label: conflict of interest
+    book: first-mover
+    gloss: When a person making a decision has a personal stake in the outcome. People in that spot are expected to step aside from the decision.
+
+  demo:
+    match: \bdemos?\b
+    label: demo
+    book: watchmakers-wager
+    gloss: A live showing of a product doing its job in front of people. For Kestrel, it means turning a rough sketch into a finished scene on screen while the room watches.
+  vendor_invoices:
+    match: \bvendor invoices?\b
+    label: vendor invoices
+    book: watchmakers-wager
+    gloss: The bills a company receives from the outside businesses it pays for work. They show who was paid, how much, and for what.
+  partner_only:
+    match: \bpartner-only\b
+    label: partner-only
+    book: watchmakers-wager
+    gloss: Locked so that only the senior owners of the firm can open it. Staff and outside reviewers are kept out.
+
+  optics:
+    match: \boptics\b
+    label: optics
+    book: watchmakers-wager
+    gloss: How a decision looks to the public and to the people in charge, whatever the facts are. Bad optics means it looks bad, even if nothing wrong happened.
+  line_item:
+    match: \bline item\b
+    label: line item
+    book: watchmakers-wager
+    gloss: A single entry on a budget or a list of costs. Calling a person a line item means treating them as one small expense among many.
+
+  pre-rendered:
+    match: \b[Pp]re-rendered\b
+    label: pre-rendered
+    book: watchmakers-wager
+    gloss: Made ahead of time and saved as finished video, instead of being created live on the spot. A pre-rendered demo can look impressive while hiding what the tool really does.
+
+  managing_partner:
+    match: '[Mm]anaging partner'
+    label: managing partner
+    book: watchmakers-wager
+    gloss: The person who runs an investment firm day to day and has the final say on its decisions. At Prescott Capital, that is Reed.
+  vendor_ledger:
+    match: '[Vv]endor (?:ledger|records)'
+    label: vendor ledger
+    book: watchmakers-wager
+    gloss: The list of outside companies a business has paid, with names, amounts and dates. It shows where the money actually went.
+
+  llc:
+    match: \bLLC\b
+    label: LLC
+    book: watchmakers-wager
+    gloss: Short for limited liability company, a common kind of small business registration. It can be set up with no staff or office at all.
+  retainer:
+    match: \bretainer\b
+    label: retainer
+    book: watchmakers-wager
+    gloss: Money paid up front to hire an outside firm or adviser for future work.
+
+  gaffer_tape:
+    match: \b[Gg]affer tape\b
+    label: gaffer tape
+    book: watchmakers-wager
+    gloss: Strong cloth tape used on film sets and stages to hold down cables and lights. It peels off without leaving a mess.
+
+  prompt:
+    match: \bprompts?\b
+    label: prompt
+    book: watchmakers-wager
+    gloss: The instruction you give an AI tool, telling it what to make. Tonight it is a scene idea sealed in an envelope so nobody can practice it in advance.
+
+  managing partner:
+    match: (?i)\bmanaging partner\b
+    label: managing partner
+    book: watchmakers-wager
+    gloss: The person who runs an investment firm day to day. At Prescott Capital that is Reed, and the board can vote to remove him.
+  probate:
+    match: '\bprobate\b'
+    book: in-good-standing
+    label: "probate"
+    gloss: "The legal process that confirms a dead person's will so their estate can be handled."
+  trust:
+    match: '\b(?:operational )?trusts?\b'
+    book: in-good-standing
+    label: "trust"
+    gloss: "A legal arrangement where named people must follow set rules to run something for others. Here, the rules Beatrice left for running the store."
+  solicitor:
+    match: '\bsolicitors?\b'
+    book: in-good-standing
+    label: "solicitor"
+    gloss: "A British lawyer who prepares cases and advises clients. A barrister is the one who argues in the High Court."
+  injunction:
+    match: '\binjunctions?\b'
+    book: in-good-standing
+    label: "injunction"
+    gloss: "A court order that forces someone to do, or stop doing, something."
+  proxy:
+    match: '\bproxy\b'
+    book: in-good-standing
+    label: "proxy"
+    gloss: "A signed paper that lets someone else vote or sign for you."
+  notary:
+    match: '\bnotar(?:y|ies)\b'
+    book: in-good-standing
+    label: "notary"
+    gloss: "An official who watches a person sign and certifies the signature is real."
+
+  rent_review:
+    match: \b(?:rent|lease) review\b
+    label: rent review
+    book: in-good-standing
+    gloss: A date written into a lease when the rent can be reset. If nobody acts by then, the lease says what happens next.
+
+  motion:
+    match: \bmotions?\b
+    label: motion
+    book: watchmakers-wager
+    gloss: A formal written request asking a court to make a decision or order. Rupert wants to bring one to force the sale.
+  schedule:
+    match: \bschedules?\b
+    label: schedule
+    book: watchmakers-wager
+    gloss: A numbered list attached to a legal document that sets out the details, such as property, money or rules. Here, the detailed sections of Beatrice's trust.
+
+foreign_phrases:
+  atelier:
+    match: '\batelier\b'
+    label: "atelier"
+    gloss: "French for workshop."
+  grand_pere:
+    match: 'grand-p[èe]re'
+    label: "Grand-père"
+    gloss: "French for Grandpa."
+  ma_puce:
+    match: '\bma puce\b'
+    label: "ma puce"
+    gloss: "French pet name, a bit like 'sweetie'. Literally 'my flea'."
+  monsieur:
+    match: '\bmonsieur\b'
+    label: "Monsieur"
+    gloss: "French for Mr. or sir."
+  mademoiselle:
+    match: '\bmademoiselle\b'
+    label: "Mademoiselle"
+    gloss: "French for Miss. A polite, slightly formal way to address a young woman."
+
+# Words the foreign-phrase check should never flag (accented or French-looking but fine).
+# Character names come from universe/canon.yaml name_registry automatically.
+allow: [Genève, Rochat, Laurent, Vendôme, Lémanique, Delacroix, von, Berg, tock]
