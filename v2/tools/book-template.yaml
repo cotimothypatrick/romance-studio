@@ -1,0 +1,18 @@
+# Book settings for v2/tools/book.py
+title: "TITLE"
+heroine: HEROINE        # narrates odd chapters
+hero: HERO              # narrates even chapters and the epilogue
+heat: "2.5"             # see v2/tools/reader-profile.md; always fade before explicit anatomy
+chapters: 28            # outline length (plus a short epilogue)
+words: 3000             # per chapter
+
+plan_model: opus        # story file, bible, voices, ladder, outline, audit, fix
+draft_model: sonnet     # chapters, lint fixes, read-through rewrites (switch to opus if she prefers it)
+read_model: opus        # the editor's read-through
+
+pilot: 3                # chapters she reads before the rest is drafted
+read_every: 5           # chapters per read-through after the pilot
+
+lint_bans: true         # v2/tools/new-book/bans.yaml on top of the base prose lint
+allow_bans: []          # ban ids this book may use, e.g. [locked_drawer_notebook] for a Watchmaker's Wager reboot
+commit: true            # git commit after every step (save points)
