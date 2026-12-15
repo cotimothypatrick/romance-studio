@@ -676,6 +676,8 @@ scene_list:
     wants: "Present the three signed consignment agreements to the trustees and lift the buying freeze."
     words: 750
     turn: "Charlotte lays out the consignment lifeline; Rupert and Thornton realize their freeze just collapsed."
+    why: "Charlotte, who runs Hartwell's buying, says the trustees must hear it today because the freeze stops her paying suppliers and the shelves empty by Friday."
+    reader_gets: "The freeze is the trustees' ban on spending cash on new stock; consignment means suppliers leave stock on the shelves and are paid only when it sells."
     exchange:
       - "Charlotte: 'All three heritage suppliers have signed consignment riders under Beatrice's supplier charter.'"
       - "Thornton: 'That wasn't disclosed at the chambers hearing.'"
@@ -685,6 +687,8 @@ scene_list:
     wants: "Stay composed while Rupert loses his temper in front of the trustees."
     words: 750
     turn: "Cornered, Rupert publicly humiliates Alice as an overpromoted secretary playing lawyer and accuses her of sleeping with the managing partner."
+    why: "Alice sits at the minute-taker's end because Benedict tells her the firm's note of the meeting must be hers, and Rupert wants her rattled on the record."
+    reader_gets: "Rupert is Beatrice's eldest, selling-minded heir, and he hates that Alice holds the firm's record of this meeting."
     exchange:
       - "Rupert: 'An overpromoted secretary playing lawyer—we all know why Marlowe keeps you on the file.'"
       - "Alice: 'Careful, Rupert. The stenographer is still typing.'"
@@ -694,6 +698,8 @@ scene_list:
     wants: "Hold her head high while the room freezes."
     words: 850
     turn: "Public Defense: Benedict goes ice-cold, stops the entire boardroom, puts Alice's six-year institutional record into the minutes, and warns Rupert and Thornton that one more personal attack ends all courtesy negotiations immediately."
+    why: "Benedict says aloud that he is speaking as the trust's lawyer, so he is entitled to demand the minutes record every word."
+    reader_gets: "The minutes are the official written record of the trustees' meeting, and what is said into them can be used later."
     exchange:
       - "Benedict: 'Put that remark in the minutes, word for word.'"
       - "Benedict: 'Miss Fletcher saved this flagship while you failed to read a forty-page trust deed.'"
@@ -703,6 +709,8 @@ scene_list:
     wants: "Catch her breath once the trustees vote unanimously to lift the freeze."
     words: 700
     turn: "In the brass-gated lift heading down to Piccadilly, Alice's pulse hammers—and she reaches out and laces her fingers through Benedict's."
+    why: "Alice says she needs the vote taken and the lift is the only place with no trustees, so she asks Benedict to take it with her there."
+    reader_gets: "The trustees voted unanimously for consignment, so the freeze is over and the store can restock."
     exchange:
       - "Alice: 'You didn't have to burn the whole mahogany table down.'"
       - "Benedict: 'I wasn't finished. Are you alright?'"
@@ -734,6 +742,8 @@ scene_list:
     wants: "Walk with Alice through the clear, freezing Belgravia-to-Chelsea air and make sure she truly wants this."
     words: 750
     turn: "Alice tells him she loved watching him dismantle Rupert's script—and with the freeze lifted, she is done waiting."
+    why: "Benedict says he will not take her home in a cab on the night of a public fight; he wants to walk and hear her say yes herself."
+    reader_gets: "Benedict is Alice's boss, and this is the first night she goes to his Chelsea house by choice."
     exchange:
       - "Alice: 'My ears are freezing, and I'm still grinning about Rupert's face.'"
       - "Benedict: 'You have a mildly vindictive streak, Alice.'"
@@ -743,6 +753,8 @@ scene_list:
     wants: "Ask for clear consent without hiding behind polished legal composure."
     words: 700
     turn: "The second the townhouse door shuts, Benedict's cool mask drops completely."
+    why: "Alice says she is not asking him for anything the firm's rules forbid, only for him to stop being careful with her."
+    reader_gets: "Alice and Benedict are choosing each other knowing the firm will need a disclosure."
     exchange:
       - "Benedict: 'Tell me you're sure. No work, no Rupert—just you and me.'"
       - "Alice: 'I've been sure since Oxfordshire. Kiss me before I freeze.'"
@@ -752,6 +764,8 @@ scene_list:
     wants: "Hold nothing back with the one woman who sees him as a man, not an heirloom."
     words: 850
     turn: "Intimate Scene #1 (Heat 2.5): Slow, attentive first time in his Chelsea bedroom—restrained control melting into deep, grounded tenderness."
+    why: "Alice says she has waited six years for someone to look at her as a person, and the freeze lifting means she has no excuse left to wait."
+    reader_gets: "This is their first night together and it is a deliberate choice, not an accident of the day."
     exchange:
       - "Benedict: 'I've wanted my hands on you for six weeks, Alice.'"
       - "Alice: 'You're shaking a little, Mr. Marlowe.'"
@@ -761,6 +775,8 @@ scene_list:
     wants: "Savor the quiet aftermath as his house finally feels lived in."
     words: 750
     turn: "Alice teases him about his alarmingly neat nightstand; then her phone buzzes, and she picks it up, frowning as she reads Lydia's urgent late-night text aloud."
+    why: "Alice says she is staying the night because the lift ended the waiting, and Lydia's text arrives to her while she is at his house."
+    reader_gets: "Lydia, Rupert's middle sister, has texted Alice at midnight asking to meet secretly tomorrow."
     exchange:
       - "Alice: 'Even your coasters are aligned at right angles.'"
       - "Benedict: 'You're welcome to ruin the symmetry. Who's texting at midnight?'"
@@ -787,6 +803,8 @@ scene_list:
     wants: "Set clear adult workplace boundaries over breakfast."
     words: 750
     turn: "Benedict makes terrible toast and excellent coffee; Alice raises the reporting line immediately, and they agree to disclose to Edgar that very morning."
+    why: "Alice says that because she now sleeps with her boss she must tell Edgar today, before Rupert can use it as a weapon."
+    reader_gets: "A relationship between a partner and his secretary must be disclosed in writing to a senior partner, or it is a conflict."
     exchange:
       - "Alice: 'You somehow charred sourdough on one side and left the other raw.'"
       - "Benedict: 'Focus on the coffee. We tell Edgar at nine o'clock.'"
@@ -796,6 +814,8 @@ scene_list:
     wants: "Put their relationship into the firm's written compliance file cleanly."
     words: 750
     turn: "Edgar signs their dated Day 40 written disclosure without blinking and immediately transfers Alice's administrative reporting line to the Senior Partner / Operations Committee."
+    why: "Edgar says the firm's rules require a signed, dated disclosure on file within the day and a change of who supervises Alice."
+    reader_gets: "Edgar Bell, the retiring senior partner, now supervises Alice, so Benedict no longer manages her."
     exchange:
       - "Edgar: 'Took you two long enough. Sign on the bottom line.'"
       - "Alice: 'I want my administrative line moved to the Operations Committee today, Edgar.'"
@@ -805,6 +825,8 @@ scene_list:
     wants: "Hear what terrified Lydia enough to text at midnight."
     words: 800
     turn: "Over a discreet afternoon coffee, Lydia confesses Rupert coerced and forged her proxy signature on an early Thornton term sheet to cover her debts."
+    why: "Lydia texted Alice at midnight, and Alice says she will hear her out in Hartwell's tea room because it is the one place Rupert never goes."
+    reader_gets: "A proxy is a signed paper letting someone vote your shares; Rupert forged Lydia's proxy for Thornton."
     exchange:
       - "Lydia: 'He brought a retired notary to a private room and slid a signature page under my pen.'"
       - "Alice: 'Lydia, stop—I cannot give you legal advice. You need an independent solicitor today.'"
@@ -814,6 +836,8 @@ scene_list:
     wants: "Brief Benedict cleanly while preserving strict ethical boundaries."
     words: 750
     turn: "Alice confirms she gave Lydia only a referral—never advice—and Benedict moves immediately to line up conflict-free independent counsel."
+    why: "Alice tells Benedict she gave Lydia only the name of another solicitor, because she must not advise a Hartwell sibling who is not their client."
+    reader_gets: "Lydia now has her own independent solicitor, and Alice did not advise her."
     exchange:
       - "Alice: 'I logged the time and kept it strictly to a referral. Zero legal advice.'"
       - "Benedict: 'If Rupert forged a beneficiary proxy, Thornton's buyout is dead on arrival.'"
@@ -840,6 +864,8 @@ scene_list:
     wants: "Ensure Lydia's independent counsel has clean access to retract the coerced proxy."
     words: 700
     turn: "Lydia's new solicitor confirms she is drafting a formal retraction notice."
+    why: "Benedict says Lydia's solicitor needs the firm's Hartwell records to write the retraction, and the firm owes her that access."
+    reader_gets: "A retraction notice formally withdraws Lydia's forged proxy signature."
     exchange:
       - "Benedict: 'Keep every communication between Lydia and your chambers walled off from us.'"
       - "Alice: 'When Rupert receives that retraction, he's going to lose his mind.'"
@@ -849,6 +875,8 @@ scene_list:
     wants: "Finish an unrelated estate filing on the Strand."
     words: 750
     turn: "Thornton intercepts Benedict on the steps, dropping a suave threat about examining Marlowe & Bell's internal conduct."
+    why: "Benedict is at the Royal Courts to file an unrelated estate paperwork for another client, and Thornton waits there because he knows Benedict's calendar."
+    reader_gets: "The Royal Courts on the Strand are where the High Court sits, and Thornton wants Benedict to feel watched there."
     exchange:
       - "Thornton: 'Pity about Lydia's sudden change of heart. Someone must have whispered in her ear.'"
       - "Benedict: 'She retained independent counsel, Miles. Read the notice.'"
@@ -858,6 +886,8 @@ scene_list:
     wants: "Help Alice and Poppy prep for Saturday's market rush."
     words: 800
     turn: "Benedict works elbow-to-elbow in rolled-up sleeves dusting trays with flour, genuinely amused by the Southwark chaos and winning Poppy over completely."
+    why: "Poppy says she is short-handed for Saturday's rush and asks Alice, and Alice says she is bringing Benedict because he offered."
+    reader_gets: "Borough Market is Poppy's pastry stall, and Benedict is meeting Alice's family at it."
     exchange:
       - "Poppy: 'You've got pastry flour on a bespoke cuff, Benedict. Are you going to cry?'"
       - "Benedict: 'Dry cleaners exist, Poppy. Where do these almond trays go?'"
@@ -867,6 +897,8 @@ scene_list:
     wants: "Walk Alice back to her flat after closing the kitchen."
     words: 750
     turn: "Laughter on the quiet street ends as Benedict's phone buzzes with an alert from Lydia's solicitor: Rupert just discovered her outside counsel and has gone radio-silent."
+    why: "Benedict says it is late and he is walking Alice to her door because Southwark is dark after the market closes."
+    reader_gets: "Rupert has found out that Lydia has her own solicitor and has gone silent."
     exchange:
       - "Alice: 'You look far too pleased with yourself for a man covered in cinnamon.'"
       - "Benedict: 'Wait—Lydia's solicitor just emailed. Rupert got the retraction notice.'"
@@ -897,6 +929,8 @@ scene_list:
     wants: "Enjoy one unhurried Sunday morning without phones or trust deeds."
     words: 700
     turn: "Pale autumn sunlight pours through the skylight onto Poppy's leftover almond croissants and newspapers spread across the quilt."
+    why: "Alice says Poppy left croissants and told her to take one day off the Hartwell file, so they are staying in."
+    reader_gets: "Alice lives in a small top-floor Southwark flat, where Benedict is spending Sunday."
     exchange:
       - "Alice: 'You're getting croissant flakes on the Financial Times.'"
       - "Benedict: 'It's Sunday. Let the markets suffer.'"
@@ -906,6 +940,8 @@ scene_list:
     wants: "Savor the warmth and unhurried laughter between them."
     words: 850
     turn: "Intimate Scene #2 (Heat 2.5): Sunlit, laughing, unhurried intimacy in Alice's own bed—relaxed domestic closeness."
+    why: "Alice says Poppy is out at the market all day, so the flat is theirs and nobody needs to know."
+    reader_gets: "This is their second time together and it is unhurried, not secret."
     exchange:
       - "Benedict: 'Your flat is warmer than my entire house.'"
       - "Alice: 'That's because it's the size of your hallway.'"
@@ -915,6 +951,8 @@ scene_list:
     wants: "Stretch their legs on a crisp afternoon walk along the South Bank."
     words: 750
     turn: "Passing the Thames near Southwark Cathedral, Alice opens up about pausing her solicitor exams at twenty-two after her parents died so Poppy could finish pastry school."
+    why: "Benedict asks to walk the river because Alice said she needs air before she tells him why she never qualified."
+    reader_gets: "Alice never finished qualifying as a solicitor, and she is about to say why."
     exchange:
       - "Alice: 'Someone had to keep the rent paid while Poppy learned laminated dough.'"
       - "Benedict: 'And you never went back to finish the exams.'"
@@ -924,6 +962,8 @@ scene_list:
     wants: "Brew tea without feeling pitied."
     words: 700
     turn: "Benedict listens quietly, respects every choice she made for Poppy, and tells her she is the sharpest legal mind he has worked with, certificate or not."
+    why: "Alice says she is making tea because she needs something to do with her hands while she finishes telling him."
+    reader_gets: "Alice paused her solicitor exams at twenty-two so Poppy could finish pastry school after their parents died."
     exchange:
       - "Benedict: 'You kept your sister standing and mastered six years of private-client law anyway.'"
       - "Alice: 'You're not going to offer to pay my tuition, are you?'"
@@ -950,6 +990,8 @@ scene_list:
     wants: "Review Hartwell's Day 60 operational numbers with Charlotte."
     words: 750
     turn: "Consignment stock pushes autumn sales twelve percent ahead of Beatrice's trust benchmark."
+    why: "Charlotte says the Day 60 figures are due to the trustees this week and she asks Benedict to read them first."
+    reader_gets: "Day 60 is the halfway check of the trust's 90-day review of Charlotte's running of the store."
     exchange:
       - "Charlotte: 'Twelve percent over target, and every heritage supplier reordered.'"
       - "Benedict: 'Rupert's receivership claim is officially dead water.'"
@@ -959,6 +1001,8 @@ scene_list:
     wants: "Check the haberdashery floor inventory with Desmond Rowe."
     words: 750
     turn: "Desmond pulls Benedict aside for a gruff, quiet warning not to break Alice's heart, and Benedict answers with dead-serious sincerity."
+    why: "Desmond says he wants to speak to Benedict privately on the haberdashery floor because he has watched Alice work there for six years."
+    reader_gets: "Desmond Rowe is the floor director who has known Alice since before she joined the firm's Hartwell file."
     exchange:
       - "Desmond: 'She's been family to this floor for six years, Mr. Marlowe.'"
       - "Benedict: 'I know that, Desmond.'"
@@ -968,6 +1012,8 @@ scene_list:
     wants: "Fetch Alice from the staff canteen for a supplier call."
     words: 800
     turn: "Arriving in the canteen doorway, Benedict witnesses Alice calmly cornering Rupert as he tries to bully two junior department heads into signing a no-confidence letter, taking witness names on the spot."
+    why: "Benedict says a supplier is on hold for Alice and asks the canteen staff where she went, and the canteen door is where he finds her."
+    reader_gets: "A no-confidence letter is a paper department heads sign to say they have lost faith in Charlotte, and Rupert wants it."
     exchange:
       - "Rupert: 'Sign the letter or look for work in January.'"
       - "Alice: 'Keep talking, Rupert—I have two floor managers and a dated notebook.'"
@@ -977,6 +1023,8 @@ scene_list:
     wants: "Unwind with Alice after the Day 60 milestone."
     words: 700
     turn: "Benedict tells Alice how fiercely proud he is of her canteen takedown and mentions Edgar asked to see her tomorrow morning."
+    why: "Benedict says he wants to tell Alice in private, away from the store, how proud he is, and that Edgar asked to see her."
+    reader_gets: "Edgar wants to see Alice tomorrow morning about her future."
     exchange:
       - "Benedict: 'Rupert looked like he wanted to swallow his own signet ring.'"
       - "Alice: 'He picked the wrong canteen. Why does Edgar want me at nine?'"
@@ -1003,6 +1051,8 @@ scene_list:
     wants: "Hear Edgar Bell's final retirement handoff plans."
     words: 800
     turn: "Impressed by her six-year record and the consignment save, Edgar offers Alice the newly created Head of Private-Client Operations role."
+    why: "Edgar says he is retiring and wants to settle who runs private-client work before he goes, so he asked Alice in."
+    reader_gets: "Head of Private-Client Operations is a new senior role Edgar created for Alice."
     exchange:
       - "Edgar: 'You've been running half the private-client floor already. Take the title and the salary.'"
       - "Alice: 'Did Benedict put you up to this?'"
@@ -1012,6 +1062,8 @@ scene_list:
     wants: "Tell Benedict about the offer on her own terms."
     words: 750
     turn: "Alice explains why she deferred her answer until Day 89, and Benedict respects her pride completely."
+    why: "Alice says she wants to tell Benedict herself because the offer should be hers to weigh, and not something he arranged."
+    reader_gets: "Alice has asked Edgar to wait until Day 89 for her answer, so the offer is not a favour from Benedict."
     exchange:
       - "Alice: 'If I sign today, someone will whisper I got promoted for dating the managing partner.'"
       - "Benedict: 'Nobody who has read your files would dare—but I respect why you want to wait.'"
@@ -1021,6 +1073,8 @@ scene_list:
     wants: "Celebrate Day 60 with Charlotte, Desmond, and the core store team."
     words: 750
     turn: "Charlotte hosts a warm, funny late-night supper in Hartwell's closed tea hall."
+    why: "Charlotte says Hartwell's staff have worked late for sixty days and invited them to supper in the closed tea hall to thank them."
+    reader_gets: "Day 60 is the halfway point of the review, and the store staff are celebrating it."
     exchange:
       - "Charlotte: 'To Alice—who reads thirty-year-old charters so the rest of us can sleep.'"
       - "Desmond: 'And to Mr. Marlowe, for finally learning how to smile in a tea room.'"
@@ -1030,6 +1084,8 @@ scene_list:
     wants: "Walk out into Piccadilly with Benedict after supper."
     words: 700
     turn: "Passing the darkened display windows, Benedict asks Alice to take a real weekend away with him once the trust closes."
+    why: "Benedict says he wants to walk her out because the store is quiet and he has been waiting all evening to ask something."
+    reader_gets: "Benedict wants Alice for a real weekend away once the trust vote closes."
     exchange:
       - "Benedict: 'When this closes in December, come away with me for a proper weekend.'"
       - "Alice: 'Somewhere with terrible Wi-Fi and good coffee?'"
@@ -1056,6 +1112,8 @@ scene_list:
     wants: "Bring Alice openly to his parents Lawrence and Penelope Marlowe's Belgravia dinner."
     words: 700
     turn: "Alice arrives cool, sharp, and completely unbothered by Belgravia silver, earning immediate warmth from Penelope and dry respect from Lawrence."
+    why: "Benedict says his parents asked to meet Alice and that she should come as his partner, not as an employee."
+    reader_gets: "Lawrence and Penelope are Benedict's retired parents, and tonight they meet Alice as his partner."
     exchange:
       - "Penelope: 'Alice, welcome. Benedict has talked about you incessantly—mostly by pretending he isn't.'"
       - "Lawrence: 'And he's smiling before the first course, which hasn't happened since 2019.'"
@@ -1065,6 +1123,8 @@ scene_list:
     wants: "Keep dinner pleasant while pompous guest Uncle Malcolm tests Alice."
     words: 800
     turn: "Minor guest Uncle Malcolm probes Alice with stiff snobbery about 'office staff'; Alice parries effortlessly while Lawrence and Benedict back her cleanly."
+    why: "Uncle Malcolm says aloud that he wonders whether Alice is staff, and Penelope invites Alice to answer."
+    reader_gets: "Uncle Malcolm is Benedict's pompous, retired uncle, who thinks Marlowes should marry for the family name."
     exchange:
       - "Malcolm: 'How quaint that the firm's senior secretary joins us for roast venison.'"
       - "Alice: 'Someone has to make sure Benedict remembers which century he lives in, Malcolm.'"
@@ -1074,6 +1134,8 @@ scene_list:
     wants: "End his uncle's lecture on Belgravia expectations permanently."
     words: 800
     turn: "Malcolm warns that Belgravia society expects a Marlowe marriage to reinforce the family name; Benedict cuts him off cleanly and returns to Alice, Penelope, and Lawrence."
+    why: "Malcolm says Belgravia expects a Marlowe to marry for the name, and Benedict says the topic is closed."
+    reader_gets: "Benedict is the third-generation Marlowe heir, and his family name carries expectations."
     exchange:
       - "Malcolm: 'Our circle expects a Marlowe marriage to reinforce the name, not invite gossip.'"
       - "Benedict: 'I spent thirty-five years living like a balance sheet. I'm done.'"
@@ -1083,6 +1145,8 @@ scene_list:
     wants: "Drop his shoulders back in his Chelsea study after the car ride home."
     words: 750
     turn: "Benedict watches Alice pause before the framed Marlowe & Bell founding charter and ask one quiet, perceptive question—realizing she sees the third-generation weight he carries without him explaining it."
+    why: "Alice says she wants to see the firm charter hanging in the study because Penelope mentioned it at dinner."
+    reader_gets: "The framed charter names Hartwell's as the firm's founding client, which is why the Hartwell file matters so much to Benedict."
     exchange:
       - "Alice: 'Your grandfather signed this the year Hartwell's rebuilt the Piccadilly facade.'"
       - "Benedict: 'If we lose Hartwell's on my watch, sixty years of my family's name goes with it.'"
@@ -1109,6 +1173,8 @@ scene_list:
     wants: "Open Beatrice's sealed annex strongbox with Charlotte, Lydia, and the newly released probate keys."
     words: 750
     turn: "The heavy iron strongbox yields Beatrice's original signed 1998 trust addendum confirming Charlotte's operational path."
+    why: "Charlotte says the probate court has released Beatrice's keys, and the trust cannot be proven safe until the annex strongbox is opened."
+    reader_gets: "A strongbox is Beatrice's locked iron box in the Oxfordshire annex, and probate just released its keys."
     exchange:
       - "Charlotte: 'That's Beatrice's seal. And her signature—witnessed by Edgar Bell.'"
       - "Alice: 'Right next to Beatrice's supplier charter terms. Rupert's challenge just lost its legs.'"
@@ -1118,6 +1184,8 @@ scene_list:
     wants: "Witness Lydia standing firm when Rupert calls her phone."
     words: 750
     turn: "Lydia finally stands up to Rupert in the library, telling him her proxy retraction is final and she is backing Charlotte."
+    why: "Lydia says Rupert is ringing her to pull her back, and Alice stays to witness it so Lydia is not alone."
+    reader_gets: "Lydia has told Rupert she is withdrawing her proxy and backing Charlotte."
     exchange:
       - "Lydia: 'No, Rupert. I have my own solicitor, and I am not signing anything else for Miles Thornton.'"
       - "Charlotte: 'Lydia—thank you.'"
@@ -1127,6 +1195,8 @@ scene_list:
     wants: "Finish cataloging the remaining estate strongbox deeds before returning to London."
     words: 750
     turn: "Charlotte and Lydia drive back to London early with the signed affidavits, leaving Benedict and Alice one quiet evening in the annex."
+    why: "Charlotte says the affidavits need London signatures tonight, and Benedict says the deed inventory must be done before the keys go back."
+    reader_gets: "Affidavits are sworn statements Charlotte needs for the court, signed tonight."
     exchange:
       - "Charlotte: 'We'll lodge the affidavits before five. Take your time with the rest of the box.'"
       - "Benedict: 'We'll seal the inventory tonight and drive back in the morning.'"
@@ -1136,6 +1206,8 @@ scene_list:
     wants: "Share a quiet dinner by the annex hearth after the paperwork clears."
     words: 750
     turn: "Watching the firelight soften Benedict's features, Alice tells him she loves how steady he becomes when London's noise drops away."
+    why: "Alice says the roads are bad and the annex has a fire, so she and Benedict stay for the night instead of driving after Charlotte."
+    reader_gets: "The signed 1998 addendum confirms Charlotte's right to run the store."
     exchange:
       - "Alice: 'You actually unclench your jaw out here, Benedict.'"
       - "Benedict: 'It's hard to stay guarded when you're stealing my roast potatoes.'"
@@ -1166,6 +1238,8 @@ scene_list:
     wants: "Seal the final strongbox inventory as rain lashes the Oxfordshire casement windows."
     words: 700
     turn: "With the last box latched, the quiet firelit annex pulls them together with sudden urgency."
+    why: "Charlotte left with the affidavits, and Benedict says the inventory must be sealed tonight so no one can claim it was tampered with."
+    reader_gets: "Sealing the strongbox inventory means nobody can later say the documents were altered."
     exchange:
       - "Benedict: 'That's the last seal. Come away from the table.'"
       - "Alice: 'Listen to that rain on the glass. We're locked in again.'"
@@ -1175,6 +1249,8 @@ scene_list:
     wants: "Stop holding anything back from the woman who changed his life."
     words: 850
     turn: "Intimate Scene #3 (Heat 2.5): Quiet, hushed, urgent intimacy by the hearth—raw emotional honesty where Benedict admits for the first time that he is in love with her."
+    why: "Benedict says he has never said this to anyone, and the quiet annex is where he finally does."
+    reader_gets: "Benedict says for the first time that he loves Alice."
     exchange:
       - "Benedict: 'I'm in love with you, Alice. Completely.'"
       - "Alice: 'Say that again so I know the fire didn't go to my head.'"
@@ -1184,6 +1260,8 @@ scene_list:
     wants: "Hold her through the night with nothing left unsaid."
     words: 700
     turn: "Alice answers with steady, fierce certainty—no games, no hesitation."
+    why: "Alice says she is not leaving him alone with what he just said, and she answers him that night."
+    reader_gets: "Alice loves him back and says so plainly."
     exchange:
       - "Alice: 'For a man who hates surprises, you certainly picked a dramatic room.'"
       - "Benedict: 'Wait until you see how stubborn I get now that I've said it.'"
@@ -1193,6 +1271,8 @@ scene_list:
     wants: "Pack up the sealed strongbox and head back to London."
     words: 750
     turn: "Benedict's phone buzzes with an urgent alert from Edgar: Thornton's solicitors have just served a sweeping High Court discovery subpoena."
+    why: "Edgar's alert reaches Benedict as they pack, and he reads it aloud to Alice because she is on the file."
+    reader_gets: "A discovery subpoena is a court order forcing the firm to hand over its documents and records."
     exchange:
       - "Benedict: 'Edgar just texted. Thornton served a High Court discovery subpoena this morning.'"
       - "Alice: 'He's fishing for anything to stall the December vote.'"
@@ -1219,6 +1299,8 @@ scene_list:
     wants: "Audit every document demanded by Thornton's fishing subpoena."
     words: 750
     turn: "Alice realizes Thornton isn't just hunting financial errors—he's combing calendar logs and visitor sign-ins."
+    why: "Edgar says the court gives them days to comply, so Alice must go through every demanded document before anything is sent."
+    reader_gets: "Thornton's subpoena demands visitor logs and calendars, not only money records, so he is hunting for the relationship."
     exchange:
       - "Alice: 'Why is a commercial buyout subpoena asking for our October visitor logs?'"
       - "Benedict: 'He's trying to rattle us and drag the clock past Day 90.'"
@@ -1228,6 +1310,8 @@ scene_list:
     wants: "Verify every department-head operational metric with Desmond."
     words: 750
     turn: "Charlotte's numbers are bulletproof across all twelve departments."
+    why: "Alice says Charlotte needs her department figures checked before a hostile lawyer questions them, so she goes to the store with Desmond."
+    reader_gets: "Charlotte's figures hold up in all twelve of Hartwell's departments."
     exchange:
       - "Desmond: 'Eleven out of twelve departments are up double digits, Alice.'"
       - "Alice: 'And the twelfth?'"
@@ -1237,6 +1321,8 @@ scene_list:
     wants: "Grab a quick breather during a brutal afternoon production crunch."
     words: 750
     turn: "Poppy drops off a box of her signature lemon tarts at reception for courtroom morale; Charlotte tastes one, stops mid-sentence, and asks Alice who made them."
+    why: "Poppy says she is dropping off tarts for the exhausted team since she has the next hour free."
+    reader_gets: "Charlotte, who buys for Hartwell's food hall, notices Poppy's tarts."
     exchange:
       - "Poppy: 'Lemon curd tarts for the legal trenches. Don't let Benedict hog the crust.'"
       - "Charlotte: 'Good Lord—where did you buy these? The pastry is better than our food hall.'"
@@ -1246,6 +1332,8 @@ scene_list:
     wants: "Prepare Charlotte for hostile questioning."
     words: 750
     turn: "Benedict and Alice run a crisp mock-examination of Charlotte's testimony, sharper together than either is alone."
+    why: "Benedict says Charlotte will be cross-examined and he wants to practise it at home, where Thornton's people are not watching."
+    reader_gets: "Cross-examination is when an opposing lawyer questions a witness hard to catch contradictions."
     exchange:
       - "Benedict: 'They'll ask if you leaned on Marlowe & Bell to sway Lydia.'"
       - "Charlotte: 'I never spoke to Lydia about her proxy until she had her own solicitor.'"
@@ -1272,6 +1360,8 @@ scene_list:
     wants: "Hear Thornton's sudden 'settlement coffee' pitch at a St. James's club near Piccadilly."
     words: 750
     turn: "Thornton offers to drop the subpoena and keep Marlowe & Bell on retainer if Benedict persuades Charlotte to sell a 40% stake."
+    why: "Thornton's note says he wants a quiet settlement coffee near Piccadilly, and Benedict goes because refusing would look like he has something to hide."
+    reader_gets: "Thornton offers to drop the subpoena if Charlotte sells him a 40 per cent stake."
     exchange:
       - "Thornton: 'Forty percent, Benedict. You keep the retainer, Charlotte keeps her title.'"
       - "Benedict: 'And you strip the Piccadilly freehold in eighteen months. No.'"
@@ -1281,6 +1371,8 @@ scene_list:
     wants: "Gauge how far Thornton is willing to stoop."
     words: 800
     turn: "Thornton smiles and reveals he has had someone watching who leaves Benedict's Chelsea townhouse at 7:00 a.m.—and who met Lydia Hartwell for coffee."
+    why: "Benedict stays to hear him out because he needs to know how much Thornton already knows."
+    reader_gets: "Thornton has had an investigator watching Benedict's house and following Alice's coffee with Lydia."
     exchange:
       - "Thornton: 'Your executive secretary leaves Cheyne Walk at seven a.m. quite regularly.'"
       - "Benedict: 'Mind your next sentence very carefully, Miles.'"
@@ -1290,6 +1382,8 @@ scene_list:
     wants: "Cool his fury enough to think strategically before facing Alice."
     words: 700
     turn: "Benedict fights his old reflex to shield her in silence and decides she deserves the full truth tonight."
+    why: "Benedict goes to the office first because he needs to be calm before telling Alice, and Edgar tells him she is on her way home."
+    reader_gets: "A private investigator is a hired person who follows people, and Thornton has hired one."
     exchange:
       - "Edgar: 'You look like you're about to commit a felony, Benedict.'"
       - "Benedict: 'Thornton put an investigator on Alice and Lydia.'"
@@ -1299,6 +1393,8 @@ scene_list:
     wants: "Lay every detail of Thornton's threat on the table immediately."
     words: 750
     turn: "Benedict tells Alice everything the moment she walks in—choosing full partnership over solitary heroics."
+    why: "Alice arrives at his house and says she will not be managed, so Benedict tells her everything at once."
+    reader_gets: "Benedict now chooses to tell Alice everything rather than protect her in silence."
     exchange:
       - "Benedict: 'Thornton had someone photographing Chelsea and your coffee with Lydia.'"
       - "Alice: 'Oh, he's really out of ammunition, isn't he?'"
@@ -1325,6 +1421,8 @@ scene_list:
     wants: "Assemble their complete compliance armor ahead of Thornton's smear."
     words: 750
     turn: "Alice compiles the Day 40 disclosure, her reporting-line transfer, and Lydia's independent-counsel referral log into a clean binder."
+    why: "Benedict says the firm must prove its own conduct was clean before Thornton claims otherwise, so Alice builds the file."
+    reader_gets: "Alice's binder holds the Day 40 disclosure, her changed reporting line, and Lydia's referral log."
     exchange:
       - "Alice: 'Dated October thirtieth. Signed by Edgar before Lydia ever retracted.'"
       - "Benedict: 'Now we brief Charlotte and get an explicit client waiver in writing.'"
@@ -1334,6 +1432,8 @@ scene_list:
     wants: "Brief Charlotte candidly about Thornton's surveillance and relationship smear."
     words: 750
     turn: "Charlotte signs an explicit informed client waiver on the spot and declares she trusts Alice more than anyone in London."
+    why: "Alice says Charlotte is the client, so she must be told about the surveillance and the smear before anyone else is."
+    reader_gets: "An informed client waiver is Charlotte's signed note that she knows about the relationship and still wants the firm."
     exchange:
       - "Charlotte: 'Give me the pen. I've known you two were gone on each other since October.'"
       - "Alice: 'You didn't say a word?'"
@@ -1343,6 +1443,8 @@ scene_list:
     wants: "Confirm Friday's department-head voting roster with Desmond."
     words: 750
     turn: "Alice reaches Desmond's stockroom office right as Rupert storms out; an unfazed Desmond reveals Rupert offered him a golden retirement bribe and hands her the unsigned term sheet Rupert left behind."
+    why: "Alice says Friday's vote needs a roster of which department heads will attend, so she checks it with Desmond in his stockroom office."
+    reader_gets: "Rupert tried to bribe Desmond with a golden retirement package."
     exchange:
       - "Desmond: 'Rupert just offered me a cottage in Devon to vote against Charlotte tomorrow.'"
       - "Alice: 'Please tell me you kept the paper he dropped.'"
@@ -1352,6 +1454,8 @@ scene_list:
     wants: "Share one calm evening before Friday's vote."
     words: 750
     turn: "Benedict cooks an actual decent dinner in her tiny kitchen—ending as Alice's phone lights up with a late text from Desmond warning that Rupert just called a surprise 8:00 a.m. department-head caucus."
+    why: "Benedict says he wants to cook for her because the next day starts early and she will not otherwise eat."
+    reader_gets: "A caucus is Rupert's private meeting with department heads to turn them against Charlotte, called for 8:00 a.m."
     exchange:
       - "Alice: 'You redeemed the burnt toast. This pasta is genuinely good.'"
       - "Benedict: 'I practiced. Wait—who's texting at ten?'"
@@ -1378,6 +1482,8 @@ scene_list:
     wants: "Hold the department heads steady as Rupert's surprise 8:00 a.m. caucus backfires."
     words: 800
     turn: "At the 9:00 a.m. formal vote, 11 of 12 department heads sign Charlotte's operational endorsement—clearing Beatrice's 90-day trust threshold decisively."
+    why: "Benedict says the vote at 9:00 a.m. is the trust's own test, and he is there to keep it formal."
+    reader_gets: "The Day 90 vote is when department heads endorse Charlotte so the trust's 90-day test is passed."
     exchange:
       - "Desmond: 'Eleven signed endorsements out of twelve, Rupert. Your eight a.m. speech didn't move a soul.'"
       - "Charlotte: 'The trust benchmark is met with two votes to spare.'"
@@ -1387,6 +1493,8 @@ scene_list:
     wants: "Ensure a clean transition on the floor as Rupert exits."
     words: 700
     turn: "Rupert storms out of the flagship while Lydia quietly hugs Charlotte for the first time in years."
+    why: "Benedict says Rupert has lost and the floor needs calm, and Lydia goes to Charlotte on her own."
+    reader_gets: "Rupert has lost the vote, and Lydia has chosen her sister."
     exchange:
       - "Lydia: 'You earned it, Charlotte. Beatrice knew what she was doing.'"
       - "Charlotte: 'Stay for the winter window lighting next week, Lydia.'"
@@ -1396,6 +1504,8 @@ scene_list:
     wants: "Toast the team briefly and finalize the Day 89 certification filing."
     words: 750
     turn: "Edgar and Charlotte toast the victory and head out, leaving Benedict and Alice alone to lodge the electronic packet."
+    why: "Edgar says the filing is due today and the firm must lodge it, so he and Charlotte toast and leave the two of them to lodge it."
+    reader_gets: "Lodging means filing the certification packet electronically with the High Court."
     exchange:
       - "Edgar: 'Ninety days, eleven signatures, and not a single cracked covenant. Well done, both of you.'"
       - "Charlotte: 'See you Monday, Benedict. Alice—get some sleep.'"
@@ -1405,6 +1515,8 @@ scene_list:
     wants: "Confirm the High Court electronic receipt before the statutory challenge window opens."
     words: 750
     turn: "At 6:30 p.m., the certification receipt arrives, and the sudden quiet in the empty office turns electric."
+    why: "Benedict says the court's receipt must arrive before the challenge window opens, so they wait in the office for it."
+    reader_gets: "The challenge window is the 14 days when someone can object to the certification."
     exchange:
       - "Benedict: 'Lodged. Logged at six-thirty on the dot.'"
       - "Alice: 'We actually did it, Benedict.'"
@@ -1435,6 +1547,8 @@ scene_list:
     wants: "Catch her breath in Benedict's office ten minutes after the filing clears."
     words: 700
     turn: "Clear December dusk settles over early winter lights in Lincoln's Inn Fields as Benedict locks the heavy oak door."
+    why: "Benedict locks the office door because the filing cleared and he wants a moment alone with her before anyone returns."
+    reader_gets: "The certification is filed and accepted, so the first battle is won."
     exchange:
       - "Alice: 'Remember when I stood right here in September and corrected your lease timeline?'"
       - "Benedict: 'I remember every word. I also remember wanting to pull that hairpin out.'"
@@ -1444,6 +1558,8 @@ scene_list:
     wants: "Reclaim the exact room where they started as equals."
     words: 850
     turn: "Intimate Scene #4 (Heat 2.5): Confident, playful, desk-cleared intimacy behind his locked office door."
+    why: "Alice says this is the office where she has worked for six years, and she wants to be in it as his equal."
+    reader_gets: "Alice is no longer just the secretary in this room."
     exchange:
       - "Benedict: 'If Edgar ever asks why the stationery tray moved, we plead privilege.'"
       - "Alice: 'Less legal jokes, more hands, Benedict.'"
@@ -1453,6 +1569,8 @@ scene_list:
     wants: "Straighten their collars and share what comes next."
     words: 750
     turn: "Over a quiet laugh, Alice tells Benedict she is accepting the Head of Private-Client Operations role—and enrolling for her solicitor exams on her own terms."
+    why: "Alice says she told Edgar she would answer by Day 89, and she answers now."
+    reader_gets: "Alice accepts the new senior role and will take her solicitor exams."
     exchange:
       - "Alice: 'I'm calling Edgar Monday morning to accept the operations role.'"
       - "Benedict: 'You earned every line of it. Anything else?'"
@@ -1462,6 +1580,8 @@ scene_list:
     wants: "Head out into the crisp December evening together."
     words: 700
     turn: "They step out onto Lincoln's Inn Fields believing the hardest battle is behind them."
+    why: "Benedict says it is time to go home, and they leave believing the fight is over."
+    reader_gets: "Thornton still has the 14-day window to attack the certification."
     exchange:
       - "Alice: 'Fourteen days of statutory challenge window, and then it's officially over.'"
       - "Benedict: 'Rupert has nothing left to file. Come on—let's get dinner.'"
@@ -1488,6 +1608,8 @@ scene_list:
     wants: "Open the week cleanly during the 14-day statutory challenge window."
     words: 750
     turn: "A court courier serves an emergency High Court injunction from Thornton's solicitors blocking Hartwell's certification."
+    why: "Edgar says the 14-day window is open and Benedict starts the week reviewing filings."
+    reader_gets: "The certification can still be challenged for 14 days after it is filed."
     exchange:
       - "Edgar: 'Thornton just served an emergency High Court injunction.'"
       - "Benedict: 'On what basis? Eleven department heads signed.'"
@@ -1497,6 +1619,8 @@ scene_list:
     wants: "Read the injunction grounds before briefing Charlotte."
     words: 750
     turn: "Thornton's filing names Alice directly, alleging an undisclosed partner-staff relationship plus unsupervised coaching of Lydia behind Rupert's back."
+    why: "Benedict says he must read the grounds before telling Charlotte, because they name Alice."
+    reader_gets: "An injunction is a court order that stops something from happening; this one blocks Hartwell's certification."
     exchange:
       - "Benedict: 'They're trying to disqualify Marlowe & Bell and strike Lydia's proxy retraction.'"
       - "Edgar: 'If they get us disqualified, Rupert gets an automatic sixty-day extension to force a sale.'"
@@ -1506,6 +1630,8 @@ scene_list:
     wants: "Coordinate an immediate response with Lydia's independent solicitor."
     words: 750
     turn: "Lydia's solicitor confirms an emergency chambers freeze hearing is set for tomorrow morning."
+    why: "Benedict calls Lydia's solicitor because she is the only person who can prove what Alice did and did not tell Lydia."
+    reader_gets: "A chambers hearing is a short emergency session before a judge, set for tomorrow."
     exchange:
       - "Benedict: 'We have the Day 40 disclosure, the reporting transfer, and Charlotte's waiver.'"
       - "Edgar: 'All of which will win at full hearing—if the judge doesn't freeze certification first.'"
@@ -1515,6 +1641,8 @@ scene_list:
     wants: "Keep Alice's name out of the press smear."
     words: 750
     turn: "Benedict's old protective armor snaps shut—he considers temporarily pulling Alice off the public Hartwell attendance sheet to absorb the ethics inquiry alone."
+    why: "Benedict says he wants Alice's name off the filings because the press will print it."
+    reader_gets: "Benedict's old habit is to protect Alice by pushing her out of sight."
     exchange:
       - "Benedict: 'If I take her name off the attendance sheet tomorrow, the press aims only at me.'"
       - "Edgar: 'Ask her before you touch that sheet, Benedict. Remember what I told you.'"
@@ -1546,6 +1674,8 @@ scene_list:
     wants: "Defeat Thornton's injunction at the emergency chambers session."
     words: 800
     turn: "Ambush #2 hits: the judge imposes a freeze on certification pending a full High Court hearing next week on the conflict and undue-influence allegations."
+    why: "Benedict says the injunction must be answered today, before the judge, because certification cannot wait."
+    reader_gets: "The judge freezes certification until a full hearing, so the trust vote is on hold."
     exchange:
       - "Benedict: 'The claim is a transparent delay tactic, My Lord.'"
       - "Alice: 'They're asking for a full evidentiary hearing—just to drag us into January.'"
@@ -1555,6 +1685,8 @@ scene_list:
     wants: "Walk out of the Strand hall with her head high."
     words: 750
     turn: "Thornton's counsel intercepts Alice in the vaulted corridor, threatening to drag her personal life across the public docket."
+    why: "Alice says she is leaving by the vaulted corridor because she will not be seen to hide, and Thornton's barrister follows."
+    reader_gets: "A public docket is the court's open record, where anyone can read the allegations."
     exchange:
       - "Thornton: 'Pity to start a legal career as a footnote in an ethics inquiry, Miss Fletcher.'"
       - "Alice: 'Save the theatrics for the judge, Miles. Our compliance file is dated October thirtieth.'"
@@ -1564,6 +1696,8 @@ scene_list:
     wants: "Plan the full High Court counter-strike back at Lincoln's Inn Fields."
     words: 750
     turn: "Benedict suggests temporarily pulling Alice off the Hartwell file and letting him absorb the ethics inquiry alone to keep her name out of the press."
+    why: "Alice says they must plan the counter-strike at Lincoln's Inn Fields because the hearing is in a week."
+    reader_gets: "The full High Court hearing is next week, and the firm needs a counter-file."
     exchange:
       - "Benedict: 'Step back from the Hartwell attendance sheet for one week, Alice. Let me take the fire.'"
       - "Alice: 'Say that again.'"
@@ -1573,6 +1707,8 @@ scene_list:
     wants: "Keep her temper steady while her six-year sore spot ignites."
     words: 750
     turn: "Alice goes dead still—refusing to be erased to keep a powerful man's file tidy—and shuts his office door behind her."
+    why: "Alice says she will not be removed from the file to keep Benedict's record clean, and she walks out."
+    reader_gets: "Alice refuses to be hidden because she has been hidden for six years."
     exchange:
       - "Alice: 'I spent six years invisible behind senior men's signatures. I am not doing it for you.'"
       - "Benedict: 'Alice, I am trying to protect you—'"
@@ -1607,6 +1743,8 @@ scene_list:
     wants: "Convince Alice that stepping back for one week is tactical protection."
     words: 800
     turn: "Boundary Argument: Alice refuses to be hidden like a liability and calls out his instinct to retreat behind his armor and fight alone."
+    why: "Benedict says stepping back for a week is tactical, to keep the inquiry from reaching the Hartwell file."
+    reader_gets: "An ethics inquiry is a professional review of whether the firm acted properly."
     exchange:
       - "Alice: 'Pulling me off the file makes Thornton's smear look true, Benedict!'"
       - "Benedict: 'I don't care what it looks like if it keeps your name out of the papers.'"
@@ -1616,6 +1754,8 @@ scene_list:
     wants: "Own his mistake cleanly and meet her as an equal."
     words: 750
     turn: "Benedict apologizes directly, drops his solitary armor for good, and asks how she wants to dismantle the injunction."
+    why: "Benedict apologises to Alice because she was right, and he asks how she wants to take the injunction apart."
+    reader_gets: "Benedict now treats Alice as an equal in the defence."
     exchange:
       - "Benedict: 'I'm sorry, Alice. I panicked about losing you to his smear and tried to lock you behind a door.'"
       - "Alice: 'Never bench me again, Benedict.'"
@@ -1625,6 +1765,8 @@ scene_list:
     wants: "Assemble the complete ethical counter-file with Edgar and Lydia's solicitor."
     words: 750
     turn: "They lock in the Day 40 disclosure, reporting-line transfer, Charlotte's client waiver, and Lydia's independent-counsel logs proving Alice gave zero advice."
+    why: "Edgar and Lydia's solicitor say the proof must be assembled together, so they spread the papers across the conference table."
+    reader_gets: "The counter-file shows Alice gave Lydia no advice."
     exchange:
       - "Edgar: 'Every date lines up to the hour. Their conflict claim won't last ten minutes.'"
       - "Benedict: 'Good. Now we hit the undue-influence lie.'"
@@ -1634,6 +1776,8 @@ scene_list:
     wants: "Identify the witness who can prove Rupert's proxy coercion."
     words: 750
     turn: "Alice remembers Lydia mentioning a retired family-friend notary in Belgravia—and realizes Edgar's six-year-old Hartwell billing books will hold the man's name."
+    why: "Alice says Lydia mentioned a retired notary, and Edgar's billing books will give his name."
+    reader_gets: "A notary is an official who witnesses and certifies signatures, and Rupert used one for the proxy."
     exchange:
       - "Alice: 'Lydia said Rupert used a retired family-friend notary and gave her no copy.'"
       - "Benedict: 'Half of Belgravia has retired notaries, Alice.'"
@@ -1660,6 +1804,8 @@ scene_list:
     wants: "Cross-reference six years of Edgar's old Hartwell billing books to identify Rupert's notary."
     words: 750
     turn: "Alice pinpoints the retired notary's former clerk, who still keeps the witness register in Belgravia."
+    why: "Alice says Edgar's billing books list every Hartwell notary fee, so she reads six years of them to find the notary."
+    reader_gets: "The retired notary's former clerk kept the register of signatures witnessed."
     exchange:
       - "Alice: 'Found him. Reginald Pike, former clerk to Rupert's notary.'"
       - "Benedict: 'You found a four-year-old disbursements entry in twenty minutes.'"
@@ -1669,6 +1815,8 @@ scene_list:
     wants: "Secure the notary clerk's sworn statement before court."
     words: 800
     turn: "Confronted cleanly with the risk of aiding a fraudulent High Court filing, the clerk signs a sworn statement confirming Rupert pre-attached Lydia's signature page to a blank Thornton proxy."
+    why: "Alice says the clerk must sign now, because a false court filing would make him a party to it."
+    reader_gets: "The notary clerk swears he saw Rupert attach Lydia's signature page to a blank proxy."
     exchange:
       - "Alice: 'Rupert used that proxy in a High Court injunction, Mr. Pike. If you don't clarify the facts, you're tied to it.'"
       - "Benedict: 'Tell the truth in a sworn statement today, and you walk away clean.'"
@@ -1678,6 +1826,8 @@ scene_list:
     wants: "Update Charlotte and Desmond on the boomerang proof."
     words: 700
     turn: "Charlotte and Desmond rally Hartwell's senior buyers to pack the High Court gallery on Wednesday."
+    why: "Charlotte says the staff want to attend the hearing, and Desmond says he will bring the buyers."
+    reader_gets: "Hartwell's senior buyers will attend the hearing to show support."
     exchange:
       - "Desmond: 'Every department head who signed is coming to the Strand in their store badges.'"
       - "Charlotte: 'Let the judge see what Rupert is actually trying to sell.'"
@@ -1687,6 +1837,8 @@ scene_list:
     wants: "Rest in Chelsea with their counter-case locked."
     words: 750
     turn: "Benedict tells Alice that fighting side by side with someone who refuses to let him hide behind his old walls has changed everything for him."
+    why: "Benedict says he wants to tell Alice something before court tomorrow, at his house."
+    reader_gets: "Benedict says fighting beside Alice has changed him."
     exchange:
       - "Benedict: 'You could have walked out Tuesday night. Instead you stayed and pulled the whole case together.'"
       - "Alice: 'I told you I'm not easy to get rid of.'"
@@ -1713,6 +1865,8 @@ scene_list:
     wants: "Complete the final High Court bundle review with Edgar Bell and Alice."
     words: 750
     turn: "Edgar inspects their counter-bundle and beams at both of them—ready to testify as senior witness tomorrow."
+    why: "Edgar says he will testify tomorrow as senior witness, so he reviews the bundle with them."
+    reader_gets: "A bundle is the organised folder of documents handed to the court."
     exchange:
       - "Edgar: 'Day 40 disclosure, reporting transfer, client waiver, and a sworn forgery witness.'"
       - "Benedict: 'Thornton's barrister is walking into a buzzsaw.'"
@@ -1722,6 +1876,8 @@ scene_list:
     wants: "Field an urgent last-minute phone call from Thornton's solicitors."
     words: 750
     turn: "Thornton offers to withdraw the injunction if Charlotte enters quiet buyout talks; Benedict and Charlotte reject it in thirty seconds flat."
+    why: "Thornton's solicitors call because he wants Charlotte to enter buyout talks before the hearing."
+    reader_gets: "Thornton offers to withdraw the injunction if Charlotte sells."
     exchange:
       - "Thornton: 'Drop the fight and let's talk a friendly twenty-five percent stake, Benedict.'"
       - "Benedict: 'Charlotte is sitting right here on speaker. Tell him, Charlotte.'"
@@ -1731,6 +1887,8 @@ scene_list:
     wants: "Have Charlotte sign her final witness statement before heading home."
     words: 750
     turn: "While signing, Charlotte mentions she just emailed Poppy to book a commercial tasting at Hartwell's food hall next month—and Benedict's phone buzzes two minutes later with Poppy's dry text."
+    why: "Charlotte says she must sign her witness statement tonight, because it is read in court tomorrow."
+    reader_gets: "A witness statement is Charlotte's sworn account that the court will read."
     exchange:
       - "Charlotte: 'By the way, Alice—I just emailed Poppy to book a commercial tasting for our food hall next month.'"
       - "Alice: 'You're serious? She's going to lose her mind.'"
@@ -1740,6 +1898,8 @@ scene_list:
     wants: "Spend the night before court grounded together in Chelsea."
     words: 750
     turn: "Quiet, steady devotion by the fire—whatever happens tomorrow, they are already home."
+    why: "Benedict says he wants a quiet night at home before court, with Alice beside him."
+    reader_gets: "They go into court tomorrow as a couple."
     exchange:
       - "Alice: 'Nervous?'"
       - "Benedict: 'Not with you sitting beside me.'"
@@ -1767,6 +1927,8 @@ scene_list:
     wants: "Take her seat beside Benedict at the green-baize solicitors' table."
     words: 750
     turn: "The gallery is packed with Charlotte, Lydia, Desmond, Edgar, Lawrence and Penelope Marlowe, and eleven Hartwell's department heads wearing their store badges."
+    why: "Alice sits at the solicitors' table because she is on the firm's file and Benedict asked her to be beside him."
+    reader_gets: "The solicitors' table is where the lawyers for one side sit in the High Court."
     exchange:
       - "Desmond: 'Eleven strong in the front row, Alice. Give them hell.'"
       - "Alice: 'Glad you're here, Desmond—and thank you for coming, Penelope.'"
@@ -1776,6 +1938,8 @@ scene_list:
     wants: "Hold completely steady as Thornton's barrister opens with the personal smear."
     words: 750
     turn: "Thornton's counsel attacks the relationship and alleges unsupervised coaching of Lydia; Alice never blinks."
+    why: "Thornton's barrister attacks Alice because the injunction claims she improperly coached Lydia."
+    reader_gets: "The attack claims Alice coached Lydia and that she and Benedict hid their relationship."
     exchange:
       - "Thornton: 'An undisclosed affair between managing partner and staff, followed by back-room pressure on a vulnerable heir.'"
       - "Alice: 'He didn't even check our disclosure date.'"
@@ -1785,6 +1949,8 @@ scene_list:
     wants: "Watch Benedict dismantle the conflict allegation cleanly before the judge."
     words: 800
     turn: "Benedict submits the Day 40 written disclosure, Alice's reporting-line transfer, Charlotte's informed client waiver, and Lydia's independent solicitor's sworn timeline."
+    why: "Benedict says the court should see the firm's own written record before it believes the accusation."
+    reader_gets: "Benedict shows the court that the relationship was disclosed on Day 40."
     exchange:
       - "Benedict: 'Disclosed in writing on October thirtieth, My Lord—with administrative reporting transferred the same morning.'"
       - "Benedict: 'Followed by the client's informed waiver and independent counsel's sworn log confirming Miss Fletcher gave zero legal advice.'"
@@ -1794,6 +1960,8 @@ scene_list:
     wants: "Deliver the decisive boomerang proof."
     words: 800
     turn: "Alice slides Benedict the notarized sworn statement proving Rupert pre-attached Lydia's signature page to a blank Thornton proxy—flipping the courtroom completely."
+    why: "Alice hands Benedict the notarised statement because it proves Rupert forged the proxy, which is the heart of the case."
+    reader_gets: "Notarised means an official certified the signature on the sworn statement."
     exchange:
       - "Benedict: 'Before this court rules on ethics, My Lord, we submit the sworn statement of Mr. Rupert Hartwell's own notary clerk.'"
       - "Rupert: 'That's—you had no right to contact him!'"
@@ -1821,6 +1989,8 @@ scene_list:
     wants: "Hear the judge's ruling on the injunction and Hartwell's certification."
     words: 800
     turn: "The judge dismisses Thornton's injunction with indemnity costs, rebukes Rupert's conduct in open court, and certifies Charlotte Hartwell's 90-day operational review immediately."
+    why: "The judge is giving the ruling because both sides asked the court to decide the injunction before certification."
+    reader_gets: "Indemnity costs means Thornton must pay the other side's legal bills."
     exchange:
       - "Benedict: 'Dismissed with indemnity costs—and immediate certification.'"
       - "Charlotte: 'The store is safe. We kept it.'"
@@ -1830,6 +2000,8 @@ scene_list:
     wants: "Close the chapter cleanly on Thornton and Rupert."
     words: 700
     turn: "Thornton's buyout bid is dead; Rupert leaves the courtroom alone while Lydia stays beside Charlotte."
+    why: "Benedict stays to see the bid end, because Thornton's offer is dead once the injunction fails."
+    reader_gets: "Thornton can no longer force a sale, and Rupert is isolated."
     exchange:
       - "Thornton: 'Well played, Benedict. Tell Miss Fletcher I underestimated her.'"
       - "Benedict: 'Everyone does once. Good afternoon, Miles.'"
@@ -1839,6 +2011,8 @@ scene_list:
     wants: "Greet the Hartwell's team and his parents on the wide stone steps of the Strand."
     words: 750
     turn: "Desmond lifts Alice clean off her feet while Lawrence shakes Alice's hand with genuine admiration and Penelope pulls her into a warm embrace."
+    why: "Hartwell's staff and the Marlowe parents come to the Strand steps because they sat in the gallery."
+    reader_gets: "The people who sat in the gallery are celebrating with Alice."
     exchange:
       - "Lawrence: 'Masterful courtroom work, Alice. Your grandfather would have hired you on the spot, Benedict.'"
       - "Penelope: 'Come to Sunday lunch when you two stop conquering London.'"
@@ -1848,6 +2022,8 @@ scene_list:
     wants: "Steal five quiet minutes alone with Alice in a sheltered Temple courtyard off the Strand."
     words: 750
     turn: "Away from the crowd, Benedict pulls Alice against him and tells her he wants her in his life permanently."
+    why: "Benedict says he wants five minutes alone with Alice in the quiet courtyard, away from the crowd."
+    reader_gets: "Benedict says he wants Alice in his life permanently."
     exchange:
       - "Benedict: 'Move into Chelsea with me, Alice. Bring the books, the sewing machine, and the crooked umbrella.'"
       - "Alice: 'Are you sure your symmetrical coasters can survive me?'"
@@ -1875,6 +2051,8 @@ scene_list:
     wants: "Attend the unveiling of Hartwell's winter window display under Charlotte's leadership."
     words: 750
     turn: "Beatrice's legacy stands secure, and Lydia is rebuilding cleanly beside Charlotte."
+    why: "Charlotte invited staff to the window unveiling because it is the first season she designs as head of the store."
+    reader_gets: "Charlotte now runs Hartwell's, and Lydia works beside her."
     exchange:
       - "Charlotte: 'The winter windows are lit, and not a single handbag escalator in sight.'"
       - "Lydia: 'Desmond already put me to work auditing the stationery invoices.'"
@@ -1884,6 +2062,8 @@ scene_list:
     wants: "Sign her new contract as Head of Private-Client Operations and log her spring solicitor exam registration."
     words: 750
     turn: "Edgar toasts Alice's earned promotion and new office on Lincoln's Inn Fields."
+    why: "Edgar says she signs the contract today because he retires at year's end and wants her in post."
+    reader_gets: "Alice is now Head of Private-Client Operations and is registered for her solicitor exams."
     exchange:
       - "Edgar: 'To our new Head of Private-Client Operations—and future solicitor.'"
       - "Alice: 'Still feels strange seeing my own name on the door.'"
@@ -1893,6 +2073,8 @@ scene_list:
     wants: "Visit Poppy's stall on Saturday morning before finishing the move."
     words: 750
     turn: "Benedict is now an effortless Borough Market regular, carrying two bags of pastries and Alice's spare cashmere scarf."
+    why: "Alice says she wants to see Poppy before finishing the move, and Benedict comes carrying pastries."
+    reader_gets: "Benedict is now a regular at Poppy's stall."
     exchange:
       - "Poppy: 'Six cardamom buns—on the house, since you won the High Court.'"
       - "Benedict: 'My standing is officially restored.'"
@@ -1902,6 +2084,8 @@ scene_list:
     wants: "Unpack the last of her boxes in Chelsea."
     words: 750
     turn: "Setting her battered folding umbrella in the hallway stand, Alice finds Benedict has already cleared half the study shelves for her books and sewing machine."
+    why: "Alice is unpacking because she is moving into Benedict's Chelsea house, and he has cleared the study shelves."
+    reader_gets: "Alice now lives in Chelsea, with half of Benedict's study for her books."
     exchange:
       - "Alice: 'You cleared half your oak shelves for my paperbacks and fabric boxes.'"
       - "Benedict: 'And moved the coasters out of alignment just for you.'"
@@ -1929,6 +2113,8 @@ scene_list:
     wants: "Celebrate the launch of Hartwell's new Borough Market pastry counter inside the food hall."
     words: 750
     turn: "Charlotte cuts the green silk ribbon on Poppy Fletcher's thriving new counter—won purely off her commercial tasting—as Penelope and Lawrence line up eagerly for lemon tarts."
+    why: "Charlotte says Poppy won the counter on her tasting, so the ribbon is cut in front of the family."
+    reader_gets: "Poppy now has a Borough Market pastry counter inside Hartwell's food hall."
     exchange:
       - "Charlotte: 'The lemon tarts sold out in forty minutes, Poppy.'"
       - "Penelope: 'Good thing Lawrence claimed the last two boxes for Belgravia.'"
@@ -1938,6 +2124,8 @@ scene_list:
     wants: "Watch Alice hold the room effortlessly while Desmond, Edgar, and Lawrence trade dry commentary."
     words: 700
     turn: "Desmond and Edgar toast Alice—who just passed her first solicitor exam paper—as she glides between buyers and partners with quiet authority."
+    why: "Desmond says the room should toast Alice because she just passed her first solicitor exam paper."
+    reader_gets: "Alice has passed her first solicitor exam paper."
     exchange:
       - "Edgar: 'Top ten percent on her first exam paper. Told you she'd outrun all of us.'"
       - "Desmond: 'And look at you, Mr. Marlowe—barely frowning at all.'"
@@ -1947,6 +2135,8 @@ scene_list:
     wants: "Catch Alice alone by the quiet stationery counter once the crowd drifts into the food hall."
     words: 800
     turn: "Privately beside the mahogany stationery counter where they almost kissed in October, Benedict slips an heirloom sapphire-and-gold ring onto her finger and asks her to marry him."
+    why: "Benedict says he wants to ask her at the stationery counter because it is where they nearly kissed in October."
+    reader_gets: "Benedict proposes to Alice with his heirloom ring, and she says yes."
     exchange:
       - "Benedict: 'We never finished what we started in this aisle in October.'"
       - "Alice: 'You're carrying a velvet box in a bespoke pocket, Benedict. It's ruining your line.'"
@@ -1956,6 +2146,8 @@ scene_list:
     wants: "Walk out into the bright spring afternoon on Piccadilly with his fiancee."
     words: 750
     turn: "Alice's dry one-liner makes Benedict laugh out loud as they step out into Piccadilly hand in hand."
+    why: "Benedict says it is time to go out into Piccadilly together, now engaged."
+    reader_gets: "Alice and Benedict are engaged."
     exchange:
       - "Alice: 'Does this mean I officially inherit the burnt-toast duties?'"
       - "Benedict: 'Never. I've mastered sourdough—mostly.'"
