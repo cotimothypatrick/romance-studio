@@ -27,7 +27,7 @@ Viktor owns four of the twelve Rochat chimes, and the one Camille repaired sound
 - **Édouard Rochat (78):** her grandfather, the heart of the book. Proud, failing eyes, still the best ear in Geneva. Loves her, cannot let go of his 1984 design, the last and best of the twelve.
 - **Viktor von Berg:** the collector. Sharp, testing, fair. **Eléonore von Berg:** his daughter, runs his affairs, notices everything.
 - **Philippe Laurent:** Henri's father, chairman. Cold, not evil; comes round when he hears the watch.
-- **Olivier Marchand:** Laurent's head of operations; runs the parts supply and the security systems Laurent installs in its workshops, Rochat's included. *Reference only, hidden from the reader until step 15:* he is the traitor. He sells a copy of the 1984 notebook to Delacroix, and he wants Henri out so that Philippe, who favours him, takes the company back.
+- **Olivier Marchand:** Laurent's head of operations; runs the parts supply, and visits the shop in Act 1 to list the parts the watch needs, which is when he sees where Édouard keeps the notebook. *Reference only, hidden from the reader until step 15:* he is the traitor. He sells a copy of the 1984 notebook to Delacroix, and he wants Henri out so that Philippe, who favours him, takes the company back.
 - **Bastien Ferrand:** director of the rival house Maison Delacroix.
 - **Mireille Favre:** Henri's housekeeper of twenty years. Dry, warm, runs the house. **Lukas Brandt:** Henri's head of security. Deadpan.
 - **Anselm Gerber:** the old Zurich wire-maker who supplies chime wire to Laurent and most of the trade.
@@ -58,8 +58,8 @@ Viktor owns four of the twelve Rochat chimes, and the one Camille repaired sound
    - *Why shares:* his father's veto shuts the company's money, and his shares are the one stake he owns outright.
    - *Why he hides it:* Édouard's pride and Camille's refusal of charity would end the deal, and he does not want her to feel she owes him.
    The reader sees the ledger and his reasons in his chapter. Camille learns of them only at step 12.
-4. Viktor meets Camille in Geneva, tests her at the bench, and signs. The contract names *Édouard Rochat, master* and *Camille Rochat, lead watchmaker*, and commissions the watch **to Édouard's 1984 design**, for delivery at Place Vendôme in November. Any major change to the design without Viktor's written approval cancels the deal.
-5. The shop is broken into at night. Nothing is taken, but the cameras (part of the security system Laurent installs in every workshop that holds its clients' watches) have been wiped, and Édouard's 1984 notebook was lying in his desk. They cannot tell if it was copied.
+4. Viktor meets Camille in Geneva, tests her at the bench, and signs. The contract names *Édouard Rochat, master* and *Camille Rochat, lead watchmaker*, and commissions the watch **to Édouard's 1984 design**, for delivery at Place Vendôme in November. Modern parts are fine; what Viktor is paying for is the Rochat voice. The contract's one hard term: the watch must strike exactly like the twelve, the same notes and the same character, so it sits with them as the thirteenth. Viktor approves the sound before he pays.
+5. The shop is broken into at night. The back-door lock is scratched and nothing is taken. The shop's one camera has not worked in a year; Édouard would not pay to fix it. Camille notices that the 1984 notebook in his desk drawer is lying the wrong way round. Someone has handled it, and they cannot tell if it was copied. It was never locked away because for forty years nobody but Édouard cared about it: it is his working notebook, and he reads it most nights. The commission made it worth stealing.
 6. Camille sets her terms. The notebook goes to a bank vault. A guard stays with Édouard, who refuses to leave his shop. She moves her bench into a locked workshop at Henri's lake house, under Lukas's security. **She lives and works there until the watch is delivered.**
 
 ### Act 2a — Under one roof (May to June)
@@ -68,7 +68,7 @@ Viktor owns four of the twelve Rochat chimes, and the one Camille repaired sound
 8. A check-in with Viktor and Eléonore in Monaco. Camille holds her own, but Henri smooths one of her answers without being asked. Eléonore notices.
 9. Gerber tells Henri that Maison Delacroix has ordered wire to the exact 1984 gauge, including a change Édouard pencilled into his notebook but never built. **The notebook was copied in the break-in.** Delacroix will launch the same watch first.
 10. A near-miss in the workshop at 2 a.m. Camille stops it: she will not have her first masterwork written off as sleeping with the CEO.
-11. The 1984 design is no longer unique, so Camille proposes the switch: her own ring, in a thinner case. It breaks the contract unless it works and Viktor approves. They agree to keep it secret until a working prototype exists. Édouard sees his life's work being taken from him a second time.
+11. The 1984 design is no longer unique: a 13th that sounds the same as a Delacroix factory copy is worth nothing. So Camille proposes the switch: her own ring, in a thinner case. It keeps the Rochat notes and character but rings clearer and longer, which is a risk, since the contract asks for the Rochat voice exactly and Viktor may call it something else. They agree to keep it secret until a working prototype exists. Édouard sees his life's work being taken from him a second time.
 
 ### Midpoint — Henri steps back (July)
 
@@ -78,9 +78,9 @@ Viktor owns four of the twelve Rochat chimes, and the one Camille repaired sound
 
 13. The ring needs a special alloy. Olivier stalls the metallurgist, and from the order he learns the design has changed. Henri trades a watch from his own collection to get the alloy made in time.
 14. A check-in with Eléonore in Paris. Henri answers a question for Camille again. Afterwards she says it plainly: "You spoke for me, in the one room where my voice was the job." He owns it without excuses.
-15. Lukas proves that Olivier's credentials wiped the shop's cameras. Henri fires Olivier and files a quiet criminal complaint.
+15. Lukas finds footage from the café camera across the street: Olivier's car, parked behind the shop the night of the break-in. Olivier had seen where the notebook lived on his parts visit. Henri fires Olivier and files a quiet criminal complaint.
 16. First strike: the bare movement sings. Édouard listens, and gives his blessing.
-17. Olivier's last move from outside: he tells Philippe that the design was changed without Viktor's approval. Philippe calls a board vote to remove Henri. Henri tells Camille the same day.
+17. Olivier's last move from outside: he tells Philippe that the design was changed behind Viktor's back and the contract is at risk. Philippe calls a board vote to remove Henri. Henri tells Camille the same day.
 
 ### Act 3 — Paris (October to November)
 
