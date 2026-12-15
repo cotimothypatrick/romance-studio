@@ -33,6 +33,16 @@ Benedict expects a quiet secretary. He gets a sharp-tongued South Londoner who k
 - **Desmond Rowe:** longest-serving department head, gruff, loyal to Alice.
 - **Lawrence and Penelope Marlowe:** Benedict's parents, warmer than he expects.
 
+## Outside conflict in stages
+
+1. The buying freeze (about Ch.1-9): Rupert freezes Charlotte's buying so the shelves run empty; ends with a win when Alice brings in the old suppliers and the freeze is lifted. Relationship: strangers become respectful allies; Benedict defends her in public and she takes his hand.
+2. The bribes and the forgery (about Ch.10-19): Rupert bullies and bribes department heads, and has forged Lydia's signature; ends with a win when 11 of 12 department heads vote for Charlotte on day 90. Relationship: together and disclosed to Edgar; "I love you".
+3. The court case (about Ch.20-28): Thornton sues and names Alice; ends when the judge throws the case out. Relationship: Benedict tries to protect her by sidelining her, she refuses, he apologises and puts her beside him.
+
+## Subplots 
+- Alice's own future: Alice's; will she claim something for herself after years of putting Poppy and senior men first? Feeds the romance (her flaw) and the main plot (Edgar's job offer rides on the result); engine: Edgar's offer of a senior role; resolves at the end when she accepts it and signs up to finish qualifying.
+- Lydia's turn: Lydia's; will she break free of Rupert? Feeds the main plot (her confession exposes the forgery); engine: her debt and the forged signature; resolves when she confesses and stands up to Rupert.
+
 ## Main plot
 
 ### Act 1 — The handover (late September to October)

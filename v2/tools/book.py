@@ -176,7 +176,13 @@ def merge_facts(slug, key, text):
         if items:
             out.append(f"\n## {title}")
             out += [f"- **{n}:** " + "; ".join(items[n]) for n in sorted(items, key=str.lower)]
+    open_threads = [n for n, v in st.get("THREAD", {}).items() if not v[-1].lower().startswith("closed")]
+    limit = cfg_of(slug).get("max_open_threads", 4)
+    if len(open_threads) > limit:
+        out.insert(1, f"\n**Too many open threads ({len(open_threads)}, limit {limit}).** "
+                      "Do not open a new one; move toward closing one, as the outline allows.")
     wr(facts_path(slug), "\n".join(out))
+    return len(open_threads), limit
 
 
 # ---------- lint ----------
@@ -325,13 +331,15 @@ def ingest(slug):
             sys.exit(f"The helper's answer for {label(key)} has no <chapter> block. Run the same CALL again.")
         wr(ch_path(slug, key), text)
         if s == "draft":
-            merge_facts(slug, key, block(ans, "facts"))
+            n_open, limit = merge_facts(slug, key, block(ans, "facts"))
+            if n_open > limit:
+                note = f"{n_open} open threads after {label(key)} (limit {limit}); the next chapter is told to close one"
         attempt = job.get("attempt", 0)
         fails = lint(slug, key)
         if fails and attempt < 2:
             queue.insert(0, {"step": "lintfix", "key": job["key"], "lint": fails, "attempt": attempt + 1})
         elif fails:
-            note = f"lint flags left in {label(key)} (the next read-through sees the chapter)"
+            note = (note + "; " if note else "") + f"lint flags left in {label(key)} (the next read-through sees the chapter)"
     elif s == "read":
         keys = [norm(k) for k in job["keys"]]
         wr(os.path.join(d, "reads", f"read-{keys[0]}-{keys[-1]}.md"), ans)

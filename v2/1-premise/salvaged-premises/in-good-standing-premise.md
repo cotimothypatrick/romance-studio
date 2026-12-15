@@ -40,11 +40,19 @@ She wants nothing from his name. He is the first senior man who says out loud, i
 - Desmond Rowe: the longest-serving department head, gruff and loyal to Alice.
 - Lawrence and Penelope Marlowe: Benedict's parents, warmer than he expects.
 
-## The external plot
+## The outside conflict
 - What's at stake (one sentence): if the department heads vote against Charlotte on day 90, Hartwell's is sold and broken up.
 - The villain and their one trick: Rupert forges Lydia's signature to hand her vote to Thornton, then bullies and bribes the department heads.
 - What keeps the leads apart at first: he is her new boss and a stranger who never said three words to her in six years; she expects to be treated like furniture.
+- Stages:
+  1. The buying freeze (about Ch.1-9): Rupert freezes Charlotte's buying so the shelves run empty; ends with a win when Alice brings in the old suppliers and the freeze is lifted. Relationship: strangers become respectful allies; Benedict defends her in public and she takes his hand.
+  2. The bribes and the forgery (about Ch.10-19): Rupert bullies and bribes department heads, and has forged Lydia's signature; ends with a win when 11 of 12 department heads vote for Charlotte on day 90. Relationship: together and disclosed to Edgar; "I love you".
+  3. The court case (about Ch.20-28): Thornton sues and names Alice; ends when the judge throws the case out. Relationship: Benedict tries to protect her by sidelining her, she refuses, he apologises and puts her beside him.
 - The proof or moment that wins at the end: Alice tracks down the notary's clerk who saw Rupert's forgery, and in court she hands Benedict the sworn statement at the decisive moment.
+
+## Subplots (at most two)
+- Alice's own future: Alice's; will she claim something for herself after years of putting Poppy and senior men first? Feeds the romance (her flaw) and the main plot (Edgar's job offer rides on the result); engine: Edgar's offer of a senior role; resolves at the end when she accepts it and signs up to finish qualifying.
+- Lydia's turn: Lydia's; will she break free of Rupert? Feeds the main plot (her confession exposes the forgery); engine: her debt and the forged signature; resolves when she confesses and stands up to Rupert.
 
 ## Ending
 The department heads back Charlotte, the judge throws out Thornton's challenge, and Hartwell's unveils its Christmas windows with Poppy's tarts in the food hall. Alice takes a senior role at the firm, signs up to finish her qualification, and moves into Chelsea, where Benedict has already cleared half the study shelves.
