@@ -11,6 +11,8 @@ relationship_delta: "Wary professional friction ignites into sharp mutual apprai
 active_decision: "Alice corrects Benedict's Hartwell lease timeline directly instead of deferring."
 motive_setup: "Established in Ch.1 (six years as Edgar's right hand; supporting Poppy)."
 new_information_introduced: "Hartwell's is Marlowe & Bell's founding anchor client; Beatrice's 90-day operational trust clock has opened."
+plants: [lease_review_deadline, poppy_pastry]
+closeness: 0
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -64,6 +66,10 @@ relationship_delta: "Benedict's guarded detachment cracks into fascinated respec
 active_decision: "Benedict shuts down Rupert's insult toward Alice in front of the Hartwell heirs."
 motive_setup: "Established in Ch.1 (Benedict sees Alice's command) and Ch.2 (Wound 3A: past engagement)."
 new_information_introduced: "Rupert and Lydia want to break the trust and sell; Benedict's ex-fiancee's circle still treats him like a merger."
+plants: [exfiancee_invitation, archive_1984_inventory]
+once: [rupert_insult_shut_down]
+closeness: 1
+rapport: {lydia: 0}
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -117,6 +123,7 @@ relationship_delta: "Quiet possessive caretaking begins beneath sharp banter."
 active_decision: "Alice undercuts Miles Thornton's suave pitch on the Piccadilly steps."
 motive_setup: "Ch.1 (Alice's institutional loyalty) and Ch.2 (Benedict's protective shift)."
 new_information_introduced: "Rupert has been secretly touring Miles Thornton's team through Hartwell's after hours."
+closeness: 2
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -170,6 +177,8 @@ relationship_delta: "Restrained attraction deepens during a candid balcony breat
 active_decision: "Benedict intercepts Lydia's trap on the gala floor with crisp formal posture and opens up to Alice on the balcony."
 motive_setup: "Ch.2 (Benedict's disdain for Belgravia performance) and Ch.3 (Thornton's entry)."
 new_information_introduced: "Lydia is fishing for Edgar's private notes; Thornton's backers are actively courting wavering Hartwell buyers."
+closeness: 2
+firsts: [first_confidence]
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -223,6 +232,8 @@ relationship_delta: "Their worlds cross organically at Borough Market, deepening
 active_decision: "Alice calls the firm for an urgent courier while covering Poppy's stall and unlocks Beatrice's supplier charter."
 motive_setup: "Ch.1 (Poppy's stall) and Ch.4 (growing candor)."
 new_information_introduced: "Beatrice kept her original supplier charter in the sub-basement archive; Benedict gives Poppy his office card."
+plants: [supplier_charter]
+closeness: 2
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -276,6 +287,7 @@ relationship_delta: "Territorial protectiveness sharpens alongside quiet physica
 active_decision: "Benedict dismantles a patronizing associate in front of Alice and lends her his cashmere scarf in the freezing cab."
 motive_setup: "Ch.3 (quiet caretaking) and Ch.5 (Borough Market warmth)."
 new_information_introduced: "Rupert is offering secret retention bonuses to flip two senior Hartwell buyers; Edgar warns Benedict to treat Alice as an equal."
+closeness: 2
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -329,6 +341,9 @@ relationship_delta: "Restraint nearly snaps during an overnight storm in Oxfords
 active_decision: "Alice brings Benedict tea in the corridor and stands her ground inches from his mouth."
 motive_setup: "Ch.4 (balcony candor) and Ch.6 (scarf caretaking)."
 new_information_introduced: "Beatrice left a codicil draft in the morning room clarifying her intent, while her sealed annex strongbox awaits probate keys."
+plants: [annex_strongbox, codicil_draft]
+closeness: 3
+firsts: [shared_space]
 repeats_prior_argument_from: null
 tags:
   - near_miss
@@ -386,6 +401,9 @@ relationship_delta: "Benedict shares his core wound and Alice disarms him comple
 active_decision: "Benedict invites Alice openly as his plus-one to the Belgravia Charity Dinner and refuses his old circle's Thornton side deal."
 motive_setup: "Ch.2 (Wound 3A) and Ch.7 (Oxfordshire near-miss)."
 new_information_introduced: "Benedict explains why he walked away from his past engagement; Thornton is recruiting Benedict's own social circle."
+pays_off: [exfiancee_invitation]
+once: [wound_3a_told]
+closeness: 3
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -439,6 +457,9 @@ relationship_delta: "Respectful threshold caretaking confirms neither is pretend
 active_decision: "Alice takes Lydia's tearoom hint straight to Benedict and lets herself accept his care."
 motive_setup: "Ch.4 (Lydia's nervousness) and Ch.5 (Benedict gave Poppy his office card)."
 new_information_introduced: "Lydia is drowning in personal debt and hints Rupert is hiding a side-agreement with Thornton."
+plants: [lydia_side_agreement]
+closeness: 3
+rapport: {lydia: 1}
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -492,6 +513,9 @@ relationship_delta: "A second electric near-miss is shattered by Rupert's emerge
 active_decision: "Benedict pulls Alice flush against him in the stationery gallery, then pivots instantly into crisis defense."
 motive_setup: "Ch.7 (Near-Miss #1) and Ch.9 (recovery and emotional certainty)."
 new_information_introduced: "Rupert and Thornton serve an emergency petition challenging a deputy-signed supplier certificate submitted before the 5:00 p.m. Day 30 cutoff."
+pays_off: [lease_review_deadline]
+once: [first_ambush_petition]
+closeness: 3
 repeats_prior_argument_from: null
 tags:
   - near_miss
@@ -553,6 +577,8 @@ relationship_delta: "Shared loss strips away pride and proves Benedict's steady 
 active_decision: "Alice uncovers the consignment-credit terms in Beatrice's supplier charter to counter the budget freeze."
 motive_setup: "Ch.5 (Desmond's sub-basement archive) and Ch.10 (Ambush #1)."
 new_information_introduced: "The referee freezes Charlotte's buying budget for fourteen days; Beatrice's supplier charter permits consignment credit."
+pays_off: [supplier_charter, archive_1984_inventory]
+closeness: 3
 repeats_prior_argument_from: null
 tags:
   - ambush
@@ -592,7 +618,7 @@ scene_list:
   - where: "marlowe_and_bell_office"
     wants: "Find a lawful bypass around the fourteen-day cash-buying freeze."
     words: 800
-    turn: "Benedict takes the loss cleanly without blaming anyone, and Alice spots the consignment-credit terms in Beatrice's supplier charter."
+    turn: "Benedict takes the loss cleanly without blaming anyone, and Alice spots the consignment-credit terms in Beatrice's supplier charter, then confirms the makers' terms against the 1984 tea-inventory volumes Desmond keeps in the sub-basement archive."
     exchange:
       - "Benedict: 'I should have caught the deputy signature before four-fifty-five. That's on me.'"
       - "Alice: 'Stop beating yourself up and look at page twelve of Beatrice's supplier charter.'"
@@ -612,6 +638,7 @@ relationship_delta: "Working in total sync pulls romantic tension razor-taut bef
 active_decision: "Benedict backs Alice's consignment-credit play and respects her line until the freeze is lifted."
 motive_setup: "Ch.11 (Alice's consignment-credit discovery) and Ch.10 (Near-Miss #2)."
 new_information_introduced: "Three flagship heritage British suppliers sign consignment agreements purely on Alice's rapport."
+closeness: 3
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -665,6 +692,8 @@ relationship_delta: "Benedict's devastating public defense shatters the last wal
 active_decision: "Alice catches Benedict's hand in the lift after he dismantles Rupert in front of the trustees."
 motive_setup: "Ch.2 (Rupert's initial insult) and Ch.12 (holding the line until the freeze lifts)."
 new_information_introduced: "Charlotte's consignment plan passes unanimously, lifting the buying freeze; Rupert publicly accuses Alice and Benedict of sleeping together."
+once: [public_defense_rupert]
+closeness: 3
 repeats_prior_argument_from: null
 tags:
   - public_defense
@@ -730,6 +759,9 @@ relationship_delta: "Restraint breaks into earned intimacy; they become a couple
 active_decision: "Benedict lets go of his armor in Chelsea and claims Alice completely."
 motive_setup: "Ch.8 (Wound 3A confession) and Ch.13 (Public Defense and lift hand-hold)."
 new_information_introduced: "Lydia sends Alice an urgent late-night text asking to meet tomorrow without Rupert knowing."
+once: [first_night]
+closeness: 4
+firsts: [first_kiss, first_night]
 repeats_prior_argument_from: null
 tags:
   - breakthrough
@@ -796,6 +828,10 @@ relationship_delta: "Clean adult boundaries lock in their workplace integrity; L
 active_decision: "Alice insists on immediate formal disclosure and reporting-line transfer, then refers Lydia to outside counsel."
 motive_setup: "Ch.14 (breakthrough and Lydia's text) and Ch.9 (Lydia's debt hint)."
 new_information_introduced: "Edgar signs their dated Day 40 disclosure and transfers Alice's reporting line immediately; Lydia confesses Rupert coerced and forged her Thornton proxy."
+plants: [lydia_forged_proxy, day40_disclosure]
+pays_off: [lydia_side_agreement]
+closeness: 4
+rapport: {lydia: 2}
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -857,6 +893,8 @@ relationship_delta: "Benedict integrates warmly into Alice's Southwark life whil
 active_decision: "Benedict connects Lydia to independent counsel and dives into Friday night pastry prep with Poppy and Alice."
 motive_setup: "Ch.5 (Poppy's stall) and Ch.15 (Lydia's forgery confession)."
 new_information_introduced: "Thornton warns Benedict outside the RCJ that he will dig into Marlowe & Bell's conduct; Rupert learns Lydia retained outside counsel."
+plants: [thornton_will_dig]
+closeness: 4
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -918,6 +956,9 @@ relationship_delta: "Domestic ease and shared vulnerability cement deep emotiona
 active_decision: "Alice tells Benedict the truth about pausing her solicitor qualification for Poppy."
 motive_setup: "Ch.1 (Alice's sacrifice for Poppy) and Ch.14 (Chelsea first time)."
 new_information_introduced: "Benedict learns the full story of Alice's parents' death and why she paused her qualification."
+plants: [solicitor_paused]
+once: [parents_story_told]
+closeness: 4
 repeats_prior_argument_from: null
 tags:
   - intimate_scene
@@ -983,6 +1024,7 @@ relationship_delta: "Desmond's gruff blessing and Alice's canteen command deepen
 active_decision: "Benedict meets Desmond's warning with dead-serious sincerity and backs Alice's witness log."
 motive_setup: "Ch.1 (Desmond's loyalty to Alice) and Ch.11 (consignment stock lifeline)."
 new_information_introduced: "Hartwell's beats Day 60 sales projections; Rupert is caught trying to bully junior department heads in the staff canteen."
+closeness: 4
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1044,6 +1086,8 @@ relationship_delta: "Alice claims her professional integrity; Benedict invites h
 active_decision: "Alice defers Edgar's promotion offer until Day 89 closes so it stands purely on the Hartwell win."
 motive_setup: "Ch.15 (reporting-line transfer) and Ch.18 (Day 60 success)."
 new_information_introduced: "Edgar offers Alice the newly created Head of Private-Client Operations role."
+plants: [head_ops_offer]
+closeness: 4
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1105,6 +1149,7 @@ relationship_delta: "Benedict's parents welcome Alice warmly while Benedict shut
 active_decision: "Benedict shuts down Uncle Malcolm's marriage-circle lecture at his parents' Belgravia dinner and returns to Alice's side."
 motive_setup: "Ch.1 (Hartwell's as founding client) and Ch.8 (Wound 3A)."
 new_information_introduced: "Lawrence and Penelope Marlowe warmly back Benedict and Alice; Alice grasps the third-generation burden framed in his study."
+closeness: 4
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1166,13 +1211,17 @@ relationship_delta: "Triumphant teamwork in Oxfordshire sets up an unguarded eve
 active_decision: "Alice unlocks Beatrice's strongbox inventory and stays overnight with Benedict to seal the record."
 motive_setup: "Ch.7 (locked annex strongbox awaiting probate keys) and Ch.15 (Lydia's proxy retraction)."
 new_information_introduced: "Beatrice's original signed 1998 trust addendum is recovered from the strongbox; Lydia stands up to Rupert by phone."
+pays_off: [annex_strongbox, codicil_draft]
+once: [strongbox_opened]
+closeness: 4
+rapport: {lydia: 3}
 repeats_prior_argument_from: null
 tags: []
 scene_list:
   - where: "hartwell_oxfordshire_estate"
     wants: "Open Beatrice's sealed annex strongbox with Charlotte, Lydia, and the newly released probate keys."
     words: 750
-    turn: "The heavy iron strongbox yields Beatrice's original signed 1998 trust addendum confirming Charlotte's operational path."
+    turn: "The heavy iron strongbox yields Beatrice's original signed 1998 trust addendum confirming Charlotte's operational path; it matches the codicil draft from the Ch.7 morning room word for word, so the draft is proven to be Beatrice's own intent."
     why: "Charlotte says the probate court has released Beatrice's keys, and the trust cannot be proven safe until the annex strongbox is opened."
     reader_gets: "A strongbox is Beatrice's locked iron box in the Oxfordshire annex, and probate just released its keys."
     exchange:
@@ -1227,6 +1276,9 @@ relationship_delta: "Both leads declare their love openly before Thornton's lega
 active_decision: "Benedict tells Alice he is in love with her without hedging."
 motive_setup: "Ch.20 (choosing Alice over Malcolm) and Ch.21 (firelit annex calm)."
 new_information_introduced: "Thornton's solicitors serve a sweeping High Court discovery subpoena."
+once: [love_confession]
+closeness: 5
+firsts: [first_i_love_you]
 repeats_prior_argument_from: null
 tags:
   - intimate_scene
@@ -1292,6 +1344,7 @@ relationship_delta: "Razor-sharp teamwork under discovery pressure; Charlotte di
 active_decision: "Alice locks down every operational metric with Desmond and drills Charlotte's testimony."
 motive_setup: "Ch.22 (High Court discovery subpoena) and Ch.5 (Poppy's Borough Market baking)."
 new_information_introduced: "Charlotte tastes Poppy's signature lemon tarts at reception and is struck by their quality."
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1353,6 +1406,7 @@ relationship_delta: "Benedict chooses radical honesty over solitary armor, telli
 active_decision: "Benedict rejects Thornton's settlement bribe and lays Thornton's surveillance threat straight on the table with Alice."
 motive_setup: "Ch.16 (Thornton's veiled threat) and Ch.22 (love confession)."
 new_information_introduced: "Thornton has hired an investigator watching Benedict's Chelsea townhouse and Alice's coffee meeting with Lydia."
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1414,6 +1468,7 @@ relationship_delta: "Unshakable loyalty from Charlotte and Desmond fortifies the
 active_decision: "Alice secures Charlotte's explicit client waiver and logs Rupert's failed bribe of Desmond."
 motive_setup: "Ch.15 (Day 40 disclosure) and Ch.24 (Thornton's surveillance threat)."
 new_information_introduced: "Charlotte signs an informed client waiver; Rupert fails to bribe Desmond Rowe and calls a surprise 8:00 a.m. department-head caucus."
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1475,6 +1530,7 @@ relationship_delta: "Victory on the operational vote brings electric relief."
 active_decision: "Benedict lodges the final certification packet before the 14-day statutory challenge window opens."
 motive_setup: "Ch.25 (Rupert's 8:00 a.m. caucus warning and Desmond's loyalty)."
 new_information_introduced: "11 of 12 department heads endorse Charlotte; the final certification packet is lodged at 6:30 p.m."
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1536,6 +1592,9 @@ relationship_delta: "Playful, confident intimacy reclaims the office where they 
 active_decision: "Alice decides to accept the Head of Private-Client Operations role and sit her solicitor exams."
 motive_setup: "Ch.1 (first briefing in Benedict's office) and Ch.19 (deferring Edgar's offer until Day 89)."
 new_information_introduced: "Alice commits to taking the senior operations role and finishing her solicitor qualification on her own terms."
+pays_off: [solicitor_paused]
+once: [role_decision_made]
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - intimate_scene
@@ -1601,6 +1660,8 @@ relationship_delta: "External siege triggers Benedict's old protective instinct 
 active_decision: "Benedict considers pulling Alice off the public docket before the emergency hearing."
 motive_setup: "Ch.24 (Thornton's surveillance threat) and Ch.20 (Benedict's solitary armor)."
 new_information_introduced: "Thornton's solicitors serve an emergency High Court injunction naming Alice directly for undisclosed conflict and undue influence over Lydia."
+pays_off: [thornton_will_dig]
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1662,6 +1723,7 @@ relationship_delta: "Thornton's courtroom smear collides with Benedict's unilate
 active_decision: "Alice refuses to be pulled off the Hartwell file like a liability."
 motive_setup: "Ch.1 (six years invisible behind senior men) and Ch.28 (Benedict's protective instinct)."
 new_information_introduced: "The chambers judge sets a freeze pending a full High Court ruling on the conflict/undue-influence allegation."
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - ambush
@@ -1728,6 +1790,8 @@ relationship_delta: "An honest adult clash breaks Benedict's solitary armor for 
 active_decision: "Benedict apologizes cleanly without ego and puts Alice right beside him at the solicitors' table."
 motive_setup: "Ch.6 (Edgar's warning to treat her as an equal) and Ch.29 (Alice refusing to be sidelined)."
 new_information_introduced: "Together with Edgar and Lydia's solicitor, they assemble the full counter-file and spot the missing piece: Rupert's retired notary."
+plants: [retired_notary_lead]
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - ambush
@@ -1797,6 +1861,9 @@ relationship_delta: "Complete alignment and fierce devotion heading into High Co
 active_decision: "Alice uses her six-year archive memory to locate the notary clerk and secure a sworn statement against Rupert."
 motive_setup: "Ch.1 (Alice's six-year institutional memory) and Ch.30 (billing-book lead)."
 new_information_introduced: "The notary clerk signs a sworn statement confirming Rupert pre-attached Lydia's signature page to a blank Thornton proxy."
+pays_off: [retired_notary_lead]
+once: [notary_statement_signed]
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1858,6 +1925,8 @@ relationship_delta: "Calm, unbreakable solidarity on the eve of the High Court h
 active_decision: "Benedict rejects Thornton's last-minute back-channel buyout offer in thirty seconds flat."
 motive_setup: "Ch.23 (Charlotte tasting Poppy's lemon tarts) and Ch.31 (sworn notary proof)."
 new_information_introduced: "Charlotte emails Poppy to book a commercial tasting at Hartwell's food hall next month."
+pays_off: [poppy_pastry]
+closeness: 5
 repeats_prior_argument_from: null
 tags: []
 scene_list:
@@ -1919,6 +1988,9 @@ relationship_delta: "Standing publicly as equals in High Court dismantles Thornt
 active_decision: "Alice sits unflinching at the solicitors' table beside Benedict and hands him the notarized forgery proof at the decisive moment."
 motive_setup: "Ch.15 (Day 40 disclosure), Ch.25 (client waiver), and Ch.31 (sworn notary proof)."
 new_information_introduced: "The High Court receives the complete compliance file and the sworn proof of Rupert's forged proxy."
+pays_off: [lydia_forged_proxy, day40_disclosure]
+once: [court_proof_handed]
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - climax
@@ -1981,6 +2053,8 @@ relationship_delta: "Total victory seals Benedict's permanent commitment to Alic
 active_decision: "Benedict tells Alice in a quiet Temple courtyard that he wants her permanently."
 motive_setup: "Ch.33 (notarized boomerang proof), Ch.20 (parents' warmth), and Ch.22 (love confession)."
 new_information_introduced: "The judge dismisses Thornton's injunction with indemnity costs, rebukes Rupert in open court, and certifies Charlotte's review immediately."
+once: [judgment_given]
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - climax
@@ -2043,6 +2117,9 @@ relationship_delta: "Both professional autonomy and domestic partnership settle 
 active_decision: "Alice accepts the Head of Private-Client Operations role, enrolls for her solicitor exams, and moves into Chelsea."
 motive_setup: "Ch.19 (deferred offer), Ch.27 (solicitor exam decision), and Ch.34 (Chelsea invitation)."
 new_information_introduced: "Hartwell's unveils its winter windows under Charlotte; Alice settles into Chelsea with half the study shelves cleared for her."
+pays_off: [head_ops_offer]
+once: [role_accepted]
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - resolution
@@ -2105,6 +2182,8 @@ relationship_delta: "Benedict proposes privately and Alice says yes with her sig
 active_decision: null
 motive_setup: "Ch.23 & Ch.32 (Poppy's commercial tasting) and Ch.35 (Chelsea life together)."
 new_information_introduced: "Poppy's expanding bakery opens a Borough Market pastry counter inside Hartwell's food hall; Benedict and Alice get engaged."
+once: [proposal]
+closeness: 5
 repeats_prior_argument_from: null
 tags:
   - epilogue

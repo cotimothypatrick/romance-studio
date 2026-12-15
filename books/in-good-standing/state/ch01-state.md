@@ -27,3 +27,18 @@
 
 ## Intimacy beats used
 - Ch.1: no romantic contact. Alice holds a door for Benedict; Desmond hugs Alice. Alice has noticed Benedict's cuffs repeatedly.
+## Ledger
+```yaml
+ledger:
+  leads:
+    Alice: {where: "upstairs on the bus down Borough High Street, heading home to Southwark"}
+    Benedict: {where: "off page after the Hartwell's walkthrough"}
+  objects: []
+  spent: []
+  threads:
+    - {id: lease_review_deadline, opened: 1, status: open}
+    - {id: friday_verdict, opened: 1, status: open}
+    - {id: lease_history_walkthrough, opened: 1, status: open}
+    - {id: poppy_pastry, opened: 1, status: open}
+  retired: []
+```
