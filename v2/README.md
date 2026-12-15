@@ -16,7 +16,7 @@ T steps in three times: approve the story file, have her read the pilot chapters
 | `6-read-through/` | Every 5 chapters an editor reads them straight through; the script applies exact fixes, Sonnet does the rest | Opus finds, Sonnet fixes | none |
 | `7-reader-page/` | The book as one phone page, copied to Google Drive | script | **She reads the book** |
 
-`1-premise/salvaged-premises/` holds the rebuilt premises of Watchmaker's Wager, First Mover and In Good Standing. To reboot one, use it as the book's `story.md` (it is already in story-file shape) and approve it.
+`1-premise/salvaged-premises/` holds the rebuilt Watchmaker's Wager, First Mover and In Good Standing, two files each: `<book>-premise.md` (in the Gemini premise format, to start a reboot from step 2) and `<book>-story.md` (the longer turn-by-turn plot, already in story-file shape: use it as the book's `story.md` to skip step 2).
 
 Each book lives in `v2/books/<book>/`: `book.yaml` (settings), `premise.md`, `story.md`, `bible.md`, `voices.md`, `ladder.md`, `outline.md` (+ draft and audit), `world-state.md` (places, objects, people's state, who knows what, open threads; rebuilt after every chapter), `chapters/`, `reads/`, `reader.html`.
 
