@@ -12,7 +12,7 @@ Gemini writes the premise only: no outline, no chapters. Claude builds everythin
 
 You are helping me develop the PREMISE of a slow-burn romance novel for one specific reader: my wife. Do not write an outline or chapters. Another tool will build the plot from your premise, so your job is a premise that is clear, believable and has no holes.
 
-FIRST: pitch me 5 clearly different premises. For each give: a one-line hook; the heroine and hero (age, job, temperament, wound); the setup; what keeps them apart; the main conflict and the 3 conflicts that solve it (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
+FIRST: pitch me 5 clearly different premises. For each give: a one-line hook; the heroine and hero (age, job, temperament); the setup; what keeps them apart; the main conflict and the 3 conflicts that solve it (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
 
 WHILE WE DEVELOP IT, hold the premise to these rules. Everything else is yours to decide.
 
@@ -43,14 +43,12 @@ WHILE WE DEVELOP IT, hold the premise to these rules. Everything else is yours t
 5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
 6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
 
-AVOID (used in her earlier books):
-- First names: Afonso, Agnes, Alistair, Anselm, Arthur, Bart, Bastien, Bernadette, Brenda, Brett, Camille, Catherine, Charles, Chloe, Claire, Clive, Constance, Cornelia, Daniel, David, Derek, Diana, Doris, Eddie, Édouard, Edward, Eléonore, Evelyn, Frank, Gordon, Grace, Graham, Grant, Gus, Hannah, Helena, Henri, Henry, Hollis, Howard, Hugh, Isabel, James, Jenna, Julian, Kate, Laura, Lena, Lenny, Linda, Lukas, Malik, Margaret, Marisol, Martin, Mireille, Nadia, Nora, Olivier, Omar, Owen, Paul, Paulo, Peter, Philip, Philippe, Rachel, Rafael, Ray, Reed, Richard, Rosa, Sabine, Sal, Sam, Sarah, Scott, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Viktor, Vivienne, Walter, Warren
-- Surnames: Abernathy, Ames, Ashworth, Avelar, Bennett, Brandt, Brennan, Brooks, Chen, Cho, Cole, Crane, Dawson, Delacroix, Donovan, Doyle, Fairley, Ferrand, Finch, Gerber, Hale, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Imboden, Keller, Kessler, Kim, Laurent, Lawson, Lindholm, Lowe, Lyle, Marchand, Marsh, Mendez, Mercer, Miller, Park, Patel, Pell, Penn, Prescott, Ramirez, Reed, Rochat, Ross, Shaw, Sinclair, Sterling, Vance, von Berg, Webb, Whitmore
-- Companies and venues: Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Atlantic Yard Pictures, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Gowanus Ridge LLC, Hargrove Capital, Kensington Global, Kestrel, Lakefront Medical Center, Laurent Group, Lémanique Assurances, Lennox Club, Madison Room, Maison Delacroix, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, Meridian Studios, Mirage, New York Chronicle, Prescott Capital, Prescott Holdings, Queens General, Sinclair Hotels, Sinclair House, TechWire, Vance Capital
-- Plot shapes:
-- No inheritance-coup dynasty built on this exact combination: a dead father, an iron-fisted matriarch grandmother, and a scheming older brother or uncle. (Any one of these alone is fine.)
-- Vary the heroine's core fear away from "autonomy under threat from a powerful man" and "refusing to shrink".
-- No wise, observant blue-collar doorman or lobby security guard who quietly clocks the romance before the leads do.
+AVOID (already used in her earlier books, Unnoticed and After Hours):
+- First names: Afonso, Agnes, Alistair, Arthur, Bart, Bernadette, Brenda, Brett, Catherine, Charles, Chloe, Clive, Constance, Cornelia, Daniel, David, Doris, Eddie, Edward, Evelyn, Grace, Graham, Grant, Gus, Helena, Henry, Hollis, Howard, Hugh, Isabel, Julian, Kate, Laura, Lenny, Linda, Malik, Margaret, Marisol, Martin, Nadia, Nora, Owen, Paulo, Peter, Philip, Rachel, Rafael, Ray, Richard, Rosa, Sal, Sam, Sarah, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Vivienne, Walter
+- Surnames: Abernathy, Ashworth, Avelar, Bennett, Brooks, Chen, Cho, Cole, Crane, Doyle, Fairley, Finch, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Keller, Kim, Lawson, Lindholm, Lowe, Lyle, Marsh, Mendez, Mercer, Park, Patel, Pell, Penn, Ramirez, Shaw, Sinclair, Sterling, Vance, Webb, Whitmore
+- Companies and venues: Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Hargrove Capital, Kensington Global, Lakefront Medical Center, Lennox Club, Madison Room, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, New York Chronicle, Queens General, Sinclair Hotels, Sinclair House, Vance Capital
+- Plot shapes from Unnoticed: a hero who secretly fixes the heroine's life, debts or family problems behind her back; a hero who hides a file from her; a scheming brother or uncle; an inheritance-coup dynasty of dead father, iron-fisted matriarch grandmother and scheming relative; an indebted family shop (such as a dry cleaner) the heroine carries; handwritten cards as the grand gesture; ending at a wedding.
+- Plot shapes from After Hours: a heroine who refuses to share the weight while the hero's protectiveness overrides her; a financial-hold confrontation; smug institutional gatekeepers as the villains; the hero declining a job for her; ending on a city rooftop; a heroine whose core fear is "refusing to shrink"; a wise, observant doorman who clocks the romance before the leads do.
 
 OPTIONAL (edit before pasting, or leave as is):
 HEAT: 2.5 (the default; change it only if you want a different level)
@@ -132,7 +130,7 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 
 # <Title> — Premise
 
-<2 to 4 short paragraphs, plain words: the world, who the leads are, what brings them together, what's at stake, what each risks.>
+<A few short paragraphs, plain words: the world, who the leads are, what brings them together, what's at stake, what each risks.>
 
 **Tropes:** <list>
 **Heroine type:** <one line>
@@ -140,21 +138,16 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 **Setting:** <city/places, season or months>
 
 ## Heroine: <full name> (<age>), narrates odd chapters
-- Job and what she's brilliant at:
-- Temperament and humour:
-- Family and life outside work:
-- Wound:
-- Flaw the story tests:
-- What she wants:
+<Who she is: job and what she's good at, temperament and humour, family and life outside work, what she carries, what she wants. As much or as little as she needs.>
 
 ## Hero: <full name> (<age>), narrates even chapters and the epilogue
-(same six lines)
+<The same, for him.>
 
 ## Why they want each other
-<2 sentences>
+<In plain words>
 
 ## Supporting cast
-- <name>: <one line> (5 to 9 people)
+- <name>: <one line> (as many as the story needs)
 
 ## The main conflict
 - What's at stake for the whole book (one sentence):
@@ -175,6 +168,6 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 - <name>: whose it is; the question it asks; how it resolves
 
 ## Ending
-<2 sentences>
+<In plain words>
 
 ---
