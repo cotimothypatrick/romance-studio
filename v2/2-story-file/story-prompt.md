@@ -15,7 +15,7 @@ Use exactly these sections:
    If solving a conflict doesn't raise the stakes, rework it until it does.
 7. **Subplots**: the ones the premise gives, or the ones the story needs. A card for each: whose it is, the question it asks, how it changes the main plot or the romance, what drives it, the chapter range where it runs, and where it resolves. A subplot that feeds neither the main plot nor the romance does not get a card.
 8. **Main plot**: numbered turns, as many as the story needs, grouped into parts however the story falls. Build it conflict by conflict from section 6: for each conflict, the turn where it starts, the turn where the leads solve it, and the turn where the raised stakes land. Tag each of those turns with its conflict (C1, C2, C3). **The romance is the main plot**: most turns are relationship turns, and the outside conflict and subplots appear where they push the leads together or test them. Each turn is one or two sentences and must follow from an earlier turn: "because X, Y happens". The romance needs visible steps, with a real near-miss before a breakthrough that an earlier scene earns.
-9. **Ending** (in plain words, plus the epilogue in one line).
+9. **Ending** (in plain words, plus the epilogue in one line). Then, on its own line, the length the plot needs within the range in the book settings: `**Chapters:** N`.
 10. **Fixed facts**: bullets later stages must never contradict (who did what, where people live, who knows what, what the stake is).
 
 Rules:

@@ -3,7 +3,7 @@ title: "TITLE"
 heroine: HEROINE        # narrates odd chapters
 hero: HERO              # narrates even chapters and the epilogue
 heat: "2.5"             # see v2/tools/reader-profile.md; always fade before explicit anatomy
-chapters: 28            # outline length (plus a short epilogue)
+chapters: "24-28"       # range; the story file picks the count (plus a short epilogue)
 words: 3000             # per chapter
 
 plan_model: opus        # story file, bible, voices, ladder, outline, audit, fix
