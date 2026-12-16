@@ -7,7 +7,7 @@ Rules:
 - Every chapter must follow from an earlier one. Every decision a character makes points to the earlier scene that gives them the reason.
 - Every story-file turn appears, in order. You may add scenes that earn the ladder rungs, but no new subplots, villains or mechanisms.
 - The romance is the main plot: the relationship moves in every chapter, even if only a step. The outside conflict moves only where it pushes the leads together or tests them.
-- Each of the 3 conflicts ends with a visible solve, in the chapter the story file names.
+- Each of the 3 conflicts ends with a visible solve, in the chapter the story file names, that raises the stakes and/or brings the leads closer to one another, as the story file says.
 - Subplots appear only inside their chapter range, move forward each time they appear, and resolve before or at the climax. No subplot starts after the two-thirds mark.
 - No two chapters do the same job (the same argument, the same realisation, the same kind of rescue). Antagonist ambushes at most twice.
 - Keep money, legal and technical matters as results someone can see in the room.
