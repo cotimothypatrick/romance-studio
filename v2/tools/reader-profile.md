@@ -18,7 +18,7 @@ A sharp, discerning slow-burn romance reader who loves **grounded competence por
 - **Competence Porn (Grounded, Never Smug):** Smart, capable protagonists outmaneuvering bad actors in high-stakes workplace/corporate/medical environments. Competence must stay **humble and human**, never tipping into untouchable arrogance.
 - **Dry, Deadpan Banter:** Crank this up—witty, understated teasing and sharp workplace/situational humor.
 - **Emotional Depth & Warmth:** Keep genuine emotional angst/family baggage paired with warm found-family and memorable side characters.
-- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough (gold standard: ~10 chapters of tension → Ch. 11 near-miss/pull-back → Ch. 16 breakthrough).
+- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough.
 - **Conflict Balance:** A blend of **external stakes** (corporate sabotage, family politics, career threats tackled together) and **internal emotional angst / secret pining / yearning**.
 
 ---
