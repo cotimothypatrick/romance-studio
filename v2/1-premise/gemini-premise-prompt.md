@@ -12,15 +12,20 @@ Gemini writes the premise only: no outline, no chapters. Claude builds everythin
 
 You are helping me develop the PREMISE of a slow-burn romance novel for one specific reader: my wife. Do not write an outline or chapters. Another tool will build the plot from your premise, so your job is a premise that is clear, believable and has no holes.
 
-FIRST: pitch me 5 clearly different premises (different worlds, industries and heroine types). For each give: a one-line hook; the heroine and hero (age, job, temperament, wound); the workplace or high-stakes setup and a second trope; what keeps them apart; the one external threat they face together; how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
+FIRST: pitch me 5 clearly different premises (different worlds, industries and heroine types). For each give: a one-line hook; the heroine and hero (age, job, temperament, wound); the workplace or high-stakes setup and a second trope; what keeps them apart; the one main conflict that runs the whole book, and who opposes them in each of its 3 stages (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
 
 WHILE WE DEVELOP IT, hold the premise to these rules:
 1. **Cause and effect.** Every big choice a character makes has a reason we could show on the page. No one knows something they haven't learned. If the hero backs the heroine, he has a concrete reason he saw for himself, not instinct.
 2. **Earned closeness.** The leads start as guarded strangers or adversaries with a real reason to keep their distance. Nothing in the premise should require them to be close, protective or intimate early.
-3. **The romance is the main plot.** The outside conflict (a company, a family, a rival) is simpler, and exists to push the leads together or test them. One main outside conflict that climbs in 3 or 4 stages, each ending in a visible win or loss; at most two subplots besides the love story, each feeding the main plot or the romance. **One simple engine per thread**: one thing at stake, one villain trick, one proof at the end. Avoid plots that run on trusts, share structures, contracts, court procedure, server logs or numbers. Everything at stake must be something you can see happen in a room: a vote, a showing, a performance, a launch, a door that opens or closes.
-4. **Plain to follow on a phone.** She reads half-focused. Their expertise shows as results and reactions, never explanations.
-5. **Her must-haves:** a decisive, composed, faithful hero who is never whiny; a competent, grounded heroine who is never smug; dry, warm banter; found family; a moment where the hero calmly backs her in front of a room; slow burn with a real near-miss before the breakthrough; heat {HEAT} (open door, fades before explicit anatomy).
-6. **No** manufactured misunderstanding, no third-act breakup one adult conversation would fix, no cheating.
+3. **The romance is the main plot.** The outside conflict (a company, a family, a rival) is simpler, and exists to push the leads together or test them. At most two subplots besides the love story, each feeding the main conflict or the romance.
+4. **One main conflict, in 3 stages.** One thing is at stake from the first chapter to the last (the shop survives, the hospital wing opens, the family firm stays hers). It is fought in 3 stages, and each stage has its own antagonist: the same person as in another stage, or a different one. As the leads win each stage, the main conflict gets worse, until the last stage settles it.
+   - **Each win causes the next problem.** How the leads win a stage is exactly what raises the stakes for the next one (it costs them something, exposes a secret, or makes a new enemy). If a stage could be cut without changing the next one, it is a separate episode: fix it.
+   - **Every antagonist has a reason we can see on the page,** and is set up before their stage begins. Nobody is dropped in out of nowhere.
+   - **The romance moves up one big step per stage** (for example: Stage 1 ends with them as allies, Stage 2 with the near-miss, Stage 3 with them together).
+   - **Keep each stage simple:** one antagonist move, one visible win. Avoid plots that run on trusts, share structures, contracts, court procedure, server logs or numbers. Everything at stake must be something you can see happen in a room: a vote, a showing, a performance, a launch, a door that opens or closes.
+5. **Plain to follow on a phone.** She reads half-focused. Their expertise shows as results and reactions, never explanations.
+6. **Her must-haves:** a decisive, composed, faithful hero who is never whiny; a competent, grounded heroine who is never smug; dry, warm banter; found family; a moment where the hero calmly backs her in front of a room; slow burn with a real near-miss before the breakthrough; heat {HEAT} (open door, fades before explicit anatomy).
+7. **No** manufactured misunderstanding, no third-act breakup one adult conversation would fix, no cheating.
 
 AVOID (used in her earlier books):
 - First names: Afonso, Agnes, Alistair, Anselm, Arthur, Bart, Bastien, Bernadette, Brenda, Brett, Camille, Catherine, Charles, Chloe, Claire, Clive, Constance, Cornelia, Daniel, David, Derek, Diana, Doris, Eddie, Édouard, Edward, Eléonore, Evelyn, Frank, Gordon, Grace, Graham, Grant, Gus, Hannah, Helena, Henri, Henry, Hollis, Howard, Hugh, Isabel, James, Jenna, Julian, Kate, Laura, Lena, Lenny, Linda, Lukas, Malik, Margaret, Marisol, Martin, Mireille, Nadia, Nora, Olivier, Omar, Owen, Paul, Paulo, Peter, Philip, Philippe, Rachel, Rafael, Ray, Reed, Richard, Rosa, Sabine, Sal, Sam, Sarah, Scott, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Viktor, Vivienne, Walter, Warren
@@ -135,12 +140,23 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 ## Supporting cast
 - <name>: <one line> (5 to 9 people)
 
-## The outside conflict
-- What's at stake (one sentence):
-- The villain and their one trick:
+## The main conflict
+- What's at stake for the whole book (one sentence):
 - What keeps the leads apart at first:
-- Stages (3 or 4): for each, one line on what goes wrong, the win or loss that ends it, and what it does to the relationship
-- The proof or moment that wins at the end:
+
+### Stage 1: <short name>
+- Antagonist, and the reason for what they do that we'll see on the page:
+- Where they're set up before this stage begins:
+- Their move:
+- How the leads win (something you can see happen in a room):
+- How that win raises the stakes and starts Stage 2:
+- Where the romance stands at the end of the stage:
+
+### Stage 2: <short name>
+(same six lines; the win starts Stage 3)
+
+### Stage 3: <short name>
+(same six lines, but instead of "How that win raises the stakes" write "How this win settles the main conflict for good")
 
 ## Subplots (at most two)
 - <name>: whose it is; the question it asks; how it feeds the main plot or the romance; how it resolves
