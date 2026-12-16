@@ -17,7 +17,7 @@ FIRST: pitch me 5 clearly different premises. For each give: a one-line hook; th
 WHILE WE DEVELOP IT, hold the premise to these rules. Everything else is yours to decide.
 
 **The structure**
-1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything. Solving each one raises the stakes of the main conflict, and solving the third settles it.
+1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything. Solving each one raises the stakes of the main conflict and brings the leads closer to one another, and solving the third settles it.
 
 **From her reader profile**
 2. **POV:** alternating first person ("I"), heroine and hero, with punchy momentum, cinematic drama, and clean, tight prose.
@@ -156,7 +156,7 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 ### Conflict 1: <short name>
 - What it is:
 - How the leads solve it:
-- How solving it raises the stakes of the main conflict:
+- How solving it raises the stakes and brings the leads closer:
 
 ### Conflict 2: <short name>
 (same three lines)

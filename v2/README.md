@@ -42,6 +42,6 @@ Other commands: `status <slug>`, `redo <slug> <chapter>`, `reader <slug>`.
 - **One fresh helper per step**, given only its files. The orchestrating thread reads one-line script output, so it stays small. Book 1 spent about 95% of its tokens on the thread re-reading itself.
 - **The previous chapter goes in full**, plus a world-state index of every place, object and person, so a room described in Chapter 3 is the same in Chapter 20.
 - **The same stable block first, every time** (rules, bible, voices, story file, ladder; no chapter number), so it can be served from cache.
-- **Shaped like her favourite novels**: the romance is the main plot; one main conflict runs the whole book and is solved through 3 conflicts in order, each solve visible and raising the stakes; subplots feed the main conflict or the romance; no more than 4 big questions open at once.
+- **Shaped like her favourite novels**: the romance is the main plot; one main conflict runs the whole book and is solved through 3 conflicts in order, each solve visible and raising the stakes and bringing the leads closer; subplots feed the main conflict or the romance; no more than 4 big questions open at once.
 - **Story logic is checked before any prose**: every story turn needs a cause, and the outline audit checks each scene for "and then" instead of "therefore/but" and each step closer for an on-page reason.
 - **Free checks before any model**: the prose lint runs on every chapter, and a failure is fixed automatically (twice at most).
