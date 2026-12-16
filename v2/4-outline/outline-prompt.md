@@ -7,7 +7,7 @@ Rules:
 - Every chapter must follow from an earlier one. Every decision a character makes points to the earlier scene that gives them the reason.
 - Every story-file turn appears, in order. You may add scenes that earn the ladder rungs, but no new subplots, villains or mechanisms.
 - The romance is the main plot: the relationship moves in every chapter, even if only a step. The outside conflict moves only where it pushes the leads together or tests them.
-- Each stage of the outside conflict ends with a visible win or loss roughly every 8 to 10 chapters, in the chapter the story file names.
+- Each of the 3 conflicts ends with a visible solve, in the chapter the story file names.
 - Subplots appear only inside their chapter range, move forward each time they appear, and resolve before or at the climax. No subplot starts after the two-thirds mark.
 - No two chapters do the same job (the same argument, the same realisation, the same kind of rescue). Antagonist ambushes at most twice.
 - Keep money, legal and technical matters as results someone can see in the room.
@@ -19,7 +19,7 @@ Use exactly this format for every chapter, and "## Epilogue" for the epilogue:
 - When/where: <date, time of day, place>
 - Ladder: rung <n> (what is allowed now)
 - Relationship: <the step the two leads take in this chapter>
-- Threads: <which threads this chapter moves: main conflict stage N, subplot names; "romance only" is fine>
+- Threads: <which threads this chapter moves: conflict N, subplot names; "romance only" is fine>
 - Cause: <which earlier event or decision sets this chapter in motion>
 - Scenes:
   1. <place, time> <who> <what happens, and the turn that ends the scene>

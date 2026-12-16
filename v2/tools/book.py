@@ -72,9 +72,27 @@ def cfg_of(slug):
     return yaml.safe_load(rd(os.path.join(bdir(slug), "book.yaml")))
 
 
+def chapter_range(cfg):
+    """book.yaml `chapters` is a range like "24-28" (or one number). Returns (low, high)."""
+    nums = [int(n) for n in re.findall(r"\d+", str(cfg.get("chapters", "24-28")))] or [24, 28]
+    return min(nums), max(nums)
+
+
+def chapter_count(cfg, story):
+    """The count the story file picked ("**Chapters:** N"), kept inside the book's range.
+    Falls back to the range as text when the story file names none (e.g. a salvaged story)."""
+    lo, hi = chapter_range(cfg)
+    m = re.search(r"\*\*Chapters:?\*\*:?\s*(\d+)", story or "")
+    if m:
+        return str(min(max(int(m.group(1)), lo), hi))
+    return str(lo) if lo == hi else f"{lo} to {hi} (as many as the story needs)"
+
+
 def settings_line(cfg):
+    lo, hi = chapter_range(cfg)
+    length = f"{lo} chapters" if lo == hi else f"{lo} to {hi} chapters (pick the number the plot needs)"
     return (f"narrators: {cfg['heroine']} narrates odd chapters, {cfg['hero']} even chapters and the epilogue; "
-            f"heat {cfg.get('heat', '2.5')} (fade before explicit anatomy); about {cfg.get('chapters', 28)} chapters "
+            f"heat {cfg.get('heat', '2.5')} (fade before explicit anatomy); {length}, each "
             f"of about {cfg.get('words', 3000)} words.")
 
 
@@ -241,7 +259,7 @@ def task_text(slug, job):
         return prompt("ladder", story=f("story.md"), bible=f("bible.md"))
     if s == "outline":
         return prompt("outline", story=f("story.md"), bible=f("bible.md"), ladder=f("ladder.md"),
-                      settings=settings_line(cfg), chapters=cfg.get("chapters", 28), words=cfg.get("words", 3000))
+                      settings=settings_line(cfg), chapters=chapter_count(cfg, f("story.md")), words=cfg.get("words", 3000))
     if s == "audit":
         return prompt("audit", story=f("story.md"), bible=f("bible.md"), ladder=f("ladder.md"),
                       outline=f("outline-draft.md"))

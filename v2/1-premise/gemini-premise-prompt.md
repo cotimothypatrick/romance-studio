@@ -12,24 +12,43 @@ Gemini writes the premise only: no outline, no chapters. Claude builds everythin
 
 You are helping me develop the PREMISE of a slow-burn romance novel for one specific reader: my wife. Do not write an outline or chapters. Another tool will build the plot from your premise, so your job is a premise that is clear, believable and has no holes.
 
-FIRST: pitch me 5 clearly different premises (different worlds, industries and heroine types). For each give: a one-line hook; the heroine and hero (age, job, temperament, wound); the workplace or high-stakes setup and a second trope; what keeps them apart; the one external threat they face together; how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
+FIRST: pitch me 5 clearly different premises. For each give: a one-line hook; the heroine and hero (age, job, temperament); the setup; what keeps them apart; the main conflict and the 3 conflicts that solve it (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
 
-WHILE WE DEVELOP IT, hold the premise to these rules:
-1. **Cause and effect.** Every big choice a character makes has a reason we could show on the page. No one knows something they haven't learned. If the hero backs the heroine, he has a concrete reason he saw for himself, not instinct.
-2. **Earned closeness.** The leads start as guarded strangers or adversaries with a real reason to keep their distance. Nothing in the premise should require them to be close, protective or intimate early.
-3. **The romance is the main plot.** The outside conflict (a company, a family, a rival) is simpler, and exists to push the leads together or test them. One main outside conflict that climbs in 3 or 4 stages, each ending in a visible win or loss; at most two subplots besides the love story, each feeding the main plot or the romance. **One simple engine per thread**: one thing at stake, one villain trick, one proof at the end. Avoid plots that run on trusts, share structures, contracts, court procedure, server logs or numbers. Everything at stake must be something you can see happen in a room: a vote, a showing, a performance, a launch, a door that opens or closes.
-4. **Plain to follow on a phone.** She reads half-focused. Their expertise shows as results and reactions, never explanations.
-5. **Her must-haves:** a decisive, composed, faithful hero who is never whiny; a competent, grounded heroine who is never smug; dry, warm banter; found family; a moment where the hero calmly backs her in front of a room; slow burn with a real near-miss before the breakthrough; heat {HEAT} (open door, fades before explicit anatomy).
-6. **No** manufactured misunderstanding, no third-act breakup one adult conversation would fix, no cheating.
+WHILE WE DEVELOP IT, hold the premise to these rules. Everything else is yours to decide.
 
-AVOID (used in her earlier books):
-- First names: Afonso, Agnes, Alistair, Anselm, Arthur, Bart, Bastien, Bernadette, Brenda, Brett, Camille, Catherine, Charles, Chloe, Claire, Clive, Constance, Cornelia, Daniel, David, Derek, Diana, Doris, Eddie, Édouard, Edward, Eléonore, Evelyn, Frank, Gordon, Grace, Graham, Grant, Gus, Hannah, Helena, Henri, Henry, Hollis, Howard, Hugh, Isabel, James, Jenna, Julian, Kate, Laura, Lena, Lenny, Linda, Lukas, Malik, Margaret, Marisol, Martin, Mireille, Nadia, Nora, Olivier, Omar, Owen, Paul, Paulo, Peter, Philip, Philippe, Rachel, Rafael, Ray, Reed, Richard, Rosa, Sabine, Sal, Sam, Sarah, Scott, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Viktor, Vivienne, Walter, Warren
-- Surnames: Abernathy, Ames, Ashworth, Avelar, Bennett, Brandt, Brennan, Brooks, Chen, Cho, Cole, Crane, Dawson, Delacroix, Donovan, Doyle, Fairley, Ferrand, Finch, Gerber, Hale, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Imboden, Keller, Kessler, Kim, Laurent, Lawson, Lindholm, Lowe, Lyle, Marchand, Marsh, Mendez, Mercer, Miller, Park, Patel, Pell, Penn, Prescott, Ramirez, Reed, Rochat, Ross, Shaw, Sinclair, Sterling, Vance, von Berg, Webb, Whitmore
-- Companies and venues: Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Atlantic Yard Pictures, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Gowanus Ridge LLC, Hargrove Capital, Kensington Global, Kestrel, Lakefront Medical Center, Laurent Group, Lémanique Assurances, Lennox Club, Madison Room, Maison Delacroix, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, Meridian Studios, Mirage, New York Chronicle, Prescott Capital, Prescott Holdings, Queens General, Sinclair Hotels, Sinclair House, TechWire, Vance Capital
-- Plot shapes:
-- No inheritance-coup dynasty built on this exact combination: a dead father, an iron-fisted matriarch grandmother, and a scheming older brother or uncle. (Any one of these alone is fine.)
-- Vary the heroine's core fear away from "autonomy under threat from a powerful man" and "refusing to shrink".
-- No wise, observant blue-collar doorman or lobby security guard who quietly clocks the romance before the leads do.
+**The structure**
+1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything. Solving each one raises the stakes of the main conflict, and solving the third settles it.
+
+**From her reader profile**
+2. **POV:** alternating first person ("I"), heroine and hero, with punchy momentum, cinematic drama, and clean, tight prose.
+3. **Heat 2.5** (or the HEAT level set below): open door, a little longer and warmer than Level 2, fading cleanly before explicit anatomy.
+4. **Setup:** primarily workplace or high-stakes career romance. For variety, a secondary setup: forced proximity, fake dating, or stuck together on a trip.
+5. **Dynamic:** a grumpy or stoic protector with a grounded, capable heroine (preferred over constant enemies-to-lovers sparring).
+6. **Hero:** an alpha who is never whiny: decisive, capable, protective and composed. "Icy to everyone except her." He can be vocal or reserved, as long as he projects authority, competence and fierce loyalty without whining or self-pity. Strictly faithful to the heroine.
+7. **Heroine:** varied across books; do not clone one personality. She can be bold and sharp-tongued, quiet and observant, or an underdog or distinctive heroine. Genuinely competent and grounded, never a smug "I'm smarter than everyone" caricature.
+8. **Grounded competence porn:** smart, capable leads outmanoeuvring bad actors in high-stakes settings. Their competence stays humble and human, never untouchable arrogance.
+9. **Dry, deadpan banter:** witty, understated teasing and sharp workplace or situational humour.
+10. **Emotional depth and warmth:** real emotional angst or family baggage, paired with warm found family and memorable side characters.
+11. **Slow burn:** earned, deliberate buildup with a real emotional pull-back or near-miss before the breakthrough.
+12. **Conflict balance:** external stakes tackled together, blended with internal angst, secret pining and yearning.
+13. **Signature moment:** the hero calmly and decisively claims and backs the heroine in front of a room.
+14. **How she reads:** on her phone, often half-focused. Keep jargon light and show what things do in plain words. Every major decision a lead makes has a reason shown earlier on the page.
+15. **Behavioural realism:** never sacrifice believable, thoughtful behaviour for a cute beat. When a practical problem comes up, a lead reacts with genuine care and common sense.
+
+**Her red lines (never):**
+1. **Whiny, weak, or indecisive heroes** (or a hero who stays cruel to the heroine without a real, earned grovel).
+2. **Manufactured miscommunication / third-act breakups** that a single 2-minute adult conversation would solve.
+3. **Hero or heroine cheating:** Cheating as a background/external plot device (e.g., an ex or side character) is fine, **never** by the main hero or main heroine.
+4. **Competence tipping into smug arrogance:** Characters so over-confident in their own brilliance that they feel untouchable or superior.
+5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
+6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
+
+AVOID (already used in her earlier books, Unnoticed and After Hours):
+- First names: Afonso, Agnes, Alistair, Arthur, Bart, Bernadette, Brenda, Brett, Catherine, Charles, Chloe, Clive, Constance, Cornelia, Daniel, David, Doris, Eddie, Edward, Evelyn, Grace, Graham, Grant, Gus, Helena, Henry, Hollis, Howard, Hugh, Isabel, Julian, Kate, Laura, Lenny, Linda, Malik, Margaret, Marisol, Martin, Nadia, Nora, Owen, Paulo, Peter, Philip, Rachel, Rafael, Ray, Richard, Rosa, Sal, Sam, Sarah, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Vivienne, Walter
+- Surnames: Abernathy, Ashworth, Avelar, Bennett, Brooks, Chen, Cho, Cole, Crane, Doyle, Fairley, Finch, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Keller, Kim, Lawson, Lindholm, Lowe, Lyle, Marsh, Mendez, Mercer, Park, Patel, Pell, Penn, Ramirez, Shaw, Sinclair, Sterling, Vance, Webb, Whitmore
+- Companies and venues: Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Hargrove Capital, Kensington Global, Lakefront Medical Center, Lennox Club, Madison Room, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, New York Chronicle, Queens General, Sinclair Hotels, Sinclair House, Vance Capital
+- Plot shapes from Unnoticed: a hero who secretly fixes the heroine's life, debts or family problems behind her back; a hero who hides a file from her; a scheming brother or uncle; an inheritance-coup dynasty of dead father, iron-fisted matriarch grandmother and scheming relative; an indebted family shop (such as a dry cleaner) the heroine carries; handwritten cards as the grand gesture; ending at a wedding.
+- Plot shapes from After Hours: a heroine who refuses to share the weight while the hero's protectiveness overrides her; a financial-hold confrontation; smug institutional gatekeepers as the villains; the hero declining a job for her; ending on a city rooftop; a heroine whose core fear is "refusing to shrink"; a wise, observant doorman who clocks the romance before the leads do.
 
 OPTIONAL (edit before pasting, or leave as is):
 HEAT: 2.5 (the default; change it only if you want a different level)
@@ -56,7 +75,7 @@ A sharp, discerning slow-burn romance reader who loves **grounded competence por
 - **Competence Porn (Grounded, Never Smug):** Smart, capable protagonists outmaneuvering bad actors in high-stakes workplace/corporate/medical environments. Competence must stay **humble and human**, never tipping into untouchable arrogance.
 - **Dry, Deadpan Banter:** Crank this up—witty, understated teasing and sharp workplace/situational humor.
 - **Emotional Depth & Warmth:** Keep genuine emotional angst/family baggage paired with warm found-family and memorable side characters.
-- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough (gold standard: ~10 chapters of tension → Ch. 11 near-miss/pull-back → Ch. 16 breakthrough).
+- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough.
 - **Conflict Balance:** A blend of **external stakes** (corporate sabotage, family politics, career threats tackled together) and **internal emotional angst / secret pining / yearning**.
 
 ---
@@ -111,7 +130,7 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 
 # <Title> — Premise
 
-<2 to 4 short paragraphs, plain words: the world, who the leads are, what brings them together, what's at stake, what each risks.>
+<A few short paragraphs, plain words: the world, who the leads are, what brings them together, what's at stake, what each risks.>
 
 **Tropes:** <list>
 **Heroine type:** <one line>
@@ -119,33 +138,36 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 **Setting:** <city/places, season or months>
 
 ## Heroine: <full name> (<age>), narrates odd chapters
-- Job and what she's brilliant at:
-- Temperament and humour:
-- Family and life outside work:
-- Wound:
-- Flaw the story tests:
-- What she wants:
+<Who she is: job and what she's good at, temperament and humour, family and life outside work, what she carries, what she wants. As much or as little as she needs.>
 
 ## Hero: <full name> (<age>), narrates even chapters and the epilogue
-(same six lines)
+<The same, for him.>
 
 ## Why they want each other
-<2 sentences>
+<In plain words>
 
 ## Supporting cast
-- <name>: <one line> (5 to 9 people)
+- <name>: <one line> (as many as the story needs)
 
-## The outside conflict
-- What's at stake (one sentence):
-- The villain and their one trick:
+## The main conflict
+- What's at stake for the whole book (one sentence):
 - What keeps the leads apart at first:
-- Stages (3 or 4): for each, one line on what goes wrong, the win or loss that ends it, and what it does to the relationship
-- The proof or moment that wins at the end:
 
-## Subplots (at most two)
-- <name>: whose it is; the question it asks; how it feeds the main plot or the romance; how it resolves
+### Conflict 1: <short name>
+- What it is:
+- How the leads solve it:
+- How solving it raises the stakes of the main conflict:
+
+### Conflict 2: <short name>
+(same three lines)
+
+### Conflict 3: <short name>
+(same first two lines, then: "How solving it settles the main conflict")
+
+## Subplots
+- <name>: whose it is; the question it asks; how it resolves
 
 ## Ending
-<2 sentences>
+<In plain words>
 
 ---

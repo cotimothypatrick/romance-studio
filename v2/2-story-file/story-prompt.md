@@ -3,21 +3,25 @@ Turn this premise into a story file for a romance novel. The story file is what 
 Book settings: {settings}
 
 Use exactly these sections:
-1. **Premise** (2 to 4 short paragraphs, plain words). End with the one stake in a single bold sentence.
+1. **Premise** (a few short paragraphs, plain words). End with the one stake in a single bold sentence.
 2. **Tropes, heroine type, heat, setting** (one line each).
-3. **The leads**: for each, 4 to 6 lines: age, job, temperament, wound, the flaw the plot tests, what they want.
-4. **Why they want each other** (2 sentences).
+3. **The leads**: for each, a few lines on who they are, as the premise gives them.
+4. **Why they want each other** (in plain words).
 5. **Cast**: one line per named supporting character.
-6. **Outside conflict in stages**: the one main outside conflict, climbing in 3 or 4 stages. For each stage: what goes wrong, the visible win or loss that ends it (roughly every 8 to 10 chapters), and **what it does to the relationship** (forces them together, tests trust, makes the hero choose her in public, and so on). A stage that does nothing to the relationship gets cut or shrunk.
-7. **Subplots**: at most two besides the love story (for example one family or found-family thread, one career or friendship thread). A card for each: whose it is, the question it asks, how it changes the main plot or the romance, its one simple engine (a vote, a secret, a deadline), the chapter range where it runs, and where it resolves (before or at the climax). A subplot that feeds neither the main plot nor the romance does not get a card.
-8. **Main plot**: 20 to 25 numbered turns grouped into acts (Act 1, Act 2a, Midpoint, Act 2b, Act 3). **The romance is the main plot**: most turns are relationship turns, and the outside conflict and subplots appear where they push the leads together or test them. Each turn is one or two sentences and must follow from an earlier turn: "because X, Y happens". The romance needs visible steps: guarded strangers first, a real near-miss with a reason to stop, a breakthrough that an earlier scene earns.
-9. **Ending** (2 to 3 sentences, plus the epilogue in one line).
-10. **Fixed facts**: 4 to 8 bullets later stages must never contradict (who did what, where people live, who knows what, what the stake is).
+6. **Main conflict and its 3 conflicts**: open with the one thing at stake for the whole book, in one sentence. Then one block per conflict, in order, built from the premise:
+   - **What it is.**
+   - **How the leads solve it**, as something seen in a room, and roughly which chapter.
+   - **How solving it raises the stakes of the main conflict.** For Conflict 3, how solving it settles the main conflict.
+   If solving a conflict doesn't raise the stakes, rework it until it does.
+7. **Subplots**: the ones the premise gives, or the ones the story needs. A card for each: whose it is, the question it asks, how it changes the main plot or the romance, what drives it, the chapter range where it runs, and where it resolves. A subplot that feeds neither the main plot nor the romance does not get a card.
+8. **Main plot**: numbered turns, as many as the story needs, grouped into parts however the story falls. Build it conflict by conflict from section 6: for each conflict, the turn where it starts, the turn where the leads solve it, and the turn where the raised stakes land. Tag each of those turns with its conflict (C1, C2, C3). **The romance is the main plot**: most turns are relationship turns, and the outside conflict and subplots appear where they push the leads together or test them. Each turn is one or two sentences and must follow from an earlier turn: "because X, Y happens". The romance needs visible steps, with a real near-miss before a breakthrough that an earlier scene earns.
+9. **Ending** (in plain words, plus the epilogue in one line). Then, on its own line, the length the plot needs within the range in the book settings: `**Chapters:** N`.
+10. **Fixed facts**: bullets later stages must never contradict (who did what, where people live, who knows what, what the stake is).
 
 Rules:
 - Every belief or decision has a cause the reader will see. No character knows something before the story shows them learning it.
-- One simple engine per thread: one thing at stake in the outside conflict, one trick by the villain, one proof at the end; one engine per subplot. Legal, money and technical matters must be expressible as a result someone sees in a room.
-- Keep everything the premise gives you (names, setting, central conflict) unless it creates a hole; if you change something, list it at the end under "Changes from the premise" with one line of reason each.
+- One thing at stake in the main conflict for the whole book. Legal, money and technical matters must be expressible as a result someone sees in a room.
+- Keep everything the premise gives you (names, setting, central conflict) unless it creates a hole. If the premise doesn't give 3 conflicts (older premises use stages and one villain), build them from it yourself. If you change or add something, list it at the end under "Changes from the premise" with one line of reason each.
 
 - At no point should more than 4 big questions be open at once (counting the romance).
 

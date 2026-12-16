@@ -9,7 +9,7 @@ T steps in three times: approve the story file, have her read the pilot chapters
 | Folder | What happens | Model | T's part |
 |---|---|---|---|
 | `1-premise/` | Brainstorm the premise with Gemini (`gemini-premise-prompt.md`) | Gemini | Paste the prompt, pick a pitch, give the final premise to a thread |
-| `2-story-file/` | Premise becomes a one-page plot where every turn has a cause: the romance as the main plot, the outside conflict in 3-4 stages, at most two subplots | Opus | **Approve `story.md`** |
+| `2-story-file/` | Premise becomes a one-page plot where every turn has a cause: the romance as the main plot, one main conflict solved through 3 conflicts in order, plus any subplots that feed it or the romance | Opus | **Approve `story.md`** |
 | `3-bible-voices-ladder/` | Fixed facts, the two narrator voices, the steps from strangers to love | Opus | none |
 | `4-outline/` | Chapter outline, a sceptical scene-by-scene audit, then the fixes | Opus | none |
 | `5-drafting/` | Each chapter with the previous chapter in full and the world state; free prose check; auto-fix | Sonnet | **She reads the pilot (Ch.1-3)** |
@@ -42,6 +42,6 @@ Other commands: `status <slug>`, `redo <slug> <chapter>`, `reader <slug>`.
 - **One fresh helper per step**, given only its files. The orchestrating thread reads one-line script output, so it stays small. Book 1 spent about 95% of its tokens on the thread re-reading itself.
 - **The previous chapter goes in full**, plus a world-state index of every place, object and person, so a room described in Chapter 3 is the same in Chapter 20.
 - **The same stable block first, every time** (rules, bible, voices, story file, ladder; no chapter number), so it can be served from cache.
-- **Shaped like her favourite novels**: the romance is the main plot; the outside conflict climbs in 3-4 stages with a visible payoff every 8-10 chapters and exists to push the leads together or test them; at most two subplots, each with one simple engine; no more than 4 big questions open at once.
+- **Shaped like her favourite novels**: the romance is the main plot; one main conflict runs the whole book and is solved through 3 conflicts in order, each solve visible and raising the stakes; subplots feed the main conflict or the romance; no more than 4 big questions open at once.
 - **Story logic is checked before any prose**: every story turn needs a cause, and the outline audit checks each scene for "and then" instead of "therefore/but" and each step closer for an on-page reason.
 - **Free checks before any model**: the prose lint runs on every chapter, and a failure is fixed automatically (twice at most).
