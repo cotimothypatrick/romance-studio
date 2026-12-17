@@ -1,9 +1,4 @@
 {
- "job": {
-  "step": "map",
-  "feedback": "The plan check found these problems:\n- Ch. 1 is at rung 0, which the ladder doesn't have."
- },
- "tries": {
-  "map::0": 2
- }
+ "job": null,
+ "tries": {}
 }
