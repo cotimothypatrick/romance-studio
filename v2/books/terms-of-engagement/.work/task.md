@@ -1,112 +1,16 @@
-Write two voice cards for the narrators of this romance novel, as Markdown. Each card: core temperament, image domain (what their metaphors come from, and what they never use), sentence rhythm, kind of humour, how they sound under pressure, one physical tell (max 3 uses in the book), words and habits that are off-limits. **Describe the voice; never demonstrate it.** Write every entry as short fact fragments separated by " · ": no example lines, no sample passage, no quoted phrases, no catchphrase or signature line. The drafter must find nothing here it could copy into a chapter. The two voices must be easy to tell apart with names removed.
+Write the relationship ladder for this romance novel, as Markdown: the steps from strangers to a committed couple.
 
-Use the reader profile and rules for what she likes. Output only the two cards.
+Book settings: narrators: Natalie narrates odd chapters, Miles even chapters and the epilogue; heat 2.5 (fade before explicit anatomy); exactly 24 chapters plus a short epilogue (25 parts in all), in blocks of 5; each chapter about 3000 words.
 
-=== READER PROFILE ===
-# Target Reader Profile
+Make 12 to 18 rungs, following the story file's Romance arc and Anchors. Write each rung as one line in exactly this form:
 
-## Core Identity & Taste Summary
-A sharp, discerning slow-burn romance reader who loves **grounded competence porn**, **decisive alpha heroes**, **dry deadpan banter**, and **public territorial devotion**—delivered in punchy **alternating first-person POV** with **Level 2 sensual tension** (open-door chemistry that fades before explicit detail).
+N. <what becomes allowed, e.g. first names, a private joke, a casual touch, looking after the other, a confidence, a near-kiss, a kiss, a night together, "I love you", going public> | earned by: <the kind of event in the story file that earns it> | earliest chapter: <n>
 
----
+"Earliest chapter" is the first chapter where the rung may happen; the chapter planner can use it later, never sooner. Rungs go in order and their earliest chapters never go down. Before the near-miss and the breakthrough there must be enough rungs that the closeness feels earned, not sudden. Strangers stay formal for a believable while: people this guarded do not touch, tease, or look after each other in their first scenes.
 
-## Reading Conditions
-- **How she reads (confirmed for First Mover, 2026-12-13):** on her phone, often without full focus. In Book 1 she found craft and legal detail hard going.
-- **Rule:** keep jargon light. In First Mover that means AI, venture-capital and board jargon: show what a thing does in plain words, gloss a term once (glossary tap-to-define), never stack two terms in a sentence.
-- **Big choices need visible setup:** every major decision a lead makes points back to an earlier scene that shows the reason on the page.
+Then list per lead: what they will NOT do until a named rung (e.g. "He does not call her by her first name until rung 4").
 
----
-
-## Non-Negotiable Must-Haves
-- **POV & Voice:** Alternating **first-person ("I")** with punchy momentum, cinematic drama, and clean, tight prose.
-- **Signature Swoon Trigger:** **Public, high-leverage territorial defense**—a hero who calmly and decisively claims and backs up the heroine in front of a room (*"She's with me. And if she's not welcome at this table, neither is Ashworth's endowment"*).
-- **Competence Porn (Grounded, Never Smug):** Smart, capable protagonists outmaneuvering bad actors in high-stakes workplace/corporate/medical environments. Competence must stay **humble and human**, never tipping into untouchable arrogance.
-- **Dry, Deadpan Banter:** Crank this up—witty, understated teasing and sharp workplace/situational humor.
-- **Emotional Depth & Warmth:** Keep genuine emotional angst/family baggage paired with warm found-family and memorable side characters.
-- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough.
-- **Conflict Balance:** A blend of **external stakes** (corporate sabotage, family politics, career threats tackled together) and **internal emotional angst / secret pining / yearning**.
-
----
-
-## Character Archetypes
-- **Hero:**
-  - **Alpha male, never whiny.** Decisive, capable, protective, and composed.
-  - Classic **stoic/grumpy protector** (*"icy to everyone except her"*), though he **does not have to be quiet**—can be vocal or reserved, as long as he projects authority, competence, and fierce loyalty without whining or self-pity.
-  - Strictly faithful to the heroine.
-- **Heroine:**
-  - **Varied across books—do not clone one personality.**
-  - Equally enjoys a **bold, sharp-tongued heroine** (Chloe) and a **quiet, observant, grounded heroine** (Kate), as well as underdog/distinctive heroines (e.g., *Outlier* by Susie Tate).
-  - Must be genuinely competent and grounded—never a smug "I'm smarter than everyone" caricature.
-
----
-
-## Favorite Tropes & Setups
-- **Primary Setup:** Workplace / high-stakes career romance.
-- **Secondary Setup (for variety):** Forced proximity, fake dating, or stuck-together-on-a-trip.
-- **Primary Dynamic:** Grumpy/stoic protector × grounded/capable heroine (preferred over constant enemies-to-lovers sparring).
-
----
-
-## Heat / Spice Boundary
-- **Current book setting — Level 2.5 (T's decision, 2026-12-11): open-door and a little longer and warmer than Level 2. On-page: consent-charged dialogue, kissing, undressing in motion, hands and skin described through the POV's own voice, the emotional beat at its peak. Fade cleanly BEFORE explicit anatomy or mechanical play-by-play. ~400–700 words of on-page intimacy max per scene.**
-- *Debrief question for her after this book: was 2.5 right, too warm, or not warm enough?*
-- **Level 2 (Strict Sweet Spot):** High physical tension + **brief, tasteful, sensual open-door intimacy that fades before explicit/graphic anatomical detail**.
-- *Calibration:* Warmer and more physically present than pure fade-to-black (*Unnoticed*), but dialed back from explicit open-door anatomy (*After Hours v2* Ch. 16–35).
-
----
-
-## Comp Titles & Favorite Authors
-- **Sebastian & Evie** (*Devil in Winter*, Wallflowers series — reformed/ruthless alpha who becomes fiercely devoted and protective of his quiet, capable wife)
-- **Catharina Maura** (polished billionaire/corporate alpha romance)
-- **Susie Tate** (high-competence medical/workplace slow burn, deep emotional payoff — specifically enjoyed *Outlier*)
-- **Rosa Lucas** (sharp, witty billionaire/workplace slow burn)
-- **L. M. Dalgleish** (high-tension protective alpha / workplace romance)
-- **Julia Wolf** (alpha protector, fierce devotion)
-- **Bella Matthews** (protective alpha, witty banter, found-family warmth)
-
----
-
-## Absolute DNF Dealbreakers & Red Lines
-1. **Whiny, weak, or indecisive heroes** (or a hero who stays cruel to the heroine without a real, earned grovel).
-2. **Manufactured miscommunication / third-act breakups** that a single 2-minute adult conversation would solve.
-3. **Hero or heroine cheating:** Cheating as a background/external plot device (e.g., an ex or side character) is fine, **never** by the main hero or main heroine.
-4. **Competence tipping into smug arrogance:** Characters so over-confident in their own brilliance that they feel untouchable or superior.
-5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
-6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
-
-
-=== RULES ===
-# Drafting rules (v2)
-
-Every drafting call gets this file. Keep it short; it is resent on every chapter. Phrase lists stay in the free check (v2/tools/new-book/bans.yaml), never here: naming a phrase in the prompt tends to plant it.
-
-## The reader
-One reader, on her phone, often half-focused. She loves grounded competence, a decisive hero who is never whiny, dry deadpan banter, warm found family, and a hero who backs the heroine in public. She stops reading when the story asks her to decode jargon, when a character acts on something the page never set up, or when the leads are close before they have earned it.
-
-## Story logic (the most important section)
-- **Nothing happens without a cause on the page.** If a character acts on a belief, the reader saw how they came to believe it. If a character knows a fact, the reader saw them learn it.
-- **Follow the ladder.** The relationship ladder says how close the leads may be in this chapter: names they use, touch, care, jokes, confidences. Never go past the rung this chapter's outline names. Strangers stay strangers until something on the page changes that.
-- **Follow the bible and the facts list.** Never describe a person or place differently from the bible. Never contradict a fact recorded from an earlier chapter. If you need a new concrete detail (a room, a name, a time, an object), invent it and record it under FACTS.
-- **The bible, voice cards, story file and outline are notes, not text.** Never copy their wording into the chapter, or reuse your own wording from earlier chapters: an automatic check fails any run of 6 or more words lifted from them or from an earlier chapter, near-copies included, and any phrase already used in 3 or more chapters. Show a trait through action, at most once a chapter. Never restate a character's credentials, job history or backstory the reader already has.
-- **Smart, capable people.** The leads act like smart, capable adults who are good at their jobs. They solve problems through skill and judgment, and meet practical trouble with real care and common sense. Nobody acts foolish to make plot. Their competence stays humble and human, never smug.
-- **The previous chapter is canon.** Pick up exactly where its people, places and moods left off.
-- **One mechanism at most.** Money, legal and technical matters show as a result someone can see or hear in the room. Plain words first; a term at most once. A non-expert in the scene asks the question the reader would. No numbers that don't matter again.
-
-## Voice and prose
-- First person, present tense, this chapter's narrator only. Stay inside what they notice. Use their voice card; never borrow the other narrator's images.
-- Scenes are separated by a line containing only `---`. Each scene opens by making time and place clear in plain words.
-- Roughly half the words are dialogue. Short paragraphs. Interior thought comes in one or two sentences at a time, between lines of dialogue.
-- Banter is warm underneath and dry on top. Two competent adults who like each other. No smug zingers, no speeches, no monologue over six lines.
-- Feelings are shown through small concrete actions and understated lines. Cut right after the true line lands. Never explain what a moment meant.
-- When self-talk or a phone call happens, make clear who is speaking to whom.
-- Heat: see the book settings. Build with consent-charged dialogue; fade cleanly before explicit anatomy, always.
-
-## Keep it fresh
-- Write each feeling, gesture and image in this narrator's own words, specific to this scene. She reads closely and notices stock phrases and body-language clichés; a free check after every chapter flags them and sends those lines back for a rewrite.
-- A beat the reader has already had (the same argument, the same realisation, the same compliment) comes back only if something new changes it.
-- No recaps of earlier chapters.
-- A hero who fixes the heroine's life behind her back is called out by the story.
-
+Output only the ladder.
 
 === STORY FILE ===
 # Terms of Engagement — Story File
