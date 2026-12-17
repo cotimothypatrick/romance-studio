@@ -4,7 +4,7 @@
 
 For three years Natalie Abrams has run the desk of Miles Ward, head of mergers at Kerrigan, Ward & Becker in Midtown Manhattan. He is the coldest closer in the city. She is the only person at the firm who doesn't flinch when he walks in. Her promotion to Operations Manager is signed, and her reporting line moves to the Managing Partner. She has thirty days to wrap his open files.
 
-The biggest file is Bauer Precision, a 60-year-old family manufacturer on Skaneateles Lake, Upstate New York. George Bauer is choosing between two buyers. Miles represents Hollis Manufacturing, which will keep the plant running. Miles's former mentor, Garrett Sloane, represents Crestline Capital, which offers more cash up front.
+The biggest file is Bauer Precision, a 60-year-old family manufacturer on Skaneateles Lake, Upstate New York. George Bauer is choosing between two buyers. Miles represents Tolliver Manufacturing, which will keep the plant running. Miles's former mentor, Garrett Sloane, represents Marlowe Capital, which offers more cash up front.
 
 At an industry reception, Garrett jabs at Miles for being a cold man with nobody at home. A minute later George's wife, Diane, who has been watching Miles quietly look after Natalie all night, invites them to the family's lake weekend as a couple. Miles doesn't correct her. He puts a hand at Natalie's back and says yes. In the car afterward, two practical adults do the math: correcting Diane now hands Garrett a free win. So they'll keep the cover until the Bauers sign.
 
@@ -31,7 +31,7 @@ Three years side by side have built a trust neither one has with anyone else. Na
 
 ## 5. Cast
 
-- **Garrett Sloane:** Miles's polished, married former mentor at a rival firm. He represents Crestline, is bitter that Miles left him, and is the book's one bad actor.
+- **Garrett Sloane:** Miles's polished, married former mentor at a rival firm. He represents Marlowe, is bitter that Miles left him, and is the book's one bad actor.
 - **George Bauer:** Blunt, self-made patriarch of Bauer Precision. He's afraid of selling to a slick city buyer who will gut his workers' jobs.
 - **Diane Bauer:** George's warm, sharp-eyed wife. She spots Miles's devotion to Natalie at the reception and quietly tests whether it's real.
 - **Carl Kowalski:** Bauer's longtime plant manager. He guards the factory floor and distrusts Manhattan lawyers until Natalie wins him over.
@@ -41,12 +41,12 @@ Three years side by side have built a trust neither one has with anyone else. Na
 
 ## 6. Main conflict and its 3 conflicts
 
-**The one thing at stake:** whether Miles wins Bauer Precision for Hollis, the buyer who will keep the plant open, honestly and with Natalie at his side, or by managing a story that costs him her.
+**The one thing at stake:** whether Miles wins Bauer Precision for Tolliver, the buyer who will keep the plant open, honestly and with Natalie at his side, or by managing a story that costs him her.
 
 ### Conflict 1: The Lake-House Vetting
-- **What it is.** Natalie and Miles must pass as a couple through George and Diane's private family weekend on Skaneateles Lake. Meanwhile Garrett works the Bauers with Crestline's bigger cash offer.
-- **How the leads solve it.** At the Bauer dinner table, George baits Miles to promise there will never be layoffs. Miles refuses to promise what he can't control, and lays out what Hollis will put in writing. George respects that more than a yes. On the factory tour, Natalie wins over Carl by asking about the machines instead of the numbers. She catches a remark Carl laughs off: a "clueless insurance inspector" from Crestline ignored the machinery and spent two hours measuring highway frontage and asking about warehouse zoning. That night, in the guest room, she tells Miles. He sees what it could mean: Crestline may want the land, not the factory.
-- **How solving it raises the stakes and brings them closer.** George tells both sides he's leaning toward Hollis unless Crestline gives him a reason not to. That corners Garrett and makes him dangerous, and Miles now has a real lead on Crestline. The weekend strips away their office manners: a kiss staged for Diane on the dock stops being staged. They stop themselves only because Natalie is still on his desk.
+- **What it is.** Natalie and Miles must pass as a couple through George and Diane's private family weekend on Skaneateles Lake. Meanwhile Garrett works the Bauers with Marlowe's bigger cash offer.
+- **How the leads solve it.** At the Bauer dinner table, George baits Miles to promise there will never be layoffs. Miles refuses to promise what he can't control, and lays out what Tolliver will put in writing. George respects that more than a yes. On the factory tour, Natalie wins over Carl by asking about the machines instead of the numbers. She catches a remark Carl laughs off: a "clueless insurance inspector" from Marlowe ignored the machinery and spent two hours measuring highway frontage and asking about warehouse zoning. That night, in the guest room, she tells Miles. He sees what it could mean: Marlowe may want the land, not the factory.
+- **How solving it raises the stakes and brings them closer.** George tells both sides he's leaning toward Tolliver unless Marlowe gives him a reason not to. That corners Garrett and makes him dangerous, and Miles now has a real lead on Marlowe. The weekend strips away their office manners: a kiss staged for Diane on the dock stops being staged. They stop themselves only because Natalie is still on his desk.
 
 ### Conflict 2: The Gala Ambush
 - **What it is.** Both firms sponsor tables at a New York business charity gala. Garrett is cornered and losing the Bauers, and he lets his mask slip. In front of the Bauers and the partners he tries to humiliate Natalie as "Miles's secretary playing dress-up."
@@ -54,9 +54,9 @@ Three years side by side have built a trust neither one has with anyone else. Na
 - **How solving it raises the stakes and brings them closer.** Natalie is now off Miles's desk, the public defense breaks their last restraint, and they go home together. But Garrett, stung, remembers his own jab at the reception that Miles had nobody at home. He sends word that he'll ask George, in front of the room before the final signing, exactly when this relationship started.
 
 ### Conflict 3: The Final Pitch
-- **What it is.** At the final meeting before signing, Garrett will push Crestline's bigger offer and question the timing of the relationship in front of George. Unless Miles can prove what Crestline really plans, George may take the money.
-- **How the leads solve it.** They prepare as equals. Natalie gets the human proof: through Carl she reaches the former plant manager of a family factory Crestline bought, who agrees to take George's call. Miles gets the paper proof: Crestline bought three family plants in six years, closed each within two years, and sold the land to warehouse developers. In the final room Miles speaks first and tells George the whole truth: how the couple story started, why he let it stand, and that falling for Natalie is the only real thing he's done in ten years. Garrett calls it a stunt. Miles doesn't argue. He tells George not to take his word for anything, and Natalie lays three photos on the table, each a factory that is now a warehouse, with the phone number of the man who ran one of them. George makes the call himself.
-- **How solving it settles the main conflict.** George trusts a man who told him a hard truth to his face over a smooth one who didn't. He signs with Hollis, and the plant and its workers are protected. In front of everyone, Miles has put Natalie ahead of the optics and the win. That proves to her he won't hide behind strategy again.
+- **What it is.** At the final meeting before signing, Garrett will push Marlowe's bigger offer and question the timing of the relationship in front of George. Unless Miles can prove what Marlowe really plans, George may take the money.
+- **How the leads solve it.** They prepare as equals. Natalie gets the human proof: through Carl she reaches the former plant manager of a family factory Marlowe bought, who agrees to take George's call. Miles gets the paper proof: Marlowe bought three family plants in six years, closed each within two years, and sold the land to warehouse developers. In the final room Miles speaks first and tells George the whole truth: how the couple story started, why he let it stand, and that falling for Natalie is the only real thing he's done in ten years. Garrett calls it a stunt. Miles doesn't argue. He tells George not to take his word for anything, and Natalie lays three photos on the table, each a factory that is now a warehouse, with the phone number of the man who ran one of them. George makes the call himself.
+- **How solving it settles the main conflict.** George trusts a man who told him a hard truth to his face over a smooth one who didn't. He signs with Tolliver, and the plant and its workers are protected. In front of everyone, Miles has put Natalie ahead of the optics and the win. That proves to her he won't hide behind strategy again.
 
 ## 7. Subplots
 
@@ -89,10 +89,10 @@ Three years side by side have built a trust neither one has with anyone else. Na
 6. The long drive breaks their office formality. The banter turns warmer and more personal.
 7. The Bauers put them in one guest room, so Miles takes the armchair without a word, and both of them lie awake aware of the other.
 8. Diane tests Miles by asking how they got together. He answers with true details about Natalie from three years of watching, and Natalie realizes none of it was invented.
-9. George baits Miles to promise there will never be layoffs. Miles refuses to promise what he can't control and lays out what Hollis will put in writing, and George respects him for it. **(C1)**
-10. On the factory tour Natalie wins Carl over and catches his remark about Crestline's inspector measuring highway frontage and asking about warehouse zoning. That night she tells Miles, and he sees what it may mean. **(C1 solved)**
+9. George baits Miles to promise there will never be layoffs. Miles refuses to promise what he can't control and lays out what Tolliver will put in writing, and George respects him for it. **(C1)**
+10. On the factory tour Natalie wins Carl over and catches his remark about Marlowe's inspector measuring highway frontage and asking about warehouse zoning. That night she tells Miles, and he sees what it may mean. **(C1 solved)**
 11. Diane is watching from the porch, so they kiss on the dock for show, and it stops being for show. They pull back because Natalie is still on his desk, and they agree to wait until her last day.
-12. George tells both firms he's leaning toward Hollis unless Crestline gives him a reason not to. Garrett is cornered, and Miles quietly starts checking Crestline's past deals. **(C1 result lands)**
+12. George tells both firms he's leaning toward Tolliver unless Marlowe gives him a reason not to. Garrett is cornered, and Miles quietly starts checking Marlowe's past deals. **(C1 result lands)**
 13. They get back to Bay Ridge on Sunday evening and Gina pulls Miles in to dinner. He's stiff, starts to thaw, then leaves early for a call. Joe notes it, and Natalie watches her fear play out in her own kitchen.
 
 **Part 3 — The gala (Ch. 11–15)**
@@ -108,28 +108,28 @@ Three years side by side have built a trust neither one has with anyone else. Na
 21. Natalie has withdrawn, so Miles tells the Bauers she has moved into her new role, which is true, and runs the file alone. The deal tracks fine, and it feels like nothing.
 22. In Operations, a partner tests Natalie in a meeting. Miles starts to step in and stops himself because she's already handling it. It's the first sign he's learning to back her without managing her. Natalie's Operations win rests on one concrete, visible crisis she solves inside this ten-day stretch (the planner picks it: a botched client onboarding, a partner's billing or staffing mess, or an audit crunch).
 23. Miles opens the handover binder Natalie left for her replacement. One page, written as a plain desk-management note ("Recurring personal holds he will try to cancel: push back once before moving them"), lists three years of things he cancelled. Its last line, which she left in on purpose, reads "He'll say it's fine. It isn't." He finally sees that work is where he has been hiding.
-24. Carl trusts Natalie, not Miles, so he calls her about a man who ran a plant Crestline bought. She brings it to Miles as a professional matter, cool and exact, and they work it at one table as equals. He doesn't use the moment to win her back. She notices she is the one keeping it cool.
+24. Carl trusts Natalie, not Miles, so he calls her about a man who ran a plant Marlowe bought. She brings it to Miles as a professional matter, cool and exact, and they work it at one table as equals. He doesn't use the moment to win her back. She notices she is the one keeping it cool.
 25. Natalie's Operations work wins the partnership's respect on its own merits, and Ellen says so in front of the partners. No one calls her Miles's former secretary again.
 26. Remembering Joe's measure and his own early exit, Miles goes to the Abrams Sunday dinner on time and hands his phone to Joe at the door. Natalie's family see what he's doing and leave them alone in the kitchen. He tells her he has already told Ellen he'll tell George the whole truth in the final room, whatever it costs the deal, and that he has handed two files to Becker. He's not asking her to cover for him; he's asking her to stand with him. Separately, he asks her to dinner on Thursday. She says yes.
 
 **Part 5 — The final room (Ch. 21–24 and epilogue)**
-27. Together they build the proof: Natalie lines up the former plant manager through Carl, and Miles pulls the land records for three Crestline plants that are now warehouses. The Thursday dinner happens on the page in Ch. 21: a real, unhurried reconnection as a couple, with the proof-gathering threaded around it and the romance not paused for the deal plot through Ch. 22. (Planner note: Miles's "three years of noticing" needs four or five specific, non-cliché details (a tell she has when a client is lying, how her voice changes when Gina calls, a quiet favor she did for a junior staffer) planted in the bible and used from Ch. 4 and 8 onward.)
-28. Garrett pushes Crestline's bigger offer, and the final meeting is set with both firms in the room. **(C3)**
+27. Together they build the proof: Natalie lines up the former plant manager through Carl, and Miles pulls the land records for three Marlowe plants that are now warehouses. The Thursday dinner happens on the page in Ch. 21: a real, unhurried reconnection as a couple, with the proof-gathering threaded around it and the romance not paused for the deal plot through Ch. 22. (Planner note: Miles's "three years of noticing" needs four or five specific, non-cliché details (a tell she has when a client is lying, how her voice changes when Gina calls, a quiet favor she did for a junior staffer) planted in the bible and used from Ch. 4 and 8 onward.)
+28. Garrett pushes Marlowe's bigger offer, and the final meeting is set with both firms in the room. **(C3)**
 29. In the final room Miles tells George the truth before Garrett can raise it. Garrett calls it a stunt. Miles tells George not to take his word for anything, and Natalie lays out the three photos and the phone number. George makes the call himself. **(C3 solved)**
-30. George signs with Hollis, and the plant and its workers are protected. Crestline's bid collapses and Garrett walks out alone. Diane tells Natalie she knew at the reception, and the only part she misread was the date. **(C3 result lands)**
+30. George signs with Tolliver, and the plant and its workers are protected. Marlowe's bid collapses and Garrett walks out alone. Diane tells Natalie she knew at the reception, and the only part she misread was the date. **(C3 result lands)**
 31. Miles cuts back his hours for real and shows up at the Abrams Sunday table on time. He holds his own in the noise and stays for the dishes, and Joe gives his verdict: he showed up.
 
 ## 9. Ending
 
-Bauer Precision sells to Hollis through Kerrigan, Ward & Becker, the factory and its workers are protected, and Garrett's bid collapses. Natalie is fully settled as Operations Manager, outside Miles's reporting line and respected on her own record. Miles keeps every word he said in that room: he gives up the 70-hour weeks for weeknight dinners, a real partnership, and a permanent chair at the Abrams table in Bay Ridge.
+Bauer Precision sells to Tolliver through Kerrigan, Ward & Becker, the factory and its workers are protected, and Garrett's bid collapses. Natalie is fully settled as Operations Manager, outside Miles's reporting line and respected on her own record. Miles keeps every word he said in that room: he gives up the 70-hour weeks for weeknight dinners, a real partnership, and a permanent chair at the Abrams table in Bay Ridge.
 
 **Epilogue (Miles):** A year later at Skaneateles, Carl runs a busier plant, Diane collects on the "real date" she says she called first, and Miles proposes on the dock where the fake kiss stopped being fake.
 
 ## 10. Anchors
 
-- C1 | Ch. 9 | On the factory tour Natalie wins over Carl and catches his remark about Crestline's inspector measuring highway frontage, after Miles has won George's respect by refusing to make a promise he can't keep.
+- C1 | Ch. 9 | On the factory tour Natalie wins over Carl and catches his remark about Marlowe's inspector measuring highway frontage, after Miles has won George's respect by refusing to make a promise he can't keep.
 - C2 | Ch. 13 | At the gala Miles calmly shuts down Garrett's "secretary playing dress-up" attack in front of the room, backing Natalie and her promotion, and her dry parting shot wins George over.
-- C3 | Ch. 23 | In the final room Miles tells George the truth first, Natalie lays out the proof that Crestline flips plants into warehouses, George makes the call himself and signs with Hollis.
+- C3 | Ch. 23 | In the final room Miles tells George the truth first, Natalie lays out the proof that Marlowe flips plants into warehouses, George makes the call himself and signs with Tolliver.
 - NM | Ch. 15 | The morning after they finally sleep together, Garrett's threat sends Miles into crisis control ("lock it down ten days, deal with us after signing"). A smart adult walks away from that, because it asks her to rehearse a lie and wait in line behind a deal, which is exactly what she's watched him do to everyone for three years.
 - BT | Ch. 20 | Miles shows up on time to the Abrams Sunday dinner without his phone. He has already told Ellen he'll tell George the truth whatever it costs and has handed off two files. This is earned by the "What he skips" page, his early exit in Part 2, and his holding back while Natalie handled the partner herself.
 - END | Ch. 24 | The deal is closed honestly, and Miles holds his own at the loud Bay Ridge Sunday table, on time and staying for the dishes, with a permanent chair.
@@ -144,26 +144,26 @@ Bauer Precision sells to Hollis through Kerrigan, Ward & Becker, the factory and
 
 ## 12. Fixed facts
 
-- Miles represents Hollis Manufacturing, which will keep the plant running. Garrett represents Crestline Capital, which offers more cash up front and plans to close the plant and sell the land.
+- Miles represents Tolliver Manufacturing, which will keep the plant running. Garrett represents Marlowe Capital, which offers more cash up front and plans to close the plant and sell the land.
 - Natalie and Miles were never a couple before the reception. The cover began when Diane invited them as a couple and Miles accepted without correcting her.
 - Garrett jabbed that Miles had nobody at home at that same reception. That jab is what later makes him suspicious about the timing.
 - Ellen Kerrigan knows about the cover from the morning after the reception. Gina and the Abrams family know it's a cover from the start. The Bauers and Carl do not know until Miles tells George in the final room.
 - Natalie's promotion was signed before the reception, on her own record. Her reporting line moves to Ellen. Her last day on Miles's desk falls before the gala. They kiss on the dock while she still reports to him, but they do not sleep together or start a relationship until she no longer does. Ellen has agreed that Natalie stays on the Bauer file only as the Bauers' trusted contact, a short client handover through signing, which is why she is at the lake house and the gala and why she can later step back from it.
-- Natalie found the Crestline clue (Carl's inspector remark) herself. Carl trusts Natalie, not Miles.
+- Natalie found the Marlowe clue (Carl's inspector remark) herself. Carl trusts Natalie, not Miles.
 - At the lake house they share one guest room, and Miles sleeps in the armchair.
 - Miles's engagement ended seven years ago over his hours, before Kerrigan, Ward & Becker existed. Natalie learns about it only when he tells her after the lake weekend.
 - Natalie kept Miles's calendar for three years and knows what he cancels. The "What he skips" page is in her handover binder.
 - Miles left the first Sunday dinner early for a call, and Joe saw it.
 - The near-miss is a clear disagreement both of them understand, not a misunderstanding. Natalie ends the arrangement herself and withdraws from the Bauer file.
-- The final signing is about ten days after the gala. Miles tells George the truth before Garrett can raise it. George has called both sides to one table on purpose, because he is tired of Manhattan lawyers working him separately and wants them to say it to each other's faces. Before the final room Miles tells Hollis's general counsel off-stage that he will disclose how the cover began, so he never gambles a client's deal without its knowledge.
-- Garrett is the only bad actor. Crestline's land-flip plan is the only reveal.
+- The final signing is about ten days after the gala. Miles tells George the truth before Garrett can raise it. George has called both sides to one table on purpose, because he is tired of Manhattan lawyers working him separately and wants them to say it to each other's faces. Before the final room Miles tells Tolliver's general counsel off-stage that he will disclose how the cover began, so he never gambles a client's deal without its knowledge.
+- Garrett is the only bad actor. Marlowe's land-flip plan is the only reveal.
 - Natalie lives in Bay Ridge near her family. Miles lives in Manhattan.
 
 ## Changes from the premise
 
-- **Named Miles's client (Hollis Manufacturing) and Garrett's buyer (Crestline Capital):** this makes plain what "signs with Kerrigan, Ward & Becker" means and which buyer keeps the plant.
+- **Named Miles's client (Tolliver Manufacturing) and Garrett's buyer (Marlowe Capital):** this makes plain what "signs with Kerrigan, Ward & Becker" means and which buyer keeps the plant.
 - **Added Ellen Kerrigan as the named Managing Partner:** Natalie's new boss is the one who judges her authority, and smart adults would tell the firm about the cover.
 - **Added Miles's ended engagement:** his belief that he's built for deals and not for love needs a cause the reader sees.
 - **Natalie's last day on his desk falls before the gala:** this keeps the intimacy clear of her reporting line and gives a sensible reason for waiting after the lake house.
 - **Miles tells George the truth before Garrett can raise it (premise had him answer Garrett's attack):** if he confessed only once caught, his promise at the breakthrough would ring hollow, so here he speaks first and Garrett's "stunt" line comes after.
-- **Added a former Crestline plant manager as an unnamed phone contact through Carl:** George has to be able to check the proof himself instead of taking the word of a man who misled his wife.
+- **Added a former Marlowe plant manager as an unnamed phone contact through Carl:** George has to be able to check the proof himself instead of taking the word of a man who misled his wife.
