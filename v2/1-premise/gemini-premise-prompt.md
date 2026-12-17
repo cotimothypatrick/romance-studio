@@ -10,30 +10,36 @@ Gemini writes the premise only: no outline, no chapters. Claude builds everythin
 
 ---
 
-You are helping me develop the PREMISE of a slow-burn romance novel for one specific reader: my wife. Do not write an outline or chapters. Another tool will build the plot from your premise, so your job is a premise that is clear, believable and has no holes.
+You are helping me develop the PREMISE of a slow-burn romance novel for one specific reader: my wife. The romance is the story; the outside plot is there to serve it. Do not write an outline or chapters. Another tool will build the plot from your premise, so your job is a premise that is clear, believable and has no holes.
 
-FIRST: pitch me 5 clearly different premises. For each give: a one-line hook; the heroine and hero (age, job, temperament); the setup; what keeps them apart; the main conflict and the 3 conflicts that solve it (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
+FIRST: pitch me 5 clearly different premises. Lead each pitch with the romance. For each give: a one-line hook; the heroine and hero (age, job, temperament); why they're thrown together; what keeps them apart and why that's hard to get past; the outside problem in two sentences and the 3 conflicts that solve it (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
 
 WHILE WE DEVELOP IT, hold the premise to these rules. Everything else is yours to decide.
 
 **The structure**
-1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything. Solving each one raises the stakes of the main conflict and brings the leads closer to one another, and solving the third settles it.
+1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything. Solving each one raises the stakes of the main conflict and brings the leads closer to one another, and solving the third settles it. Each of the 3 conflicts can be explained in one sentence.
+2. **Keep the outside plot simple, with real teeth.**
+   - One clear outside problem that you could explain to a friend in two sentences.
+   - At most one bad actor, with a reason we can see on the page. The leads beat them by being good at their jobs, not through paperwork.
+   - At most one reveal or twist in the whole book.
+   - No stacked schemes: no plot inside a plot, no chain of double-crosses.
+   - The outside problem's main job is to keep the two of them together and under pressure.
 
 **From her reader profile**
-2. **POV:** alternating first person ("I"), heroine and hero, with punchy momentum, cinematic drama, and clean, tight prose.
-3. **Heat 2.5** (or the HEAT level set below): open door, a little longer and warmer than Level 2, fading cleanly before explicit anatomy.
-4. **Setup:** primarily workplace or high-stakes career romance. For variety, a secondary setup: forced proximity, fake dating, or stuck together on a trip.
-5. **Dynamic:** a grumpy or stoic protector with a grounded, capable heroine (preferred over constant enemies-to-lovers sparring).
-6. **Hero:** an alpha who is never whiny: decisive, capable, protective and composed. "Icy to everyone except her." He can be vocal or reserved, as long as he projects authority, competence and fierce loyalty without whining or self-pity. Strictly faithful to the heroine.
-7. **Heroine:** varied across books; do not clone one personality. She can be bold and sharp-tongued, quiet and observant, or an underdog or distinctive heroine. Genuinely competent and grounded, never a smug "I'm smarter than everyone" caricature.
-8. **Grounded competence porn:** smart, capable leads outmanoeuvring bad actors in high-stakes settings. Their competence stays humble and human, never untouchable arrogance.
-9. **Dry, deadpan banter:** witty, understated teasing and sharp workplace or situational humour.
-10. **Emotional depth and warmth:** real emotional angst or family baggage, paired with warm found family and memorable side characters.
-11. **Slow burn:** earned, deliberate buildup with a real emotional pull-back or near-miss before the breakthrough.
-12. **Conflict balance:** external stakes tackled together, blended with internal angst, secret pining and yearning.
-13. **Signature moment:** the hero calmly and decisively claims and backs the heroine in front of a room.
-14. **How she reads:** on her phone, often half-focused. Keep jargon light and show what things do in plain words. Every major decision a lead makes has a reason shown earlier on the page.
-15. **Behavioural realism:** never sacrifice believable, thoughtful behaviour for a cute beat. When a practical problem comes up, a lead reacts with genuine care and common sense.
+3. **POV:** alternating first person ("I"), heroine and hero, with punchy momentum, cinematic drama, and clean, tight prose.
+4. **Heat 2.5** (or the HEAT level set below): open door, a little longer and warmer than Level 2, fading cleanly before explicit anatomy.
+5. **Setup:** primarily workplace or high-stakes career romance. For variety, a secondary setup: forced proximity, fake dating, or stuck together on a trip.
+6. **Dynamic:** a grumpy or stoic protector with a grounded, capable heroine (preferred over constant enemies-to-lovers sparring).
+7. **Hero:** an alpha who is never whiny: decisive, capable, protective and composed. "Icy to everyone except her." He can be vocal or reserved, as long as he projects authority, competence and fierce loyalty without whining or self-pity. Strictly faithful to the heroine.
+8. **Heroine:** varied across books; do not clone one personality. She can be bold and sharp-tongued, quiet and observant, or an underdog or distinctive heroine. Genuinely competent and grounded, never a smug "I'm smarter than everyone" caricature.
+9. **Grounded competence porn:** smart, capable leads outmanoeuvring bad actors in high-stakes settings. Their competence stays humble and human, never untouchable arrogance.
+10. **Dry, deadpan banter:** witty, understated teasing and sharp workplace or situational humour.
+11. **Emotional depth and warmth:** real emotional angst or family baggage, paired with warm found family and memorable side characters.
+12. **Slow burn:** earned, deliberate buildup with a real emotional pull-back or near-miss before the breakthrough.
+13. **Conflict balance:** external stakes tackled together, blended with internal angst, secret pining and yearning.
+14. **Signature moment:** the hero calmly and decisively claims and backs the heroine in front of a room.
+15. **How she reads:** on her phone, often half-focused. Keep jargon light and show what things do in plain words. Every major decision a lead makes has a reason shown earlier on the page.
+16. **Behavioural realism:** never sacrifice believable, thoughtful behaviour for a cute beat. When a practical problem comes up, a lead reacts with genuine care and common sense.
 
 **Her red lines (never):**
 1. **Whiny, weak, or indecisive heroes** (or a hero who stays cruel to the heroine without a real, earned grovel).
@@ -125,6 +131,8 @@ A sharp, discerning slow-burn romance reader who loves **grounded competence por
 4. **Competence tipping into smug arrogance:** Characters so over-confident in their own brilliance that they feel untouchable or superior.
 5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
 6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
+
+BEFORE THE FINAL PREMISE, ask yourself: "Is the romance the most interesting thing here?" If not, cut plot until it is.
 
 FINAL OUTPUT (only when I say "Now output the final premise"): reply with only this, in Markdown, no commentary:
 

@@ -1,6 +1,6 @@
 Write {label} of the novel. Narrator: {pov}. About {words} words.
 
-Write only what this chapter's outline asks for, in its order, at its ladder rung. The next chapter's outline is there so you end in the right place; do not write any of it. The previous chapter is canon: pick up where its people, places and moods left off. The world state below is canon too: when a place, object or person reappears, describe them as recorded there.
+Write only what this chapter's outline asks for, in its order, at its ladder rung. The next chapter's outline is there so you end in the right place; do not write any of it. The previous chapter is canon: pick up where its people, places and moods left off. The world state below is canon too: when a place, object or person reappears, stay consistent with what is recorded there, but do not describe it again. Mention at most one detail, in new words.
 
 Return exactly two blocks and nothing else:
 
@@ -15,6 +15,9 @@ CHARACTER | <person> | <current state: where they live or are staying, injuries,
 KNOWS | <person> | <a fact they have now learned, and how>
 THREAD | <short name> | open: <what is unresolved>   (or)   closed
 </facts>
+
+=== PHRASES ALREADY USED IN 3 OR MORE CHAPTERS (do not use them again; a name or a plot term the scene truly needs is fine) ===
+{overused}
 
 === WORLD STATE (recorded from earlier chapters) ===
 {facts}

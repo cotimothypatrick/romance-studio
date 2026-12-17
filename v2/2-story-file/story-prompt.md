@@ -20,6 +20,7 @@ Use exactly these sections:
 
 Rules:
 - Every belief or decision has a cause the reader will see. No character knows something before the story shows them learning it.
+- Keep the outside plot as simple as the premise: at most one bad actor, at most one reveal or twist, no stacked schemes. Do not add plot the premise doesn't need.
 - One thing at stake in the main conflict for the whole book. Legal, money and technical matters must be expressible as a result someone sees in a room.
 - Keep everything the premise gives you (names, setting, central conflict) unless it creates a hole. If the premise doesn't give 3 conflicts (older premises use stages and one villain), build them from it yourself. If you change or add something, list it at the end under "Changes from the premise" with one line of reason each.
 
