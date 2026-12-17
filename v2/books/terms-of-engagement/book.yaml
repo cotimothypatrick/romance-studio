@@ -1,0 +1,20 @@
+# Book settings for v2/tools/book.py
+title: "Terms of Engagement"
+heroine: Natalie        # narrates odd chapters
+hero: Miles              # narrates even chapters and the epilogue
+heat: "2.5"             # see v2/tools/reader-profile.md; always fade before explicit anatomy
+chapters: 24            # plus the epilogue: 25 parts, in 5 blocks of 5
+block: 5                # chapters planned in detail at a time
+words: 3000             # per chapter (a chapter must land between 70% and 130% of this)
+epilogue_words: 1500    # the epilogue's length (same band)
+
+plan_model: opus        # story file, bible, voices, ladder, map, audit, fix, block plans, her notes
+draft_model: sonnet     # chapters, line fixes, read-through rewrites (switch to opus if she prefers it)
+read_model: opus        # the read-throughs and the whole-book read
+
+pilot: 3                # chapters she reads before the rest is drafted
+max_open_threads: 4     # open questions allowed at once before the drafter is told to close one
+
+lint_bans: true         # v2/tools/new-book/bans.yaml on top of the base prose lint
+allow_bans: []          # ban ids this book may use, e.g. [locked_drawer_notebook] for a Watchmaker's Wager reboot
+commit: true            # git commit after every step (save points)
