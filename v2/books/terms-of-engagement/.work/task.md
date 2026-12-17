@@ -1,16 +1,126 @@
-Write the relationship ladder for this romance novel, as Markdown: the steps from strangers to a committed couple.
+Plan this romance novel: a one-line map of every chapter, and a detailed plan for chapters 1 to 5 only. Later chapters are planned in detail 5 at a time, from what the book has actually become, so keep the map to each chapter's job and leave their details open.
 
 Book settings: narrators: Natalie narrates odd chapters, Miles even chapters and the epilogue; heat 2.5 (fade before explicit anatomy); exactly 24 chapters plus a short epilogue (25 parts in all), in blocks of 5; each chapter about 3000 words.
 
-Make 12 to 18 rungs, following the story file's Romance arc and Anchors. Write each rung as one line in exactly this form:
+Rules:
+- Exactly the chapters in the settings, plus a short epilogue. Narrators alternate as the settings say. Each chapter is about 3000 words.
+- **The romance is the main plot.** The relationship moves in every chapter, even if only a step, following the story file's Romance arc. The outside conflict moves only where it pushes the leads together or tests them; a chapter does not have to move it.
+- Every anchor lands within 2 chapters of where the story file puts it. Each of the 3 conflicts ends with a visible solve that raises the stakes and brings the leads closer.
+- Every chapter follows from an earlier one: "therefore" or "but", never "and then".
+- Nothing new beyond the story file and her reader profile: no new subplots, villains, tropes or mechanisms, and no heat above the setting.
+- Subplots appear only inside their range, move forward each time, and resolve by the climax. No two chapters do the same job (the same argument, the same realisation, the same kind of rescue).
+- Keep money, legal and technical matters as results someone can see in the room.
+- **Smart, capable people.** The leads act like smart, capable adults who are good at their jobs. Problems are solved through their own skill and judgment, not luck, paperwork or someone else rescuing them. When a practical problem comes up, a lead reacts with real care and common sense. Nobody acts foolish, hides something for no reason, or skips the obvious step just to make plot. Every decision points to an earlier scene that gives the reason. If a plan only works when someone is dumb, change the plan, not the character. Competence stays humble and human: they can be wrong, tired or outmatched, and they respond well.
 
-N. <what becomes allowed, e.g. first names, a private joke, a casual touch, looking after the other, a confidence, a near-kiss, a kiss, a night together, "I love you", going public> | earned by: <the kind of event in the story file that earns it> | earliest chapter: <n>
+The map is one line for every chapter and the epilogue, in exactly this form:
 
-"Earliest chapter" is the first chapter where the rung may happen; the chapter planner can use it later, never sooner. Rungs go in order and their earliest chapters never go down. Before the near-miss and the breakthrough there must be enough rungs that the closeness feels earned, not sudden. Strangers stay formal for a believable while: people this guarded do not touch, tease, or look after each other in their first scenes.
+Ch. 1 | rung 1 | - | <the chapter's job in a few words>
+...
+Ch. 7 | rung 5 | C1 | <the chapter's job in a few words>
+...
+Epilogue | rung 15 | - | <its job>
 
-Then list per lead: what they will NOT do until a named rung (e.g. "He does not call her by her first name until rung 4").
+The third column is the anchor this chapter carries (C1, C2, C3, NM, BT or END) or "-". Each anchor appears exactly once, no more than 2 chapters from where the story file puts it. The rung is how close the leads may be by the end of the chapter: never earlier than the ladder allows, and never going down.
 
-Output only the ladder.
+Use exactly this format for every planned chapter, and "## Epilogue" for the epilogue:
+
+## Chapter N
+- POV: <narrator>
+- When/where: <day, part of day, place>
+- Relationship: rung <n>: <the step the two leads take in this chapter>
+- Cause: <the earlier event or decision that sets this chapter in motion>
+- Scenes:
+  1. <short notes, not sentences: place / who / what happens / the turn that ends it>
+  2. ...
+- Changes: <what is different at the end, for the plot and for the two of them>
+- Threads: <optional: which conflict or subplot moves>
+- Reader learns: <optional>
+- New facts: <optional: a concrete detail later chapters must keep>
+
+1 to 4 scenes, whatever the chapter needs. Scene notes stay short notes so there is no finished sentence for the writer to copy.
+
+Before you answer, check each detailed chapter: does every decision have an earlier cause on the page? Would a smart, caring adult do this? Is the rung earned? Fix anything that fails.
+
+Answer with exactly two blocks:
+<map>
+(every chapter and the epilogue)
+</map>
+<outline>
+(the detailed plans for chapters 1 to 5)
+</outline>
+
+=== READER PROFILE ===
+# Target Reader Profile
+
+## Core Identity & Taste Summary
+A sharp, discerning slow-burn romance reader who loves **grounded competence porn**, **decisive alpha heroes**, **dry deadpan banter**, and **public territorial devotion**—delivered in punchy **alternating first-person POV** with **Level 2 sensual tension** (open-door chemistry that fades before explicit detail).
+
+---
+
+## Reading Conditions
+- **How she reads (confirmed for First Mover, 2026-12-13):** on her phone, often without full focus. In Book 1 she found craft and legal detail hard going.
+- **Rule:** keep jargon light. In First Mover that means AI, venture-capital and board jargon: show what a thing does in plain words, gloss a term once (glossary tap-to-define), never stack two terms in a sentence.
+- **Big choices need visible setup:** every major decision a lead makes points back to an earlier scene that shows the reason on the page.
+
+---
+
+## Non-Negotiable Must-Haves
+- **POV & Voice:** Alternating **first-person ("I")** with punchy momentum, cinematic drama, and clean, tight prose.
+- **Signature Swoon Trigger:** **Public, high-leverage territorial defense**—a hero who calmly and decisively claims and backs up the heroine in front of a room (*"She's with me. And if she's not welcome at this table, neither is Ashworth's endowment"*).
+- **Competence Porn (Grounded, Never Smug):** Smart, capable protagonists outmaneuvering bad actors in high-stakes workplace/corporate/medical environments. Competence must stay **humble and human**, never tipping into untouchable arrogance.
+- **Dry, Deadpan Banter:** Crank this up—witty, understated teasing and sharp workplace/situational humor.
+- **Emotional Depth & Warmth:** Keep genuine emotional angst/family baggage paired with warm found-family and memorable side characters.
+- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough.
+- **Conflict Balance:** A blend of **external stakes** (corporate sabotage, family politics, career threats tackled together) and **internal emotional angst / secret pining / yearning**.
+
+---
+
+## Character Archetypes
+- **Hero:**
+  - **Alpha male, never whiny.** Decisive, capable, protective, and composed.
+  - Classic **stoic/grumpy protector** (*"icy to everyone except her"*), though he **does not have to be quiet**—can be vocal or reserved, as long as he projects authority, competence, and fierce loyalty without whining or self-pity.
+  - Strictly faithful to the heroine.
+- **Heroine:**
+  - **Varied across books—do not clone one personality.**
+  - Equally enjoys a **bold, sharp-tongued heroine** (Chloe) and a **quiet, observant, grounded heroine** (Kate), as well as underdog/distinctive heroines (e.g., *Outlier* by Susie Tate).
+  - Must be genuinely competent and grounded—never a smug "I'm smarter than everyone" caricature.
+
+---
+
+## Favorite Tropes & Setups
+- **Primary Setup:** Workplace / high-stakes career romance.
+- **Secondary Setup (for variety):** Forced proximity, fake dating, or stuck-together-on-a-trip.
+- **Primary Dynamic:** Grumpy/stoic protector × grounded/capable heroine (preferred over constant enemies-to-lovers sparring).
+
+---
+
+## Heat / Spice Boundary
+- **Current book setting — Level 2.5 (T's decision, 2026-12-11): open-door and a little longer and warmer than Level 2. On-page: consent-charged dialogue, kissing, undressing in motion, hands and skin described through the POV's own voice, the emotional beat at its peak. Fade cleanly BEFORE explicit anatomy or mechanical play-by-play. ~400–700 words of on-page intimacy max per scene.**
+- *Debrief question for her after this book: was 2.5 right, too warm, or not warm enough?*
+- **Level 2 (Strict Sweet Spot):** High physical tension + **brief, tasteful, sensual open-door intimacy that fades before explicit/graphic anatomical detail**.
+- *Calibration:* Warmer and more physically present than pure fade-to-black (*Unnoticed*), but dialed back from explicit open-door anatomy (*After Hours v2* Ch. 16–35).
+
+---
+
+## Comp Titles & Favorite Authors
+- **Sebastian & Evie** (*Devil in Winter*, Wallflowers series — reformed/ruthless alpha who becomes fiercely devoted and protective of his quiet, capable wife)
+- **Catharina Maura** (polished billionaire/corporate alpha romance)
+- **Susie Tate** (high-competence medical/workplace slow burn, deep emotional payoff — specifically enjoyed *Outlier*)
+- **Rosa Lucas** (sharp, witty billionaire/workplace slow burn)
+- **L. M. Dalgleish** (high-tension protective alpha / workplace romance)
+- **Julia Wolf** (alpha protector, fierce devotion)
+- **Bella Matthews** (protective alpha, witty banter, found-family warmth)
+
+---
+
+## Absolute DNF Dealbreakers & Red Lines
+1. **Whiny, weak, or indecisive heroes** (or a hero who stays cruel to the heroine without a real, earned grovel).
+2. **Manufactured miscommunication / third-act breakups** that a single 2-minute adult conversation would solve.
+3. **Hero or heroine cheating:** Cheating as a background/external plot device (e.g., an ex or side character) is fine, **never** by the main hero or main heroine.
+4. **Competence tipping into smug arrogance:** Characters so over-confident in their own brilliance that they feel untouchable or superior.
+5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
+6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
+
 
 === STORY FILE ===
 # Terms of Engagement — Story File
@@ -442,3 +552,66 @@ Bauer Precision sells to Tolliver through Kerrigan, Ward & Becker, the factory a
 - billable hours → "hours charged to clients"
 - Ops crisis (Oct 20–22): after a billing-system change, a senior partner's biggest client (a regional hospital group) was charged twice for four months of work · client threatened to move its work by Friday → "the client was charged twice and was about to leave" · fix: Natalie rebuilt the bills line by line, credited the overcharge, met the client's lawyer → "she fixed the bills and kept the client"
 - credit / write-off → "taking the charge off the bill"
+
+
+=== LADDER ===
+# Relationship Ladder — Terms of Engagement
+
+Starting point (Ch. 1): three years of working closeness and no personal ground at all. He calls her "Ms. Abrams." She calls him "Mr. Ward" in front of clients and avoids his name everywhere else. Their only shared register is dry banter about work. His quiet courtesies (her coat, steering her away from a bore) are old office habit that neither of them has named. They do not touch.
+
+1. Staged closeness for an audience: first names in public and his hand at her back, with nothing behind it that either will admit | earned by: Garrett's "nobody at home" jab and Diane's invitation, which Miles accepts without correcting her | earliest chapter: 2
+2. Plain talk off the clock as negotiating equals, and first names in private (stiff and deliberate, practised like a clause) | earned by: the car-ride agreement on the cover's terms and facing Ellen's warning together | earliest chapter: 3
+3. Personal questions: off-hours facts traded for the cover, and his first unprompted proof of three years of noticing (the capped pen, the earring on the blotter) | earned by: the Saturday working session to learn each other for the act | earliest chapter: 4
+4. A first personal stake said out loud: her one term (she won't be a footnote, even a fake one) and his plain agreement to it | earned by: Natalie telling her family the truth at Sunday dinner, and Joe calling it a bad idea | earliest chapter: 5
+5. Teasing about personal things, and a private joke that belongs only to them | earned by: four and a half hours of the long drive upstate wearing down office formality | earliest chapter: 6
+6. Seeing each other unguarded in private, with restraint kept on purpose: shared room, bare feet, bed-head, lying awake in the dark | earned by: the Bauers putting them in one guest room, and Miles taking the armchair without a word | earliest chapter: 7
+7. A casual touch she doesn't brace against (hand-holding on the porch, her hand on his arm), and her knowing that his noticing was never invented (the overtime filing she thought nobody saw) | earned by: Diane's "how did you get together" test, answered with true details | earliest chapter: 8
+8. Looking after each other openly and trusting each other's judgment: she backs his refusal at dinner, he lets her lead on the floor with Carl, and she brings her find to him at night in the guest room | earned by: George's no-layoffs bait and the factory tour with Carl's inspector remark | earliest chapter: 9
+9. A real kiss (staged at first, then not), admitted between them in words, plus an agreed wait until her last day | earned by: the dock kiss for Diane on the porch turning real, and their choice to stop because she still reports to him | earliest chapter: 10
+10. A deep confidence on each side: his engagement that ended over his hours and his belief that he's built for deals; her reason she won't be penciled in | earned by: Natalie calling out his early exit from Sunday dinner, and Miles not deflecting | earliest chapter: 11
+11. A real ask made as himself, not for the cover: he asks her to the gala as his date once she's off his desk, and she says yes | earned by: her last day on his desk and the partner gossip she shut down alone | earliest chapter: 12
+12. Public territorial defense: he claims her place at his side and her record in front of the room, and she answers in her own voice beside him | earned by: Garrett's "secretary playing dress-up" ambush at the gala | earliest chapter: 13
+13. A kiss with no audience and no excuse, and leaving together | earned by: the public defense, with nothing left holding them back (she has been off his desk since Monday) | earliest chapter: 14
+14. A night together (open door, fade before explicit anatomy) | earned by: the gala night at his apartment, now that she no longer reports to him | earliest chapter: 15
+15. Rebuilt trust after the break: working at one table as cool, exact equals, with no touching and nothing personal | earned by: Carl calling Natalie about the former Marlowe plant manager, and Miles not using it to win her back | earliest chapter: 19
+16. Showing up without a strategy: he asks her to stand with him (not cover for him) and to dinner on Thursday, and she says yes | earned by: the "What he skips" page, his holding back while she handled the partner herself, and his arriving on time at Sunday dinner with his phone handed to Joe | earliest chapter: 20
+17. An unhurried reconnection as an actual couple: "I love you," nights at each other's homes, and him on weeknights in Bay Ridge | earned by: the Thursday dinner happening on the page, with the proof-building threaded around it rather than replacing it | earliest chapter: 21
+18. Going public with the truth: he claims her openly in front of George and Garrett, at the risk of the sale, and after that comes a permanent chair at the Abrams table (and, in the epilogue, a proposal on the dock) | earned by: Miles telling George how the cover began before Garrett can, then showing up at Sunday dinner on time and staying for the dishes | earliest chapter: 23
+
+## Natalie will NOT…
+
+- …call him "Miles" except in front of an audience until rung 2.
+- …ask him anything about his life outside work until rung 3.
+- …tease him about anything personal (work banter only) until rung 5.
+- …touch him first, even for show, until rung 7.
+- …let him look after her without deflecting it with a joke or a correction until rung 8.
+- …kiss him outside a staged moment until rung 9. She doesn't start a kiss herself until rung 13.
+- …tell him the real reason she won't be penciled in until rung 10.
+- …treat anything between them as a date until rung 11.
+- …go to his apartment, or let anything happen while she still reports to him, until rung 13.
+- …ask for his help with her Operations work, or let him fight her battles there, at any rung. She handles the partner's dig and the billing crisis alone.
+- …after the near-miss: touch him, mention the night, or speak to him as anything but a colleague until rung 16.
+- …say "I love you" until rung 17, and not before he has shown up without being asked.
+- …save him a chair at the Sunday table as hers until rung 18.
+
+## Miles will NOT…
+
+- …call her "Natalie" anywhere but in public until rung 2.
+- …touch her beyond a staged hand at her back until rung 7. He never touches her when no one is watching until rung 9.
+- …volunteer what he has noticed about her until rung 3. He doesn't reveal the overtime filing he saw until rung 7.
+- …tease her about anything but work until rung 5.
+- …mention his engagement or his "built for deals" belief until rung 10.
+- …ask her out for real, or act on the dock kiss, while she still reports to him. Nothing before rung 11.
+- …kiss her with no audience until rung 13, or take her to bed until rung 14 (after Oct 19 only).
+- …after the near-miss: step into her work fights, use the Bauer file or Carl's call to win her back, or touch her, until rung 16.
+- …check his phone or leave early at the Abrams table from rung 16 on.
+- …say "I love you" until rung 17.
+- …claim her in front of the Bauers as anything but the cover until rung 18, and then only with the whole truth told first.
+- …propose until the epilogue, on the dock where the fake kiss stopped being fake.
+
+
+
+=== YOUR LAST ANSWER COULD NOT BE USED ===
+The plan check found these problems:
+- Ch. 1 is at rung 0, which the ladder doesn't have.
+Fix exactly this, and answer in full again.
