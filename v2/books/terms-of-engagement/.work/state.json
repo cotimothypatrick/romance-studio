@@ -1,9 +1,5 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "fix"
-  }
- ]
+ "queue": []
 }

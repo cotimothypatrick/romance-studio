@@ -255,3 +255,25 @@
 - billable hours → "hours charged to clients"
 - Ops crisis (Oct 20–22): after a billing-system change, a senior partner's biggest client (a regional hospital group) was charged twice for four months of work · client threatened to move its work by Friday → "the client was charged twice and was about to leave" · fix: Natalie rebuilt the bills line by line, credited the overcharge, met the client's lawyer → "she fixed the bills and kept the client"
 - credit / write-off → "taking the charge off the bill"
+
+
+## Added while planning
+- Ch. 2: Diane's invitation is plainly to a couple: "You and your girlfriend, next weekend. I'll put you two in the lake room."
+- Ch. 3: Natalie flagged a setting that would re-send past bills on the hospital group account (Fri Sept 18), was told it was handled, and wrote it on the first page of her own legal-pad Operations notes, which she takes to 31.
+- Billing changeover goes live Mon Oct 5. The Oct 20 crisis: the new system re-sent four months of already-paid bills to the hospital group, which was charged twice and threatened to move its work by Friday.
+- Sat Sept 19: Garrett's email reads "Congrats on the girlfriend, kid. An hour after you had nobody at home. Fast work." Miles never replies (nothing false in writing). Garrett suspects the timing from that day.
+- Calendar fix, Fri Sept 25: leave Bay Ridge 12:30 p.m., arrive about 6 p.m. (replaces "leave Manhattan 1 p.m.").
+- Fri Sept 25: George is at the plant until about 8, so Diane's porch test comes before dinner; dinner is late, with George's no-layoffs bait; both lie awake in the guest room afterward.
+- Sun Sept 27: George tells both firms he will sign by the end of October (Fri Oct 30) or not sell at all.
+- Sun Sept 27: as Miles leaves dinner early, Joe tells him at the door, "Sundays, five, every week." It is a standing invitation.
+- Sept 28–Oct 16: Miles's checks on Marlowe's past deals hit land sold through shell companies with no plant names. On Oct 22 the former plant manager supplies the plant names that open the county property records (requested Oct 22–23, in hand Oct 26–28).
+- Early October: Garrett tells the "Ward and his secretary" story at an industry lunch, and a partner of the firm hears it there. That is how the partners know about the couple.
+- Fri Oct 16: the hint is said quietly in a hallway by one partner (a real-estate partner). Wed Oct 21: a different partner (the senior partner whose hospital group client was double-billed) tests her work in public at "the Wednesday meeting of the partners who run each group" (replaces "practice-heads meeting").
+- Sat Oct 17: Miles phones Natalie to ask her to the gala as his date, after she has cleared her desk and left.
+- Tue Oct 20, Garrett's message to Miles: "Have Tolliver stand down before the final meeting, or I ask George in front of the room when this started." It is leverage, not just a warning.
+- Tue Oct 20 near-miss (Ch. 16, Miles's POV): Miles asks that they agree on an earlier start date ("since the summer") to give George if asked. That is a new lie that breaks their Ch. 2 term ("no lie beyond what's needed") and Ellen's rule. Natalie refuses the new lie, not the old cover.
+- Ch. 17: acting on her armor insight, Natalie asks her own Operations staff (the billing coordinator) to help rebuild the bills. Wed Oct 21 near midnight she reaches for the phone to call Miles and doesn't.
+- Sat Oct 24: Miles calls Joe to ask whether the Sunday invitation still stands. Joe: "Five."
+- Mon Oct 26: Ellen re-clears Natalie to rejoin the Bauer file through signing as the Bauers' trusted contact. Miles's call to Tolliver's in-house lawyer that day is mentioned off-page in Ch. 21.
+- Ch. 21–24 calendar: Ch. 21 runs Mon Oct 26–Thu Oct 29 and ends with the Thursday dinner. Ch. 22 is Thursday night and the 6 a.m. Friday drive. Miles's weeknights in Bay Ridge begin in November (Ch. 24).
+- Phrase rule: "footnote" and "show up" are used in full once (Ch. 5), and "penciled in" once (Ch. 11). Each is echoed only at the breakthrough (Ch. 20) and the ending (Ch. 24).

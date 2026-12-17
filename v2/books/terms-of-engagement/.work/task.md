@@ -1,91 +1,13 @@
-You are a sceptical, sharp reader of romance novels. You love the genre and you hate being cheated. Read this book map and the detailed plans for its first chapters against the story file, bible, ladder and her reader profile, and list every problem a careful reader would notice:
+Revise this book map and these detailed chapter plans to fix every problem in the audit. Keep everything else as it is, in the same formats. The map keeps one line for every chapter and the epilogue; every anchor stays within 2 chapters of where the story file puts it; rungs never come early or go down.
 
-1. **Causality, scene by scene** (detailed chapters): any scene that follows the one before it with "and then" instead of "therefore" or "but".
-2. **Holes:** a character who knows something before they learn it; a decision with no earlier reason.
-3. **Smart, capable people:** any decision a smart, caring adult wouldn't make; anyone acting foolish, hiding something for no reason, or skipping the obvious step to make plot; a problem solved by luck or rescue instead of the leads' skill; competence tipping into smugness.
-4. **Ladder jumps:** any closeness not earned by an earlier on-page moment between the two leads. Characters too familiar too fast.
-5. **The whole-book shape** (map): each anchor where the story file puts it (within 2 chapters); each of the 3 conflicts solved visibly, each solve raising the stakes and bringing them closer; the Romance arc reached part by part; a middle that sags; two chapters doing the same job.
-6. **Romance first:** a chapter where the outside plot moves but the relationship does not.
-7. **Beyond the brief:** anything not in the story file or her profile: a new subplot, villain, trope or mechanism, heat above the setting, or anything on her red-line list.
-8. **Contradictions** with the bible, the calendar or the story file's fixed facts.
-9. **Decoding:** jargon, procedure or numbers the reader must follow.
-
-For each problem: the chapter, one line on the problem, one line on the smallest fix. Most serious first. Do not rewrite the plan.
-
-End with exactly one line: <verdict>CLEAN</verdict> if you found no problem worth fixing, otherwise <verdict>PROBLEMS</verdict>.
-
-=== READER PROFILE ===
-# Target Reader Profile
-
-## Core Identity & Taste Summary
-A sharp, discerning slow-burn romance reader who loves **grounded competence porn**, **decisive alpha heroes**, **dry deadpan banter**, and **public territorial devotion**—delivered in punchy **alternating first-person POV** with **Level 2 sensual tension** (open-door chemistry that fades before explicit detail).
-
----
-
-## Reading Conditions
-- **How she reads (confirmed for First Mover, 2026-12-13):** on her phone, often without full focus. In Book 1 she found craft and legal detail hard going.
-- **Rule:** keep jargon light. In First Mover that means AI, venture-capital and board jargon: show what a thing does in plain words, gloss a term once (glossary tap-to-define), never stack two terms in a sentence.
-- **Big choices need visible setup:** every major decision a lead makes points back to an earlier scene that shows the reason on the page.
-
----
-
-## Non-Negotiable Must-Haves
-- **POV & Voice:** Alternating **first-person ("I")** with punchy momentum, cinematic drama, and clean, tight prose.
-- **Signature Swoon Trigger:** **Public, high-leverage territorial defense**—a hero who calmly and decisively claims and backs up the heroine in front of a room (*"She's with me. And if she's not welcome at this table, neither is Ashworth's endowment"*).
-- **Competence Porn (Grounded, Never Smug):** Smart, capable protagonists outmaneuvering bad actors in high-stakes workplace/corporate/medical environments. Competence must stay **humble and human**, never tipping into untouchable arrogance.
-- **Dry, Deadpan Banter:** Crank this up—witty, understated teasing and sharp workplace/situational humor.
-- **Emotional Depth & Warmth:** Keep genuine emotional angst/family baggage paired with warm found-family and memorable side characters.
-- **Slow-Burn Pacing:** Earned, deliberate buildup with a real emotional pull-back/near-miss before the breakthrough.
-- **Conflict Balance:** A blend of **external stakes** (corporate sabotage, family politics, career threats tackled together) and **internal emotional angst / secret pining / yearning**.
-
----
-
-## Character Archetypes
-- **Hero:**
-  - **Alpha male, never whiny.** Decisive, capable, protective, and composed.
-  - Classic **stoic/grumpy protector** (*"icy to everyone except her"*), though he **does not have to be quiet**—can be vocal or reserved, as long as he projects authority, competence, and fierce loyalty without whining or self-pity.
-  - Strictly faithful to the heroine.
-- **Heroine:**
-  - **Varied across books—do not clone one personality.**
-  - Equally enjoys a **bold, sharp-tongued heroine** (Chloe) and a **quiet, observant, grounded heroine** (Kate), as well as underdog/distinctive heroines (e.g., *Outlier* by Susie Tate).
-  - Must be genuinely competent and grounded—never a smug "I'm smarter than everyone" caricature.
-
----
-
-## Favorite Tropes & Setups
-- **Primary Setup:** Workplace / high-stakes career romance.
-- **Secondary Setup (for variety):** Forced proximity, fake dating, or stuck-together-on-a-trip.
-- **Primary Dynamic:** Grumpy/stoic protector × grounded/capable heroine (preferred over constant enemies-to-lovers sparring).
-
----
-
-## Heat / Spice Boundary
-- **Current book setting — Level 2.5 (T's decision, 2026-12-11): open-door and a little longer and warmer than Level 2. On-page: consent-charged dialogue, kissing, undressing in motion, hands and skin described through the POV's own voice, the emotional beat at its peak. Fade cleanly BEFORE explicit anatomy or mechanical play-by-play. ~400–700 words of on-page intimacy max per scene.**
-- *Debrief question for her after this book: was 2.5 right, too warm, or not warm enough?*
-- **Level 2 (Strict Sweet Spot):** High physical tension + **brief, tasteful, sensual open-door intimacy that fades before explicit/graphic anatomical detail**.
-- *Calibration:* Warmer and more physically present than pure fade-to-black (*Unnoticed*), but dialed back from explicit open-door anatomy (*After Hours v2* Ch. 16–35).
-
----
-
-## Comp Titles & Favorite Authors
-- **Sebastian & Evie** (*Devil in Winter*, Wallflowers series — reformed/ruthless alpha who becomes fiercely devoted and protective of his quiet, capable wife)
-- **Catharina Maura** (polished billionaire/corporate alpha romance)
-- **Susie Tate** (high-competence medical/workplace slow burn, deep emotional payoff — specifically enjoyed *Outlier*)
-- **Rosa Lucas** (sharp, witty billionaire/workplace slow burn)
-- **L. M. Dalgleish** (high-tension protective alpha / workplace romance)
-- **Julia Wolf** (alpha protector, fierce devotion)
-- **Bella Matthews** (protective alpha, witty banter, found-family warmth)
-
----
-
-## Absolute DNF Dealbreakers & Red Lines
-1. **Whiny, weak, or indecisive heroes** (or a hero who stays cruel to the heroine without a real, earned grovel).
-2. **Manufactured miscommunication / third-act breakups** that a single 2-minute adult conversation would solve.
-3. **Hero or heroine cheating:** Cheating as a background/external plot device (e.g., an ex or side character) is fine, **never** by the main hero or main heroine.
-4. **Competence tipping into smug arrogance:** Characters so over-confident in their own brilliance that they feel untouchable or superior.
-5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
-6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
-
+Answer with exactly two blocks:
+<map>
+(the full revised map)
+</map>
+<outline>
+(the full revised detailed plans)
+</outline>
+If a fix needs a new fact in the bible, add "## Bible additions" with one line each after the outline block.
 
 === STORY FILE ===
 # Terms of Engagement — Story File
@@ -573,6 +495,98 @@ Starting point (Ch. 1): three years of working closeness and no personal ground 
 - …say "I love you" until rung 17.
 - …claim her in front of the Bauers as anything but the cover until rung 18, and then only with the whole truth told first.
 - …propose until the epilogue, on the dock where the fake kiss stopped being fake.
+
+
+=== AUDIT ===
+1. **Ch. 15 (NM), POV**
+- Problem: The story file says Miles's POV must show that the lockdown comes from panic to protect her and that he sees at once he is repeating his engagement mistake. But Ch. 15 is Natalie's POV, so the reader gets his cold "deal with us once the ink is dry" with no inside view the morning after their first night. That is the biggest risk to how likeable he is.
+- Fix: End Ch. 15 on Garrett's message arriving. Move the lockdown talk and her walking out into Ch. 16 (Miles's POV). The anchor is still within 2 chapters.
+
+2. **Ch. 15 (NM), smart adults / red line 2**
+- Problem: She already agreed in Ch. 2 to hold the cover until signing. "Keep it locked down ten days" sounds like the same deal, so her ending it can look like an overreaction, the kind a two-minute talk would fix.
+- Fix: Make his "tighten the story" ask break their own Ch. 2 term ("no lie beyond what's needed"). For example, he wants them to agree on an earlier start date to give George. She is then refusing a new lie, not the old cover.
+
+3. **Ch. 21–22, calendar**
+- Problem: The final meeting is set and Garrett pushes on Mon Oct 26, which comes before the Thursday dinner (Ch. 21). Ch. 22 also has "nights in Bay Ridge," but only Thursday night is left before the 6 a.m. Friday drive. Ch. 22 has no room on the calendar.
+- Fix: Ch. 21 runs Mon–Thu: meeting set, Garrett's push, the Tolliver disclosure and proof-building, ending in the Thursday dinner and "I love you." Ch. 22 is Thursday night and the dawn drive, readying the room as a couple. Move the Bay Ridge weeknights to Ch. 24.
+
+4. **Ch. 7–9, calendar order**
+- Problem: Ch. 7 ends with both lying awake on Friday night. But Diane's porch test (Ch. 8) and George's dinner bait (Ch. 9) are also Friday evening, before bed.
+- Fix: Ch. 7 covers arrival, being shown the room and the armchair choice. Move "both lie awake" to the end of Ch. 8, after dinner. Or move Diane's test to Saturday morning.
+
+5. **Ch. 4 → Ch. 15, a hole in Garrett**
+- Problem: Garrett made the "nobody at home" jab, watched the couple form minutes later, and wrote "congrats on the girlfriend" two days after. A sharp rival would see the timing then, not "remember" it a month later. He also tips his hand by sending the threat ahead.
+- Fix: Let the Ch. 4 email carry a hint of suspicion so the post-gala threat is a step up. Give the warning a reason: it's leverage, for example "lean George my way, or I ask."
+
+6. **Ch. 10–21, smart-person hole**
+- Problem: Miles starts checking Marlowe's past deals on Sept 27 but has no proof until Oct 26–28. A head of M&A with a firm behind him should find property records in a month.
+- Fix: In Ch. 12, say his checks hit land sold through shell companies with no plant names. The Oct 22 plant manager gives the names that open the records.
+
+7. **Ch. 20 (BT), smart, caring adults**
+- Problem: Five days after she ends it, he arrives uninvited at her family's Sunday table. Without an invitation it reads as pushy, not devoted.
+- Fix: Plant a standing invitation from Gina or Joe in Ch. 10 ("Sundays, five, every week"). Or have him ask Joe's permission off-page in Ch. 20.
+
+8. **Ch. 2, the premise logic**
+- Problem: Diane invites "the two of you." Colleagues can accept that, so no lie is needed and there's nothing to correct.
+- Fix: Make Diane's words plainly about a couple, for example "you and your girlfriend" or "I'll put you two in the lake room."
+
+9. **Ch. 12, ladder**
+- Problem: He asks her to the gala on Fri Oct 16, her last day, while she still reports to him. The ladder says he does nothing before rung 11 while she reports to him.
+- Fix: He asks after she has cleared the desk and left, or by phone on Saturday.
+
+10. **Ch. 12, a hole**
+- Problem: The partners' "through his bed" gossip assumes they know about the "couple." Nothing in the plan shows how word reaches them, since the cover was kept to Ellen and family.
+- Fix: In Ch. 11 or 12, plant one line showing the story coming back from industry talk (Garrett, or the Bauers' thank-you note).
+
+11. **Ch. 10, overloaded and in the wrong POV**
+- Problem: Three beats are packed in: the dock kiss, George leaning Tolliver, and the early exit. The early exit is meant to be Natalie watching her fear play out in her own kitchen, but it lands in Miles's POV.
+- Fix: Keep his early exit short in Ch. 10, with him seeing Joe notice it. Open Ch. 11 on Natalie remembering that kitchen moment.
+
+12. **Ch. 16 & 18, two chapters doing one job / middle sag**
+- Problem: Both are Miles chapters on the same realization: "repeated the engagement mistake" and "work is where he hides."
+- Fix: Put the engagement-mistake recognition in the moved NM scene (item 1). Ch. 16 is then holding back at the partner meeting, and Ch. 18 is the binder.
+
+13. **Ch. 17, romance first**
+- Problem: The billing crisis moves, but the relationship doesn't. Her insight that her competence is armor changes none of her choices.
+- Fix: Let the insight drive one act. She asks her own staff for help (never Miles), or she reaches for the phone to call him at midnight and doesn't. This pays off when she says yes in Ch. 20.
+
+14. **Ch. 21–23, a contradiction with the fixed facts**
+- Problem: She "withdraws from the Bauer file," then builds proof and lays out the photos in the final room. Nothing says Ellen cleared her return. The Mon Oct 26 disclosure to Tolliver's lawyer, a fixed fact, isn't on the map.
+- Fix: One line in Ch. 21 where Ellen re-clears her. Put Miles's call to Tolliver's lawyer in Ch. 21 as an off-page mention.
+
+15. **Ch. 15, calendar**
+- Problem: On Oct 20 Miles says "ten days until signing," but the final meeting isn't set until Oct 26.
+- Fix: Have George name an end-of-October deadline at the lake in Ch. 10.
+
+16. **Ch. 5, a dead turn and a contradiction**
+- Problem: "He already knows the address" isn't a turn, because he dropped her there in Ch. 2 and has driven her home for three years. Also, "Agreed, no conditions" is followed at once by his condition.
+- Fix: End on a different beat, such as the earring going back on. Write it as "Agreed," then "one of mine."
+
+17. **Ch. 5 vs calendar**
+- Problem: Pickup is 12:30 in Bay Ridge, but the calendar says "leave Manhattan 1 p.m."
+- Fix: Change the calendar to "leave Bay Ridge 12:30, arrive about 6."
+
+18. **Ch. 3, causality**
+- Problem: Scene 2 is a list of events strung together with "and then": the billing file, Diane's email, the deleted adjective. The flagged billing line is waved off and then dropped, so the later crisis could feel like luck, not her skill.
+- Fix: Have her write the odd line into her handover notes. Ch. 17 opens with her finding her own note.
+
+19. **Ch. 4, the fixed facts**
+- Problem: Garrett's written "girlfriend" email sits unanswered in the plan, and the reader will wonder whether Miles replies.
+- Fix: One beat where Miles doesn't answer it, because of their "nothing false in writing" rule.
+
+20. **Ch. 16–17, decoding**
+- Problem: "Practice-heads meeting" isn't explained. "Charged twice for four months of work" doesn't square with a changeover that only went live weeks earlier.
+- Fix: Call it "the Wednesday meeting of the partners who run each group." Say the new system re-sent four months of bills already paid.
+
+21. **Whole book, red line 5**
+- Problem: "Footnote," "penciled in" and "show up" recur in Ch. 5, 11, 15 and 20 and risk becoming catchphrases.
+- Fix: Use each phrase in full once, then echo it only at the breakthrough and the ending.
+
+22. **Ch. 12 & 16, near-duplicate beats**
+- Problem: Two scenes where a partner makes a dig and she shuts it down alone.
+- Fix: Make Ch. 12 a quiet hint in a hallway, and Ch. 16 a public test of her work in a meeting, with a different partner.
+
+<verdict>PROBLEMS</verdict>
 
 
 === MAP ===
