@@ -1,13 +1,6 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "lintfix",
-   "key": "2",
-   "lint": "- [CHAPTER CAP EXCEEDED: says_nothing] Found 2 (max 1/ch) -> L5: \"says nothing\", L115: \"say nothing\"",
-   "attempt": 2
-  }
- ],
+ "queue": [],
  "leftover": {}
 }
