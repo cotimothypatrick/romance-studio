@@ -2,7 +2,7 @@
 
 Starting point (Ch. 1): three years of working closeness and no personal ground at all. He calls her "Ms. Abrams." She calls him "Mr. Ward" in front of clients and avoids his name everywhere else. Their only shared register is dry banter about work. His quiet courtesies (her coat, steering her away from a bore) are old office habit that neither of them has named. They do not touch.
 
-1. Staged closeness for an audience: first names in public and his hand at her back, with nothing behind it that either will admit | earned by: Garrett's "nobody at home" jab and Diane's invitation, which Miles accepts without correcting her | earliest chapter: 2
+1. Staged closeness for an audience: first names in public and his hand at her back, with nothing behind it that either will admit | earned by: Garrett's "nobody at home" jab and Diane's invitation, which Miles accepts without correcting her | earliest chapter: 1
 2. Plain talk off the clock as negotiating equals, and first names in private (stiff and deliberate, practised like a clause) | earned by: the car-ride agreement on the cover's terms and facing Ellen's warning together | earliest chapter: 3
 3. Personal questions: off-hours facts traded for the cover, and his first unprompted proof of three years of noticing (the capped pen, the earring on the blotter) | earned by: the Saturday working session to learn each other for the act | earliest chapter: 4
 4. A first personal stake said out loud: her one term (she won't be a footnote, even a fake one) and his plain agreement to it | earned by: Natalie telling her family the truth at Sunday dinner, and Joe calling it a bad idea | earliest chapter: 5
