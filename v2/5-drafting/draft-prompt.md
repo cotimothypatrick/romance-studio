@@ -16,6 +16,9 @@ KNOWS | <person> | <a fact they have now learned, and how>
 THREAD | <short name> | open: <what is unresolved>   (or)   closed
 </facts>
 
+=== PHRASES ALREADY USED IN 3 OR MORE CHAPTERS (do not use them again; a name or a plot term the scene truly needs is fine) ===
+{overused}
+
 === WORLD STATE (recorded from earlier chapters) ===
 {facts}
 
