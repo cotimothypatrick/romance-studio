@@ -1,8 +1,18 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
- "leftover": {
-  "3": "- [CHAPTER CAP EXCEEDED: dialogue_crutches] Found 2 (max 1/ch) -> L47: \"\"Understood.\", L63: \"\"Understood.\"\n- [NEAR-COPY OF WORLD STATE] \"stay out of her way understood\": these words are lifted from the world state. Rewrite the line in the narrator's own words."
- }
+ "queue": [
+  {
+   "step": "rewrite",
+   "key": "3",
+   "notes": "In Ellen's office, Natalie answers Ellen's handover rule (\"\u2026so nobody has to remember me saying it.\") with \"Understood.\" and Miles later answers with \"Understood.\" too. That is two uses, and the cap is one a chapter. Change Natalie's reply to \"Yes.\" or \"That's fair.\" Keep Miles's \"Understood.\" because Ellen's \"I doubt it. But you said it.\" depends on it."
+  }
+ ],
+ "leftover": {},
+ "read": [
+  "1",
+  "2",
+  "3"
+ ],
+ "reread": []
 }
