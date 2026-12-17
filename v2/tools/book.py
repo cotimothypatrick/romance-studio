@@ -225,20 +225,31 @@ def lint(slug, key):
     fails = [l for l in p.stdout.splitlines() if l.startswith("- [")
              and not any(f": {a}]" in l for a in allow) and not defined(l)]
     if "copy" not in allow:
-        for src, phrase in copied_lines(slug, key):
-            ws = phrase.split()
-            phrase = " ".join(ws[:15]) + (" ..." if len(ws) > 15 else "")
-            fails.append(f'- [COPIED FROM {src.upper()}] "{phrase}": these words are lifted from the {src}. '
+        for src, phrase, how in copied_lines(slug, key):
+            fails.append(f'- [{how} {src.upper()}] "{short(phrase)}": these words are lifted from the {src}. '
                          "Rewrite the line in the narrator's own words.")
+    if "repeat" not in allow:
+        for phrase in repeated_here(slug, key):
+            fails.append(f'- [REPEATED PHRASE] "{phrase}" is already in 3 or more chapters of this book. '
+                         "Say it another way, or cut it.")
     return "\n".join(fails)
+
+
+def short(phrase, n=15):
+    ws = phrase.split()
+    return " ".join(ws[:n]) + (" ..." if len(ws) > n else "")
 
 
 def spec_sources(slug, key):
     """The spec files a chapter must not copy from. Quoted lines planned in the outline or story file are allowed."""
     d = bdir(slug)
+    bible = rd(os.path.join(d, "bible.md"), "")
+    # the bible's plain-words list gives phrases the prose is meant to use
+    bible = re.sub(r"(?ms)^#+[^\n]*plain[- ]words[^\n]*$.*?(?=^#+ |\Z)", "", bible, flags=re.I) if re.search("plain[- ]words", bible, re.I) else bible
     return {
-        "bible": rd(os.path.join(d, "bible.md"), ""),
+        "bible": bible,
         "voice cards": rd(os.path.join(d, "voices.md"), ""),
+        "world state": rd(facts_path(slug), ""),
         "story file": repeats.strip_quotes(rd(os.path.join(d, "story.md"), "")),
         "outline": repeats.strip_quotes(outline_block(slug, key) or ""),
     }
@@ -251,8 +262,33 @@ def book_names(slug):
     return repeats.names_in(rd(os.path.join(d, "bible.md"), ""), rd(os.path.join(d, "story.md"), ""), extra)
 
 
+def earlier_chapters(slug, key):
+    keys = chapter_keys(slug)
+    keys = keys[:keys.index(key)] if key in keys else keys
+    return {k: rd(ch_path(slug, k), "") for k in keys if os.path.exists(ch_path(slug, k))}
+
+
 def copied_lines(slug, key):
-    return repeats.copied(rd(ch_path(slug, key), ""), spec_sources(slug, key), ignore=book_names(slug))
+    """(source, phrase, label) for every run lifted from a spec file, near-copied from one,
+    or reused word for word from an earlier chapter."""
+    text = rd(ch_path(slug, key), "")
+    names = book_names(slug)
+    specs = spec_sources(slug, key)
+    out = [(s, p, "COPIED FROM") for s, p in repeats.copied(text, specs, ignore=names)]
+    out += [(s, p, "NEAR-COPY OF") for s, p in repeats.near_copied(text, specs, ignore=names, skip=[p for _, p, _ in out])]
+    for k, t in earlier_chapters(slug, key).items():
+        out += [(label(k), p, "REUSED FROM") for _, p in repeats.copied(text, {label(k): t}, ignore=names, need=3)]
+    return out
+
+
+def repeated_here(slug, key):
+    """Phrases in this chapter that earlier chapters already used 3+ times between them,
+    unless the bible, story file or outline uses them (a plot term or a name)."""
+    d = bdir(slug)
+    plot = " " + " ".join(repeats.words(rd(os.path.join(d, "bible.md"), "") + " " + rd(os.path.join(d, "story.md"), "")
+                                         + " " + rd(os.path.join(d, "outline.md"), ""))) + " "
+    found = repeats.overused(earlier_chapters(slug, key), ignore=book_names(slug), limit=1000)
+    return [p for p in repeats.in_chapter(rd(ch_path(slug, key), ""), found) if f" {p} " not in plot]
 
 
 def overused_text(slug, upto=None):

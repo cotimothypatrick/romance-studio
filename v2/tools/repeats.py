@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Zero-token checks against copied spec text and book-wide repeated phrases.
 
-copied():   word runs (6+ words) a chapter shares with the bible, voice cards, story file or outline.
+copied():      word runs (6+ words) a chapter shares with a spec file or an earlier chapter.
+near_copied(): the same, with one word swapped or the words reordered.
 overused(): phrases (4+ words) that appear in 3 or more chapters of the book so far.
 
 Both ignore runs made only of common words, so ordinary English ("I don't want to")
@@ -78,7 +79,7 @@ def names_in(*texts):
     return found - STOP
 
 
-def copied(chapter, sources, n=COPY_N, ignore=()):
+def copied(chapter, sources, n=COPY_N, ignore=(), need=2):
     """sources: {name: text}. Returns [(source name, phrase)] for runs of n+ words shared with a source.
     `ignore` is a set of lowercase words (character and place names) that do not count as content."""
     ws = words(chapter)
@@ -86,9 +87,35 @@ def copied(chapter, sources, n=COPY_N, ignore=()):
     for name, text in sources.items():
         src = set(grams(words(text), n))
         hits = [i for i, g in enumerate(grams(ws, n))
-                if g in src and contentful([w for w in g if w not in ignore], 2)]
+                if g in src and contentful([w for w in g if w not in ignore], need)]
         for a, b in _merge(hits, n):
             out.append((name, " ".join(ws[a:b])))
+    return out
+
+
+def _keys(g):
+    """Ways two 6-word runs count as near-copies: the same words in any order, or 5 of the 6 in the same order."""
+    yield ("set",) + tuple(sorted(g))
+    for i in range(len(g)):
+        yield ("drop", i) + g[:i] + g[i + 1:]
+
+
+def near_copied(chapter, sources, n=COPY_N, ignore=(), skip=()):
+    """Like copied(), but also catches a word swapped or the words reordered. Needs 3 content words
+    (names don't count), so ordinary English is not flagged. `skip` holds phrases already reported."""
+    ws = words(chapter)
+    out = []
+    for name, text in sources.items():
+        idx = set()
+        for g in grams(words(text), n):
+            if contentful([w for w in g if w not in ignore], 3):
+                idx.update(_keys(g))
+        hits = [i for i, g in enumerate(grams(ws, n))
+                if contentful([w for w in g if w not in ignore], 3) and any(k in idx for k in _keys(g))]
+        for a, b in _merge(hits, n):
+            phrase = " ".join(ws[a:b])
+            if not any(phrase in s or s in phrase for s in skip):
+                out.append((name, phrase))
     return out
 
 
