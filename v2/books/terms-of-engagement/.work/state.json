@@ -1,5 +1,13 @@
 {
  "job": null,
  "tries": {},
- "queue": []
+ "queue": [
+  {
+   "step": "lintfix",
+   "key": "1",
+   "lint": "- [HARD BAN: pearls] Line 39: \"pearl\"\n- [HARD BAN: locked_drawer_notebook] Line 5: \"bottom drawer\"\n- [HARD BAN: not_x_y] Line 59: \". Not at the room. E\"\n- [HARD BAN: not_x_y] Line 163: \". Not a flinch. L\"\n- [HARD BAN: not_x_y] Line 243: \"Not on Miles's face. O\"\n- [CHAPTER CAP EXCEEDED: ledger_clause] Found 2 (max 1/ch) -> L87: \"clause\", L99: \"clause\"\n- [CHAPTER CAP EXCEEDED: the_way_simile] Found 2 (max 1/ch) -> L135: \"the way a\", L177: \"the way a\"\n- [BOOK CAP EXCEEDED: ledger_clause] Cumulative book total is 2 (max 1/book); replace instance in ch01.md.\n- [COPIED FROM WORLD STATE] \"carpet the color of weak tea a coat check at the head of\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"gray cardigan pearl studs reading glasses\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"email at two in the morning\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"got an answer at ten past two\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"coat check at the head of\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"a girl in a black vest\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"hotel one flight above the ballroom\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"bottom drawer at ten to six by\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"a carpet the color of weak tea a coat\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"people one at a time without\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"the bar at the far end of\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"the tall window at the end of\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"a cold man nobody at home nobody\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF OUTLINE] \"the rail with the guest list\": these words are lifted from the outline. Rewrite the line in the narrator's own words.",
+   "attempt": 1
+  }
+ ],
+ "leftover": {}
 }
