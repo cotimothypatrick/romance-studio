@@ -1,18 +1,10 @@
-# Studio-wide ban list (source of truth). Built from Gemini's scan of all four books (T, Dec 2026).
-# New books opt in by creating `books/<slug>/bans.on` (empty file). Then:
-#   - tools/pipeline/build_packet.py adds `packet_never` below to every drafting packet (prevention);
-#   - studio/lint_prose.py --bans checks `hard`, `caps` and `special` (backstop, zero tokens);
-#   - tools/intake_gemini.py --prompt fills the Gemini prompt from `names` and `plot_bans`, and rejects
-#     replies that reuse a banned name, company or prop image.
-# Additions come from tools/tic_watch.py and need T's yes (see checklist, "Every 4 chapters").
+# Studio-wide ban list for v2 (source of truth for the free prose check).
+#   - v2/tools/lint_prose.py --bans checks `hard`, `caps` and `special` after every chapter (zero tokens);
+#     a failure goes to the line-fix step. Nothing from this file is sent to the drafter: naming a phrase
+#     in a prompt tends to plant it, so the lists live only in the check.
+#   - `names` and `plot_bans` cover only her earlier books, Unnoticed and After Hours, and match the
+#     avoid lists in v2/1-premise/gemini-premise-prompt.md.
 # Regex notes: \x27 is an apostrophe; flags are case-insensitive; narration_only skips lines that start with a quote mark.
-
-packet_never: |-
-  PROPS AND SET: no radiators, pipes, heaters or steam that knock, bang, hiss or rattle; no canes or walking sticks; no wheezing or coughing; no espresso-machine trouble; no office ferns, betting whiteboards, or fridges holding only sparkling water and limes; no cedar scent; no pearls; no gold cufflinks catching light; no pocketed dress as a character beat. Instead: take details from this chapter's place palette.
-  GESTURES: no capping, chewing or sharpening pens; no coat or jacket draped on shoulders; no straightening a collar or tie; no ink, dust or paint smudges on skin; no quarter-turning a glass or cup; no squaring objects to a desk edge; no counting exits, seconds or blocks; no "low knot" or tucking a strand behind an ear; no plain steel or heirloom watch; no door "a hand's width" open. Instead: give the hands a job the scene needs (cooking, carrying, texting, pouring, fixing), in the narrator's own domain.
-  STRUCTURE: no "Not X. Y." contrast pairs; open with weekday and part of day, never a clock time; late nights are not "two in the morning"; end the chapter on an image or a spoken line, never a one-word sentence ("Kept." "Done."); no ledger, column or clause metaphors for the relationship; no server-log or timestamp reveals; no "of a man who has..."; no "the way someone..." or "like a man who..." similes; no millimetre-exact measurements.
-  DIALOGUE: never "I'll handle it", "Those aren't the same thing", "For the record", "You're impossible", "I'm not asking, I'm informing", "Is that a X or a Y?", the "Did you eat?" / "That's not a meal" loop, or a speech about not shrinking. Instead: use this narrator's pet phrases and sample lines.
-  RATIONED (max 1 per chapter, 2 per book): corner of the mouth, breath out through the nose, behind the ribs, throat works, for a long moment, goes still, says nothing, doesn't move, small sound, very quietly, half a beat. Instead: show the reaction as an action or a line.
 
 # ---- HARD BANS: any hit fails the chapter ------------------------------------------------
 hard:
@@ -89,19 +81,20 @@ special:
   one_word_ending: "last line of the chapter is a single word (Kept. Barely. Done.)"
   clock_opener: "an exact clock time (6:40, at six, at 6 a.m.) in the first 60 words after the header"
 
-# ---- NAMES (merged with name_registry; the intake prompt and checks use these) -----------
+# ---- NAMES used in Unnoticed and After Hours (the Gemini prompt's avoid list) ------------
 names:
-  surnames: [Abernathy, Ames, Ashworth, Avelar, Bennett, Brandt, Brennan, Brooks, Chen, Cho, Cole, Crane, Dawson, Delacroix, Donovan, Doyle, Fairley, Ferrand, Finch, Gerber, Hale, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Imboden, Keller, Kessler, Kim, Laurent, Lawson, Lindholm, Lowe, Lyle, Marchand, Marsh, Mendez, Mercer, Miller, Park, Patel, Pell, Penn, Prescott, Ramirez, Reed, Rochat, Ross, Shaw, Sinclair, Sterling, Vance, von Berg, Webb, Whitmore]
-  first_names: [Afonso, Agnes, Alistair, Anselm, Arthur, Bart, Bastien, Bernadette, Brenda, Brett, Camille, Catherine, Charles, Chloe, Claire, Clive, Constance, Cornelia, Daniel, David, Derek, Diana, Doris, Eddie, Édouard, Edward, Eléonore, Evelyn, Frank, Gordon, Grace, Graham, Grant, Gus, Hannah, Helena, Henri, Henry, Hollis, Howard, Hugh, Isabel, James, Jenna, Julian, Kate, Laura, Lena, Lenny, Linda, Lukas, Malik, Margaret, Marisol, Martin, Mireille, Nadia, Nora, Olivier, Omar, Owen, Paul, Paulo, Peter, Philip, Philippe, Rachel, Rafael, Ray, Reed, Richard, Rosa, Sabine, Sal, Sam, Sarah, Scott, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Viktor, Vivienne, Walter, Warren]
-  companies: [Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Atlantic Yard Pictures, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Gowanus Ridge LLC, Hargrove Capital, Kensington Global, Kestrel, Lakefront Medical Center, Laurent Group, Lémanique Assurances, Lennox Club, Madison Room, Maison Delacroix, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, Meridian Studios, Mirage, New York Chronicle, Prescott Capital, Prescott Holdings, Queens General, Sinclair Hotels, Sinclair House, TechWire, Vance Capital]
+  surnames: [Abernathy, Ashworth, Avelar, Bennett, Brooks, Chen, Cho, Cole, Crane, Doyle, Fairley, Finch, Halstead, Halvorsen, Hargrave, Hargrove, Hollis, Keller, Kim, Lawson, Lindholm, Lowe, Lyle, Marsh, Mendez, Mercer, Park, Patel, Pell, Penn, Ramirez, Shaw, Sinclair, Sterling, Vance, Webb, Whitmore]
+  first_names: [Afonso, Agnes, Alistair, Arthur, Bart, Bernadette, Brenda, Brett, Catherine, Charles, Chloe, Clive, Constance, Cornelia, Daniel, David, Doris, Eddie, Edward, Evelyn, Grace, Graham, Grant, Gus, Helena, Henry, Hollis, Howard, Hugh, Isabel, Julian, Kate, Laura, Lenny, Linda, Malik, Margaret, Marisol, Martin, Nadia, Nora, Owen, Paulo, Peter, Philip, Rachel, Rafael, Ray, Richard, Rosa, Sal, Sam, Sarah, Sebastian, Simon, Teresa, Tessa, Theo, Theodore, Thomas, Victor, Victoria, Vivienne, Walter]
+  companies: [Aldgate & Finch, Ashworth Hotels, Ashworth Holdings, Ashworth Realty, Ashworth Capital, Ashworth Healthcare, Ashworth Michigan, Avelar Palace, Brennan & Lowe, Crestline Equity, Financial Ledger, Hargrove Capital, Kensington Global, Lakefront Medical Center, Lennox Club, Madison Room, Manhattan Society Ledger, Mayfair, Mercer Presbyterian, New York Chronicle, Queens General, Sinclair Hotels, Sinclair House, Vance Capital]
 
-# ---- PLOT, BACKSTORY, FAMILY (decided at the Gemini premise stage; too late to ban in drafting) ----
+# ---- PLOT SHAPES from Unnoticed and After Hours (decided at the Gemini premise stage) ----
 plot_bans:
-  - 'No "dead father + iron-fisted matriarch grandmother + scheming older brother or uncle" inheritance-coup dynasty.'
-  - 'No hero who secretly fixes the heroine''s life, debts or family problems behind her back (which triggers a "you decided without asking me" blowup).'
-  - 'No heroine carrying an indebted working-class family shop (diner, dry cleaner, atelier) while working invisibly under someone else''s name or credit.'
-  - 'Do not default both leads to "parent died or walked out before age 20" trauma. Keep at least one lead''s parents alive and intact.'
-  - 'Vary the heroine''s core fear away from "autonomy under threat from a powerful man" and "refusing to shrink".'
-  - 'No wise, observant blue-collar doorman or lobby security guard who quietly clocks the romance before the leads do.'
-  - 'No boardroom climax built on a forensic timestamp or server-log reveal.'
-  - 'Give the leads different offices, homes and neighbourhoods from earlier books: no stuck freight elevator, no four-or-five-flight walk-up as a forced-proximity or class prop.'
+  - 'Unnoticed: no hero who secretly fixes the heroine''s life, debts or family problems behind her back.'
+  - 'Unnoticed: no hero who hides a file from her.'
+  - 'Unnoticed: no scheming brother or uncle; no inheritance-coup dynasty of dead father, iron-fisted matriarch grandmother and scheming relative.'
+  - 'Unnoticed: no indebted family shop (such as a dry cleaner) the heroine carries.'
+  - 'Unnoticed: no handwritten cards as the grand gesture; no ending at a wedding.'
+  - 'After Hours: no heroine who refuses to share the weight while the hero''s protectiveness overrides her.'
+  - 'After Hours: no financial-hold confrontation; no smug institutional gatekeepers as the villains.'
+  - 'After Hours: no hero declining a job for her; no ending on a city rooftop.'
+  - 'After Hours: no heroine whose core fear is "refusing to shrink"; no wise, observant doorman who clocks the romance first.'

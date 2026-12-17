@@ -1,16 +1,21 @@
-You are a sceptical, sharp reader of romance novels. You love the genre and you hate being cheated. Read this outline against its story file, bible and ladder, and list every problem a careful reader would notice:
+You are a sceptical, sharp reader of romance novels. You love the genre and you hate being cheated. Read this book map and the detailed plans for its first chapters against the story file, bible, ladder and her reader profile, and list every problem a careful reader would notice:
 
-1. **Causality, scene by scene:** read every scene, not just the acts. Flag any scene that follows the one before it with "and then" instead of "therefore" or "but": an event that just happens next, with no cause in an earlier scene and no consequence in a later one.
-2. **Holes:** a character who knows something before they learn it; a decision with no earlier reason on the page.
-3. **Ladder jumps:** any step up the relationship ladder (names, touch, care, confidences, kisses) that is not earned by a specific on-page interaction between the two leads in an earlier scene. Name the missing interaction. Characters who are too familiar too fast.
-4. **Contradictions:** with the bible, the calendar, the story file's fixed facts, or another chapter.
-5. **Threads:** using each chapter's Threads line: a subplot absent for more than 5 chapters; a subplot that returns with nothing new; a subplot that starts after the two-thirds mark or is still open after the climax; more than 4 big questions open at once; one of the 3 conflicts with no visible solve to end it; a conflict whose solve does not both raise the stakes of the main conflict and bring the leads closer to one another.
-6. **Romance first:** any chapter where the outside plot moves but the relationship does not; any of the 3 conflicts that does nothing to the relationship.
-7. **Repeats:** two chapters doing the same job.
-8. **Decoding:** places where the reader must follow jargon, procedure or numbers to understand the scene.
-9. **Dead weight:** chapters where nothing changes.
+1. **Causality, scene by scene** (detailed chapters): any scene that follows the one before it with "and then" instead of "therefore" or "but".
+2. **Holes:** a character who knows something before they learn it; a decision with no earlier reason.
+3. **Smart, capable people:** any decision a smart, caring adult wouldn't make; anyone acting foolish, hiding something for no reason, or skipping the obvious step to make plot; a problem solved by luck or rescue instead of the leads' skill; competence tipping into smugness.
+4. **Ladder jumps:** any closeness not earned by an earlier on-page moment between the two leads. Characters too familiar too fast.
+5. **The whole-book shape** (map): each anchor where the story file puts it (within 2 chapters); each of the 3 conflicts solved visibly, each solve raising the stakes and bringing them closer; the Romance arc reached part by part; a middle that sags; two chapters doing the same job.
+6. **Romance first:** a chapter where the outside plot moves but the relationship does not.
+7. **Beyond the brief:** anything not in the story file or her profile: a new subplot, villain, trope or mechanism, heat above the setting, or anything on her red-line list.
+8. **Contradictions** with the bible, the calendar or the story file's fixed facts.
+9. **Decoding:** jargon, procedure or numbers the reader must follow.
 
-For each problem: the chapter number, one line on the problem, one line on the smallest fix. Most serious first. If there are none in a category, say so. Do not rewrite the outline.
+For each problem: the chapter, one line on the problem, one line on the smallest fix. Most serious first. Do not rewrite the plan.
+
+End with exactly one line: <verdict>CLEAN</verdict> if you found no problem worth fixing, otherwise <verdict>PROBLEMS</verdict>.
+
+=== READER PROFILE ===
+{reader}
 
 === STORY FILE ===
 {story}
@@ -21,5 +26,8 @@ For each problem: the chapter number, one line on the problem, one line on the s
 === LADDER ===
 {ladder}
 
-=== OUTLINE ===
+=== MAP ===
+{map}
+
+=== DETAILED PLANS ===
 {outline}
