@@ -1,13 +1,8 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "lintfix",
-   "key": "3",
-   "lint": "- [CHAPTER CAP EXCEEDED: dialogue_crutches] Found 2 (max 1/ch) -> L47: \"\"Understood.\", L63: \"\"Understood.\"\n- [NEAR-COPY OF BIBLE] \"old bills to the hospital group they've\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"stay out of her way understood\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
-   "attempt": 2
-  }
- ],
- "leftover": {}
+ "queue": [],
+ "leftover": {
+  "3": "- [CHAPTER CAP EXCEEDED: dialogue_crutches] Found 2 (max 1/ch) -> L47: \"\"Understood.\", L63: \"\"Understood.\"\n- [NEAR-COPY OF WORLD STATE] \"stay out of her way understood\": these words are lifted from the world state. Rewrite the line in the narrator's own words."
+ }
 }
