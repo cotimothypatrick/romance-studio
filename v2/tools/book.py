@@ -22,6 +22,9 @@ import sys
 
 import yaml
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import repeats  # noqa: E402
+
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 V2 = os.path.dirname(TOOLS)
 REPO = os.path.dirname(V2)
@@ -219,8 +222,49 @@ def lint(slug, key):
     def defined(line):  # a name or word the bible already uses is not an unregistered foreign word
         m = re.search(r'READER CLARITY.*?"\*?([^"*]+)\*?"', line)
         return bool(m and m.group(1).strip() in known)
-    return "\n".join(l for l in p.stdout.splitlines() if l.startswith("- [")
-                     and not any(f": {a}]" in l for a in allow) and not defined(l))
+    fails = [l for l in p.stdout.splitlines() if l.startswith("- [")
+             and not any(f": {a}]" in l for a in allow) and not defined(l)]
+    if "copy" not in allow:
+        for src, phrase in copied_lines(slug, key):
+            ws = phrase.split()
+            phrase = " ".join(ws[:15]) + (" ..." if len(ws) > 15 else "")
+            fails.append(f'- [COPIED FROM {src.upper()}] "{phrase}": these words are lifted from the {src}. '
+                         "Rewrite the line in the narrator's own words.")
+    return "\n".join(fails)
+
+
+def spec_sources(slug, key):
+    """The spec files a chapter must not copy from. Quoted lines planned in the outline or story file are allowed."""
+    d = bdir(slug)
+    return {
+        "bible": rd(os.path.join(d, "bible.md"), ""),
+        "voice cards": rd(os.path.join(d, "voices.md"), ""),
+        "story file": repeats.strip_quotes(rd(os.path.join(d, "story.md"), "")),
+        "outline": repeats.strip_quotes(outline_block(slug, key) or ""),
+    }
+
+
+def book_names(slug):
+    d = bdir(slug)
+    cfg = cfg_of(slug)
+    extra = " ".join(str(cfg.get(k, "")) for k in ("heroine", "hero", "title"))
+    return repeats.names_in(rd(os.path.join(d, "bible.md"), ""), rd(os.path.join(d, "story.md"), ""), extra)
+
+
+def copied_lines(slug, key):
+    return repeats.copied(rd(ch_path(slug, key), ""), spec_sources(slug, key), ignore=book_names(slug))
+
+
+def overused_text(slug, upto=None):
+    """Phrases already used in 3+ chapters (optionally only chapters before `upto`), as a list for a prompt."""
+    keys = chapter_keys(slug)
+    if upto is not None and upto in keys:
+        keys = keys[:keys.index(upto)]
+    chs = {k: rd(ch_path(slug, k), "") for k in keys if os.path.exists(ch_path(slug, k))}
+    found = repeats.overused(chs, ignore=book_names(slug))
+    if not found:
+        return "(none yet)"
+    return "\n".join(f"- {p} ({c} chapters)" for p, c in found)
 
 
 # ---------- building a job ----------
@@ -275,7 +319,8 @@ def task_text(slug, job):
         return prompt("draft", label=label(key), pov=pov(cfg, key), words=cfg.get("words", 3000),
                       heading="Epilogue" if key == "epilogue" else f"Chapter {key}",
                       facts=rd(facts_path(slug), "(nothing recorded yet)"), previous=prev,
-                      next_outline=nxt, this_outline=outline_block(slug, key))
+                      next_outline=nxt, this_outline=outline_block(slug, key),
+                      overused=overused_text(slug, upto=key))
     if s == "lintfix":
         return prompt("lintfix", lint=job["lint"], chapter=rd(ch_path(slug, key)))
     if s == "rewrite":
@@ -286,7 +331,8 @@ def task_text(slug, job):
         return prompt("read", first=keys[0], last=keys[-1], bible=f("bible.md"),
                       facts=rd(facts_path(slug), "(nothing recorded)"), ladder=f("ladder.md"),
                       outline="\n\n".join(outline_block(slug, k) for k in keys),
-                      chapters="\n\n".join(f"##### {label(k).upper()}\n" + rd(ch_path(slug, k)) for k in keys))
+                      chapters="\n\n".join(f"##### {label(k).upper()}\n" + rd(ch_path(slug, k)) for k in keys),
+                      overused=overused_text(slug))
     sys.exit(f"unknown step {s}")
 
 
