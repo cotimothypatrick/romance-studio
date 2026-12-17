@@ -1,13 +1,7 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "rewrite",
-   "key": "3",
-   "notes": "In Ellen's office, Natalie answers Ellen's handover rule (\"\u2026so nobody has to remember me saying it.\") with \"Understood.\" and Miles later answers with \"Understood.\" too. That is two uses, and the cap is one a chapter. Change Natalie's reply to \"Yes.\" or \"That's fair.\" Keep Miles's \"Understood.\" because Ellen's \"I doubt it. But you said it.\" depends on it."
-  }
- ],
+ "queue": [],
  "leftover": {},
  "read": [
   "1",
