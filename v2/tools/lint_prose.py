@@ -231,13 +231,43 @@ def load_bible_characters() -> List[Dict[str, object]]:
     return chars
 
 
-def check_bible(text: str, narrator: str = "") -> List[str]:
-    chars = load_bible_characters()
+def load_book_bible(path: str) -> List[Dict[str, object]]:
+    """Characters with eye and hair colour from a v2 book's bible.md, whose entries are fact notes like
+    '- **Mara Quill** (34) · role: surgeon · hair: dark brown, cropped · eyes: grey'.
+    An entry starts at a line opening with a bold name or a '###' heading; it ends at the next one."""
+    if not path or not os.path.isfile(path):
+        return []
+    with open(path, "r", encoding="utf-8") as f:
+        text = f.read()
+    head = re.compile(r"^\s*(?:[-*]\s*)?(?:\*\*([^*\n]+)\*\*|#{3,4}\s+([^\n]+))", re.M)
+    marks = list(head.finditer(text))
+    chars = []
+    for i, m in enumerate(marks):
+        name = re.sub(r"\(.*?\)|[:*]", "", m.group(1) or m.group(2)).strip()
+        if not name or not name[0].isupper() or len(name.split()) > 4:
+            continue
+        entry = text[m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(text)]
+        allowed = {}
+        for trait in TRAIT_NOUNS:
+            v = re.search(rf"(?i)\b{trait}\s*:\s*([^·\n|;]+)", entry)
+            if v:
+                ok = _colour_words(v.group(1), trait)
+                if ok:
+                    allowed[trait] = (ok, v.group(1).strip())
+        if allowed:
+            parts = [w for w in re.findall(r"[A-Z][\w'’-]+", name)]
+            names = [name] + [w for w in parts if len(w) > 2]
+            chars.append({"key": name, "names": names, "allowed": allowed})
+    return chars
+
+
+def check_bible(text: str, narrator: str = "", bible: str = "") -> List[str]:
+    chars = load_book_bible(bible) if bible else load_bible_characters()
     if not chars:
         return []
     failures = []
     name_re = {c["key"]: re.compile(r"\b(?:" + "|".join(re.escape(n) for n in c["names"]) + r")\b") for c in chars}
-    narr = next((c for c in chars if narrator and (narrator == c["key"] or narrator in c["names"])), None)
+    narr = next((c for c in chars if narrator and (narrator == c["key"] or narrator in c["names"] or narrator.split()[0] in c["names"])), None)
     for m in SENTENCE.finditer(text):
         sent = m.group(0)
         named = [c for c in chars if name_re[c["key"]].search(sent)]
@@ -271,7 +301,7 @@ def check_bible(text: str, narrator: str = "") -> List[str]:
     return failures
 
 
-def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "", bans: bool = False) -> int:
+def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "", bans: bool = False, bible: str = "") -> int:
     if not os.path.isfile(chapter_path):
         print(f"ERROR: File not found: {chapter_path}", file=sys.stderr)
         return 2
@@ -318,7 +348,7 @@ def lint_chapter(chapter_path: str, book_dir: str = "", narrator: str = "", bans
     failures.extend(check_reader_clarity(chapter_path, text, book_dir))
 
     # 2c. Bible consistency: eye/hair colour vs universes.<u>.characters in canon.yaml
-    failures.extend(check_bible(text, narrator))
+    failures.extend(check_bible(text, narrator, bible))
 
     # 3. Check Per-Book Caps (if --book-dir provided)
     if book_dir and os.path.isdir(book_dir):
@@ -369,8 +399,13 @@ def main() -> None:
         action="store_true",
         help="Also enforce studio/new-book/bans.yaml (hard bans, caps, one-word endings, clock-time openers). On for books with books/<slug>/bans.on.",
     )
+    parser.add_argument(
+        "--bible",
+        default="",
+        help="A v2 book's bible.md: eye and hair colours are checked against its character entries.",
+    )
     args = parser.parse_args()
-    sys.exit(lint_chapter(args.chapter_file, args.book_dir, args.narrator, args.bans))
+    sys.exit(lint_chapter(args.chapter_file, args.book_dir, args.narrator, args.bans, args.bible))
 
 
 if __name__ == "__main__":

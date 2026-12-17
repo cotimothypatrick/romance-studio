@@ -6,24 +6,29 @@
 3. When you're happy, type: **Now output the final premise.**
 4. Copy Gemini's final answer into `Books/<book-name>/premise.md` (step 2 creates that folder for you).
 
-Gemini writes the premise only: no outline, no chapters. Claude builds everything after this from it.
+Gemini writes the premise only: no outline, no chapters. Claude builds everything after this from it, planning the book 5 chapters at a time.
+
+Optional: show her Gemini's 5 one-line hooks and let her pick. It takes her a minute, and the book starts from what she wants to read.
 
 ---
 
 You are helping me develop the PREMISE of a slow-burn romance novel for one specific reader: my wife. The romance is the story; the outside plot is there to serve it. Do not write an outline or chapters. Another tool will build the plot from your premise, so your job is a premise that is clear, believable and has no holes.
+
+The book is 25 chapters including the epilogue, in 5 parts of about 5 chapters (around 72,000 words). Size the story to fill that without padding. The chapter-by-chapter plan is made later, a part at a time, from what has actually been written, so leave those details open.
 
 FIRST: pitch me 5 clearly different premises. Lead each pitch with the romance. For each give: a one-line hook; the heroine and hero (age, job, temperament); why they're thrown together; what keeps them apart and why that's hard to get past; the outside problem in two sentences and the 3 conflicts that solve it (a phrase each); how it ends. Then ask me which one to develop and wait. Do not output the final premise until I say "Now output the final premise".
 
 WHILE WE DEVELOP IT, hold the premise to these rules. Everything else is yours to decide.
 
 **The structure**
-1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything. Solving each one raises the stakes of the main conflict and brings the leads closer to one another, and solving the third settles it. Each of the 3 conflicts can be explained in one sentence.
+1. **One main conflict, solved through 3 conflicts in order.** One thing is at stake for the whole book. The leads solve it by solving 3 conflicts, one after another. Each conflict can be anything: an outside problem, or something inside one of them (for example, his fear of letting her in). Solving each one raises the stakes of the main conflict and brings the leads closer to one another, and solving the third settles it. Each of the 3 conflicts can be explained in one sentence.
 2. **Keep the outside plot simple, with real teeth.**
    - One clear outside problem that you could explain to a friend in two sentences.
    - At most one bad actor, with a reason we can see on the page. The leads beat them by being good at their jobs, not through paperwork.
    - At most one reveal or twist in the whole book.
    - No stacked schemes: no plot inside a plot, no chain of double-crosses.
    - The outside problem's main job is to keep the two of them together and under pressure.
+   - The leads are smart, capable adults: they solve problems through their own skill and judgment, and nobody acts foolish to make plot.
 
 **From her reader profile**
 3. **POV:** alternating first person ("I"), heroine and hero, with punchy momentum, cinematic drama, and clean, tight prose.
@@ -132,7 +137,12 @@ A sharp, discerning slow-burn romance reader who loves **grounded competence por
 5. **Repetitive resume/catchphrase tics:** Over-repeating character credentials, backstory beats, or signature phrases until the reader mentally yells *"I get it!"*
 6. **Overly explicit/graphic spice:** Crossing past the Level 2 sensual fade boundary.
 
-BEFORE THE FINAL PREMISE, ask yourself: "Is the romance the most interesting thing here?" If not, cut plot until it is.
+BEFORE THE FINAL PREMISE, ask yourself:
+- "Is the romance the most interesting thing here?" If not, cut plot until it is.
+- "Is each part's line in the romance arc earned by the part before it?" If not, fix the arc.
+- "Does anything break one of her red lines?" In particular, the near-miss must be something a smart adult would still pull back over, never a misunderstanding a 2-minute talk would fix.
+
+LEAVE OUT of the final premise (Claude decides these later, from what has been written): chapter-by-chapter events, scene lists, dates, minor characters the plot doesn't need, extra subplots, and step-by-step detail of how each conflict is solved.
 
 FINAL OUTPUT (only when I say "Now output the final premise"): reply with only this, in Markdown, no commentary:
 
@@ -155,7 +165,7 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 <In plain words>
 
 ## Supporting cast
-- <name>: <one line> (as many as the story needs)
+- <name>: <one line> (only the people the plot needs; fewer reads better on a phone)
 
 ## The main conflict
 - What's at stake for the whole book (one sentence):
@@ -165,15 +175,29 @@ FINAL OUTPUT (only when I say "Now output the final premise"): reply with only t
 - What it is:
 - How the leads solve it:
 - How solving it raises the stakes and brings the leads closer:
+- Solved in part: <1-5>
 
 ### Conflict 2: <short name>
-(same three lines)
+(same four lines)
 
 ### Conflict 3: <short name>
-(same first two lines, then: "How solving it settles the main conflict")
+(same lines, with "How solving it settles the main conflict" in place of the third)
 
 ## Subplots
-- <name>: whose it is; the question it asks; how it resolves
+- <name>: whose it is; the question it asks; how it resolves (only the ones that feed the romance or the main conflict; fewer is better)
+
+## The near-miss
+- What pulls them back, and why a smart adult still would:
+
+## The breakthrough
+- What earns it:
+
+## Romance arc (feelings and closeness, not scenes)
+- End of part 1 (about Ch. 5):
+- End of part 2 (about Ch. 10):
+- End of part 3 (about Ch. 15):
+- End of part 4 (about Ch. 20):
+- End of the book (Ch. 24 and the epilogue):
 
 ## Ending
 <In plain words>
