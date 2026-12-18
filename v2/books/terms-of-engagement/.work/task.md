@@ -1,37 +1,30 @@
-Revise this chapter following the editor's notes. Change only what the notes ask for; keep every other line as it is.
+The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
 
-Return only:
-<chapter>
-(the full revised chapter)
-</chapter>
+Answer with one block per fix, and nothing else:
 
-=== EDITOR'S NOTES ===
-Her notes: the dialogue share is too low and there are long blocks of narration. Cut George's and Diane's arrival descriptions to one or two short lines each (hair, blazer, glasses chain), and let Diane's people-watching come through a quick spoken exchange instead of four paragraphs. Cut Garrett's arrival description to two short sentences. Split every paragraph over three sentences. Keep the reflection on the coat habit after Walt to two lines.
+<fix>
+<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
+<new>the replacement</new>
+</fix>
 
-=== THIS CHAPTER'S OUTLINE ===
-## Chapter 1
-- POV: Natalie
-- When/where: Thu Sept 17, evening; Midtown hotel ballroom mezzanine, industry reception
-- Relationship: rung 1 (ceiling only; no staged closeness yet): for the first time she covers for him personally, still in office register, and he notices
-- Cause: her promotion to Operations Manager signed yesterday (Wed Sept 16); thirty days left on his desk, so Bauer is the biggest open file she must carry to a clean handover
-- Scenes:
-  1. Mezzanine, early / Natalie at the edge with the guest list, Miles in "Mr. Ward" mode / dry work banter about who to avoid; she names the promotion once, he says "Congratulations, Ms. Abrams" and nothing else / George and Diane arrive; Natalie clocks Diane watching people instead of the room
-  2. Bar / a vendor bore corners Natalie; Miles cuts in with a file question and steers her off, old habit / she files it as nothing; Diane, two steps away, does not
-  3. By George / Garrett arrives warm and polished, Marlowe's more-money-up-front pitch with a hook; "kid", "cold man, nobody at home" in front of the Bauers / Natalie answers before Miles can, blunt and level, a work-register line that makes George snort / Miles's glance at her, a beat longer than office
-  4. Coat check by the stairs / Miles already has her coat, held open, the way he has for three years / Diane crosses toward them looking at his hands, not his face; Garrett within earshot / end on Diane opening her mouth
-- Changes: Garrett has made Miles's private life a talking point in front of the sellers; Diane has seen the courtesies and drawn her own conclusion
-- Threads: C1 set up (two buyers, Garrett's pressure); Operations subplot not yet
-- Reader learns: Natalie's deadpan, the thirty-day clock, Tolliver keeps the plant / Marlowe pays more up front, in plain words
-- New facts: she keeps her black heels in the bottom desk drawer and changed into them for the reception; Garrett calls Miles "kid" in company
+If a flag is wrong (for example a name the story needs), skip it.
 
-=== CHAPTER ===
+=== CHECK OUTPUT ===
+- [NEAR-COPY OF BIBLE] "bob reading glasses on a chain diane": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+
+=== THE FLAGGED LINES (line number: text) ===
+91: George Bauer is seventy-one, with a white crew cut and the one navy blazer he owns for the city. His wife is half a step behind, silver bob, reading glasses on a chain.
+
+=== THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 1
 
 The black heels came out of their box under my desk on Thursday evening. By the time the doors open I already regret them.
 
 I stand at the edge of the hotel mezzanine with the guest list in one hand and a club soda in the other. Below me the ballroom fills up. Four hundred people in dark clothes, all pretending they came for the speeches.
 
-Miles Ward comes up the stairs at 6:45. Dark suit, a shirt so white it hurts, a tie the color of wet slate. He doesn't look at the room. He looks at me.
+Miles Ward comes up the stairs at 6:45. Dark suit, a shirt so white it hurts, a tie the color of wet slate.
+
+He doesn't look at the room. He looks at me.
 
 "Ms. Abrams."
 
@@ -67,11 +60,17 @@ I turn the page. "Now the eleven we want. George and Diane Bauer are first. Thei
 
 "They'll come up when they've changed."
 
-"Then we have fifteen minutes." I square my shoulders. This is the part I rehearsed in the cab. "I want to say one thing about Bauer, and then I'll drop it."
+"Then we have fifteen minutes."
+
+I square my shoulders. This is the part I rehearsed in the cab.
+
+"I want to say one thing about Bauer, and then I'll drop it."
 
 "Say it."
 
-"I signed the papers yesterday. Operations Manager. That gives me one month at this desk. Bauer is the biggest file you have open, and I want it clean before I go. Every folder, every contact, every name. Nothing left for the next person to guess at."
+"I signed the papers yesterday. Operations Manager. That gives me one month at this desk."
+
+I keep going before I lose my nerve. "Bauer is the biggest file you have open, and I want it clean before I go. Every folder, every contact, every name. Nothing left for the next person to guess at."
 
 I hear how that sounds. It sounds like I'm reading out my own resignation.
 
@@ -87,7 +86,11 @@ I had expected a speech, or at least a joke. I'm not sure why the nothing bother
 
 "Tolliver's offer," he says. "Give me the short version."
 
-"Tolliver is a manufacturer that wants to keep the plant running. They'll sign three promises: the plant stays open five years, the workers keep their pay for two, the pension gets paid. Marlowe is an investment firm. It buys companies to make money off them. It pays more up front."
+"Tolliver is a manufacturer that wants to keep the plant running. They'll sign three promises: the plant stays open five years, the workers keep their pay for two, the pension gets paid."
+
+"And Marlowe?"
+
+"An investment firm. It buys companies to make money off them. It pays more up front."
 
 "And George?"
 
@@ -103,17 +106,23 @@ That one almost gets me. I look back at the list so he can't see it.
 
 At 7:05 the Bauers come up the stairs.
 
-George Bauer is seventy-one and built like he has lifted heavy things for a living. His hair is white and cut to a quarter inch, and his eyes are the pale color of a winter sky. He's wearing the one navy blazer he owns for the city. It has seen a lot of weddings.
+George Bauer is seventy-one, with a white crew cut and the one navy blazer he owns for the city. His wife is half a step behind, silver bob, reading glasses on a chain.
 
-His wife is half a step behind him. Her silver hair is cut to her chin, she has small white studs in her ears, and a cardigan shows under her coat. Her reading glasses hang on a chain at her chest. She looks like someone's favorite aunt.
+"Diane isn't looking at the room," I say, low.
 
-Then I watch her for ten seconds, and the aunt goes away.
+"What is she looking at?"
 
-Diane Bauer is not looking at the room. Everyone else on this mezzanine is looking at the room, at who's here and who's important. She looks at the people, one at a time. A waiter. A man arguing with his phone. Miles.
+"People. The waiter. A man arguing with his phone. You."
 
-My father looks at a stoop full of teenagers like that. He's counting them, and he isn't worried.
+"Is that a problem?"
 
-"Mr. Bauer," Miles says. He holds out a hand. "Mrs. Bauer. Thank you for coming down."
+"It's a woman deciding something."
+
+"About what?"
+
+"I'll tell you when she does."
+
+He steps forward and holds out a hand. "Mr. Bauer. Mrs. Bauer. Thank you for coming down."
 
 "We were coming anyway," George says. "My wife wanted to see a show."
 
@@ -131,7 +140,9 @@ At 7:40 Miles is across the room with George and a man from the state developmen
 
 "So the system keeps every document," says the man next to me. "Scanned, tagged, searchable, forever."
 
-His name is Walt. He sells document storage. He has been telling me about his software for eleven minutes. I have counted.
+His name is Walt. He sells document storage.
+
+He has been telling me about his software for eleven minutes. I have counted.
 
 "Forever," I say.
 
@@ -147,7 +158,9 @@ His name is Walt. He sells document storage. He has been telling me about his so
 
 "I'm sure there will be a memo."
 
-He laughs as if I was kidding. I wasn't. Walt moves half a step closer, the way people do when they think they've found a friend. My heels are killing me, and I have nowhere to put my drink.
+He laughs as if I was kidding. I wasn't.
+
+Walt moves half a step closer, the way people do when they think they've found a friend. My heels are killing me, and I have nowhere to put my drink.
 
 "Ms. Abrams."
 
@@ -159,7 +172,9 @@ Miles is at my elbow. I didn't see him cross the room. He never looks like he's 
 
 "Of course, of course—"
 
-Miles has already turned. I go with him, because that's what happens. We walk along the rail of the mezzanine, fifteen feet, twenty. The noise from the ballroom comes up like heat off a pavement.
+Miles has already turned. I go with him, because that's what happens.
+
+We walk along the rail of the mezzanine, fifteen feet, twenty. The noise from the ballroom comes up like heat off a pavement.
 
 "There is nothing wrong with page nine," I say.
 
@@ -185,7 +200,7 @@ He stops at the end of the rail and looks down at the floor below. His face give
 
 Then Miles goes back toward George, and I stand at the rail with my feet on fire and a feeling I'm not going to look at.
 
-He's done this at every one of these things for three years. A cut-in, a question about a file that doesn't need asking. Like holding a door for the person behind you. You don't remember doing it, and you'd notice if you stopped.
+He's done this at every one of these things for three years. Like holding a door for the person behind you.
 
 That's all it is. I file it under nothing.
 
@@ -211,7 +226,7 @@ She's not looking at me. She doesn't file it under anything.
 
 At 8:35 Garrett Sloane arrives, and half the mezzanine turns toward the stairs.
 
-I've never worked for him. I've only seen him across a lot of rooms. His silver hair is combed straight back, his eyes are a bright blue, and his tan doesn't come from New York in September. A pocket square the color of good butter, and a watch so heavy it must hurt to wear. He walks as if the building was named after him.
+Silver hair combed straight back, a tan that doesn't come from New York in September. He walks as if the building was named after him.
 
 He comes straight to George and Diane, with both hands out.
 
@@ -221,7 +236,9 @@ He comes straight to George and Diane, with both hands out.
 
 Garrett laughs, a big warm laugh, as if she'd given him a present.
 
-I'm four feet behind Miles with my list. Miles stops moving. It's not obvious. His hands are at his sides and his face is as it always is. But I've watched him through three years of hard calls, and I know what his shoulders do when he's decided not to react.
+I'm four feet behind Miles with my list. Miles stops moving. It's not obvious.
+
+His hands are at his sides and his face is as it always is. But I've watched him through three years of hard calls, and I know what his shoulders do when he's decided not to react.
 
 "And Miles," Garrett says. He turns and looks him over, pleased. "Kid."
 
@@ -231,7 +248,11 @@ I'm four feet behind Miles with my list. Miles stops moving. It's not obvious. H
 
 "I recall it differently," Miles says.
 
-"He recalls everything differently. It's a gift." Garrett puts a hand on George's arm. "Let me be quick, because I know you've been pitched to death. Marlowe puts more money in your hand on the day you sign. Real money, George. Tolliver puts promises in a binder. You can spend money. You can't spend a promise."
+"He recalls everything differently. It's a gift." Garrett puts a hand on George's arm. "Let me be quick, because I know you've been pitched to death."
+
+"Marlowe puts more money in your hand on the day you sign. Real money, George. Tolliver puts promises in a binder."
+
+"You can spend money. You can't spend a promise."
 
 "You can frame it," George says.
 
@@ -239,7 +260,13 @@ Garrett's smile doesn't move. "Ha. You can frame it. That's very good."
 
 "I wasn't joking."
 
-"No. Of course not." Garrett lets a little pause settle. Then he turns, easy as anything, and looks at Miles with something close to fondness. "Now, I'll say this because I care about him. Nobody in this city finishes a sale like Miles. Ask anyone. He'll have your papers perfect, your numbers perfect. But he's a cold man, George. Always has been. I watched it for years. Brilliant, and nobody at home."
+"No. Of course not." Garrett lets a little pause settle. Then he turns, easy as anything, and looks at Miles with something close to fondness.
+
+"Now, I'll say this because I care about him. Nobody in this city finishes a sale like Miles. Ask anyone."
+
+"He'll have your papers perfect, your numbers perfect. But he's a cold man, George. Always has been."
+
+"I watched it for years. Brilliant, and nobody at home."
 
 Nobody says anything.
 
@@ -247,7 +274,9 @@ It's said so softly. It's said like a kindness, the way you'd warn a friend abou
 
 George's pale eyes move to Miles. Diane's go to Miles too, then slide to me.
 
-Miles opens his mouth. I know what he's going to say, because I've typed it for him a hundred times. Something exact and cold and correct. It will prove Garrett's point in five sentences.
+Miles opens his mouth. I know what he's going to say, because I've typed it for him a hundred times.
+
+Something exact and cold and correct. It will prove Garrett's point in five sentences.
 
 So I speak first.
 
@@ -259,11 +288,17 @@ Garrett turns. He looks at me the way you look at a waiter who has joined the co
 
 "Of course. The assistant."
 
-"Yes." I keep my voice level. "I can only speak to the work. Last Tuesday the plant sent over eleven hundred pages. Mr. Ward read all of them. That night, at eleven, he sent Mr. Bauer's lawyer three questions. One was on page six hundred and four, and nobody else had caught it."
+"Yes." I keep my voice level. "I can only speak to the work."
+
+"Last Tuesday the plant sent over eleven hundred pages. Mr. Ward read all of them."
+
+"That night, at eleven, he sent Mr. Bauer's lawyer three questions. One was on page six hundred and four, and nobody else had caught it."
 
 "Ms. Abrams—"
 
-"He wasn't home when he sent them. He was at his desk. I know, because I was at mine." I lift the list an inch. "George, if you want a lawyer who's home at six, there are plenty. They miss page six hundred and four."
+"He wasn't home when he sent them. He was at his desk. I know, because I was at mine."
+
+I lift the list an inch. "George, if you want a lawyer who's home at six, there are plenty. They miss page six hundred and four."
 
 There's a short silence.
 
@@ -285,7 +320,9 @@ Then George Bauer snorts. It's a real one, through the nose. He covers his mouth
 
 "No. It isn't."
 
-Garrett recovers fast. He's a professional. He laughs, tilts his head at me as if I'd said something charming, and says, "Well. Loyal staff. That's something. Diane, I want to hear about the lake."
+Garrett recovers fast. He's a professional.
+
+He laughs, tilts his head at me as if I'd said something charming. "Well. Loyal staff. That's something. Diane, I want to hear about the lake."
 
 He moves off with the Bauers. George goes with him, still shaking his head.
 
@@ -293,7 +330,9 @@ My hands are steady. My knees aren't, and I hate that.
 
 I look up. Miles is looking at me.
 
-It's a glance. It's not long. But it is a beat longer than the office allows, and he's not hiding it. His gray eyes don't move. He doesn't say thank you. I think he's working out what he'd say if he were any good at it.
+It's a glance. It's not long. But it is a beat longer than the office allows, and he's not hiding it.
+
+His gray eyes don't move. He doesn't say thank you. I think he's working out what he'd say if he were any good at it.
 
 "Ms. Abrams," he says.
 
@@ -313,7 +352,9 @@ My feet have stopped hurting, which is worse. They've gone to a flat, numb ache.
 
 I don't need it.
 
-Miles is already there. He's standing at the end of the counter with his own coat folded over one arm. Mine, the dark wool one, is in his other hand. He's holding it open at the shoulders.
+Miles is already there. He's standing at the end of the counter with his own coat folded over one arm.
+
+Mine, the dark wool one, is in his other hand. He's holding it open at the shoulders.
 
 The ticket is still in my hand. I haven't needed it in two years. The coat check staff just hand him my coat.
 
@@ -325,7 +366,9 @@ The ticket is still in my hand. I haven't needed it in two years. The coat check
 
 "Then it's on the way from the bar."
 
-I turn, and he settles the coat onto my shoulders. He doesn't touch me. The wool does it for him. He lets go of the collar before it's quite on, and steps back, exactly as far as he always does.
+I turn, and he settles the coat onto my shoulders. He doesn't touch me. The wool does it for him.
+
+He lets go of the collar before it's quite on, and steps back, exactly as far as he always does.
 
 Three years of it. Three winters.
 
@@ -349,7 +392,9 @@ Miles stops again, barely, and only someone who knows where to look would see it
 
 "Mrs. Bauer," he says.
 
-Diane Bauer has crossed the floor on her own, without her husband. She's got her coat over her arm and her glasses in her hand. She isn't looking at his face. She isn't looking at mine.
+Diane Bauer has crossed the floor on her own, without her husband. She's got her coat over her arm and her glasses in her hand.
+
+She isn't looking at his face. She isn't looking at mine.
 
 She's looking at his hands. At the one that held my coat, and the other that's still folded around his own. Then, slowly, she looks at the space between us, and the three feet of marble he left there, exactly measured.
 
