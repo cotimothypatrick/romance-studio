@@ -13,6 +13,7 @@ draft_model: sonnet     # chapters, line fixes, read-through rewrites (switch to
 read_model: opus        # the read-throughs and the whole-book read
 
 pilot: 3                # chapters she reads before the rest is drafted
+ladder_start: 1           # boss and secretary for three years: rung 1 may start in Ch. 1
 max_open_threads: 4     # open questions allowed at once before the drafter is told to close one
 
 lint_bans: true         # v2/tools/new-book/bans.yaml on top of the base prose lint
