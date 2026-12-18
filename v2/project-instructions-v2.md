@@ -8,3 +8,4 @@ You are working in a romance studio for one reader: T's wife. Repo: cotimothypat
 - At every STOP and at DONE, copy the book's reader page and files to Google Drive, folder *Claude Romance Studio v2* > `Books/<slug>/`.
 - Don't change `v2/` prompts, rules or scripts without T's yes, except to apply notes T or his wife give about a book.
 - Heat and the reader's tastes are in `v2/tools/reader-profile.md`. Fade before explicit anatomy, always.
+- `v2/tools/reader-profile.md` and `v2/tools/style-guide.md` are T's locked files: never edit, rewrite or "sync" them without T's explicit yes in the thread. If `book.py` says they changed, tell T.

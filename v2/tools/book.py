@@ -16,12 +16,17 @@ The thread only ever runs `next` and does what it prints:
   python v2/tools/book.py retry <slug>                         # after a STOP for two failures
   python v2/tools/book.py status <slug>
   python v2/tools/book.py reader <slug>
+  python v2/tools/book.py lock                                 # T only: after T changes the locked files
+
+Locked files: v2/tools/reader-profile.md and v2/tools/style-guide.md are T's. Every command checks them
+against v2/tools/locked.sha256 and stops if either was changed; only T's say-so changes them (then `lock`).
 
 The book: 24 chapters plus the epilogue (25 parts), in 5 blocks of 5. The story file fixes the
 anchors (the 3 conflict solves, the near-miss, the breakthrough, the ending); a one-line-per-chapter
 map keeps the whole-book shape; each block is planned in detail just before it is drafted, from
 what the book has actually become.
 """
+import hashlib
 import json
 import os
 import re
@@ -41,10 +46,13 @@ STEP = {  # prompt name -> step folder
     "bible": "3-bible-voices-ladder", "voices": "3-bible-voices-ladder", "ladder": "3-bible-voices-ladder",
     "map": "4-outline", "audit": "4-outline", "fix": "4-outline", "plan": "4-outline",
     "draft": "5-drafting", "lintfix": "5-drafting", "notes": "5-drafting",
-    "read": "6-read-through", "rewrite": "6-read-through", "final": "6-read-through",
+    "read": "6-read-through", "rewrite": "6-read-through", "final": "6-read-through", "titles": "6-read-through",
 }
 RULES = os.path.join(V2, "5-drafting", "RULES.md")
 READER = os.path.join(TOOLS, "reader-profile.md")
+STYLE = os.path.join(TOOLS, "style-guide.md")
+LOCKED = [READER, STYLE]   # T's files: no script, helper or thread changes them without T's yes
+LOCKFILE = os.path.join(TOOLS, "locked.sha256")
 SETUP = [("bible", "bible.md", 300), ("voices", "voices.md", 150), ("ladder", "ladder.md", 150)]
 ANCHORS = ["C1", "C2", "C3", "NM", "BT", "END"]
 ANCHOR_NAMES = {"C1": "Conflict 1 solved", "C2": "Conflict 2 solved", "C3": "Conflict 3 solved",
@@ -179,6 +187,56 @@ def pov(cfg, key):
     if key == "epilogue":
         return cfg["hero"]
     return cfg["heroine"] if int(key) % 2 else cfg["hero"]
+
+
+def titles(slug):
+    """{'1': 'The Heels', ..., 'epilogue': '...'}: each part's short spoiler-free title, for the reader page."""
+    return json.loads(rd(bf(slug, "titles.json"), "{}"))
+
+
+def good_title(t):
+    t = (t or "").strip().strip('"\u201c\u201d').strip()
+    return t if 1 <= nwords(t) <= 6 and ":" not in t and "\n" not in t else None
+
+
+def save_title(slug, key, title):
+    ts = titles(slug)
+    if title:
+        ts[str(key)] = title
+    else:
+        ts.pop(str(key), None)
+    wr(bf(slug, "titles.json"), json.dumps(ts, indent=1, ensure_ascii=False))
+
+
+def missing_titles(slug):
+    ts = titles(slug)
+    return [k for k in chapter_keys(slug) if os.path.exists(ch_path(slug, k)) and str(k) not in ts]
+
+
+# ---------- T's locked files ----------
+
+def file_hash(path):
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+def check_locked():
+    """Stop if the reader profile or style guide differs from what T last locked."""
+    want = {}
+    for line in rd(LOCKFILE, "").splitlines():
+        if line.strip():
+            h, name = line.split(None, 1)
+            want[name.strip()] = h
+    bad = [rel(p) for p in LOCKED if not os.path.exists(p) or want.get(rel(p)) != file_hash(p)]
+    if bad:
+        sys.exit("STOP\nT's locked file(s) changed or missing: " + ", ".join(bad) + ". Only T changes these. "
+                 "Tell T. If T did not ask for the change, restore them with `git checkout -- " + " ".join(bad) +
+                 "`; if T did, T runs `python v2/tools/book.py lock`.")
+
+
+def cmd_lock():
+    wr(LOCKFILE, "\n".join(f"{file_hash(p)}  {rel(p)}" for p in LOCKED))
+    print(f"Locked {', '.join(rel(p) for p in LOCKED)} in {rel(LOCKFILE)}.")
 
 
 def outline_blocks(text):
@@ -624,6 +682,9 @@ def task_text(slug, job):
                       map=f("map.md"), outline=written_so_far(slug), facts=rd(facts_path(slug), "(nothing recorded yet)"),
                       previous=rd(ch_path(slug, prev[-1]), "") if prev else "(no chapter written yet)",
                       read=last_read_notes(slug), her=her_notes(slug), words=cfg.get("words", 3000))
+    if s == "titles":
+        keys = [norm(k) for k in job["keys"]]
+        return prompt("titles", chapters="\n\n".join(f"##### {short_label(k)}\n" + rd(ch_path(slug, k)) for k in keys))
     if s == "notes":
         return prompt("notes", notes=job["notes"], story=f("story.md"), rules=rd(RULES),
                       outline="\n\n".join(outline_block(slug, k) for k in chapter_keys(slug)
@@ -653,7 +714,7 @@ def task_text(slug, job):
         st = state(slug)
         left = "\n".join(f"{label(norm(k))}:\n{v}" for k, v in (st.get("leftover") or {}).items()
                          if norm(k) in keys) or "(none)"
-        common = dict(story=f("story.md"), reader=rd(READER), her=her_notes(slug), bible=f("bible.md"),
+        common = dict(story=f("story.md"), reader=rd(READER), style=rd(STYLE), her=her_notes(slug), bible=f("bible.md"),
                       facts=rd(facts_path(slug), "(nothing recorded)"), ladder=f("ladder.md"),
                       overused=overused_text(slug), leftover=left,
                       chapters="\n\n".join(f"##### {label(k).upper()}\n" + rd(ch_path(slug, k)) for k in keys))
@@ -666,7 +727,7 @@ def task_text(slug, job):
 
 def model_for(slug, step):
     cfg = cfg_of(slug)
-    if step in ("draft", "lintfix", "rewrite"):
+    if step in ("draft", "lintfix", "rewrite", "titles"):
         return cfg.get("draft_model", "sonnet")
     if step in ("read", "final"):
         return cfg.get("read_model", "opus")
@@ -850,6 +911,8 @@ def ingest(slug):
         key = norm(job["key"])
         text, facts = take_chapter(slug, key, ans, need_facts=(s == "draft"))
         wr(ch_path(slug, key), text)
+        if s == "draft" and good_title(block(ans, "title")):
+            save_title(slug, key, good_title(block(ans, "title")))
         if s == "draft":
             n_open, limit = merge_facts(slug, key, facts)
             if n_open > limit:
@@ -866,6 +929,20 @@ def ingest(slug):
             note = f"{rejected} line fix(es) in {label(key)} were refused because they changed text outside the flagged lines"
         more = after_chapter(slug, st, key, job.get("attempt", 1))
         note = "; ".join(x for x in (note, more) if x)
+    elif s == "titles":
+        keys = [norm(k) for k in job["keys"]]
+        got = {}
+        for ch, t in re.findall(r'<title chapter="([^"]+)">(.*?)</title>', ans, re.S):
+            try:
+                got[norm(ch.replace("Ch.", "").replace("Chapter", "").strip())] = good_title(t)
+            except ValueError:
+                continue
+        bad = [short_label(k) for k in keys if not got.get(k)]
+        if bad:
+            raise Retry("These parts need a title of 1 to 6 words, with no colon: " + ", ".join(bad) + ".")
+        for k in keys:
+            save_title(slug, k, got[k])
+        note = f"titles written for {span(keys)}"
     elif s == "read":
         keys = [norm(k) for k in job["keys"]]
         applied, n_rw = apply_read(slug, st, ans, keys, f"read-{keys[0]}-{keys[-1]}.md")
@@ -977,6 +1054,8 @@ def next_job(slug):
         if unread and key in stops:
             return {"step": "read", "keys": [str(k) for k in unread]}
         if i == pilot and not os.path.exists(bf(slug, ".approved-pilot")):
+            if missing_titles(slug):
+                return {"step": "titles", "keys": [str(k) for k in missing_titles(slug)]}
             return ("STOP", f"Pilot ready: chapters 1-{pilot} are drafted and read through. "
                             f"Reader page: {rel(build_reader(slug))}. Ask her to read them, then say "
                             f"'approve the pilot', or send her notes in her own words.")
@@ -989,6 +1068,8 @@ def next_job(slug):
         return {"step": "read", "keys": [str(k) for k in unread]}
     if not st.get("final_done"):
         return {"step": "final", "keys": [str(k) for k in keys]}
+    if missing_titles(slug):
+        return {"step": "titles", "keys": [str(k) for k in missing_titles(slug)]}
     return ("DONE", f"The book is finished. Reader page: {rel(build_reader(slug))}\n"
                     "Three optional questions for her when she's done (send her answers with `notes`): "
                     "Was the heat right, too warm, or not warm enough? Did she skim anywhere? Which moment did she love?")
@@ -996,10 +1077,13 @@ def next_job(slug):
 
 def build_reader(slug):
     keys = chapter_keys(slug)
-    files = [ch_path(slug, k) for k in keys if os.path.exists(ch_path(slug, k))]
+    cfg, ts = cfg_of(slug), titles(slug)
+    have = [k for k in keys if os.path.exists(ch_path(slug, k))]
+    meta = [{"title": ts.get(str(k), ""), "pov": pov(cfg, k)} for k in have]
     out = bf(slug, "reader.html")
-    subprocess.run([sys.executable, os.path.join(TOOLS, "build_reader.py"), *files, "-o", out,
-                    "--title", cfg_of(slug)["title"], "--book", slug], check=True, capture_output=True)
+    subprocess.run([sys.executable, os.path.join(TOOLS, "build_reader.py"), *[ch_path(slug, k) for k in have],
+                    "-o", out, "--title", cfg["title"], "--book", slug, "--meta", json.dumps(meta)],
+                   check=True, capture_output=True)
     git_save(slug, "reader page")
     return out
 
@@ -1102,6 +1186,7 @@ def cmd_redo(slug, key):
     if os.path.exists(p):
         os.remove(p)
     drop_facts(slug, k)
+    save_title(slug, k, None)
     st["read"] = [x for x in st.get("read", []) if norm(x) != k]
     st.setdefault("leftover", {}).pop(str(k), None)
     st["queue"] = [j for j in st.get("queue", []) if norm(j.get("key", 0) or 0) != k]
@@ -1117,6 +1202,9 @@ def cmd_redo(slug, key):
 
 def main():
     a = sys.argv[1:]
+    if a[:1] == ["lock"]:
+        return cmd_lock()
+    check_locked()
     if len(a) < 2:
         sys.exit(__doc__)
     cmd, slug, rest = a[0], a[1], a[2:]
