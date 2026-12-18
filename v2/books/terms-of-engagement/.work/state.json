@@ -1,7 +1,14 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "lintfix",
+   "key": "2",
+   "lint": "- [SPECIAL: clock_opener] Opening uses an exact clock time: \"9:54\" (use weekday + part of day).\n- [HARD BAN: pen_fidget] Line 245: \"caps her pen\"\n- [CHAPTER CAP EXCEEDED: says_nothing] Found 3 (max 1/ch) -> L19: \"say nothing\", L81: \"says nothing\", L229: \"say nothing\"\n- [BOOK CAP EXCEEDED: says_nothing] Cumulative book total is 4 (max 2/book); replace instance in ch02.md.\n- [COPIED FROM BIBLE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM BIBLE] \"she stops writing caps her pen and uncaps it once\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"hand flat on the coat check counter\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"no lie beyond what the cover needs\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"can end it any day no reason\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"first thing before anyone else at the firm knows\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM STORY FILE] \"nobody at home diane has watched\": these words are lifted from the story file. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"face you and your girlfriend next weekend i'll put you two\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"she takes off her left earring when\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"ten minutes she leaves it on\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"face she stops writing caps her pen and uncaps it\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"face you and your girlfriend next weekend i'll put you two\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF STORY FILE] \"i'm a cold man with nobody diane\": these words are lifted from the story file. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF OUTLINE] \"tomorrow first thing before anyone else at\": these words are lifted from the outline. Rewrite the line in the narrator's own words.",
+   "attempt": 1
+  }
+ ],
  "leftover": {},
  "read": [],
  "reread": []
