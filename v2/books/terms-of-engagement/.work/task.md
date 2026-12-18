@@ -10,25 +10,17 @@ Answer with one block per fix, and nothing else:
 If a flag is wrong (for example a name the story needs), skip it.
 
 === CHECK OUTPUT ===
-- [HARD BAN: pen_fidget] Line 295: "caps her pen"
-- [COPIED FROM BIBLE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM BIBLE] "caps her pen and uncaps it once": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "face you and your girlfriend next weekend i'll put you two": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "the blotter when a client lies": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "she caps her pen and uncaps it": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "face you and your girlfriend next weekend i'll put you two": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF BIBLE] "the phone when a client lies": these words are lifted from the bible. Rewrite the line in the narrator's own words.
 
 === THE FLAGGED LINES (line number: text) ===
-5: "I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "You and your girlfriend, next weekend. I'll put you two in the lake room."
-295: I make a list, because that is what I do when something won't settle. On a long call she takes off the earring on the phone side and lays it on the blotter. When a client lies to her face, she caps her pen and uncaps it once.
+295: I make a list, because that is what I do when something won't settle. On a long call she unhooks one earring and leaves it by the phone. When a client lies to her face, her pen goes still on the page, and it stays still until he has finished talking.
 
 === THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 2
 
 Diane Bauer looks at my hands first. Then she looks at Natalie, and she keeps looking.
 
-"I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "You and your girlfriend, next weekend. I'll put you two in the lake room."
+"I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "Bring your girlfriend up to the lake next Friday. The lake room is made up for the pair of you."
 
 It is nearly ten at night. I know because I look at my watch afterward, as if the time might have a use.
 
@@ -318,7 +310,7 @@ I don't start the car.
 
 The engine ticks in the cold. A bus passes the end of the street, empty and lit up like an aquarium.
 
-I make a list, because that is what I do when something won't settle. On a long call she takes off the earring on the phone side and lays it on the blotter. When a client lies to her face, she caps her pen and uncaps it once.
+I make a list, because that is what I do when something won't settle. On a long call she unhooks one earring and leaves it by the phone. When a client lies to her face, her pen goes still on the page, and it stays still until he has finished talking.
 
 I have never said either one aloud.
 
