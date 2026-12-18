@@ -1,0 +1,12 @@
+{
+ "job": null,
+ "tries": {},
+ "queue": [],
+ "leftover": {},
+ "read": [
+  "1",
+  "2",
+  "3"
+ ],
+ "reread": []
+}
