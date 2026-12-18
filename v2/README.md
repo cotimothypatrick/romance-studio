@@ -30,6 +30,8 @@ The order of a book:
 
 Each book lives in `v2/books/<book>/`: `book.yaml` (settings), `premise.md`, `story.md`, `bible.md`, `voices.md`, `ladder.md`, `map.md`, `outline.md` (detailed plans, a block at a time; + the first drafts and the audit), `world-state.md` (places, objects, people's state, who knows what, open threads; rebuilt after every chapter), `titles.json` (each chapter's title for the reader page), `her-notes.md` (everything she has said; every planner and editor reads it), `chapters/`, `reads/`, `reader.html`.
 
+`book.yaml` setting `ladder_start` (default 2): set it to 1 when the leads already know each other well (boss and secretary for years) so the ladder's rung 1 may happen in Ch. 1.
+
 ## For the thread running a book (follow exactly)
 
 You are the orchestrator. You never read chapters, prompts or helper answers. You run one script and do what it prints.
