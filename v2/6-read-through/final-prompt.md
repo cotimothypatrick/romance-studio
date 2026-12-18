@@ -32,6 +32,9 @@ For the epilogue, write chapter="epilogue". Then one line: <verdict>CLEAN</verdi
 === READER PROFILE ===
 {reader}
 
+=== STYLE GUIDE (prose and voice) ===
+{style}
+
 === HER NOTES ===
 {her}
 

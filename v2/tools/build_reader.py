@@ -5,9 +5,12 @@ Build a phone-friendly reader page for one or more chapters, with tap-to-define 
 The first use of each studio/glossary.yaml term in a chapter becomes a tappable word; tapping it shows
 the term's `gloss` in a pop-up card. Zero tokens: pure Python.
 
+Each chapter gets a short spoiler-free title with its narrator's name under it (--meta). When no glossary
+word appears in the chapters, the tap-to-define hint and the word list are left out.
+
 Usage:
-    python tools/build_reader.py books/<slug>/chapters/ch01.md [ch02.md ...] -o /tmp/reader.html \
-        --title "The Watchmaker's Wager"
+    python v2/tools/build_reader.py v2/books/<slug>/chapters/ch01.md [ch02.md ...] -o /tmp/reader.html \
+        --title "<Book title>" --book <slug> --meta '[{"title": "The Heels", "pov": "Nora"}, ...]'
 """
 
 import argparse
@@ -68,9 +71,10 @@ def chapter_html(md, terms, used):
     blocks, heading = [], ""
     for para in re.split(r"\n\s*\n", md.strip()):
         p = para.strip()
-        if p.startswith("# "):
-            heading = p[2:].strip()
-            continue
+        if p.startswith("# ") and not heading:
+            heading, p = p.split("\n", 1)[0][2:].strip(), p.split("\n", 1)[1].strip() if "\n" in p else ""
+            if not p:
+                continue
         if p.startswith("## "):
             blocks.append(f'<p class="pov">{html.escape(p[3:].strip())}</p>')
         elif p == "---":
@@ -84,7 +88,7 @@ PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
-<meta name="claude:search" content="A quiet, phone-friendly reading page for a novel chapter. Underlined words can be tapped to show a short definition in a pop-up card, so watchmaking terms and French phrases are explained without interrupting the story. Like an e-reader with built-in footnotes.">
+<meta name="claude:search" content="__DESC__">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
 <style>
@@ -99,6 +103,10 @@ h1{font-size:40px;line-height:1.05;font-weight:600;margin:0 0 14px}
 .hint{font-size:15px;color:var(--mute);margin:0}
 .hint .t{pointer-events:none}
 .pov{font-style:italic;color:var(--mute);margin-bottom:28px}
+h2{margin:72px 0 4px;font-size:28px;line-height:1.2;font-weight:600}article>h2:first-child{margin-top:0}
+h2 small{display:block;font-size:14px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+h2+.pov{margin-top:0}
+.sub{font-style:italic;color:var(--mute);margin:0 0 28px}
 p{margin:0 0 1em}
 hr{border:0;text-align:center;margin:2em 0}hr::after{content:"·  ·  ·";color:var(--mute)}
 .t{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:4px;-webkit-tap-highlight-color:transparent}
@@ -114,10 +122,8 @@ dl{margin:8px 0 0}dt{font-weight:600;margin-top:10px}dd{margin:0;color:var(--mut
 @media (prefers-reduced-motion:no-preference){#pop.open{animation:up .16s ease-out}@keyframes up{from{opacity:0;transform:translate(-50%,8px)}}}
 </style></head><body>
 <main>
-<header><p class="book">__BOOK__</p><h1>__HEADING__</h1>
-<p class="hint">Tap an <button class="t" tabindex="-1">underlined word</button> to see what it means. Each one is underlined the first time it appears; all of them are listed at the end.</p></header>
-<article>__BODY__</article>
-<details><summary>Words in this chapter</summary><dl>__LIST__</dl></details>
+<header>__BOOK__<h1>__HEADING__</h1>__HINT__</header>
+<article>__BODY__</article>__LIST__
 </main>
 <div id="pop" role="dialog" aria-live="polite"><button aria-label="Close">×</button><b></b><span></span></div>
 <script>
@@ -139,28 +145,57 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 """
 
 
+HINT = ('<p class="hint">Tap an <button class="t" tabindex="-1">underlined word</button> to see what it means. '
+        'Each one is underlined the first time it appears; all of them are listed at the end.</p>')
+DESC = "A quiet, phone-friendly reading page for a novel."
+DESC_GLOSS = (" Underlined words can be tapped to show a short definition in a pop-up card, so unfamiliar terms are "
+              "explained without interrupting the story.")
+
+
+def chapter_head(heading, meta):
+    """'Chapter 3' + {'title': 'The Heels', 'pov': 'Nora'} -> number above, title, narrator under it."""
+    title, who = (meta.get("title") or "").strip(), (meta.get("pov") or "").strip()
+    out = f"<h2><small>{html.escape(heading)}</small>{html.escape(title)}</h2>" if title else f"<h2>{html.escape(heading)}</h2>"
+    return out + (f'\n<p class="sub">{html.escape(who)}</p>' if who else "")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("chapters", nargs="+")
     ap.add_argument("-o", "--out", required=True)
-    ap.add_argument("--title", default="The Watchmaker's Wager")
-    ap.add_argument("--book", default="watchmakers-wager", help="book slug; glossary entries tagged for another book are skipped")
+    ap.add_argument("--title", default="A novel")
+    ap.add_argument("--book", default=None, help="book slug; glossary entries tagged for another book are skipped")
+    ap.add_argument("--meta", default="[]", help='JSON list, one {"title", "pov"} per chapter, in order')
     a = ap.parse_args()
+    meta = json.loads(a.meta)
+    meta += [{}] * (len(a.chapters) - len(meta))
     terms, used, bodies, heads = load_terms(a.book), set(), [], []
-    for path in a.chapters:
+    for path, m in zip(a.chapters, meta):
         ch_used = set()
         with open(path, encoding="utf-8") as f:
             h, b = chapter_html(f.read(), terms, ch_used)
         used |= ch_used
-        heads.append(h)
-        bodies.append(b if len(a.chapters) == 1 else f"<h2>{html.escape(h)}</h2>\n{b}")
+        heads.append((h, m))
+        bodies.append(b)
     data = {k: {"label": terms[k]["label"], "gloss": terms[k]["gloss"]} for k in used}
     lst = "".join(f"<dt>{html.escape(terms[k]['label'])}</dt><dd>{html.escape(terms[k]['gloss'])}</dd>"
                   for k in sorted(used, key=lambda k: terms[k]["label"].lower()))
-    heading = heads[0] if len(heads) == 1 else a.title
-    page = (PAGE.replace("__TITLE__", html.escape(f"{a.title}: {heading}" if len(heads) == 1 else a.title))
-            .replace("__BOOK__", html.escape(a.title)).replace("__HEADING__", html.escape(heading))
-            .replace("__BODY__", "\n".join(bodies)).replace("__LIST__", lst)
+    one = len(heads) == 1
+    if one:  # a single chapter: its title heads the page, with its number and narrator under it
+        h, m = heads[0]
+        heading = m.get("title") or h
+        tab = f"{a.title}: {heading}"
+        sub = " · ".join(x for x in ((h if m.get("title") else ""), m.get("pov") or "") if x)
+        if sub:
+            bodies[0] = f'<p class="sub">{html.escape(sub)}</p>\n' + bodies[0]
+    else:
+        heading = tab = a.title
+        bodies = [f"{chapter_head(h, m)}\n{b}" for (h, m), b in zip(heads, bodies)]
+    words = f'\n<details><summary>Words in this {"chapter" if one else "book"}</summary><dl>{lst}</dl></details>' if used else ""
+    page = (PAGE.replace("__TITLE__", html.escape(tab)).replace("__DESC__", DESC + (DESC_GLOSS if used else ""))
+            .replace("__BOOK__", f'<p class="book">{html.escape(a.title)}</p>' if one else "").replace("__HEADING__", html.escape(heading))
+            .replace("__HINT__", "\n" + HINT if used else "")
+            .replace("__BODY__", "\n".join(bodies)).replace("__LIST__", words)
             .replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     with open(a.out, "w", encoding="utf-8") as f:
         f.write(page)

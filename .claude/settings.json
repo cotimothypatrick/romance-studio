@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(v2/tools/reader-profile.md)",
+      "Write(v2/tools/reader-profile.md)",
+      "Edit(v2/tools/style-guide.md)",
+      "Write(v2/tools/style-guide.md)",
+      "Edit(v2/tools/locked.sha256)",
+      "Write(v2/tools/locked.sha256)"
+    ]
+  }
+}

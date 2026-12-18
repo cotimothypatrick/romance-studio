@@ -49,6 +49,13 @@ hard:
   - {id: room_goes_still, pattern: 'the room (?:goes|went) (?:still|quiet|silent)'}
   - {id: no_shrinking, pattern: 'shrink(?:ing)?\s+(?:myself|herself|yourself|to fit|small)|make (?:myself|herself) small|(?:won|wouldn)(?:\x27|’)?t shrink'}
   - {id: did_you_eat_loop, pattern: 'half a granola bar|that(?:\x27|’)s not a meal|did you eat\b'}
+  # 6. T's style guide (v2/tools/style-guide.md, 2026-12-18): flowery metaphors, narrator wrap-ups, intimacy cliches
+  - {id: bled_colour, pattern: '\bbled (?:gold|amber|orange|silver|red|white)\b'}
+  - {id: weight_of_every, pattern: '\b(?:carry|carrying|carried|carries) the weight of (?:every|all|each)\b'}
+  - {id: feel_like_a_trap, pattern: '(?:start|starts|started|starting|begins?|began) to feel like a trap'}
+  - {id: coming_home, pattern: '(?:felt|feels|feel|like) (?:\w+ ){0,3}coming home'}
+  - {id: hung_between_raw, pattern: '\bhung between (?:us|them)\W+(?:\w+\W+){0,2}raw\b|\braw and bare\b'}
+  - {id: intimacy_waves_shatter, pattern: '\bwaves? of (?:pleasure|heat|desire|sensation)\b|\b(?:i|she|he) shatter(?:s|ed)?\b(?! (?:the|a|my|his|her|glass))'}
 
 # ---- CAPS: over the cap fails. Soft tics: normal English once in a while, a fingerprint at 8 a book. ----
 caps:

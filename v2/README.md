@@ -28,7 +28,7 @@ The order of a book:
 
 `1-premise/salvaged-premises/` holds the rebuilt Watchmaker's Wager, First Mover and In Good Standing, two files each: `<book>-premise.md` (in the Gemini premise format, to start a reboot from step 2) and `<book>-story.md` (the longer turn-by-turn plot: use it as the book's `story.md` to skip step 2; the script first adds the Anchors and Romance arc sections it needs, then stops for T's approval).
 
-Each book lives in `v2/books/<book>/`: `book.yaml` (settings), `premise.md`, `story.md`, `bible.md`, `voices.md`, `ladder.md`, `map.md`, `outline.md` (detailed plans, a block at a time; + the first drafts and the audit), `world-state.md` (places, objects, people's state, who knows what, open threads; rebuilt after every chapter), `her-notes.md` (everything she has said; every planner and editor reads it), `chapters/`, `reads/`, `reader.html`.
+Each book lives in `v2/books/<book>/`: `book.yaml` (settings), `premise.md`, `story.md`, `bible.md`, `voices.md`, `ladder.md`, `map.md`, `outline.md` (detailed plans, a block at a time; + the first drafts and the audit), `world-state.md` (places, objects, people's state, who knows what, open threads; rebuilt after every chapter), `titles.json` (each chapter's title for the reader page), `her-notes.md` (everything she has said; every planner and editor reads it), `chapters/`, `reads/`, `reader.html`.
 
 `book.yaml` setting `ladder_start` (default 2): set it to 1 when the leads already know each other well (boss and secretary for years) so the ladder's rung 1 may happen in Ch. 1.
 
@@ -49,6 +49,20 @@ You are the orchestrator. You never read chapters, prompts or helper answers. Yo
 7. Keep your replies to T short: what finished, what's next, any NOTE. Track blocks and chapters on the checklist.
 
 Other commands: `status <slug>`, `redo <slug> <chapter>` (drafts a chapter again cleanly: its world-state notes go, and it is read through again), `reader <slug>`.
+
+## T's locked files: the reader profile and the style guide
+
+`v2/tools/reader-profile.md` (her tastes, red lines, heat levels) and `v2/tools/style-guide.md` (prose and voice) are T's own documents. **Only T changes them, and only with T's explicit yes in the thread.** No thread, helper or script edits, rewrites, "syncs" or tidies them, even to fix a typo or a path; her notes go to `5-drafting/RULES.md` and `her-notes.md`, never here. Three guards hold this:
+
+1. `book.py` checks both files against `v2/tools/locked.sha256` before every command and STOPs if either changed. If T did not ask for the change, restore them with `git checkout`; if T did, run `python v2/tools/book.py lock` in the same commit.
+2. `.claude/settings.json` denies Claude's Edit and Write tools on both files.
+3. `CLAUDE.md` at the repo root repeats this rule for every session.
+
+Planners and read-throughs get the reader profile; read-throughs also get the full style guide. The drafter does not: its sample scenes would pull every book toward the same scenes and lines, and its banned examples would plant the very phrases. `5-drafting/RULES.md` already carries the guide's rules for the drafter, and `tools/new-book/bans.yaml` checks its banned examples after every chapter.
+
+## The reader page
+
+`reader <slug>` (and every STOP and DONE) builds `reader.html`: the book on one phone page. Each chapter shows its number, a short spoiler-free title and the narrator's name under it. The drafter writes the title with the chapter; any chapter without one gets a title from a small Sonnet step before the page is built (titles are kept in the book's `titles.json`). Words from `tools/glossary.yaml` are underlined and tappable; when a book uses none, the page has no tap hint and no word list.
 
 ## Why it's built this way
 
