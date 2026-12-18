@@ -1,10 +1,28 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
- "leftover": {
-  "3": "- [BOOK CAP EXCEEDED: doesnt_move] Cumulative book total is 3 (max 2/book); replace instance in ch03.md.\n- [BOOK CAP EXCEEDED: ledger_clause] Cumulative book total is 2 (max 1/book); replace instance in ch03.md."
- },
- "read": [],
+ "queue": [
+  {
+   "step": "rewrite",
+   "key": "2",
+   "notes": "The coat-check moment contradicts what Miles says twice later (\"my hand was on your back before I had finished adding\" and \"The sum took two seconds. The hand took less\"). Right now he works through all three points, rests his palm on the counter until \"the answer stops moving,\" and only then touches her. Reorder it so his hand goes to her back first and the reasoning runs after, while it is already there. Cut the counter-palm paragraph and the \"weight lands on a scale... needle\" image, which is hard to follow on a phone. Trim the three-point \"sum\" to two short lines. \"Sum\" appears about eight times in this chapter, so keep it to two or three.\n\nHer notes: the dialogue share is too low. In the FDR section, cut the river, tug, barge and bridge-light paragraph down to one line before \"You let her think I'm your girlfriend.\" In the closing list at the curb, keep the earring and pen tells, but cut the paragraphs around them (\"I would like to report\u2026\", \"That much was true\u2026\") to two or three short lines, so the scene ends on \"A part of me did not want to correct Diane.\""
+  },
+  {
+   "step": "rewrite",
+   "key": "1",
+   "notes": "Her notes: the dialogue share is too low and there are long blocks of narration. Cut George's and Diane's arrival descriptions to one or two short lines each (hair, blazer, glasses chain), and let Diane's people-watching come through a quick spoken exchange instead of four paragraphs. Cut Garrett's arrival description to two short sentences. Split every paragraph over three sentences. Keep the reflection on the coat habit after Walt to two lines."
+  },
+  {
+   "step": "rewrite",
+   "key": "3",
+   "notes": "Her notes: the dialogue share is too low. In the billing-folder section, cut the narration before the Marcus call (the changeover explanation, the page-fourteen table, the account notes) to three or four short lines in plain words: old bills would go out again to a client who already paid. Let the call carry the rest. Cut the binder-description paragraph and the pantry/vacuum paragraph to one or two lines each."
+  }
+ ],
+ "leftover": {},
+ "read": [
+  "1",
+  "2",
+  "3"
+ ],
  "reread": []
 }
