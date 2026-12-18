@@ -28,3 +28,9 @@ One reader, on her phone, often half-focused. She loves grounded competence, a d
 - A beat the reader has already had (the same argument, the same realisation, the same compliment) comes back only if something new changes it.
 - No recaps of earlier chapters.
 - A hero who fixes the heroine's life behind her back is called out by the story.
+
+
+## From her notes
+- Write in plain, simple sentences that read easily on the first pass.
+- Keep every scene easy to follow: make clear at each moment who is speaking and what is happening.
+- Have characters say what they mean plainly, so the reader never has to stop and work out what was actually said.
