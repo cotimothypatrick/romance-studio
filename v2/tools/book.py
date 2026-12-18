@@ -104,7 +104,16 @@ def settings_line(cfg):
     return (f"narrators: {cfg['heroine']} narrates odd chapters, {cfg['hero']} even chapters and the epilogue; "
             f"heat {cfg.get('heat', '2.5')} (fade before explicit anatomy); exactly {n_chapters(cfg)} chapters plus "
             f"a short epilogue ({n_chapters(cfg) + 1} parts in all), in blocks of {cfg.get('block', 5)}; "
-            f"each chapter about {cfg.get('words', 3000)} words.")
+            f"each chapter about {cfg.get('words', 3000)} words." + ladder_start_line(cfg))
+
+
+def ladder_start_line(cfg):
+    """ladder_start: 1 in book.yaml = the leads already know each other well (e.g. years as boss and secretary):
+    rung 1 of the ladder may happen in Ch. 1. The default (2) keeps rung 1 for Ch. 2 or later."""
+    if int(cfg.get("ladder_start", 2)) <= 1:
+        return (" The leads already know each other well (years of working closeness), so the ladder's rung 1 may "
+                "happen as early as Ch. 1 (give rung 1 'earliest chapter: 1'), and Ch. 1 sits at rung 1, not rung 0.")
+    return ""
 
 
 def prompt(name, **kw):
