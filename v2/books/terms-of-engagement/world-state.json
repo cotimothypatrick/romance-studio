@@ -8,6 +8,12 @@
   ],
   "Natalie's street": [
    "78th Street, Bay Ridge: two-family brick and siding houses, small iron fences; she lives at number forty-one, side door past a gate, lamp above the door; a bus sounds on Third Avenue (Ch.2)"
+  ],
+  "Ellen's office": [
+   "34th floor, east end; clean desk, two chairs set close together; door closed for the meeting (Ch.3)"
+  ],
+  "34th-floor pantry": [
+   "smells like a burnt pot after seven; a cleaning crew runs a vacuum two floors below (Ch.3)"
   ]
  },
  "OBJECT": {
@@ -25,14 +31,29 @@
   ],
   "Ellen meeting": [
    "Fri Sept 18, 8 a.m., Ellen's office on the 34th floor, east end; Natalie will put \"Bauer\" on Ellen's calendar herself and bring coffee; Miles brings the terms (Ch.2)"
+  ],
+  "billing changeover folder": [
+   "thick folder with a rubber band, sent from Ellen's office Fri Sept 18; page 14 holds the re-send setting; Natalie has it on her desk (Ch.3)"
+  ],
+  "re-send setting": [
+   "historical invoices re-sent on migrated accounts, marked ON, \"applies to all accounts unless excluded\"; Hudson Valley Regional Health is not excluded (Ch.3)"
+  ],
+  "Natalie's legal pad": [
+   "yellow legal pad with red margin line; first page notes the re-send setting, the account, Marcus, and Mon Oct 5, circled twice; she will take it to the 31st floor (Ch.3)"
+  ],
+  "handover binder": [
+   "navy two-inch three-ring binder with tabs Calendar, Clients, Vendors, Standing Holds; started Fri Sept 18; sits on Natalie's desk with a sticky note reading \"Do not file\" (Ch.3)"
+  ],
+  "draft reply to Diane": [
+   "Miles's reply confirming arrival by six Friday and sweaters; Natalie struck the word \"long-awaited\" with a single line (Ch.3)"
   ]
  },
  "CHARACTER": {
   "Natalie Abrams": [
-   "said \"Miles\" aloud for the first time in public; took off her left earring in the car without noticing; squared the guest list against the dashboard at the curb (Ch.2)"
+   "uses first names with Miles only in private, as rehearsal; bought the binder Wed Sept 16 (Ch.3)"
   ],
   "Miles Ward": [
-   "put his hand flat on the coat check counter, then at Natalie's back (about a palm's width above the wool); said \"Natalie and I would like that\"; admits to himself that part of him did not want to correct Diane (Ch.2)"
+   "owns two gray sweaters; has a blocked, unlabeled Sunday afternoon on his calendar that Natalie has labeled \"work\" (Ch.3)"
   ],
   "George Bauer": [
    "navy blazer, white crew cut; snorted at Natalie's line; came down from Syracuse with Diane and checked in at the hotel (Ch.1)"
@@ -45,13 +66,24 @@
   ],
   "Walt Kessler": [
    "document-storage vendor who cornered Natalie at the bar (Ch.1)"
+  ],
+  "Ellen Kerrigan": [
+   "warns: nothing false in writing or in the client file; Natalie on Bauer only as trusted contact through signing; if it lands, it lands on them; wants to hear any change the same day; says the Operations job starts Oct 19 and she will judge it on work alone (Ch.3)"
+  ],
+  "Marcus": [
+   "Billing Systems; told Natalie the re-send setting is \"handled\" and there is a list \"in progress\"; says he has done eleven of these (Ch.3)"
+  ],
+  "Hudson Valley Regional Health": [
+   "the hospital group client; paid every bill through August (Ch.3)"
   ]
  },
  "KNOWS": {
   "Natalie": [
    "Miles read eleven hundred pages of Bauer plant documents the previous week and caught a loading-dock lease clause (worth eighty thousand a year) that nobody else saw; she told George and Diane this (Ch.1)",
    "Tolliver will put in writing: plant open at least five years, workers kept at current pay for two years, pension honored; Marlowe pays more up front (Ch.1)",
-   "Miles has driven her home after late events for three years on purpose, and knows the way without asking (Ch.2)"
+   "Miles has driven her home after late events for three years on purpose, and knows the way without asking (Ch.2)",
+   "the re-send setting could send paid bills again on the hospital group account; learned from the changeover folder on Fri Sept 18 (Ch.3)",
+   "Miles will not name what the blocked Sunday is for; she labeled it herself (Ch.3)"
   ],
   "George Bauer": [
    "Miles caught the loading-dock lease clause on his own and never mentioned it (Ch.1)"
@@ -64,6 +96,9 @@
   ],
   "Garrett Sloane": [
    "believes Miles and Natalie are a couple, and is suspicious of the timing (Ch.2)"
+  ],
+  "Ellen Kerrigan": [
+   "the cover began when Diane invited them as a couple and Miles did not correct her; they are not a couple; learned Fri Sept 18, 8 a.m., from both leads (Ch.3)"
   ]
  },
  "THREAD": {
@@ -86,7 +121,16 @@
    "open: Garrett watched the cover begin and is quietly working out the timing (Ch.2)"
   ],
   "Ellen": [
-   "open: Natalie and Miles will tell Ellen at 8 a.m. Fri Sept 18 (Ch.2)"
+   "closed (Ch.3)"
+  ],
+  "billing changeover": [
+   "open: goes live Mon Oct 5; re-send setting still not excluded for the hospital group; Natalie's note exists (Ch.3)"
+  ],
+  "handover binder": [
+   "open: started Sept 18 for her replacement; Standing Holds tab begun (Ch.3)"
+  ],
+  "working session": [
+   "open: Sat Sept 19, 10 a.m., 34th-floor conference room, to trade true facts before Diane asks (Ch.3)"
   ]
  }
 }

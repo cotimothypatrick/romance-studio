@@ -1,57 +1,74 @@
-The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
+Write chapter 3 of the novel. Narrator: Natalie. About 3000 words.
 
-Answer with one block per fix, and nothing else:
+Write only what this chapter's outline asks for, in its order, at its ladder rung. The next chapter's outline is there so you end in the right place; do not write any of it. The previous chapter is canon: pick up where its people, places and moods left off. The world state below is canon too: when a place, object or person reappears, stay consistent with what is recorded there, but do not describe it again. Mention at most one detail, in new words.
 
-<fix>
-<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
-<new>the replacement</new>
-</fix>
+Return exactly three blocks and nothing else:
 
-If a flag is wrong (for example a name the story needs), skip it.
+<title>a short title for this chapter, 2 to 5 words, spoiler-free</title>
+<chapter>
+(the chapter text, starting with a heading line "# Chapter 3", scenes separated by a line containing only ---)
+</chapter>
+<facts>
+One line per concrete detail this chapter introduced or changed, in this exact form (KIND | name | detail). Write "none" if there are none.
+LOCATION | <place> | <physical detail: layout, floor, furniture, what a window faces, a sound>
+OBJECT | <object> | <what it is, where it is now, who has it>
+CHARACTER | <person> | <current state: where they live or are staying, injuries, what they now feel or want, a look detail>
+KNOWS | <person> | <a fact they have now learned, and how>
+THREAD | <short name> | open: <what is unresolved>   (or)   closed
+</facts>
 
-=== CHECK OUTPUT ===
-- [SPECIAL: clock_opener] Opening uses an exact clock time: "9:54" (use weekday + part of day).
-- [HARD BAN: pen_fidget] Line 245: "caps her pen"
-- [CHAPTER CAP EXCEEDED: says_nothing] Found 3 (max 1/ch) -> L19: "say nothing", L81: "says nothing", L229: "say nothing"
-- [BOOK CAP EXCEEDED: says_nothing] Cumulative book total is 4 (max 2/book); replace instance in ch02.md.
-- [COPIED FROM BIBLE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM BIBLE] "she stops writing caps her pen and uncaps it once": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "hand flat on the coat check counter": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "no lie beyond what the cover needs": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "can end it any day no reason": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "first thing before anyone else at the firm knows": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM STORY FILE] "nobody at home diane has watched": these words are lifted from the story file. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "face you and your girlfriend next weekend i'll put you two": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "she takes off her left earring when": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "ten minutes she leaves it on": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF BIBLE] "face she stops writing caps her pen and uncaps it": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "face you and your girlfriend next weekend i'll put you two": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF STORY FILE] "i'm a cold man with nobody diane": these words are lifted from the story file. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF OUTLINE] "tomorrow first thing before anyone else at": these words are lifted from the outline. Rewrite the line in the narrator's own words.
+The title is shown above the chapter on her reading page, before she reads it. Take it from something in the chapter's first scene: a place, an object, a time, a phrase someone says. It must not give away anything that happens later in the chapter (a reveal, a kiss, a fight, a decision, the ending). No character names, no colon, no quotation marks.
 
-=== THE FLAGGED LINES (line number: text) ===
-5: "I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "You and your girlfriend, next weekend. I'll put you two in the lake room."
-7: It is 9:54. I know because I look at my watch afterward, as if the time might have a use.
-17: Two. Garrett has just told the sellers I have nobody at home. Diane has watched me hold a coat for the person who works for me. If I correct her, I hand them the picture they were given. A cold man, and a woman he employs, and a coat.
-19: Three. If I say nothing, I have let a woman I respect believe something untrue.
-23: I put my right hand flat on the coat check counter. The wood is cool. I leave it there until the answer stops moving.
-81: I pull out onto the avenue. She says nothing.
-103: "Because correcting it in front of Garrett proves his point," I say. "He tells the Bauers I'm a cold man with nobody. Diane watches me hold your coat. I answer that you are my assistant. They hear a man who has an employee and calls it company. I did that sum in about two seconds."
-175: "One. We tell no lie beyond what the cover needs. We let them believe what Mrs. Bauer already believes. We don't add to it."
-185: "Four. Either of us can end it. Any day. No reason."
-193: "We tell Ellen. Tomorrow. First thing, before anyone else at the firm knows anything."
-229: "It's the only word I'll use." She picks up the guest list from her knee and squares its edge against the dashboard. I note it and say nothing. "I'll bring coffee. You bring the terms. We say it plain, and we don't spin it."
-245: She takes off her left earring when a call runs past ten minutes. She leaves it on the blotter, on the right side, and she has never once forgotten it there. When a client lies to her face she stops writing, caps her pen, and uncaps it once before she goes on. She does it so quickly that the client never sees. I have known her to catch four liars that way, and not one of them knew he'd been caught.
+=== WORLD STATE (recorded from earlier chapters) ===
+# World state (rebuilt by the script after every chapter; do not edit by hand)
 
-=== THE WHOLE CHAPTER, FOR CONTEXT ===
+**Too many open threads (7, limit 4).** Do not open a new one; move toward closing one, as the outline allows.
+
+## Places
+- **hotel garage:** level two; Miles drives to evening events so he can take Natalie home afterward (Ch.2)
+- **hotel mezzanine:** rail overlooking the ballroom, a bar, noise rising from below; coat check by the stairs (Ch.1)
+- **Natalie's street:** 78th Street, Bay Ridge: two-family brick and siding houses, small iron fences; she lives at number forty-one, side door past a gate, lamp above the door; a bus sounds on Third Avenue (Ch.2)
+
+## Objects
+- **black heels:** Natalie keeps them in her bottom desk drawer; she changed into them at her desk at 5:40 p.m. for the reception and her feet hurt by the end (Ch.1)
+- **cover terms:** one: no lie beyond what the cover needs; two: nothing false in writing; three: it ends quietly after the Bauers sign; four: either can end it any day, no reason; five (Natalie's addition): tell Ellen first thing, before anyone else at the firm knows (Ch.2)
+- **Ellen meeting:** Fri Sept 18, 8 a.m., Ellen's office on the 34th floor, east end; Natalie will put "Bauer" on Ellen's calendar herself and bring coffee; Miles brings the terms (Ch.2)
+- **guest list:** 412 names, eleven wanted, nine to avoid; Natalie carries it at the reception (Ch.1)
+- **Miles's Audi:** parked on level two of the hotel garage tonight; he picked Natalie up at the hotel curb at 10:21 p.m. (Ch.2)
+
+## People: current state
+- **Diane Bauer:** invited Miles and Natalie to the lake weekend Fri Sept 25 through Sun Sept 27 with the words "You and your girlfriend, next weekend. I'll put you two in the lake room."; told Miles "I'd wondered"; told them to bring sweaters (Ch.2)
+- **Garrett Sloane:** heard the invitation; said "I stand corrected. Gladly."; Miles saw him tip his head as if writing something down (Ch.2)
+- **George Bauer:** navy blazer, white crew cut; snorted at Natalie's line; came down from Syracuse with Diane and checked in at the hotel (Ch.1)
+- **Miles Ward:** put his hand flat on the coat check counter, then at Natalie's back (about a palm's width above the wool); said "Natalie and I would like that"; admits to himself that part of him did not want to correct Diane (Ch.2)
+- **Natalie Abrams:** said "Miles" aloud for the first time in public; took off her left earring in the car without noticing; squared the guest list against the dashboard at the curb (Ch.2)
+- **Walt Kessler:** document-storage vendor who cornered Natalie at the bar (Ch.1)
+
+## Who knows what
+- **Diane Bauer:** believes Miles and Natalie are a couple; has told them the lake room will be theirs (Ch.2)
+- **Garrett Sloane:** believes Miles and Natalie are a couple, and is suspicious of the timing (Ch.2)
+- **George Bauer:** Miles caught the loading-dock lease clause on his own and never mentioned it (Ch.1)
+- **Miles:** Natalie runs the same math and agrees the cover holds (Ch.2)
+- **Natalie:** Miles read eleven hundred pages of Bauer plant documents the previous week and caught a loading-dock lease clause (worth eighty thousand a year) that nobody else saw; she told George and Diane this (Ch.1); Tolliver will put in writing: plant open at least five years, workers kept at current pay for two years, pension honored; Marlowe pays more up front (Ch.1); Miles has driven her home after late events for three years on purpose, and knows the way without asking (Ch.2)
+
+## Open threads
+- **Bauer sale, two buyers:** open: George is choosing between Tolliver (keeps the plant) and Marlowe (more money up front); Garrett is pressuring him (Ch.1)
+- **Diane and the coat check:** open: Diane is about to speak to Miles and Natalie, with Garrett listening (Ch.1)
+- **Ellen:** open: Natalie and Miles will tell Ellen at 8 a.m. Fri Sept 18 (Ch.2)
+- **Garrett's suspicion:** open: Garrett watched the cover begin and is quietly working out the timing (Ch.2)
+- **lake weekend:** open: Fri Sept 25 to Sun Sept 27 at the Bauer lake house; the vetting begins (Ch.2)
+- **Natalie's thirty days:** open: promotion signed Wed Sept 16; she wants Bauer clean before she leaves Miles's desk (Ch.1)
+- **the cover:** open: Miles and Natalie have agreed to let the Bauers believe they are a couple until signing (Ch.2)
+
+
+=== PREVIOUS CHAPTER (full text) ===
 # Chapter 2
 
 Diane Bauer looks at my hands first. Then she looks at Natalie, and she keeps looking.
 
-"I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "You and your girlfriend, next weekend. I'll put you two in the lake room."
+"I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "Bring your girlfriend up to the lake next weekend. The lake room is yours."
 
-It is 9:54. I know because I look at my watch afterward, as if the time might have a use.
+It is nearly ten at night. I know because I look at my watch afterward, as if the time might have a use.
 
 The word sits on the marble between the three of us. Natalie doesn't move. She holds the guest list against her coat, and her face does nothing at all. That is how I know she has heard it.
 
@@ -61,13 +78,13 @@ I do the sum the way I do any sum, in order.
 
 One. The word is wrong. It can be corrected in six words: Ms. Abrams works for me.
 
-Two. Garrett has just told the sellers I have nobody at home. Diane has watched me hold a coat for the person who works for me. If I correct her, I hand them the picture they were given. A cold man, and a woman he employs, and a coat.
+Two. Garrett has just told the sellers that I go home to an empty flat. Diane saw me hold a coat for the person who works for me. If I correct her, I hand them the picture they were given. A cold man, and a woman he employs, and a coat.
 
-Three. If I say nothing, I have let a woman I respect believe something untrue.
+Three. If I stay quiet, I have let a woman I respect believe something untrue.
 
 The sum comes out. Both answers cost something, and the second is cheaper this week. I have the answer in about two seconds, and I do not like it.
 
-I put my right hand flat on the coat check counter. The wood is cool. I leave it there until the answer stops moving.
+I set my right palm against the edge of the coat check counter. The wood is cool. I leave it there until the answer stops moving.
 
 Then I lift it and set it at Natalie's back. I keep it light, above the wool, about a palm's width from her spine. I can feel her draw one breath and hold it.
 
@@ -125,7 +142,7 @@ I drive to these events on purpose. It is how I take her home. I have told her f
 
 At 10:21 the Audi comes up the ramp. She's at the curb under the hotel awning with her coat buttoned to the neck. She gets in and puts her seat belt on. She puts the guest list on her knee and lays her hand flat on top of it.
 
-I pull out onto the avenue. She says nothing.
+I pull out onto the avenue. She doesn't speak.
 
 I don't fill silences. It's a rule, and it has never cost me anything. I take the ramp down to the FDR and turn south.
 
@@ -147,7 +164,7 @@ She says it to the windshield, flat. It is the blunt line, and it comes first. T
 
 The tunnel opens around us, yellow tile and a long curve of light. I keep both hands on the wheel.
 
-"Because correcting it in front of Garrett proves his point," I say. "He tells the Bauers I'm a cold man with nobody. Diane watches me hold your coat. I answer that you are my assistant. They hear a man who has an employee and calls it company. I did that sum in about two seconds."
+"Because correcting it in front of Garrett proves his point," I say. "He tells the Bauers I'm cold and I go home alone. Diane sees me hold your coat. I answer that you are my assistant. They hear a man who has an employee and calls it company. I did that sum in about two seconds."
 
 "And?"
 
@@ -219,7 +236,7 @@ She turns in her seat just enough to face me. She has taken off one earring in t
 
 I say the terms the way I would put them on a page.
 
-"One. We tell no lie beyond what the cover needs. We let them believe what Mrs. Bauer already believes. We don't add to it."
+"One. We tell no lies past the ones the cover requires. We let them believe what Mrs. Bauer already believes. We don't add to it."
 
 "Two," she says. "Nothing false in writing. No email, no note, no card with a signature. If it's on paper, it's true."
 
@@ -229,7 +246,7 @@ I say the terms the way I would put them on a page.
 
 "Three. When the Bauers sign, it ends. Quietly. No announcement, no story."
 
-"Four. Either of us can end it. Any day. No reason."
+"Four. Either of us can stop it, on any day, without giving a reason."
 
 "Four," I say. "Either of us can end it."
 
@@ -237,7 +254,7 @@ I say the terms the way I would put them on a page.
 
 "Go on."
 
-"We tell Ellen. Tomorrow. First thing, before anyone else at the firm knows anything."
+"We tell Ellen in the morning, before the rest of the firm has heard a word."
 
 I think about it for the length of two lane changes.
 
@@ -273,7 +290,7 @@ She doesn't get out.
 
 "That's true."
 
-"It's the only word I'll use." She picks up the guest list from her knee and squares its edge against the dashboard. I note it and say nothing. "I'll bring coffee. You bring the terms. We say it plain, and we don't spin it."
+"It's the only word I'll use." She picks up the guest list from her knee and squares its edge against the dashboard. I notice it and keep quiet. "I'll bring coffee. You bring the terms. We say it plain, and we don't spin it."
 
 "I don't spin."
 
@@ -289,7 +306,7 @@ The engine ticks in the cold. A bus passes the end of the street, empty and lit 
 
 I do what I do when I'm alone with something I have no table for. I make a list.
 
-She takes off her left earring when a call runs past ten minutes. She leaves it on the blotter, on the right side, and she has never once forgotten it there. When a client lies to her face she stops writing, caps her pen, and uncaps it once before she goes on. She does it so quickly that the client never sees. I have known her to catch four liars that way, and not one of them knew he'd been caught.
+On a long phone call she unhooks the earring on the phone side and lays it on the blotter, and it is always there when she hangs up. When a client lies to her face, her hand stops moving across the page. A beat later it starts again, as if nothing happened. She does it so quickly that the client never sees. I have known her to catch four liars that way, and not one of them knew he'd been caught.
 
 I have not said any of it. I have not wanted to say it. A man who says that aloud has to answer for it.
 
@@ -304,3 +321,34 @@ I put the car in gear. I wait until the lamp in her front window goes out, becau
 It is 11:07.
 
 I drive home along the river.
+
+
+=== NEXT CHAPTER'S OUTLINE ===
+## Chapter 4
+- POV: Miles
+- When/where: Sat Sept 19, 10 a.m. to late afternoon; 34th-floor conference room, walnut table, empty floor
+- Relationship: rung 3: personal questions both ways, and his first unprompted proof of three years of noticing
+- Cause: their agreement in Ch. 3 to prepare for Diane's questions
+- Scenes:
+  1. Conference room / she arrives in jeans and an oversized sweater, hair down; he's in the navy quarter-zip, both thrown by it / she runs it like witness prep with a list of likely Diane questions; she asks about his life outside work, he answers short and true (grew up outside the city, Sundays he works)
+  2. Takeout at the table / her test: what does she drink; he skips the coffee order and says the pen: she stops writing, caps it, uncaps it once when a client lies; then the left earring left on the blotter during long calls / she goes still; he doesn't take it back
+  3. Same room, later / Garrett emails him, copied to no one: "Congrats on the girlfriend, kid. An hour after you had nobody at home. Fast work." / she reads it over his shoulder, hears the hook in "an hour after," and says the blunt thing: he's counting, so they'd better be good / Miles starts a reply and deletes it: anything he writes back is either false or a confession, and their rule is nothing false in writing, so silence is the only true answer; they tighten the story to only true things
+  4. Elevator / she asks how long he's noticed; he says reading rooms is the job, which is half true / she says she's telling her family tomorrow; he says she should, no lying to them / alone, he keeps the overtime filing to himself
+- Changes: she knows he's been watching closely for years; he knows he's shown his hand; Garrett has the timing in his head from day two and has been left unanswered
+- Threads: C1 pressure from Garrett, light; Garrett's suspicion planted for his Ch. 15–16 leverage
+- Reader learns: the pen and earring tells, planted for Ch. 8 and later
+- New facts: Garrett knows of the "couple" by Sat Sept 19 and notes the timing in writing; Miles never answers the email; their story uses only true details
+
+=== THIS CHAPTER'S OUTLINE ===
+## Chapter 3
+- POV: Natalie
+- When/where: Fri Sept 18, 8 a.m. Ellen's office; the day at her desk outside his glass door; after hours in his corner office
+- Relationship: rung 2: they face Ellen's warning side by side as equals, and trade first names in private, stiff and deliberate
+- Cause: her term in the car (Ch. 2): tell Ellen before anyone else
+- Scenes:
+  1. Ellen's office / they lay it out together, no spin; Ellen's one question, whose idea; he says his, she says the terms were hers / the warning: nothing false in writing or in the client file; Natalie stays on Bauer only as the Bauers' trusted contact through signing, a client handover; if it lands on the firm, it lands on them / Ellen adds that the Operations job starts Oct 19 and she'll judge it on the work alone
+  2. Her desk / because Ellen has just tied her new job to the work, Ellen's office sends the billing-system changeover file for her to shadow; she flags one odd line (a setting that would re-send past bills on the hospital group account) and is told it's handled / "handled" is what people say right before it isn't, so she writes the line, the account and the date on the first page of her own legal-pad notes for Operations / because Ellen's rule now binds every word they send, Miles brings her his draft reply to Diane's weekend email; she cuts the one sentence that implies more than is true; dry banter over a single deleted adjective
+  3. His office, after seven, floor empty / she starts the handover binder for her replacement, separate from her own notes / he says "Natalie" like he's testing a clause; she answers "Miles," just as stiff; they agree private first names as rehearsal / turn: he proposes a working session to learn each other before Diane asks; she sets it in the 34th-floor conference room, Saturday at ten, not anywhere personal
+- Changes: the firm's top knows and has set limits; her new boss is watching; they have a private register; her own note on the billing line exists
+- Threads: Operations subplot begins (Ellen, the billing changeover, her legal-pad notes, the handover binder); the billing note pays off when Ch. 17 opens with her finding it
+- New facts: the billing-system changeover goes live Mon Oct 5; her Operations notes are a legal pad she takes with her to 31; the handover binder is started Sept 18 and sits on her desk
