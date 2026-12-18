@@ -3,9 +3,10 @@
  "tries": {},
  "queue": [
   {
-   "step": "rewrite",
+   "step": "lintfix",
    "key": "1",
-   "notes": "Her notes: the dialogue share is too low and there are long blocks of narration. Cut George's and Diane's arrival descriptions to one or two short lines each (hair, blazer, glasses chain), and let Diane's people-watching come through a quick spoken exchange instead of four paragraphs. Cut Garrett's arrival description to two short sentences. Split every paragraph over three sentences. Keep the reflection on the coat habit after Walt to two lines."
+   "lint": "- [NEAR-COPY OF BIBLE] \"bob reading glasses on a chain diane\": these words are lifted from the bible. Rewrite the line in the narrator's own words.",
+   "attempt": 1
   },
   {
    "step": "rewrite",
