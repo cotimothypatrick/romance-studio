@@ -1,354 +1,416 @@
-Write chapter 3 of the novel. Narrator: Natalie. About 3000 words.
+The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
 
-Write only what this chapter's outline asks for, in its order, at its ladder rung. The next chapter's outline is there so you end in the right place; do not write any of it. The previous chapter is canon: pick up where its people, places and moods left off. The world state below is canon too: when a place, object or person reappears, stay consistent with what is recorded there, but do not describe it again. Mention at most one detail, in new words.
+Answer with one block per fix, and nothing else:
 
-Return exactly three blocks and nothing else:
+<fix>
+<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
+<new>the replacement</new>
+</fix>
 
-<title>a short title for this chapter, 2 to 5 words, spoiler-free</title>
-<chapter>
-(the chapter text, starting with a heading line "# Chapter 3", scenes separated by a line containing only ---)
-</chapter>
-<facts>
-One line per concrete detail this chapter introduced or changed, in this exact form (KIND | name | detail). Write "none" if there are none.
-LOCATION | <place> | <physical detail: layout, floor, furniture, what a window faces, a sound>
-OBJECT | <object> | <what it is, where it is now, who has it>
-CHARACTER | <person> | <current state: where they live or are staying, injuries, what they now feel or want, a look detail>
-KNOWS | <person> | <a fact they have now learned, and how>
-THREAD | <short name> | open: <what is unresolved>   (or)   closed
-</facts>
+If a flag is wrong (for example a name the story needs), skip it.
 
-The title is shown above the chapter on her reading page, before she reads it. Take it from something in the chapter's first scene: a place, an object, a time, a phrase someone says. It must not give away anything that happens later in the chapter (a reveal, a kiss, a fight, a decision, the ending). No character names, no colon, no quotation marks.
+=== CHECK OUTPUT ===
+- [SPECIAL: clock_opener] Opening uses an exact clock time: "7:58" (use weekday + part of day).
+- [HARD BAN: radiator_noise] Line 141: "radiator"
+- [HARD BAN: locked_drawer_notebook] Line 143: "bottom drawer"
+- [HARD BAN: handled] Line 135: "It's handled"
+- [BOOK CAP EXCEEDED: doesnt_move] Cumulative book total is 3 (max 2/book); replace instance in ch03.md.
+- [BOOK CAP EXCEEDED: ledger_clause] Cumulative book total is 2 (max 1/book); replace instance in ch03.md.
+- [COPIED FROM BIBLE] "only as the bauers trusted contact": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [COPIED FROM BIBLE] "lands on the firm it lands on": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [COPIED FROM WORLD STATE] "applies to all accounts unless excluded": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [COPIED FROM STORY FILE] "only as the bauers trusted contact": these words are lifted from the story file. Rewrite the line in the narrator's own words.
+- [COPIED FROM OUTLINE] "only as the bauers trusted contact": these words are lifted from the outline. Rewrite the line in the narrator's own words.
+- [COPIED FROM OUTLINE] "lands on the firm it lands on": these words are lifted from the outline. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "agreed to let the bauers keep": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "group hudson valley regional health is on": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "group paid every bill through august if": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "page fourteen the re send setting": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "term two nothing false in writing": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "say calendar clients vendors standing holds it": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [REUSED FROM CHAPTER 2] "a woman who watches people for fun": these words are lifted from the chapter 2. Rewrite the line in the narrator's own words.
 
-=== WORLD STATE (recorded from earlier chapters) ===
-# World state (rebuilt by the script after every chapter; do not edit by hand)
+=== THE FLAGGED LINES (line number: text) ===
+3: At 7:58 I'm outside Ellen Kerrigan's door with two coffees and an empty stomach. I skipped breakfast to feel sharp. I feel hollow.
+39: "We've agreed to let the Bauers keep believing it until they sign," I say. "Then it ends, quietly. No story. That's on the page."
+67: "Two. Natalie, you stay on Bauer only as the Bauers' trusted contact. That's a handover, through signing, and not one day past it. After that you're mine, and you're not on his files."
+71: "Three. If this lands on the firm, it lands on the two of you. I'll protect the firm. I won't protect a lie." She looks at Miles. "I'd rather hear it from you on a Tuesday than from someone else on a Friday. If anything changes, I hear it that day."
+107: It's a table of settings. Most of them are the boring kind. One line says historical invoices will be re-sent to clients on migrated accounts. It's marked ON. Next to it a note: *Applies to all accounts unless excluded.*
+109: Then I find the account list. The hospital group, Hudson Valley Regional Health, is on it. It isn't excluded.
+111: I pull the account notes. The group paid every bill through August. If this setting does what it says, four months of paid bills will land in their inbox again on October fifth.
+117: "Marcus, it's Natalie Abrams. I'm shadowing the changeover for Ellen Kerrigan. Page fourteen, the re-send setting."
+135: "It's handled, Natalie. Really."
+141: *Handled* is what people say about the thing that's about to go wrong. My landlord said it about the radiator, twice. In my neighborhood, it means a guy is going to get to it.
+143: I open my legal pad. I keep a stack of them in the bottom drawer, yellow, with the red margin line. I'm taking one to the thirty-first floor on October nineteenth, and it's not for the firm's files. It's mine.
+179: "It says somebody waited. Diane reads that and does the math, and the math is years." I tap the page. "Term two. Nothing false in writing."
+223: It's a navy three-ring binder, two inches thick, with blank tabs. I bought it Wednesday at the stationery place on Third Avenue, and I started it this afternoon. It's for whoever sits at my desk after me. The tabs say *Calendar. Clients. Vendors. Standing Holds.* It lives on my desk, where he can see it, and nobody has asked what it is.
+319: "That's not an answer for a woman who watches people for fun."
 
-**Too many open threads (7, limit 4).** Do not open a new one; move toward closing one, as the outline allows.
+=== THE WHOLE CHAPTER, FOR CONTEXT ===
+# Chapter 3
 
-## Places
-- **hotel garage:** level two; Miles drives to evening events so he can take Natalie home afterward (Ch.2)
-- **hotel mezzanine:** rail overlooking the ballroom, a bar, noise rising from below; coat check by the stairs (Ch.1)
-- **Natalie's street:** 78th Street, Bay Ridge: two-family brick and siding houses, small iron fences; she lives at number forty-one, side door past a gate, lamp above the door; a bus sounds on Third Avenue (Ch.2)
+At 7:58 I'm outside Ellen Kerrigan's door with two coffees and an empty stomach. I skipped breakfast to feel sharp. I feel hollow.
 
-## Objects
-- **black heels:** Natalie keeps them in her bottom desk drawer; she changed into them at her desk at 5:40 p.m. for the reception and her feet hurt by the end (Ch.1)
-- **cover terms:** one: no lie beyond what the cover needs; two: nothing false in writing; three: it ends quietly after the Bauers sign; four: either can end it any day, no reason; five (Natalie's addition): tell Ellen first thing, before anyone else at the firm knows (Ch.2)
-- **Ellen meeting:** Fri Sept 18, 8 a.m., Ellen's office on the 34th floor, east end; Natalie will put "Bauer" on Ellen's calendar herself and bring coffee; Miles brings the terms (Ch.2)
-- **guest list:** 412 names, eleven wanted, nine to avoid; Natalie carries it at the reception (Ch.1)
-- **Miles's Audi:** parked on level two of the hotel garage tonight; he picked Natalie up at the hotel curb at 10:21 p.m. (Ch.2)
+The calendar entry I made last night says one word. *Bauer.* It's the only word on it, and it's true.
 
-## People: current state
-- **Diane Bauer:** invited Miles and Natalie to the lake weekend Fri Sept 25 through Sun Sept 27 with the words "You and your girlfriend, next weekend. I'll put you two in the lake room."; told Miles "I'd wondered"; told them to bring sweaters (Ch.2)
-- **Garrett Sloane:** heard the invitation; said "I stand corrected. Gladly."; Miles saw him tip his head as if writing something down (Ch.2)
-- **George Bauer:** navy blazer, white crew cut; snorted at Natalie's line; came down from Syracuse with Diane and checked in at the hotel (Ch.1)
-- **Miles Ward:** put his hand flat on the coat check counter, then at Natalie's back (about a palm's width above the wool); said "Natalie and I would like that"; admits to himself that part of him did not want to correct Diane (Ch.2)
-- **Natalie Abrams:** said "Miles" aloud for the first time in public; took off her left earring in the car without noticing; squared the guest list against the dashboard at the curb (Ch.2)
-- **Walt Kessler:** document-storage vendor who cornered Natalie at the bar (Ch.1)
+Miles comes down the hall at 7:59. Charcoal suit, white shirt, one sheet of paper in his hand.
 
-## Who knows what
-- **Diane Bauer:** believes Miles and Natalie are a couple; has told them the lake room will be theirs (Ch.2)
-- **Garrett Sloane:** believes Miles and Natalie are a couple, and is suspicious of the timing (Ch.2)
-- **George Bauer:** Miles caught the loading-dock lease clause on his own and never mentioned it (Ch.1)
-- **Miles:** Natalie runs the same math and agrees the cover holds (Ch.2)
-- **Natalie:** Miles read eleven hundred pages of Bauer plant documents the previous week and caught a loading-dock lease clause (worth eighty thousand a year) that nobody else saw; she told George and Diane this (Ch.1); Tolliver will put in writing: plant open at least five years, workers kept at current pay for two years, pension honored; Marlowe pays more up front (Ch.1); Miles has driven her home after late events for three years on purpose, and knows the way without asking (Ch.2)
+"That's all you brought?" I say.
 
-## Open threads
-- **Bauer sale, two buyers:** open: George is choosing between Tolliver (keeps the plant) and Marlowe (more money up front); Garrett is pressuring him (Ch.1)
-- **Diane and the coat check:** open: Diane is about to speak to Miles and Natalie, with Garrett listening (Ch.1)
-- **Ellen:** open: Natalie and Miles will tell Ellen at 8 a.m. Fri Sept 18 (Ch.2)
-- **Garrett's suspicion:** open: Garrett watched the cover begin and is quietly working out the timing (Ch.2)
-- **lake weekend:** open: Fri Sept 25 to Sun Sept 27 at the Bauer lake house; the vetting begins (Ch.2)
-- **Natalie's thirty days:** open: promotion signed Wed Sept 16; she wants Bauer clean before she leaves Miles's desk (Ch.1)
-- **the cover:** open: Miles and Natalie have agreed to let the Bauers believe they are a couple until signing (Ch.2)
+"It's the terms."
 
+"You could have brought a folder."
 
-=== PREVIOUS CHAPTER (full text) ===
-# Chapter 2
+"A folder suggests there's more than there is."
 
-Diane Bauer looks at my hands first. Then she looks at Natalie, and she keeps looking.
+"Good morning, Mr. Ward."
 
-"I have been wanting to say this all night," she says. She says it to me, but her eyes stay on Natalie's face. "Bring your girlfriend up to the lake next weekend. The lake room is yours."
+"Good morning, Ms. Abrams."
 
-It is nearly ten at night. I know because I look at my watch afterward, as if the time might have a use.
+Ellen's door is open. She sits behind a clean desk, short gray hair, a silver cuff on her left wrist. She's reading something and doesn't look up until we both stop in the doorway.
 
-The word sits on the marble between the three of us. Natalie doesn't move. She holds the guest list against her coat, and her face does nothing at all. That is how I know she has heard it.
+"Come in," she says. "Close the door. Is one of those for me?"
 
-Ten feet behind Diane, Garrett has stopped talking about his golf course. He has turned his head a few degrees. He is smiling at nobody.
+"Black," I say. "Nothing in it."
 
-I do the sum the way I do any sum, in order.
+"Thank you." She takes it. "Sit."
 
-One. The word is wrong. It can be corrected in six words: Ms. Abrams works for me.
+We sit. There are two chairs, and they're closer together than I'd like. Miles puts the page on her desk and doesn't push it forward.
 
-Two. Garrett has just told the sellers that I go home to an empty flat. Diane saw me hold a coat for the person who works for me. If I correct her, I hand them the picture they were given. A cold man, and a woman he employs, and a coat.
+"On Thursday night," he says, "Diane Bauer invited Ms. Abrams and me to the lake as a couple. I didn't correct her. Neither did Ms. Abrams. We aren't a couple."
 
-Three. If I stay quiet, I have let a woman I respect believe something untrue.
+"Say the last part again."
 
-The sum comes out. Both answers cost something, and the second is cheaper this week. I have the answer in about two seconds, and I do not like it.
+"We aren't a couple."
 
-I set my right palm against the edge of the coat check counter. The wood is cool. I leave it there until the answer stops moving.
+"All right." Ellen's face doesn't move. "Go on."
 
-Then I lift it and set it at Natalie's back. I keep it light, above the wool, about a palm's width from her spine. I can feel her draw one breath and hold it.
+"We've agreed to let the Bauers keep believing it until they sign," I say. "Then it ends, quietly. No story. That's on the page."
 
-"Natalie and I would like that," I say.
+"And why did you agree to it?"
 
-"We'd love to," Natalie says. Her voice is level. She doesn't turn. "Thank you, Diane. Miles will have to move a few things."
+"Because if we corrected her in front of Garrett Sloane, he'd have something to use all weekend," Miles says. "Mrs. Bauer wanted it to be true. I didn't want to be the one who took it away."
 
-Miles.
+"I said something close to that in the car," I say. "I'd rather you hear both versions."
 
-In three years she has not said it in front of anyone. It is always Mr. Ward, even when only the elevator is listening. Now it is out in the open, two plain syllables. It lands the way a weight lands on a scale. The needle moves, and then it settles at a number I haven't seen before.
+Ellen picks up the page. She reads all of it, slowly. Then she reads it again. I drink my own coffee so I have something to do with my hands.
 
-"I would hope so," Diane says. "Friday the twenty-fifth through Sunday. Bring sweaters. The lake gets cold by then."
+She sets the page down. "Whose idea was it?"
 
-"We'll bring sweaters," I say.
+"Mine," Miles says. "I let it stand."
 
-"Good." She glances back at her husband and then at me. Her glasses have slipped to the end of her nose. "I'm glad, Mr. Ward. I'd wondered."
+"The terms were mine," I say. "Most of them. And the idea to tell you first."
 
-"What had you wondered?"
+"I asked whose idea it was."
 
-"Oh, nothing worth saying." She pats my sleeve, once, and walks away.
+"Both," I say. "He didn't correct her. I didn't either. Neither of us wants to be the only name on it."
 
-I stand there with my hand where it is. Natalie hasn't moved away from it. She hasn't leaned into it either.
+"That's the most useful thing either of you has said." Ellen taps the page once. "I have three things to say. Please don't answer until I'm done."
 
-Garrett arrives before I have decided what to do with my face.
+Miles nods. I nod.
 
-"Well," he says. He looks at me, then at Natalie, then at my hand. "Girlfriend. Kid, you have been holding out on me."
+"One. Nothing false in writing. Not an email, not a note, not a card. And nothing false in the client file. If it touches Bauer, it's true or it isn't there."
 
-"You never asked."
+"Understood," Miles says.
 
-"I would have, if I'd had a reason." He laughs. It's warm and easy, and he lets it run a little long. "I said you had nobody at home. I stand corrected. Gladly. It's a relief to be wrong about a man you're fond of."
-
-"It's rare," I say.
-
-"Isn't it?" His blue eyes go to Natalie. "Ms. Abrams. You were very loyal tonight. Now I understand it better."
-
-"I was accurate," Natalie says.
-
-"Of course you were."
-
-He goes back to the Bauers. As he walks I see his head tip, and I know the look. I've sat across a table from it. It means he is writing something down.
-
-I take my hand from her back. It's colder than the other one.
-
-"Garage," I say, quietly. "Level two. Give me four minutes."
-
-"I'll be at the curb."
-
-"The garage is warmer."
-
-"I'll be at the curb," she says again, and goes.
-
----
-
-I drive to these events on purpose. It is how I take her home. I have told her for three years that it is more convenient for me, and she has never once asked me to explain the arithmetic.
-
-At 10:21 the Audi comes up the ramp. She's at the curb under the hotel awning with her coat buttoned to the neck. She gets in and puts her seat belt on. She puts the guest list on her knee and lays her hand flat on top of it.
-
-I pull out onto the avenue. She doesn't speak.
-
-I don't fill silences. It's a rule, and it has never cost me anything. I take the ramp down to the FDR and turn south.
-
-The river is on my left. It's black and wide, with the lights of Queens laid along the far bank like a ruled line. A tug pushes a barge up the middle of it, slow and lit. I count the seconds between the bridge lights without meaning to. At the Brooklyn Bridge the traffic thins. At the tunnel entrance she is still quiet.
-
-Eleven minutes. I have the number because I count things when I'm uneasy. It is a habit I don't mention.
-
-"You let her think I'm your girlfriend," Natalie says.
-
-She says it to the windshield, flat. It is the blunt line, and it comes first. The kind line, when it comes, will come second. That is how she has always done it.
+"Two. Natalie, you stay on Bauer only as the Bauers' trusted contact. That's a handover, through signing, and not one day past it. After that you're mine, and you're not on his files."
 
 "Yes."
 
-"You didn't correct it."
+"Three. If this lands on the firm, it lands on the two of you. I'll protect the firm. I won't protect a lie." She looks at Miles. "I'd rather hear it from you on a Tuesday than from someone else on a Friday. If anything changes, I hear it that day."
+
+"Nothing will change," he says.
+
+"Miles. The plan that won't change is the one that does."
+
+He doesn't answer. I watch the side of his face, and I see him take that in and file it.
+
+"One more," Ellen says to me. "You start in Operations on October nineteenth. I'll judge you on the work. Only the work. I don't care who you answered to before."
+
+"That's how I want it."
+
+"Then we agree." She lifts the coffee. "Go. And, Natalie. It's good coffee."
+
+In the hall, with the door shut behind us, Miles lets out a breath he hasn't been using.
+
+"She didn't ask about the hand," I say.
 
 "No."
 
-"Why not?"
+"She will."
 
-The tunnel opens around us, yellow tile and a long curve of light. I keep both hands on the wheel.
-
-"Because correcting it in front of Garrett proves his point," I say. "He tells the Bauers I'm cold and I go home alone. Diane sees me hold your coat. I answer that you are my assistant. They hear a man who has an employee and calls it company. I did that sum in about two seconds."
-
-"And?"
-
-"It came out the same each time."
-
-"That's the reason you'd give a client," she says.
-
-I take a moment. The tile goes by.
-
-"It isn't all of it," I say. "I didn't stop to think. Diane said it, and my hand was on your back before I had finished adding. I would like to say the strategy came first. It didn't."
-
-She is quiet for a few seconds. When she answers, her voice is a little lower.
-
-"Okay," she says. "That's honest."
-
-"It is the only kind I have."
-
-"You've said."
-
-We come up out of the tunnel onto the Gowanus. The expressway runs high over the streets here, and the road noise changes, hollow under the tires. Brooklyn lies out to the right, low and orange. She turns her head to look at it, the way people do when they are almost home.
-
-"I ran it too," she says. "Standing there, while Diane was talking. I had the same two seconds."
-
-"And?"
-
-"Same answer. If I say 'Mr. Ward is my employer,' Garrett has a line for the whole weekend. George snorted at me once tonight. I want to keep that." She taps the list on her knee. "Also, Diane looked like she'd waited a long time to say that sentence. I didn't want to be the one who took it back."
-
-"Then the sum holds."
-
-"The sum holds. That doesn't make it small."
-
-"It's a single word," I say. "One word, said by Mrs. Bauer, and left uncorrected."
-
-"That's a lawyer's answer."
-
-"It is the accurate one."
-
-"It's both." She almost smiles. I can see it in the window glass, there and gone. "So we have a weekend in front of us. Four days from tomorrow."
-
-"A week from tomorrow."
-
-"A week from tomorrow. In a house where a woman who watches people for fun has put us in one room."
-
-"In the lake room."
-
-"Which has one bed. I would bet money."
-
-"I'll take the floor."
-
-"I didn't ask."
-
-"I'm not asking either."
-
-She lets that go. She looks at the road. I watch the signs for her exit, though I have known the way for three years and have never mentioned it.
-
-"We need terms," she says.
-
-"Yes."
-
-"You want to do it, or should I?"
-
-"I'll draft. You correct."
-
-"That's the usual order."
-
-"It is the order that produces correct drafts."
-
-She turns in her seat just enough to face me. She has taken off one earring in the dark, I see, the left one. She is turning it in her fingers. She puts it in her coat pocket without noticing she has.
-
-I say the terms the way I would put them on a page.
-
-"One. We tell no lies past the ones the cover requires. We let them believe what Mrs. Bauer already believes. We don't add to it."
-
-"Two," she says. "Nothing false in writing. No email, no note, no card with a signature. If it's on paper, it's true."
-
-"Agreed. I'd have said it third."
-
-"You can say it third."
-
-"Three. When the Bauers sign, it ends. Quietly. No announcement, no story."
-
-"Four. Either of us can stop it, on any day, without giving a reason."
-
-"Four," I say. "Either of us can end it."
-
-"Good." She waits a moment. "Five."
-
-"Go on."
-
-"We tell Ellen in the morning, before the rest of the firm has heard a word."
-
-I think about it for the length of two lane changes.
-
-"That would normally be mine to tell," I say.
-
-"In two days I stop being yours," she says. "She's about to be my boss. If this lands on anyone, it lands on her firm. I want her to hear it from the two of us, in a room, before she hears it anywhere else."
-
-"Anywhere else meaning Garrett."
-
-"Anywhere else meaning anywhere."
-
-"Then it's term five," I say. "Agreed."
-
-"Agreed, Mr. Ward."
-
-"Agreed, Ms. Abrams."
-
-It is not quite a joke. It is the nearest we have come to one tonight, and we both leave it where it is.
+"Not this week," he says. "She'd rather watch."
 
 ---
 
-I turn onto 78th Street at 10:58. It is a block of two-family houses, brick and aluminum siding and small iron fences. A bus sighs somewhere on Third Avenue. Every window on the street is dark except one on the second floor, and that is a television, blue and moving.
+By ten, a box has come up from the thirty-first floor.
 
-I stop at the curb outside number forty-one. She lives on the top floor. The side door is around the corner of the house, a few steps past a gate. I know it. I have watched her go through it in eleven different winters, and I have never said so.
+It's a fat folder, bound with a rubber band. Ellen's assistant sets it on my desk and says, "She wants you to shadow this one. Read it. Ask questions." Then she goes.
 
-She doesn't get out.
+It's the plan for the billing changeover. The firm is moving to a new system on Monday, October fifth. Every client bill, every time entry, every old invoice goes across. Somebody has to make sure it does.
 
-"Eight o'clock," she says. "Ellen's office, thirty-fourth floor, east end."
+I like it already. It's a pile of paper with an answer in it.
 
-"She'll want to know the subject."
+I read at my desk through the glass door, with the hum of the floor around me. Phones. The elevator chime. Miles on a call behind the glass, not moving his hands. On page fourteen I stop.
 
-"I'll put it on her calendar myself. I'll write 'Bauer.'"
+It's a table of settings. Most of them are the boring kind. One line says historical invoices will be re-sent to clients on migrated accounts. It's marked ON. Next to it a note: *Applies to all accounts unless excluded.*
 
-"That's true."
+Then I find the account list. The hospital group, Hudson Valley Regional Health, is on it. It isn't excluded.
 
-"It's the only word I'll use." She picks up the guest list from her knee and squares its edge against the dashboard. I notice it and keep quiet. "I'll bring coffee. You bring the terms. We say it plain, and we don't spin it."
+I pull the account notes. The group paid every bill through August. If this setting does what it says, four months of paid bills will land in their inbox again on October fifth.
 
-"I don't spin."
+I read the line one more time. Then I call the number on the cover sheet.
 
-"No. You just stand very still and let other people do it." She opens the door. Cold air comes in, and the smell of wet leaves and somebody's dinner. "Good night, Mr. Ward."
+"Billing Systems, Marcus."
 
-"Good night, Ms. Abrams."
+"Marcus, it's Natalie Abrams. I'm shadowing the changeover for Ellen Kerrigan. Page fourteen, the re-send setting."
 
-She walks up the narrow path between the houses. I watch her as far as the corner of the porch. Then she's gone around it, and a minute later a lamp comes on above the side door and another in the front room.
+"Right. Re-send. Yes."
 
-I don't start the car.
+"The hospital group isn't excluded. They've paid through August."
 
-The engine ticks in the cold. A bus passes the end of the street, empty and lit up like an aquarium.
+"Huh." I hear him clicking. "Yeah, no. That's handled."
 
-I do what I do when I'm alone with something I have no table for. I make a list.
+"Handled how?"
 
-On a long phone call she unhooks the earring on the phone side and lays it on the blotter, and it is always there when she hangs up. When a client lies to her face, her hand stops moving across the page. A beat later it starts again, as if nothing happened. She does it so quickly that the client never sees. I have known her to catch four liars that way, and not one of them knew he'd been caught.
+"We have a list. It's on the list."
 
-I have not said any of it. I have not wanted to say it. A man who says that aloud has to answer for it.
+"Can you send me the list?"
 
-And tonight, at the coat check, I did the sum in two seconds and wrote the answer down. That much was true. But it was not the whole of it.
+"It's, ah, it's in progress. Don't worry about it. I've done eleven of these."
 
-I would like to report that the hand was strategy. It was not strategy. The sum took two seconds. The hand took less.
+"I'm not worried," I say. "I'm asking."
 
-A part of me did not want to correct Diane.
+"It's handled, Natalie. Really."
 
-I put the car in gear. I wait until the lamp in her front window goes out, because I have always waited for that.
+"Okay. Thank you, Marcus."
 
-It is 11:07.
+I hang up.
 
-I drive home along the river.
+*Handled* is what people say about the thing that's about to go wrong. My landlord said it about the radiator, twice. In my neighborhood, it means a guy is going to get to it.
 
+I open my legal pad. I keep a stack of them in the bottom drawer, yellow, with the red margin line. I'm taking one to the thirty-first floor on October nineteenth, and it's not for the firm's files. It's mine.
 
-=== NEXT CHAPTER'S OUTLINE ===
-## Chapter 4
-- POV: Miles
-- When/where: Sat Sept 19, 10 a.m. to late afternoon; 34th-floor conference room, walnut table, empty floor
-- Relationship: rung 3: personal questions both ways, and his first unprompted proof of three years of noticing
-- Cause: their agreement in Ch. 3 to prepare for Diane's questions
-- Scenes:
-  1. Conference room / she arrives in jeans and an oversized sweater, hair down; he's in the navy quarter-zip, both thrown by it / she runs it like witness prep with a list of likely Diane questions; she asks about his life outside work, he answers short and true (grew up outside the city, Sundays he works)
-  2. Takeout at the table / her test: what does she drink; he skips the coffee order and says the pen: she stops writing, caps it, uncaps it once when a client lies; then the left earring left on the blotter during long calls / she goes still; he doesn't take it back
-  3. Same room, later / Garrett emails him, copied to no one: "Congrats on the girlfriend, kid. An hour after you had nobody at home. Fast work." / she reads it over his shoulder, hears the hook in "an hour after," and says the blunt thing: he's counting, so they'd better be good / Miles starts a reply and deletes it: anything he writes back is either false or a confession, and their rule is nothing false in writing, so silence is the only true answer; they tighten the story to only true things
-  4. Elevator / she asks how long he's noticed; he says reading rooms is the job, which is half true / she says she's telling her family tomorrow; he says she should, no lying to them / alone, he keeps the overtime filing to himself
-- Changes: she knows he's been watching closely for years; he knows he's shown his hand; Garrett has the timing in his head from day two and has been left unanswered
-- Threads: C1 pressure from Garrett, light; Garrett's suspicion planted for his Ch. 15–16 leverage
-- Reader learns: the pen and earring tells, planted for Ch. 8 and later
-- New facts: Garrett knows of the "couple" by Sat Sept 19 and notes the timing in writing; Miles never answers the email; their story uses only true details
+On the first page, in ink, I write:
 
-=== THIS CHAPTER'S OUTLINE ===
-## Chapter 3
-- POV: Natalie
-- When/where: Fri Sept 18, 8 a.m. Ellen's office; the day at her desk outside his glass door; after hours in his corner office
-- Relationship: rung 2: they face Ellen's warning side by side as equals, and trade first names in private, stiff and deliberate
-- Cause: her term in the car (Ch. 2): tell Ellen before anyone else
-- Scenes:
-  1. Ellen's office / they lay it out together, no spin; Ellen's one question, whose idea; he says his, she says the terms were hers / the warning: nothing false in writing or in the client file; Natalie stays on Bauer only as the Bauers' trusted contact through signing, a client handover; if it lands on the firm, it lands on them / Ellen adds that the Operations job starts Oct 19 and she'll judge it on the work alone
-  2. Her desk / because Ellen has just tied her new job to the work, Ellen's office sends the billing-system changeover file for her to shadow; she flags one odd line (a setting that would re-send past bills on the hospital group account) and is told it's handled / "handled" is what people say right before it isn't, so she writes the line, the account and the date on the first page of her own legal-pad notes for Operations / because Ellen's rule now binds every word they send, Miles brings her his draft reply to Diane's weekend email; she cuts the one sentence that implies more than is true; dry banter over a single deleted adjective
-  3. His office, after seven, floor empty / she starts the handover binder for her replacement, separate from her own notes / he says "Natalie" like he's testing a clause; she answers "Miles," just as stiff; they agree private first names as rehearsal / turn: he proposes a working session to learn each other before Diane asks; she sets it in the 34th-floor conference room, Saturday at ten, not anywhere personal
-- Changes: the firm's top knows and has set limits; her new boss is watching; they have a private register; her own note on the billing line exists
-- Threads: Operations subplot begins (Ellen, the billing changeover, her legal-pad notes, the handover binder); the billing note pays off when Ch. 17 opens with her finding it
-- New facts: the billing-system changeover goes live Mon Oct 5; her Operations notes are a legal pad she takes with her to 31; the handover binder is started Sept 18 and sits on her desk
+*Fri 9/18. Page 14, re-send setting ON. Hudson Valley Regional Health, paid thru Aug, NOT excluded. Marcus (Billing Systems) says "handled." No list yet.*
+
+Then the date the changeover goes live, circled twice.
+
+I tear nothing out. I flip the pad shut and slide it under the folder.
+
+At 3:40 the glass door opens. Miles comes out with a page in his hand and a look I know. He's about to ask me to read something he's already decided is fine.
+
+"Diane sent her email," he says. "About the weekend. I drafted a reply."
+
+"Is she asking for a reply?"
+
+"She asks if we'll be there by six. I would like to answer the way a person answers."
+
+"Let me see."
+
+He sets it down. I read it with my pen uncapped.
+
+*Dear Diane,*
+
+*Thank you for the kind note. We'll arrive by six on Friday. Natalie and I are looking forward to a long-awaited weekend at the lake. We will bring sweaters.*
+
+*Miles*
+
+I strike through one word. I do it once, neatly.
+
+"Long-awaited," Miles reads. "That's a standard phrase."
+
+"It's a claim."
+
+"It's a pleasantry."
+
+"It says somebody waited. Diane reads that and does the math, and the math is years." I tap the page. "Term two. Nothing false in writing."
+
+"It's not false."
+
+"Is it true?"
+
+He considers that. It takes him a while. I don't help him.
+
+"It's warm," he says at last.
+
+"It's warm and wrong. Pick one."
+
+"The adjective goes."
+
+"Thank you."
+
+"The rest is accurate?"
+
+"We'll arrive by six. We'll bring sweaters." I read the line again. "I own one."
+
+"I own two."
+
+"Of course you do."
+
+"One is gray. One is also gray."
+
+"That's good to know," I say. "That's the kind of detail that would hold up."
+
+He takes the page back. He looks at the line I crossed out like it's a small animal that's gotten into the house.
+
+"It's gone," I say. "You can let it go."
+
+"I've let it go."
+
+"You're still looking at it."
+
+He turns the page over on the desk. I count that as a win.
+
+---
+
+The floor empties the way it always does, one light at a time. By seven, the pantry smells like the bottom of a burnt pot and the cleaning crew is two floors down, running a vacuum I can feel in my shoes.
+
+I carry next week's calendar into his office. I carry the binder too.
+
+It's a navy three-ring binder, two inches thick, with blank tabs. I bought it Wednesday at the stationery place on Third Avenue, and I started it this afternoon. It's for whoever sits at my desk after me. The tabs say *Calendar. Clients. Vendors. Standing Holds.* It lives on my desk, where he can see it, and nobody has asked what it is.
+
+He's behind his desk. The lamp is on. The windows behind him are black and I try not to look at them, because they show me in the glass.
+
+"Standing holds," I say. I sit across from him. "I need to know which ones are real. Whoever's here next will need to know which ones you'll cancel."
+
+"I don't cancel things."
+
+I look at him.
+
+"I reschedule things," he says.
+
+"Do you want that written down?"
+
+"No."
+
+"Okay. Mondays at nine, the partners' call. Real?"
+
+"Real."
+
+"Thursday lunch with the investment banker you can't stand."
+
+"Real. I can't stand him."
+
+"I'll write that."
+
+"Don't write that."
+
+"I'll write 'Real.'" I make the note. "Sunday afternoon, blocked, no label."
+
+He doesn't answer. I wait.
+
+"It's for work," he says.
+
+"Then I'll label it."
+
+"If you like."
+
+I label it. I don't say anything else about it, because the glass door is open and the floor is empty and it isn't the hour for that.
+
+I turn the page of the binder. He's watching me, I realize. He's been watching me for the last several minutes, and he's too practiced to look away now.
+
+"Natalie," he says.
+
+He says it like a man testing a clause. The first syllable is stiff, as if he's holding a door that might not hold.
+
+I look up.
+
+"Miles," I say.
+
+It comes out exactly as stiff. Worse than his. I hear the second syllable catch.
+
+Neither of us says anything for a moment.
+
+"That wasn't good," he says.
+
+"No."
+
+"It was loud."
+
+"It was correct."
+
+"It was two people reading a script."
+
+"Which is the point," I say. "If I say 'Mr. Ward' in front of Diane, she'll hear it. If I say 'Miles' for the first time in front of her, and it sounds like that, she'll hear that too."
+
+"Then we practice."
+
+"Privately."
+
+"Privately. First names only when no one's listening."
+
+"As a rehearsal," I say.
+
+"As a rehearsal," he agrees. "Natalie."
+
+"Miles."
+
+"Better."
+
+"It's not better. You say it as if you're reading it off a card."
+
+"You say mine like a parking ticket."
+
+"That's a fair description of the ticket I got last month," I say. "I'll work on it."
+
+He nearly smiles. It goes away before it gets anywhere.
+
+"We'll need more than names," he says. "Diane's going to ask us things. Where we met, what we do on a Sunday. If I say something about your family that's wrong, she'll know. If you get my apartment wrong, she'll know that too."
+
+"I know your apartment."
+
+"You've never been in it."
+
+"I've sent you flowers for your doorman at Christmas. It's a floor and a view of the river. I know the shape."
+
+"That's not an answer for a woman who watches people for fun."
+
+He has a point, and I hate it.
+
+"What do you want to do?" I ask.
+
+"A working session. A day, before we leave. We trade what we'd each know if this were real. The things she'd ask." He pauses. "It's an exercise. Nothing else."
+
+"Where?"
+
+"I'd thought my apartment."
+
+"No."
+
+"Then yours."
+
+"Also no." I say it before he's finished. "It's not that kind of exercise. If we do it in either of our homes, we're a couple practicing, and we're not. We're two people at work."
+
+"Where, then?"
+
+"The conference room on this floor. The big one, with the walnut table. Tomorrow, ten o'clock."
+
+"It's Saturday."
+
+"You work Saturdays."
+
+"I do," he says. "So do you, as it turns out."
+
+"I'm making an exception. For the cover."
+
+"Ten."
+
+"Ten. I'll bring a list of questions. You bring answers that are true."
+
+"I have only that kind."
+
+"So you keep saying."
+
+I close the binder. My pen goes into my bag, and the legal pad goes in after it. It sits there against my wallet like a small dry fact.
+
+At the door I stop. He's looking at the calendar I left, at the Sunday block with no label, and the new word I put on it.
+
+"Good night, Miles," I say. It's a little better than before.
+
+"Good night, Natalie."
+
+Then I walk the long way to my desk, because I need the extra steps, and set the binder down. I put a yellow sticky note on its cover. *Do not file.*
+
+It's the only note I'll write all day that nobody asked for.
