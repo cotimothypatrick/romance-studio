@@ -52,7 +52,7 @@
 - **Speechifying During Vulnerability:** Avoid long, self-analyzing trauma monologues or narrator wrap-ups (e.g., *"The honesty hung between them, raw and bare"*). Let the short honest line stand on its own.
 - **Silent, Urgent Grabbing:** Avoid sudden, wordless physical escalation with no emotional/verbal check-in.
 - **Thoughtless Lead Logic:** Never have a romantic lead point out an inconvenience for the other character without offering to help when a genuinely caring person would.
-- **Automated Slop Patterns:** Enforce all Hard Bans and Frequency Caps in `scripts/lint_prose.py` (no *"breath I didn't realize I was holding,"* no *"temperature drops ten degrees,"* no *"without raising my voice,"* no `razor-*` modifiers, no repeated resume/credential tics).
+- **Automated Slop Patterns:** Enforce all Hard Bans and Frequency Caps in `v2/tools/lint_prose.py` (no *"breath I didn't realize I was holding,"* no *"temperature drops ten degrees,"* no *"without raising my voice,"* no `razor-*` modifiers, no repeated resume/credential tics).
 
 ## 4. Gold Sample Excerpts (First-Person Present Tense)
 
