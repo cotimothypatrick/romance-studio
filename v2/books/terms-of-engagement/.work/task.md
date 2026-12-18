@@ -10,46 +10,19 @@ Answer with one block per fix, and nothing else:
 If a flag is wrong (for example a name the story needs), skip it.
 
 === CHECK OUTPUT ===
-- [SPECIAL: clock_opener] Opening uses an exact clock time: "7:58" (use weekday + part of day).
-- [HARD BAN: radiator_noise] Line 141: "radiator"
-- [HARD BAN: locked_drawer_notebook] Line 143: "bottom drawer"
-- [HARD BAN: handled] Line 135: "It's handled"
+- [SPECIAL: clock_opener] Opening uses an exact clock time: "7:59" (use weekday + part of day).
 - [BOOK CAP EXCEEDED: doesnt_move] Cumulative book total is 3 (max 2/book); replace instance in ch03.md.
 - [BOOK CAP EXCEEDED: ledger_clause] Cumulative book total is 2 (max 1/book); replace instance in ch03.md.
-- [COPIED FROM BIBLE] "only as the bauers trusted contact": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM BIBLE] "lands on the firm it lands on": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "applies to all accounts unless excluded": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM STORY FILE] "only as the bauers trusted contact": these words are lifted from the story file. Rewrite the line in the narrator's own words.
-- [COPIED FROM OUTLINE] "only as the bauers trusted contact": these words are lifted from the outline. Rewrite the line in the narrator's own words.
-- [COPIED FROM OUTLINE] "lands on the firm it lands on": these words are lifted from the outline. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "agreed to let the bauers keep": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "group hudson valley regional health is on": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "group paid every bill through august if": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "page fourteen the re send setting": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "term two nothing false in writing": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "say calendar clients vendors standing holds it": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [REUSED FROM CHAPTER 2] "a woman who watches people for fun": these words are lifted from the chapter 2. Rewrite the line in the narrator's own words.
+- [COPIED FROM WORLD STATE] "hudson valley regional health the hospital group": these words are lifted from the world state. Rewrite the line in the narrator's own words.
 
 === THE FLAGGED LINES (line number: text) ===
-3: At 7:58 I'm outside Ellen Kerrigan's door with two coffees and an empty stomach. I skipped breakfast to feel sharp. I feel hollow.
-39: "We've agreed to let the Bauers keep believing it until they sign," I say. "Then it ends, quietly. No story. That's on the page."
-67: "Two. Natalie, you stay on Bauer only as the Bauers' trusted contact. That's a handover, through signing, and not one day past it. After that you're mine, and you're not on his files."
-71: "Three. If this lands on the firm, it lands on the two of you. I'll protect the firm. I won't protect a lie." She looks at Miles. "I'd rather hear it from you on a Tuesday than from someone else on a Friday. If anything changes, I hear it that day."
-107: It's a table of settings. Most of them are the boring kind. One line says historical invoices will be re-sent to clients on migrated accounts. It's marked ON. Next to it a note: *Applies to all accounts unless excluded.*
-109: Then I find the account list. The hospital group, Hudson Valley Regional Health, is on it. It isn't excluded.
-111: I pull the account notes. The group paid every bill through August. If this setting does what it says, four months of paid bills will land in their inbox again on October fifth.
-117: "Marcus, it's Natalie Abrams. I'm shadowing the changeover for Ellen Kerrigan. Page fourteen, the re-send setting."
-135: "It's handled, Natalie. Really."
-141: *Handled* is what people say about the thing that's about to go wrong. My landlord said it about the radiator, twice. In my neighborhood, it means a guy is going to get to it.
-143: I open my legal pad. I keep a stack of them in the bottom drawer, yellow, with the red margin line. I'm taking one to the thirty-first floor on October nineteenth, and it's not for the firm's files. It's mine.
-179: "It says somebody waited. Diane reads that and does the math, and the math is years." I tap the page. "Term two. Nothing false in writing."
-223: It's a navy three-ring binder, two inches thick, with blank tabs. I bought it Wednesday at the stationery place on Third Avenue, and I started it this afternoon. It's for whoever sits at my desk after me. The tabs say *Calendar. Clients. Vendors. Standing Holds.* It lives on my desk, where he can see it, and nobody has asked what it is.
-319: "That's not an answer for a woman who watches people for fun."
+7: Miles comes down the hall at 7:59. Charcoal suit, white shirt, one sheet of paper in his hand.
+109: Then I find the account list. Hudson Valley Regional Health, the hospital group, is on it. Nobody has marked it as skipped.
 
 === THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 3
 
-At 7:58 I'm outside Ellen Kerrigan's door with two coffees and an empty stomach. I skipped breakfast to feel sharp. I feel hollow.
+On Friday morning I'm outside Ellen Kerrigan's door with two coffees and an empty stomach. I skipped breakfast to feel sharp. I feel hollow.
 
 The calendar entry I made last night says one word. *Bauer.* It's the only word on it, and it's true.
 
@@ -85,7 +58,7 @@ We sit. There are two chairs, and they're closer together than I'd like. Miles p
 
 "All right." Ellen's face doesn't move. "Go on."
 
-"We've agreed to let the Bauers keep believing it until they sign," I say. "Then it ends, quietly. No story. That's on the page."
+"We decided not to correct the Bauers before they sign," I say. "Then it ends, quietly. No story. That's on the page."
 
 "And why did you agree to it?"
 
@@ -113,11 +86,11 @@ Miles nods. I nod.
 
 "Understood," Miles says.
 
-"Two. Natalie, you stay on Bauer only as the Bauers' trusted contact. That's a handover, through signing, and not one day past it. After that you're mine, and you're not on his files."
+"Two. Natalie, you stay on Bauer as the family's friendly face and nothing more. That's a handover through signing, and not one day past it. After that you're mine, and you're not on his files."
 
 "Yes."
 
-"Three. If this lands on the firm, it lands on the two of you. I'll protect the firm. I won't protect a lie." She looks at Miles. "I'd rather hear it from you on a Tuesday than from someone else on a Friday. If anything changes, I hear it that day."
+"Three. If this blows back on the firm, the two of you carry it. I'll protect the firm. I won't protect a lie." She looks at Miles. "I'd rather hear it from you on a Tuesday than from someone else on a Friday. If anything changes, I hear it that day."
 
 "Nothing will change," he says.
 
@@ -153,17 +126,17 @@ I like it already. It's a pile of paper with an answer in it.
 
 I read at my desk through the glass door, with the hum of the floor around me. Phones. The elevator chime. Miles on a call behind the glass, not moving his hands. On page fourteen I stop.
 
-It's a table of settings. Most of them are the boring kind. One line says historical invoices will be re-sent to clients on migrated accounts. It's marked ON. Next to it a note: *Applies to all accounts unless excluded.*
+It's a table of settings. Most of them are the boring kind. One line says historical invoices will be re-sent to clients on migrated accounts. It's marked ON. Next to it a note: *Covers every account not marked as skipped.*
 
-Then I find the account list. The hospital group, Hudson Valley Regional Health, is on it. It isn't excluded.
+Then I find the account list. Hudson Valley Regional Health, the hospital group, is on it. Nobody has marked it as skipped.
 
-I pull the account notes. The group paid every bill through August. If this setting does what it says, four months of paid bills will land in their inbox again on October fifth.
+I pull the account notes. Their account shows every bill paid up to the end of August. If the setting works as written, four months of old bills hit their inbox again on October fifth.
 
 I read the line one more time. Then I call the number on the cover sheet.
 
 "Billing Systems, Marcus."
 
-"Marcus, it's Natalie Abrams. I'm shadowing the changeover for Ellen Kerrigan. Page fourteen, the re-send setting."
+"Marcus, it's Natalie Abrams. I'm shadowing the changeover for Ellen Kerrigan. It's about the setting on page 14 that sends old invoices out again."
 
 "Right. Re-send. Yes."
 
@@ -181,15 +154,15 @@ I read the line one more time. Then I call the number on the cover sheet.
 
 "I'm not worried," I say. "I'm asking."
 
-"It's handled, Natalie. Really."
+"It's under control, Natalie. Really."
 
 "Okay. Thank you, Marcus."
 
 I hang up.
 
-*Handled* is what people say about the thing that's about to go wrong. My landlord said it about the radiator, twice. In my neighborhood, it means a guy is going to get to it.
+*Under control* is what people say about the thing that's about to go wrong. My landlord said it about the front stoop, twice. In my neighborhood, it means a guy is going to get to it.
 
-I open my legal pad. I keep a stack of them in the bottom drawer, yellow, with the red margin line. I'm taking one to the thirty-first floor on October nineteenth, and it's not for the firm's files. It's mine.
+I open my legal pad. I keep a stack of them on the shelf above my monitor, yellow, with the red margin line. I'm taking one to the thirty-first floor on October nineteenth, and it's not for the firm's files. It's mine.
 
 On the first page, in ink, I write:
 
@@ -225,7 +198,7 @@ I strike through one word. I do it once, neatly.
 
 "It's a pleasantry."
 
-"It says somebody waited. Diane reads that and does the math, and the math is years." I tap the page. "Term two. Nothing false in writing."
+"It says somebody waited. Diane reads that and does the math, and the math is years." I tap the page. "That's the paper rule. Nothing untrue."
 
 "It's not false."
 
@@ -269,7 +242,7 @@ The floor empties the way it always does, one light at a time. By seven, the pan
 
 I carry next week's calendar into his office. I carry the binder too.
 
-It's a navy three-ring binder, two inches thick, with blank tabs. I bought it Wednesday at the stationery place on Third Avenue, and I started it this afternoon. It's for whoever sits at my desk after me. The tabs say *Calendar. Clients. Vendors. Standing Holds.* It lives on my desk, where he can see it, and nobody has asked what it is.
+It's a navy three-ring binder, two inches thick, with blank tabs. I bought it Wednesday at the stationery place on Third Avenue, and I started it this afternoon. It's for whoever sits at my desk after me. The tabs are labeled *Calendar*, *Clients*, *Vendors* and *Standing Holds*. It sits on my desk where he can see it, and nobody has asked what it is.
 
 He's behind his desk. The lamp is on. The windows behind him are black and I try not to look at them, because they show me in the glass.
 
@@ -365,7 +338,7 @@ He nearly smiles. It goes away before it gets anywhere.
 
 "I've sent you flowers for your doorman at Christmas. It's a floor and a view of the river. I know the shape."
 
-"That's not an answer for a woman who watches people for fun."
+"That's not much of an answer from someone who notices everything."
 
 He has a point, and I hate it.
 
