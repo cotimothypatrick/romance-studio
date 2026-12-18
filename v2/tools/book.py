@@ -526,7 +526,6 @@ def spec_sources(slug, key):
         "world state": rd(facts_path(slug), ""),
         "story file": repeats.strip_quotes(rd(bf(slug, "story.md"), "")),
         "outline": repeats.strip_quotes(outline_block(slug, key) or ""),
-        "style guide": drafter_style(),
     }
 
 
@@ -625,22 +624,11 @@ def stable_packet(slug):
         "You are drafting a romance novel, one chapter per task. Follow the rules exactly.",
         f"=== BOOK SETTINGS ===\nTitle: {cfg['title']}. {settings_line(cfg)}",
         "=== RULES ===\n" + rd(RULES),
-        "=== STYLE GUIDE (T's; the gold samples show the feel, never copy their words or names) ===\n" + drafter_style(),
         "=== BIBLE ===\n" + rd(bf(slug, "bible.md")),
         "=== VOICE CARDS ===\n" + rd(bf(slug, "voices.md")),
         "=== STORY FILE ===\n" + rd(bf(slug, "story.md")),
         "=== RELATIONSHIP LADDER ===\n" + rd(bf(slug, "ladder.md")),
     ])
-
-
-def drafter_style():
-    """The style guide as the drafter sees it: the section of banned examples is left out, and so are
-    the cliches quoted as examples elsewhere, because naming a phrase in a prompt tends to plant it.
-    The bans themselves stay in the free check (lint_prose.py and bans.yaml)."""
-    text = rd(STYLE)
-    text = re.sub(r"(?ms)^## 3\..*?(?=^## |\Z)", "", text)
-    text = re.sub(r"(clich\w*)\s*\([^)]*\)", r"\1", text)
-    return text.strip()
 
 
 def her_notes(slug):

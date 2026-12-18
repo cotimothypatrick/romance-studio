@@ -56,7 +56,7 @@ Other commands: `status <slug>`, `redo <slug> <chapter>` (drafts a chapter again
 2. `.claude/settings.json` denies Claude's Edit and Write tools on both files.
 3. `CLAUDE.md` at the repo root repeats this rule for every session.
 
-Planners and read-throughs get the reader profile; read-throughs get the full style guide. The drafter gets `5-drafting/RULES.md` and the style guide with its banned-examples section and quoted clichés left out (naming a phrase tends to plant it; the bans stay in the free check, `tools/new-book/bans.yaml`, which also covers the style guide's examples). The copy check fails any run lifted from the style guide's gold samples.
+Planners and read-throughs get the reader profile; read-throughs also get the full style guide. The drafter does not: its sample scenes would pull every book toward the same scenes and lines, and its banned examples would plant the very phrases. `5-drafting/RULES.md` already carries the guide's rules for the drafter, and `tools/new-book/bans.yaml` checks its banned examples after every chapter.
 
 ## The reader page
 
