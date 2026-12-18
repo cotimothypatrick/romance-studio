@@ -34,3 +34,9 @@ One reader, on her phone, often half-focused. She loves grounded competence, a d
 - Write in plain, simple sentences that read easily on the first pass.
 - Keep every scene easy to follow: make clear at each moment who is speaking and what is happening.
 - Have characters say what they mean plainly, so the reader never has to stop and work out what was actually said.
+- Make this book read the way Unnoticed and After Hours v2 read, not the way the Terms of Engagement pilot reads.
+- Write in alternating first person, present tense.
+- Make 50 to 65 percent of every chapter dialogue, so at least half of each chapter is people talking.
+- Keep paragraphs short, one to three sentences each, and break up long stretches of narration and thought.
+- Use plain words and never stack jargon.
+- Keep the banter warm and dry.
