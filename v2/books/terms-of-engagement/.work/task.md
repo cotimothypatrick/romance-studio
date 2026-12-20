@@ -1,31 +1,28 @@
-Revise this chapter following the editor's notes. Change only what the notes ask for; keep every other line as it is.
+The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
 
-Return only:
-<chapter>
-(the full revised chapter)
-</chapter>
+Answer with one block per fix, and nothing else:
 
-=== EDITOR'S NOTES ===
-Coat check: Miles's arithmetic runs four short narrated paragraphs ("Then I do the arithmetic…" through "The whole sum takes under three seconds"). Cut it to two sentences, Garrett listening and a correction proving him right, then go to "We'd like that, Diane." The car ride repeats that reasoning in dialogue, so it isn't needed twice.
+<fix>
+<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
+<new>the replacement</new>
+</fix>
 
-Curb ending: the list and the self-admission run about eight paragraphs of silent thought, and her notes flag exactly this kind of wall. Keep the three habits as three one-sentence lines, keep the "girlfriend" admission, and cut "They are small facts…" and "I note the fact the way I would note any fact…" down to one line in total. Alternatively, move one beat into speech: she leans back out of the side door to say "Eight sharp" and he answers. That keeps the scene talking before he is alone.
+If a flag is wrong (for example a name the story needs), skip it.
 
-=== THIS CHAPTER'S OUTLINE ===
-## Chapter 2
-- POV: Miles
-- When/where: Thu Sept 17, late evening; the mezzanine, then his Audi from the garage to 78th Street, Bay Ridge
-- Relationship: rung 1: staged closeness for the first time (first names in public, his hand at her back), then a car ride where they negotiate the cover still as Mr. Ward and Ms. Abrams
-- Cause: Garrett's "nobody at home" jab in Ch. 1 and Diane seeing him hold Natalie's coat
-- Scenes:
-  1. Coat check / Diane, looking at Natalie, invites them plainly as a couple: "You and your girlfriend, next weekend. I'll put you two in the lake room." Garrett listening / Miles's fast math: there is now something to correct, and a correction here proves Garrett's picture of him to the sellers / hand at her back, "We'd like that"; Natalie says "Miles" for the audience, and he feels it land
-  2. Audi, FDR and the Gowanus / long silence; she opens with the blunt line / he gives the reason plainly and admits it wasn't all strategy, he didn't stop to think; she runs the same math and agrees it holds / terms drafted like a clause: no lie beyond what's needed, nothing false in writing, quiet end after signing, either can call it off; her addition: tell Ellen first thing, before anyone else knows
-  3. Curb on 78th Street / she sets 8 a.m. with Ellen and goes up the side door / alone in the car, he lists in his head what he's noticed and has never said (earring, pen), and admits part of him didn't want to correct Diane
-- Changes: the cover exists; they have joint terms and a plan to tell the firm; Garrett has watched it start
-- Threads: C1 starts (the lake weekend is the vetting)
-- Reader learns: he has driven her home after late events for three years; his self-honesty and his reasons
-- New facts: Diane's words were "You and your girlfriend… I'll put you two in the lake room"; lake weekend is Fri Sept 25–Sun Sept 27; either of them can end the cover; nothing false in writing is their rule before it is Ellen's; "no lie beyond what's needed" is the term later tested in Ch. 16
+=== CHECK OUTPUT ===
+- [HARD BAN: pen_fidget] Line 233: "caps her pen"
+- [COPIED FROM BIBLE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [COPIED FROM BIBLE] "she stops writing caps her pen and uncaps it once": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [COPIED FROM WORLD STATE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF BIBLE] "ask you and your girlfriend next weekend i'll put you two": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF BIBLE] "meeting she stops writing caps her pen and uncaps it": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "ask you and your girlfriend next weekend i'll put you two": these words are lifted from the world state. Rewrite the line in the narrator's own words.
 
-=== CHAPTER ===
+=== THE FLAGGED LINES (line number: text) ===
+13: "George will never ask for what he wants. He waits for people to guess, and it's a terrible habit. So I'll ask. You and your girlfriend, next weekend. I'll put you two in the lake room."
+233: When a client lies to her in a meeting, she stops writing, caps her pen, and uncaps it once before she goes on.
+
+=== THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 2
 
 Diane Bauer lets the silence run. I count three seconds of it, which is a long time for a woman who is about to ask for something.
@@ -46,13 +43,7 @@ My hand is already at the small of her back. I did not decide to put it there. I
 
 It is the first time I have touched her in three years.
 
-Then I do the arithmetic, late, the way a man inspects a bridge after he has driven across it. Garrett Sloane stands five feet away with one arm in his coat, and he has stopped dressing to listen. An hour ago he told the Bauers that nobody waits for me at home.
-
-If I say she works for me, I confirm his line in front of the sellers. I also leave the one person who spoke up for me tonight standing inside my correction.
-
-George Bauer has not offered me a weekend at his lake in three months of trying. His wife has just offered one.
-
-I run the numbers a second time, and the answer comes out the same. The whole sum takes under three seconds.
+Then I do the arithmetic, late. Garrett Sloane stands five feet away with one arm in his coat, listening, and a correction from me would prove his line about nobody at home right in front of the sellers.
 
 "We'd like that, Diane," I say. "Natalie keeps my calendar, so she'll tell me if the weekend is clear."
 
@@ -264,11 +255,11 @@ I do not drive away. The engine idles. For once I have an hour that no one is ex
 
 I make a list.
 
-When a client lies to her in a meeting, she stops writing. She caps her pen, then uncaps it once before she goes on, and has never said she does it. When a phone call runs long, she unhooks the earring on the phone side and leaves it on the blotter. She puts it back on after the call, without looking.
+When a client lies to her in a meeting, she stops writing, caps her pen, and uncaps it once before she goes on.
 
-Whenever she spots an error on a page, she hums quietly to herself. The humming ends once the error is corrected. I have heard that same tune thirty times, and I could not name the song.
+When a phone call runs long, she unhooks the earring on the phone side and leaves it on the blotter.
 
-They are small facts. I have kept them for three years and never said one. A man in my position has no use for them. They are not billable, and they do not appear in any file I own.
+Whenever she spots an error on a page, she hums quietly to herself until it is corrected.
 
 That part is simple. The next part is not.
 
@@ -276,7 +267,7 @@ Diane said "girlfriend," and the correction was ready in my mouth: four words, a
 
 Part of me heard "girlfriend" and did not want to correct it.
 
-I note the fact the way I would note any fact. I do not examine it. I put it on the short list of things I will not say to Ms. Abrams.
+I do not examine that. I put it on the short list of things I will not say to Ms. Abrams.
 
 The light in the front window goes out at 10:52. I put the car in gear.
 
