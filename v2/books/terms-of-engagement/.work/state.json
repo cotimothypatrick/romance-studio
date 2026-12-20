@@ -1,14 +1,7 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "lintfix",
-   "key": "1",
-   "lint": "- [NEAR-COPY OF WORLD STATE] \"the bottom of the mezzanine stairs\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
-   "attempt": 2
-  }
- ],
+ "queue": [],
  "leftover": {},
  "read": [],
  "reread": []

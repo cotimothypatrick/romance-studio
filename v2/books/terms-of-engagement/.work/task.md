@@ -10,44 +10,21 @@ Answer with one block per fix, and nothing else:
 If a flag is wrong (for example a name the story needs), skip it.
 
 === CHECK OUTPUT ===
-- [HARD BAN: locked_drawer_notebook] Line 3: "bottom drawer"
-- [HARD BAN: youre_impossible] Line 81: "I've been told"
-- [CHAPTER CAP EXCEEDED: like_a_man] Found 2 (max 1/ch) -> L187: "like a man", L189: "like a man"
-- [COPIED FROM WORLD STATE] "sends three paragraphs and a hedge": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "napkin into a tight square and": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "a cold man with nobody at home": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "coat check is a table at the foot of the mezzanine stairs": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "has a numbered ticket stuck to her thumb": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM STORY FILE] "a cold man with nobody at home": these words are lifted from the story file. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF VOICE CARDS] "completely still he sets the flat of his free": these words are lifted from the voice cards. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "black heels live in the bottom drawer of my desk": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "already pinch at the left toe i": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "has called the office eleven times since june eleven the front": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "thirty days left at this desk": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "the bottom of the mezzanine stairs": these words are lifted from the world state. Rewrite the line in the narrator's own words.
 
 === THE FLAGGED LINES (line number: text) ===
-3: The black heels live in the bottom drawer of my desk, and by seven o'clock they already pinch at the left toe. I stand at the mezzanine rail with the guest list folded in my hand and decide the toe can wait. Below us, the hotel ballroom is filling up with dark suits and name tags.
-9: "Three people." I unfold the list. "The man at the bar in the green tie sells document storage. He has called the office eleven times since June."
-47: "The papers for Operations were signed yesterday. I have thirty days left at this desk, and I want every file I'm carrying handed over clean. Bauer is the biggest."
-75: "He sends three paragraphs and a hedge."
-81: "I've been told you're the reason things arrive on time."
-185: George Bauer has a ginger ale in one hand and a paper napkin in the other. He has folded the napkin into a tight square, and he's still folding it when Garrett Sloane comes across the mezzanine with his hand already out.
-187: I've seen Garrett's picture on the firm's old website. The picture doesn't have the hair, which is silver and combed back like a man in a cologne ad, or the pocket square, or the watch that costs more than a year of my rent. It doesn't have the warmth either. He turns it on at ten feet, like a porch light.
-189: "George. Diane. There you are," he says. "I've been circling this mezzanine like a man who lost his dog."
-213: "Kid, don't scowl, you'll frighten the Bauers," Garrett says. He turns to Diane and drops his voice into something confiding that carries perfectly. "He's the best I ever trained, and the coldest, I say it with love. A cold man with nobody at home. He'll tell you a thing is handled at midnight because there is no reason on earth for him to be anywhere else."
-217: Mr. Ward goes completely still. He sets the flat of his free hand on the high table beside us, and nothing else about him changes. I have seen him do that exactly twice in three years, and I have never seen him do it because of a person.
-279: The coat check is a table at the foot of the mezzanine stairs, and the girl behind it has a numbered ticket stuck to her thumb. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
+279: The coats are kept behind a long counter at the bottom of the mezzanine stairs, and the girl working it is tearing paper tickets in half. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
 
 === THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 1
 
-The black heels live in the bottom drawer of my desk, and by seven o'clock they already pinch at the left toe. I stand at the mezzanine rail with the guest list folded in my hand and decide the toe can wait. Below us, the hotel ballroom is filling up with dark suits and name tags.
+My good black heels came out of the desk at six, and by seven o'clock my left toe is filing a complaint. I stand at the mezzanine rail with the guest list folded in my hand and decide the toe can wait. Below us, the hotel ballroom is filling up with dark suits and name tags.
 
 Mr. Ward stands beside me with a club soda he hasn't touched. He is watching the stairs, the way he watches every room, starting at the door.
 
 "Tell me who I'm avoiding," he says.
 
-"Three people." I unfold the list. "The man at the bar in the green tie sells document storage. He has called the office eleven times since June."
+"Three people." I unfold the list. "The man at the bar in the green tie sells document storage. That makes eleven voicemails from him on your line since June."
 
 "Eleven."
 
@@ -85,7 +62,7 @@ He doesn't smile, but he lets the remark stand, which is how I know it landed.
 
 He considers that and nods, as if I've given him a time and a room number. I fold the list again and tell him the one thing I've decided to say tonight.
 
-"The papers for Operations were signed yesterday. I have thirty days left at this desk, and I want every file I'm carrying handed over clean. Bauer is the biggest."
+"The papers for Operations were signed yesterday. I have a month before I move downstairs, and I want every file I'm carrying handed over clean. Bauer is the biggest."
 
 He turns his head and looks at me for about two seconds.
 
@@ -113,13 +90,13 @@ Diane doesn't look at the ballroom at all. She watches the people, one at a time
 
 "I try, Mr. Bauer."
 
-"He sends three paragraphs and a hedge."
+"He writes me a long email and then takes half of it back."
 
 "I send the hedge in two paragraphs," Mr. Ward says.
 
 George makes a sound that is not quite a laugh. Diane smiles and offers me her hand.
 
-"I've been told you're the reason things arrive on time."
+"People tell me you're the reason things arrive on time."
 
 "Only the paper kind of things, Mrs. Bauer."
 
@@ -223,11 +200,11 @@ I file it as nothing. Diane, I can tell, does not, because she doesn't look away
 
 ---
 
-George Bauer has a ginger ale in one hand and a paper napkin in the other. He has folded the napkin into a tight square, and he's still folding it when Garrett Sloane comes across the mezzanine with his hand already out.
+George Bauer has a ginger ale in one hand and a paper napkin in the other. He has creased the napkin into a small neat block, and he's still pressing the edges when Garrett Sloane comes across the mezzanine with his hand already out.
 
-I've seen Garrett's picture on the firm's old website. The picture doesn't have the hair, which is silver and combed back like a man in a cologne ad, or the pocket square, or the watch that costs more than a year of my rent. It doesn't have the warmth either. He turns it on at ten feet, like a porch light.
+I've seen Garrett's picture on the firm's old website. The picture doesn't have the hair, which is silver and combed back the way it does in cologne ads, or the pocket square, or the watch that costs more than a year of my rent. It doesn't have the warmth either. He turns it on at ten feet, like a porch light.
 
-"George. Diane. There you are," he says. "I've been circling this mezzanine like a man who lost his dog."
+"George. Diane. There you are," he says. "I've been circling this mezzanine as if I'd lost my dog somewhere in it."
 
 "Garrett," George says.
 
@@ -251,11 +228,11 @@ George's jaw works for a second. Diane's hand moves on his sleeve, a small pat, 
 
 Mr. Ward stands at my right with his glass in one hand. He hasn't said a word since Garrett arrived. He never does fill a silence, and I've watched clients talk themselves into bad corners because of it.
 
-"Kid, don't scowl, you'll frighten the Bauers," Garrett says. He turns to Diane and drops his voice into something confiding that carries perfectly. "He's the best I ever trained, and the coldest, I say it with love. A cold man with nobody at home. He'll tell you a thing is handled at midnight because there is no reason on earth for him to be anywhere else."
+"Kid, don't scowl, you'll frighten the Bauers," Garrett says. He turns to Diane and drops his voice into something confiding that carries perfectly. "He's the best I ever trained, and the coldest, I say it with love. Nobody waits for him at home, you see. He'll tell you a thing is handled at midnight because there is no reason on earth for him to be anywhere else."
 
 I see it hit.
 
-Mr. Ward goes completely still. He sets the flat of his free hand on the high table beside us, and nothing else about him changes. I have seen him do that exactly twice in three years, and I have never seen him do it because of a person.
+Mr. Ward stops moving. He lays his free hand palm down on the high table beside us, and nothing else about him changes. I have seen him do that exactly twice in three years, and I have never seen him do it because of a person.
 
 George's eyes slide to him. Diane's don't. Diane is looking at me.
 
@@ -317,7 +294,7 @@ The evening starts up again around me, like a bus pulling away from a stop.
 
 ---
 
-The coat check is a table at the foot of the mezzanine stairs, and the girl behind it has a numbered ticket stuck to her thumb. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
+The coats are kept behind a long counter at the bottom of the mezzanine stairs, and the girl working it is tearing paper tickets in half. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
 
 "I can get my own coat," I say.
 
