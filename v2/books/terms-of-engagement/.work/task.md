@@ -1,21 +1,57 @@
-The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
+Write chapter 2 of the novel. Narrator: Miles. About 3000 words.
 
-Answer with one block per fix, and nothing else:
+Write only what this chapter's outline asks for, in its order, at its ladder rung. The next chapter's outline is there so you end in the right place; do not write any of it. The previous chapter is canon: pick up where its people, places and moods left off. The world state below is canon too: when a place, object or person reappears, stay consistent with what is recorded there, but do not describe it again. Mention at most one detail, in new words.
 
-<fix>
-<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
-<new>the replacement</new>
-</fix>
+Return exactly three blocks and nothing else:
 
-If a flag is wrong (for example a name the story needs), skip it.
+<title>a short title for this chapter, 2 to 5 words, spoiler-free</title>
+<chapter>
+(the chapter text, starting with a heading line "# Chapter 2", scenes separated by a line containing only ---)
+</chapter>
+<facts>
+One line per concrete detail this chapter introduced or changed, in this exact form (KIND | name | detail). Write "none" if there are none.
+LOCATION | <place> | <physical detail: layout, floor, furniture, what a window faces, a sound>
+OBJECT | <object> | <what it is, where it is now, who has it>
+CHARACTER | <person> | <current state: where they live or are staying, injuries, what they now feel or want, a look detail>
+KNOWS | <person> | <a fact they have now learned, and how>
+THREAD | <short name> | open: <what is unresolved>   (or)   closed
+</facts>
 
-=== CHECK OUTPUT ===
-- [NEAR-COPY OF WORLD STATE] "the bottom of the mezzanine stairs": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+The title is shown above the chapter on her reading page, before she reads it. Take it from something in the chapter's first scene: a place, an object, a time, a phrase someone says. It must not give away anything that happens later in the chapter (a reveal, a kiss, a fight, a decision, the ending). No character names, no colon, no quotation marks.
 
-=== THE FLAGGED LINES (line number: text) ===
-279: The coats are kept behind a long counter at the bottom of the mezzanine stairs, and the girl working it is tearing paper tickets in half. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
+=== WORLD STATE (recorded from earlier chapters) ===
+# World state (rebuilt by the script after every chapter; do not edit by hand)
 
-=== THE WHOLE CHAPTER, FOR CONTEXT ===
+## Places
+- **Hotel ballroom mezzanine:** Midtown hotel; a rail overlooks the ballroom below; a long dark-wood bar with a bowl of limes; a high table near the far window; coat check is a table at the foot of the mezzanine stairs, with a girl who has a numbered ticket stuck to her thumb (Ch.1)
+
+## Objects
+- **George's napkin:** George folds a paper napkin into a tight square and ends up with it in his blazer pocket (Ch.1)
+- **Guest list:** Folded printed list Natalie carries; she marked three people for Miles to avoid (Ch.1)
+- **Natalie's black heels:** Kept in the bottom drawer of her desk; she changed into them for the reception and they pinch at the left toe (Ch.1)
+- **Natalie's coat:** Coat-check ticket kept in her bag; Miles took the ticket and has her coat open for her at the end, as he has for three years (Ch.1)
+
+## People: current state
+- **Diane Bauer:** Watches people one at a time rather than the room; glasses on a chain; saw Miles steer Natalie away from the vendor and now watches his hands on her coat; crosses to them at the coat check (Ch.1)
+- **Garrett Sloane:** Silver hair combed back, pocket square, watch worth more than a year of Natalie's rent; calls Miles "kid"; said in front of George and Diane that Miles is "a cold man with nobody at home"; pitched Marlowe's more-money-up-front offer; lingers at the coat check within earshot (Ch.1)
+- **George Bauer:** Navy blazer; blunt; folds napkins into squares; snorted at Natalie's "page forty" line; says Miles sends "three paragraphs and a hedge" (Ch.1)
+- **Miles Ward:** Calls her "Ms. Abrams"; in office mode; steered her away from Ron the vendor with an invented file question; went completely still with his hand flat on a high table after Garrett's "nobody at home" jab; looked at her one second longer than office manners allow; took her coat ticket and coat unasked (Ch.1)
+- **Natalie Abrams:** Thu Sept 17, evening; signed as Operations Manager yesterday; thirty days left on Miles's desk; has just covered for Miles in front of the Bauers and Garrett; feet sore from the heels; unsure what Miles's long look meant (Ch.1)
+- **Ron:** Vendor with a green tie who sells document storage; has called the firm eleven times since June; the front desk tells him Miles has moved to Ohio (Ch.1)
+
+## Who knows what
+- **Garrett:** Natalie is loyal to Miles and quick to defend him; Diane and George saw it (Ch.1)
+- **George and Diane:** Garrett told them Miles is "a cold man with nobody at home"; Natalie answered that he reads every page twice, including "page forty" (Ch.1)
+- **Miles:** Natalie told him her Operations promotion was signed Wed Sept 16 and that she has thirty days left at his desk (Ch.1)
+- **Natalie:** George says he has no grandchildren (told Garrett); Diane quieted him with a pat on the sleeve; Diane said the lake makes people say more than they planned (Ch.1); Miles goes still with a flat hand on a surface when hit; she has seen it twice before in three years, never because of a person (Ch.1)
+
+## Open threads
+- **Bauer sale:** open: George must choose between Tolliver, which will keep the plant running, and Marlowe, which pays more up front (Ch.1)
+- **Diane's conclusion:** open: Diane has seen Miles's courtesies to Natalie and is about to speak to them at the coat check (Ch.1)
+- **Miles's long look:** open: Natalie does not know what the look meant (Ch.1)
+
+
+=== PREVIOUS CHAPTER (full text) ===
 # Chapter 1
 
 My good black heels came out of the desk at six, and by seven o'clock my left toe is filing a complaint. I stand at the mezzanine rail with the guest list folded in my hand and decide the toe can wait. Below us, the hotel ballroom is filling up with dark suits and name tags.
@@ -294,7 +330,7 @@ The evening starts up again around me, like a bus pulling away from a stop.
 
 ---
 
-The coats are kept behind a long counter at the bottom of the mezzanine stairs, and the girl working it is tearing paper tickets in half. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
+The coat check is a long counter by the foot of the staircase, and the girl working it is tearing paper tickets in half. It is a quarter to ten. My feet have stopped negotiating and are now just angry.
 
 "I can get my own coat," I say.
 
@@ -349,3 +385,38 @@ Behind her, Garrett Sloane is working his arm into a camel overcoat at a leisure
 Mr. Ward's hands come down. He doesn't step away from me, and I don't step away from him.
 
 Diane stops in front of us, folds her glasses on their chain into her palm, and opens her mouth.
+
+
+=== NEXT CHAPTER'S OUTLINE ===
+## Chapter 3
+- POV: Natalie
+- When/where: Fri Sept 18, 8 a.m. Ellen's office; the day at her desk outside his glass door; after hours in his corner office
+- Relationship: rung 2: they face Ellen's warning side by side as equals, and trade first names in private, stiff and deliberate
+- Cause: her term in the car (Ch. 2): tell Ellen before anyone else
+- Scenes:
+  1. Ellen's office / they lay it out together, no spin; Ellen's one question, whose idea; he says his, she says the terms were hers / the warning: nothing false in writing or in the client file; Natalie stays on Bauer only as the Bauers' trusted contact through signing, a client handover; if it lands on the firm, it lands on them / Ellen adds that the Operations job starts Oct 19 and she'll judge it on the work alone
+  2. Her desk / because Ellen has just tied her new job to the work, Ellen's office sends the billing-system changeover file for her to shadow; she flags one odd line (a setting that would re-send past bills on the hospital group account) and is told it's handled / "handled" is what people say right before it isn't, so she writes the line, the account and the date on the first page of her own legal-pad notes for Operations / because Ellen's rule now binds every word they send, Miles brings her his draft reply to Diane's weekend email; she cuts the one sentence that implies more than is true; dry banter over a single deleted adjective
+  3. His office, after seven, floor empty / she starts the handover binder for her replacement, separate from her own notes / he says "Natalie" like he's testing a clause; she answers "Miles," just as stiff; they agree private first names as rehearsal / turn: he proposes a working session to learn each other before Diane asks; she sets it in the 34th-floor conference room, Saturday at ten, not anywhere personal
+- Changes: the firm's top knows and has set limits; her new boss is watching; they have a private register; her own note on the billing line exists
+- Threads: Operations subplot begins (Ellen, the billing changeover, her legal-pad notes, the handover binder); the billing note pays off when Ch. 17 opens with her finding it
+- New facts: the billing-system changeover goes live Mon Oct 5; her Operations notes are a legal pad she takes with her to 31; the handover binder is started Sept 18 and sits on her desk
+
+=== THIS CHAPTER'S OUTLINE ===
+## Chapter 2
+- POV: Miles
+- When/where: Thu Sept 17, late evening; the mezzanine, then his Audi from the garage to 78th Street, Bay Ridge
+- Relationship: rung 1: staged closeness for the first time (first names in public, his hand at her back), then a car ride where they negotiate the cover still as Mr. Ward and Ms. Abrams
+- Cause: Garrett's "nobody at home" jab in Ch. 1 and Diane seeing him hold Natalie's coat
+- Scenes:
+  1. Coat check / Diane, looking at Natalie, invites them plainly as a couple: "You and your girlfriend, next weekend. I'll put you two in the lake room." Garrett listening / Miles's fast math: there is now something to correct, and a correction here proves Garrett's picture of him to the sellers / hand at her back, "We'd like that"; Natalie says "Miles" for the audience, and he feels it land
+  2. Audi, FDR and the Gowanus / long silence; she opens with the blunt line / he gives the reason plainly and admits it wasn't all strategy, he didn't stop to think; she runs the same math and agrees it holds / terms drafted like a clause: no lie beyond what's needed, nothing false in writing, quiet end after signing, either can call it off; her addition: tell Ellen first thing, before anyone else knows
+  3. Curb on 78th Street / she sets 8 a.m. with Ellen and goes up the side door / alone in the car, he lists in his head what he's noticed and has never said (earring, pen), and admits part of him didn't want to correct Diane
+- Changes: the cover exists; they have joint terms and a plan to tell the firm; Garrett has watched it start
+- Threads: C1 starts (the lake weekend is the vetting)
+- Reader learns: he has driven her home after late events for three years; his self-honesty and his reasons
+- New facts: Diane's words were "You and your girlfriend… I'll put you two in the lake room"; lake weekend is Fri Sept 25–Sun Sept 27; either of them can end the cover; nothing false in writing is their rule before it is Ellen's; "no lie beyond what's needed" is the term later tested in Ch. 16
+
+
+=== YOUR LAST ANSWER COULD NOT BE USED ===
+Chapter 2 is 1974 words; it must be between 2100 and 3900. Cover everything the outline asks for, at the right length.
+Fix exactly this, and answer in full again.
