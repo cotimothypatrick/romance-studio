@@ -1,7 +1,14 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "lintfix",
+   "key": "3",
+   "lint": "- [SPECIAL: clock_opener] Opening uses an exact clock time: \"at eight o'clock\" (use weekday + part of day).\n- [HARD BAN: pen_fidget] Line 3: \"sharpened pencil\"\n- [HARD BAN: pen_fidget] Line 111: \"uncap my pen\"\n- [HARD BAN: locked_drawer_notebook] Line 97: \"bottom drawer\"\n- [HARD BAN: handled] Line 91: \"it's handled\"\n- [COPIED FROM WORLD STATE] \"desk holds one sharpened pencil and a closed laptop\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"at the plant until all hours\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"in front of anyone from the firm\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"should come straight to the porch and\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
+   "attempt": 1
+  }
+ ],
  "leftover": {},
  "read": [],
  "reread": []
