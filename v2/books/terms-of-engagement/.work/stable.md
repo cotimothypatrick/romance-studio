@@ -46,6 +46,9 @@ One reader, on her phone, often half-focused. She loves grounded competence, a d
 - Keep paragraphs short, one to three sentences each, and break up long stretches of narration and thought.
 - Use plain words and never stack jargon.
 - Keep the banter warm and dry.
+- Every line of dialogue is a full thought a reader can follow at once. No clipped half-sentences that make the reader stop and decode them (not "Of those." / "Effective." / "Since March.").
+- Sentences average about 10 to 12 words and connect to each other. Do not string together runs of very short sentences or fragments.
+- Open every scene on one concrete detail that is easy to picture. Give business or work background in a line or two, never a paragraph.
 
 
 === BIBLE ===
