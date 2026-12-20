@@ -1,8 +1,28 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "rewrite",
+   "key": "1",
+   "notes": "Dialogue share is far below her 50\u201365%. In scene 1, replace the narrated paragraphs from \"Three years, and he's given me five words\" through \"Mr. Ward has to be the reason he picks ours.\" with a short spoken exchange. For example, Mr. Ward asks \"What does George need to hear tonight?\" and she answers in two or three lines: Tolliver keeps the plant running, Marlowe pays more up front, and George has to choose. Keep each paragraph to 1\u20133 sentences.\n\nCut the narration on Garrett and the scene breaks down to one or two sentences each: the website-photo paragraph, the \"switches off a lamp\" paragraph, and \"The evening starts up again around me\". Give the room back to dialogue. Natalie can sum up Garrett in one dry thought, such as \"He turns on the warmth at ten feet, like a porch light,\" and move straight to his first line."
+  },
+  {
+   "step": "rewrite",
+   "key": "2",
+   "notes": "Coat check: Miles's arithmetic runs four short narrated paragraphs (\"Then I do the arithmetic\u2026\" through \"The whole sum takes under three seconds\"). Cut it to two sentences, Garrett listening and a correction proving him right, then go to \"We'd like that, Diane.\" The car ride repeats that reasoning in dialogue, so it isn't needed twice.\n\nCurb ending: the list and the self-admission run about eight paragraphs of silent thought, and her notes flag exactly this kind of wall. Keep the three habits as three one-sentence lines, keep the \"girlfriend\" admission, and cut \"They are small facts\u2026\" and \"I note the fact the way I would note any fact\u2026\" down to one line in total. Alternatively, move one beat into speech: she leans back out of the side door to say \"Eight sharp\" and he answers. That keeps the scene talking before he is alone."
+  },
+  {
+   "step": "rewrite",
+   "key": "3",
+   "notes": "Billing scene: the run from the sticky note through \"I tuck the pad back into the drawer\" is mostly narration. Cut \"Ellen doesn't waste an hour\u2026\" and the paragraph explaining the file to one line each. Let the Marcus call carry the setting (\"So on the fifth, it sends four months of old bills again?\"), and cut the \"send statements\" box description, so the reader learns the problem from the dialogue rather than from a procedure."
+  }
+ ],
  "leftover": {},
- "read": [],
+ "read": [
+  "1",
+  "2",
+  "3"
+ ],
  "reread": []
 }

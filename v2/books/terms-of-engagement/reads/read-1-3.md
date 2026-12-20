@@ -1,237 +1,263 @@
-<fix chapter="1">
-<old>I let out a breath I didn't know I'd been holding, and I hate that I did.</old>
-<new>My hands are steady. My knees aren't, and I hate that.</new>
-<why>Banned cliché ("breath I didn't know I was holding"), a hard lint ban.</why>
-</fix>
-
-<rewrite chapter="2">The coat-check moment contradicts what Miles says twice later ("my hand was on your back before I had finished adding" and "The sum took two seconds. The hand took less"). Right now he works through all three points, rests his palm on the counter until "the answer stops moving," and only then touches her. Reorder it so his hand goes to her back first and the reasoning runs after, while it is already there. Cut the counter-palm paragraph and the "weight lands on a scale... needle" image, which is hard to follow on a phone. Trim the three-point "sum" to two short lines. "Sum" appears about eight times in this chapter, so keep it to two or three.</rewrite>
-
 <fix chapter="2">
-<old>Bring your girlfriend up to the lake next weekend. The lake room is yours.</old>
+<old>Bring your girlfriend up to the lake this coming weekend. We have a room ready for the two of you.</old>
 <new>You and your girlfriend, next weekend. I'll put you two in the lake room.</new>
-<why>The outline and bible fix Diane's exact words, and later chapters echo them.</why>
+<why>"This coming weekend" is Sept 19–20, not Sept 25, and it contradicts the fixed invitation line in the bible and world state.</why>
 </fix>
 
 <fix chapter="2">
-<old>"In two days I stop being yours," she says.</old>
-<new>"In a month I stop being yours," she says.</new>
-<why>Continuity: she has thirty days left on his desk, not two.</why>
+<old>She says all of this to Ms. Abrams, not to me.</old>
+<new>She says all of this to me, but her eyes stay on Ms. Abrams.</new>
+<why>She opens with "Mr. Ward" and says "you had her coat ready", so "not to me" makes no sense and stops the reader.</why>
+</fix>
+
+<fix chapter="1">
+<old>"It's ten o'clock, and you'll have to change at Atlantic."</old>
+<new>"It's ten o'clock, and the R takes an hour at night."</new>
+<why>The R runs straight from Midtown to Bay Ridge, so there is no change at Atlantic. That's a factual slip a Brooklyn reader will catch.</why>
+</fix>
+
+<fix chapter="1">
+<old>"I've changed at Atlantic since before you knew where Brooklyn was."</old>
+<new>"I've ridden the R since before you knew where Brooklyn was."</new>
+<why>Matches the train fix.</why>
+</fix>
+
+<fix chapter="3">
+<old>"You wrote me at nine last night,"</old>
+<new>"You wrote me at eleven last night,"</new>
+<why>At nine they were still at the reception. She said she'd write Ellen once she got home after 10:41.</why>
 </fix>
 
 <fix chapter="2">
-<old>I have watched her go through it in eleven different winters, and I have never said so.</old>
-<new>I have watched her go through it after every late night for three years, and I have never said so.</new>
-<why>Continuity: he has driven her home for three years, so "eleven winters" is impossible.</why>
-</fix>
-
-<fix chapter="1">
-<old>"That would be me, until the thirty-first of October."</old>
-<new>"That would be me, until the middle of October."</new>
-<why>Continuity: her last day on his desk is Fri Oct 16.</why>
-</fix>
-
-<fix chapter="1">
-<old>I didn't give him the ticket. I haven't given him a ticket in two years. He has simply been the one who collects it.</old>
-<new>The ticket is still in my hand. I haven't needed it in two years. The coat check staff just hand him my coat.</new>
-<why>Logic: she is holding her ticket, so he can't have collected her coat with it. This line makes it clear.</why>
-</fix>
-
-<fix chapter="3">
-<old>If I say 'Miles' for the first time in front of her, and it sounds like that, she'll hear that too."</old>
-<new>If I say 'Miles' in front of her and it sounds like that, she'll hear that too."</new>
-<why>Continuity: she already said "Miles" in front of Diane in Ch. 2.</why>
-</fix>
-
-<fix chapter="3">
-<old>Miles says. "Mrs. Bauer wanted it to be true. I didn't want to be the one who took it away."</old>
-<new>Miles says.</new>
-<why>The Diane reason was Natalie's in the car. As written, Miles gives it and she then says "I said something close to that," which is confusing.</why>
-</fix>
-
-<fix chapter="3">
-<old>"I said something close to that in the car," I say. "I'd rather you hear both versions."</old>
-<new>"And Mrs. Bauer wanted it to be true," I say. "I didn't want to be the one who took it away."</new>
-<why>Gives each lead their own reason, so the reader can follow who thought what.</why>
-</fix>
-
-<fix chapter="3">
-<old>Ellen's face doesn't move.</old>
-<new>Ellen's face stays calm.</new>
-<why>Check flag: the "doesn't move" book cap is exceeded.</why>
-</fix>
-
-<fix chapter="3">
-<old>He says it like a man testing a clause.</old>
-<new>He says it slowly, like he's trying it out.</new>
-<why>Check flag: the "ledger/clause" book cap is exceeded.</why>
-</fix>
-
-<fix chapter="3">
-<old>The first syllable is stiff, as if he's holding a door that might not hold.</old>
-<new>The first syllable comes out stiff.</new>
-<why>A confusing image that makes a phone reader stop and decode it.</why>
-</fix>
-
-<fix chapter="3">
-<old>"She didn't ask about the hand," I say.</old>
-<new>"She didn't ask why you really said yes," I say.</new>
-<why>Ellen was never told about the hand, so the line doesn't make sense.</why>
-</fix>
-
-<fix chapter="3">
-<old>By ten, a box has come up from the thirty-first floor.</old>
-<new>By ten, a folder has come down the hall from Ellen's office.</new>
-<why>Contradiction: it is called a box and then a folder, and Ellen's office is on 34, not 31.</why>
-</fix>
-
-<fix chapter="3">
-<old>at the Sunday block with no label, and the new word I put on it.</old>
-<new>at the Sunday block that used to have no label. It says *Work* now, in my handwriting.</new>
-<why>Clarity: the reader is never told what word she wrote.</why>
-</fix>
-
-<fix chapter="3">
-<old>I've sent you flowers for your doorman at Christmas.</old>
-<new>I've sent your doorman's Christmas tip for three years.</new>
-<why>Flowers "for your doorman" reads oddly, and the reader stops on it.</why>
-</fix>
-
-<fix chapter="3">
-<old>"I have only that kind."</old>
-<new>"I'll bring those."</new>
-<why>Catchphrase tic: the "only kind I have" line has already appeared in Ch. 1 and Ch. 2.</why>
-</fix>
-
-<fix chapter="3">
-<old>"So you keep saying."</old>
-<new>"And coffee."</new>
-<why>Drops the callback to that catchphrase and keeps the banter warm.</why>
-</fix>
-
-<fix chapter="3">
-<old>"I have three things to say. Please don't answer until I'm done."</old>
-<new>"I have three things to say."</new>
-<why>Contradiction: they answer after each point.</why>
-</fix>
-
-<fix chapter="1">
-<old>At 8:35 Garrett Sloane arrives, and the temperature on the mezzanine changes.</old>
-<new>At 8:35 Garrett Sloane arrives, and half the mezzanine turns toward the stairs.</new>
-<why>Close cousin of the banned "temperature drops" cliché.</why>
-</fix>
-
-<fix chapter="1">
-<old>"Nobody was home when he did it. I checked. I was the one who answered the phone."</old>
-<new>"He wasn't home when he sent them. He was at his desk. I know, because I was at mine."</new>
-<why>The original is hard to follow; this says plainly what she means.</why>
-</fix>
-
-<fix chapter="1">
-<old>"He was in the nine."</old>
-<new>"He wasn't one of the nine."</new>
-<why>Clarity: the "nine/ten" exchange reads backwards.</why>
-</fix>
-
-<fix chapter="1">
-<old>"He was a ten."</old>
-<new>"He should have been."</new>
-<why>Clarity: completes the exchange above in plain words.</why>
-</fix>
-
-<fix chapter="1">
-<old>and the three feet of carpet he left there, exactly measured.</old>
-<new>and the three feet of marble he left there, exactly measured.</new>
-<why>Contradiction: the floor is described as marble two lines earlier.</why>
-</fix>
-
-<fix chapter="1">
-<old>Four hundred people in dark clothes, all pretending they came for the cause.</old>
-<new>Four hundred people in dark clothes, all pretending they came for the speeches.</new>
-<why>This is an industry reception, not a charity event. The charity event is the gala.</why>
-</fix>
-
-<fix chapter="1">
-<old>The cause has been funded. The shrimp are gone.</old>
-<new>The speeches are over. The shrimp are gone.</new>
-<why>Same fix: it is not a charity event.</why>
-</fix>
-
-<fix chapter="1">
-<old>They've gone to a flat numb ache, like the R train at rush hour.</old>
-<new>They've gone to a flat, numb ache.</new>
-<why>The simile is confusing and makes the reader stop.</why>
-</fix>
-
-<fix chapter="1">
-<old>A chain hangs her reading glasses at her chest.</old>
-<new>Her reading glasses hang on a chain at her chest.</new>
-<why>Awkward word order that a phone reader trips on.</why>
+<old>who is waiting by the doors with a folded handkerchief in his breast pocket</old>
+<new>who is waiting by the doors with the napkin square still in his blazer pocket</new>
+<why>Ch. 1 has the folded napkin sticking out of that pocket, not a handkerchief.</why>
 </fix>
 
 <fix chapter="2">
-<old>When a client lies to her face, her hand stops moving across the page. A beat later it starts again, as if nothing happened.</old>
-<new>When a client lies to her face, she stops writing and caps her pen. A beat later she uncaps it once, as if nothing happened.</new>
-<why>Match the bible's planted tell (capped pen, uncapped once), which later chapters pay off.</why>
+<old>She lays the pen across the page, then picks it up again before she goes on, and has never said she does it.</old>
+<new>She caps her pen, then uncaps it once before she goes on, and has never said she does it.</new>
+<why>The bible's planted tell is cap and uncap once, and later chapters will use that exact habit.</why>
+</fix>
+
+<fix chapter="1">
+<old>I never gave him my ticket. He took it from my bag at the start of the evening, the way he always does, and I let him, the way I always do.</old>
+<new>I handed him my ticket at the start of the evening, the way I always do, and he kept it, the way he always does.</new>
+<why>Going into her bag reads as intrusive and confusing, and it clashes with the rule that he doesn't touch her.</why>
+</fix>
+
+<fix chapter="1">
+<old>"I'll sign us out."</old>
+<new>"I'll drive you."</new>
+<why>"Sign us out" is unclear. The reader can't tell what he means.</why>
+</fix>
+
+<fix chapter="1">
+<old>It's the nearest he'll come to a joke in front of a bag check.</old>
+<new>It's the nearest he'll come to a joke in front of a coat check.</new>
+<why>The scene is at the coat check. "Bag check" names a different place.</why>
+</fix>
+
+<fix chapter="1">
+<old>"I send the hedge in two paragraphs," Mr. Ward says.</old>
+<new>"Only the half you wouldn't like," Mr. Ward says.</new>
+<why>The original reply is a puzzle. She has to stop and decode it.</why>
+</fix>
+
+<fix chapter="1">
+<old>If that's cold, I'd call it somebody being home.</old>
+<new>If that's cold, every client should be so lucky.</new>
+<why>The logic twists back on itself. The new line lands the point cleanly, and it's the line that makes George snort.</why>
+</fix>
+
+<fix chapter="1">
+<old>"Ha," George says again, and he takes</old>
+<new>"Ha," George says, and he takes</new>
+<why>George hasn't said "Ha" before this, so "again" is wrong.</why>
+</fix>
+
+<fix chapter="1">
+<old>"Only the paper kind of things, Mrs. Bauer."</old>
+<new>"Only the paper ones, Mrs. Bauer."</new>
+<why>Clumsy phrasing that trips the eye.</why>
+</fix>
+
+<fix chapter="1">
+<old>lets me be the one to go first.</old>
+<new>lets me be the one to look away.</new>
+<why>"Go first" is vague. It means looking away, so say that.</why>
+</fix>
+
+<fix chapter="1">
+<old>which is silver and combed back the way it does in cologne ads</old>
+<new>which is silver and combed back like a model's in a cologne ad</new>
+<why>Broken grammar ("the way it does"). The reader has to reread it.</why>
+</fix>
+
+<fix chapter="1">
+<old>and it is the first time all night I think I've actually landed one.</old>
+<new>and I think I've actually landed one.</new>
+<why>"Is the first time" is already used in 3 chapters across the book.</why>
+</fix>
+
+<fix chapter="3">
+<old>This is the first time one of them has ended with him thanking me for a deletion.</old>
+<new>None of them has ever ended with him admitting a cut made it better.</new>
+<why>Repeats "is the first time", and he never actually thanks her.</why>
 </fix>
 
 <fix chapter="2">
-<old>Garrett has just told the sellers that I go home to an empty flat.</old>
-<new>Garrett has just told the sellers that I go home to an empty apartment.</new>
-<why>"Flat" is a British word, and Miles is a New Yorker.</why>
+<old>I feel it go through me the way the first mile marker goes by on a long run, small and flat and already counted.</old>
+<new>I feel it land anyway.</new>
+<why>A confusing simile stacked on the signature image just before it. Plain is stronger.</why>
 </fix>
 
 <fix chapter="2">
-<old>They hear a man who has an employee and calls it company.</old>
-<new>They hear a man whose only company is someone he pays.</new>
-<why>The original is hard to parse; this says it plainly.</why>
+<old>and the smile arrives a beat late, like a bill that is later than the delivery.</old>
+<new>and the smile arrives a beat late.</new>
+<why>The bill simile doesn't parse, and the beat lands fine without it.</why>
 </fix>
 
 <fix chapter="2">
-<old>I do what I do when I'm alone with something I have no table for.</old>
-<new>I do what I always do when something won't settle.</new>
-<why>"No table for" is unclear and makes the reader stop.</why>
+<old>"There is no rest that I can give you in a form you would sign."</old>
+<new>"The rest is less tidy."</new>
+<why>The original is lawyerly fog. She has to stop and work out what he said.</why>
 </fix>
 
 <fix chapter="2">
-<old>Eleven minutes. I have the number because I count things when I'm uneasy.</old>
-<new>Nine minutes. I have the number because I count things when I'm uneasy.</new>
-<why>Freshness: "eleven" recurs across Ch. 1–3 (names, pages, minutes, winters, Marcus).</why>
+<old>The work came afterward."</old>
+<new>The thinking came afterward."</new>
+<why>"The work" is unclear here. He means the reasoning.</why>
+</fix>
+
+<fix chapter="2">
+<old>the Ward woman had to correct the nice lady from the lake."</old>
+<new>Ward got caught out, so his secretary had to correct the nice lady from the lake."</new>
+<why>"The Ward woman" is muddy. Spell out the story Garrett would tell.</why>
+</fix>
+
+<fix chapter="2">
+<old>"She will have a view of me," I say. "She'll have a longer one of you."</old>
+<new>"She will think less of me," I say. "She may think less of you."</new>
+<why>"A view" and "a longer one" are too oblique to follow on a phone.</why>
+</fix>
+
+<fix chapter="2">
+<old>"She'll have it either way. I'd rather she gets the facts from me than the rumor from Garrett."</old>
+<new>"She might either way. I'd rather she get the facts from me than the rumor from Garrett."</new>
+<why>Matches the line before it.</why>
+</fix>
+
+<fix chapter="2">
+<old>"Two," she says. "You have two."</old>
+<new>"Two," she says. "Tolliver, and me."</new>
+<why>The reader can't tell who the second client is. Naming it makes the warm beat land.</why>
+</fix>
+
+<fix chapter="2">
+<old>For once I have an hour that no one is expecting me to fill, and I find that I know what I would like to do with it.</old>
+<new>For once I have an hour that no one is expecting me to fill.</new>
+<why>It hints at a want past this rung, and with "instead" after it the reader has to guess what he means.</why>
+</fix>
+
+<fix chapter="2">
+<old>I make a list instead.</old>
+<new>I make a list.</new>
+<why>Follows the cut above.</why>
+</fix>
+
+<fix chapter="2">
+<old>That much I know how to account for. The rest is harder to enter in the record.</old>
+<new>That part is simple. The next part is not.</new>
+<why>Too abstract and too ledger-heavy. It slows the read.</why>
+</fix>
+
+<fix chapter="2">
+<old>Diane said the word, and the correction was ready in my mouth</old>
+<new>Diane said "girlfriend," and the correction was ready in my mouth</new>
+<why>"The word" makes the reader look back to work out which word.</why>
+</fix>
+
+<fix chapter="2">
+<old>Part of me heard the word and did not want to reach for the correction.</old>
+<new>Part of me heard "girlfriend" and did not want to correct it.</new>
+<why>Plainer, and this is the chapter's key admission.</why>
 </fix>
 
 <fix chapter="3">
-<old>I've done eleven of these.</old>
-<new>I've done a dozen of these.</new>
-<why>Freshness: cuts the repeated "eleven".</why>
+<old>Before Thursday night we were a lawyer and his secretary</old>
+<new>Until last night we were a lawyer and his secretary</new>
+<why>It is Friday morning. "Thursday night" makes the reader stop and count days.</why>
 </fix>
 
 <fix chapter="3">
-<old>Miles lets out a breath he hasn't been using.</old>
-<new>Miles rolls his shoulders once.</new>
-<why>Echoes the breath cliché and reads oddly.</why>
+<old>The rules were mine to accept, and I accepted every one of them.</old>
+<new>Half the rules were mine, and I agreed to every one.</new>
+<why>The original is muddled. The outline has her owning the terms.</why>
 </fix>
 
 <fix chapter="3">
-<old>and I see him take that in and file it.</old>
-<new>and I see him take that in.</new>
-<why>Freshness: "file it" was already used twice in Ch. 1.</why>
+<old>It is five lines. If I am wrong, it cost me two minutes, and if I'm right, it will cost me a good deal less than the alternative.</old>
+<new>It is five lines. If I'm wrong, it cost me two minutes. If I'm right, I'll be glad I wrote it down.</new>
+<why>The cost comparison twists back on itself. Simpler to follow.</why>
 </fix>
 
 <fix chapter="3">
-<old>It sits there against my wallet like a small dry fact.</old>
-<new>It sits there against my wallet.</new>
-<why>A decorative image that adds nothing and slows the reader.</why>
+<old>We have wanted a weekend away for some time, and we are looking forward to the lake.</old>
+<new>We have wanted a weekend away for some time. We are looking forward to the lake.</new>
+<why>She strikes the third sentence, and in the original that took "looking forward" with it, so the edit made no sense. Splitting the sentence keeps "looking forward" in.</why>
 </fix>
 
 <fix chapter="3">
-<old>"I own one."</old>
-<new>"I own a lot."</new>
-<why>The bible dresses her in oversized sweaters every weekend, and the joke still lands.</why>
+<old>"'Looking forward.' You already used it one sentence earlier. It's true, so we keep it."</old>
+<new>"Nothing. You already say 'looking forward' one sentence earlier. That part is true, so it stays."</new>
+<why>The swap-then-don't-swap back-and-forth is exactly the hard-to-follow problem. Make it a clean cut.</why>
 </fix>
 
-<rewrite chapter="1">Her notes: the dialogue share is too low and there are long blocks of narration. Cut George's and Diane's arrival descriptions to one or two short lines each (hair, blazer, glasses chain), and let Diane's people-watching come through a quick spoken exchange instead of four paragraphs. Cut Garrett's arrival description to two short sentences. Split every paragraph over three sentences. Keep the reflection on the coat habit after Walt to two lines.</rewrite>
+<fix chapter="3">
+<old>"Then I would use it twice."</old>
+<new>"Then the water goes without a mention."</new>
+<why>Follows the clean cut and keeps the dry tone.</why>
+</fix>
 
-<rewrite chapter="2">Her notes: the dialogue share is too low. In the FDR section, cut the river, tug, barge and bridge-light paragraph down to one line before "You let her think I'm your girlfriend." In the closing list at the curb, keep the earring and pen tells, but cut the paragraphs around them ("I would like to report…", "That much was true…") to two or three short lines, so the scene ends on "A part of me did not want to correct Diane."</rewrite>
+<fix chapter="3">
+<old>"Don't. Say it once and leave the lake alone."</old>
+<new>"The water will cope."</new>
+<why>Follows the clean cut.</why>
+</fix>
 
-<rewrite chapter="3">Her notes: the dialogue share is too low. In the billing-folder section, cut the narration before the Marcus call (the changeover explanation, the page-fourteen table, the account notes) to three or four short lines in plain words: old bills would go out again to a client who already paid. Let the call carry the rest. Cut the binder-description paragraph and the pantry/vacuum paragraph to one or two lines each.</rewrite>
+<fix chapter="3">
+<old>It sounds like Gina tasting sauce with the back of a spoon, before she decides what it needs.</old>
+<new>It sounds like my sister Gina tasting sauce off a spoon, deciding what it needs.</new>
+<why>Gina hasn't been introduced yet. The reader doesn't know who she is.</why>
+</fix>
+
+<fix chapter="3">
+<old>"Until Ellen hears it and sends us to a stricter school."</old>
+<new>"Until Friday. Then it's first names in front of Diane."</new>
+<why>The "stricter school" line is a puzzle. The new line ties the rule to the porch.</why>
+</fix>
+
+<fix chapter="3">
+<old>We have a rule that says we tell the truth when it counts.</old>
+<new>Our rule says we tell her true things and skip the dates.</new>
+<why>Misstates their Ch. 2 term. This restates it exactly.</why>
+</fix>
+
+<fix chapter="3">
+<old>"It is a long binder?"</old>
+<new>"Will it be a long binder?"</new>
+<why>Odd syntax that trips the eye.</why>
+</fix>
+
+<rewrite chapter="1">Dialogue share is far below her 50–65%. In scene 1, replace the narrated paragraphs from "Three years, and he's given me five words" through "Mr. Ward has to be the reason he picks ours." with a short spoken exchange. For example, Mr. Ward asks "What does George need to hear tonight?" and she answers in two or three lines: Tolliver keeps the plant running, Marlowe pays more up front, and George has to choose. Keep each paragraph to 1–3 sentences.</rewrite>
+
+<rewrite chapter="1">Cut the narration on Garrett and the scene breaks down to one or two sentences each: the website-photo paragraph, the "switches off a lamp" paragraph, and "The evening starts up again around me". Give the room back to dialogue. Natalie can sum up Garrett in one dry thought, such as "He turns on the warmth at ten feet, like a porch light," and move straight to his first line.</rewrite>
+
+<rewrite chapter="2">Coat check: Miles's arithmetic runs four short narrated paragraphs ("Then I do the arithmetic…" through "The whole sum takes under three seconds"). Cut it to two sentences, Garrett listening and a correction proving him right, then go to "We'd like that, Diane." The car ride repeats that reasoning in dialogue, so it isn't needed twice.</rewrite>
+
+<rewrite chapter="2">Curb ending: the list and the self-admission run about eight paragraphs of silent thought, and her notes flag exactly this kind of wall. Keep the three habits as three one-sentence lines, keep the "girlfriend" admission, and cut "They are small facts…" and "I note the fact the way I would note any fact…" down to one line in total. Alternatively, move one beat into speech: she leans back out of the side door to say "Eight sharp" and he answers. That keeps the scene talking before he is alone.</rewrite>
+
+<rewrite chapter="3">Billing scene: the run from the sticky note through "I tuck the pad back into the drawer" is mostly narration. Cut "Ellen doesn't waste an hour…" and the paragraph explaining the file to one line each. Let the Marcus call carry the setting ("So on the fifth, it sends four months of old bills again?"), and cut the "send statements" box description, so the reader learns the problem from the dialogue rather than from a procedure.</rewrite>
 
 <verdict>FIXED</verdict>
