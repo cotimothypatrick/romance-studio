@@ -3,9 +3,10 @@
  "tries": {},
  "queue": [
   {
-   "step": "rewrite",
+   "step": "lintfix",
    "key": "2",
-   "notes": "Coat check: Miles's arithmetic runs four short narrated paragraphs (\"Then I do the arithmetic\u2026\" through \"The whole sum takes under three seconds\"). Cut it to two sentences, Garrett listening and a correction proving him right, then go to \"We'd like that, Diane.\" The car ride repeats that reasoning in dialogue, so it isn't needed twice.\n\nCurb ending: the list and the self-admission run about eight paragraphs of silent thought, and her notes flag exactly this kind of wall. Keep the three habits as three one-sentence lines, keep the \"girlfriend\" admission, and cut \"They are small facts\u2026\" and \"I note the fact the way I would note any fact\u2026\" down to one line in total. Alternatively, move one beat into speech: she leans back out of the side door to say \"Eight sharp\" and he answers. That keeps the scene talking before he is alone."
+   "lint": "- [HARD BAN: pen_fidget] Line 233: \"caps her pen\"\n- [COPIED FROM BIBLE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM BIBLE] \"she stops writing caps her pen and uncaps it once\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"ask you and your girlfriend next weekend i'll put you two\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"meeting she stops writing caps her pen and uncaps it\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"ask you and your girlfriend next weekend i'll put you two\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
+   "attempt": 1
   },
   {
    "step": "rewrite",
