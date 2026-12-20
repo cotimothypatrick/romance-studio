@@ -1,13 +1,7 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "rewrite",
-   "key": "3",
-   "notes": "Billing scene: the run from the sticky note through \"I tuck the pad back into the drawer\" is mostly narration. Cut \"Ellen doesn't waste an hour\u2026\" and the paragraph explaining the file to one line each. Let the Marcus call carry the setting (\"So on the fifth, it sends four months of old bills again?\"), and cut the \"send statements\" box description, so the reader learns the problem from the dialogue rather than from a procedure."
-  }
- ],
+ "queue": [],
  "leftover": {},
  "read": [
   "1",
