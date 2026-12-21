@@ -1,304 +1,241 @@
-The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
+Revise this chapter following the editor's notes. Change only what the notes ask for; keep every other line as it is.
 
-Answer with one block per fix, and nothing else:
+Return only:
+<chapter>
+(the full revised chapter)
+</chapter>
 
-<fix>
-<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
-<new>the replacement</new>
-</fix>
+=== EDITOR'S NOTES ===
+Her notes say the dialogue reads robotic. Miles's four-second decision (from "I have about four seconds" through "I don't have time to study it", plus the name paragraph) is a wall of interior thought. Cut it to three short lines: Garrett's there; a correction proves his story; yes. In the car, the numbered terms read like a contract read aloud. Let one or two terms come out as interruptions or half-sentences (she cuts him off on four, or he says "and" instead of "Three"). The curb list ("I make a list" through "no category for it") should be 4 or 5 short paragraphs at most.
 
-If a flag is wrong (for example a name the story needs), skip it.
+=== THIS CHAPTER'S OUTLINE ===
+## Chapter 2
+- POV: Miles
+- When/where: Thu Sept 17, late evening; the mezzanine, then his Audi from the garage to 78th Street, Bay Ridge
+- Relationship: rung 1: staged closeness for the first time (first names in public, his hand at her back), then a car ride where they negotiate the cover still as Mr. Ward and Ms. Abrams
+- Cause: Garrett's "nobody at home" jab in Ch. 1 and Diane seeing him hold Natalie's coat
+- Scenes:
+  1. Coat check / Diane, looking at Natalie, invites them plainly as a couple: "You and your girlfriend, next weekend. I'll put you two in the lake room." Garrett listening / Miles's fast math: there is now something to correct, and a correction here proves Garrett's picture of him to the sellers / hand at her back, "We'd like that"; Natalie says "Miles" for the audience, and he feels it land
+  2. Audi, FDR and the Gowanus / long silence; she opens with the blunt line / he gives the reason plainly and admits it wasn't all strategy, he didn't stop to think; she runs the same math and agrees it holds / terms drafted like a clause: no lie beyond what's needed, nothing false in writing, quiet end after signing, either can call it off; her addition: tell Ellen first thing, before anyone else knows
+  3. Curb on 78th Street / she sets 8 a.m. with Ellen and goes up the side door / alone in the car, he lists in his head what he's noticed and has never said (earring, pen), and admits part of him didn't want to correct Diane
+- Changes: the cover exists; they have joint terms and a plan to tell the firm; Garrett has watched it start
+- Threads: C1 starts (the lake weekend is the vetting)
+- Reader learns: he has driven her home after late events for three years; his self-honesty and his reasons
+- New facts: Diane's words were "You and your girlfriend… I'll put you two in the lake room"; lake weekend is Fri Sept 25–Sun Sept 27; either of them can end the cover; nothing false in writing is their rule before it is Ellen's; "no lie beyond what's needed" is the term later tested in Ch. 16
 
-=== CHECK OUTPUT ===
-- [NEAR-COPY OF BIBLE] "thirty days left on your desk": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "thirty days left on your desk": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF STORY FILE] "thirty days left on your desk": these words are lifted from the story file. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF OUTLINE] "thirty days left on your desk": these words are lifted from the outline. Rewrite the line in the narrator's own words.
+=== CHAPTER ===
+# Chapter 2
 
-=== THE FLAGGED LINES (line number: text) ===
-41: "I signed the promotion papers yesterday," I say. "Thirty days left on your desk. The Bauer file is the biggest thing I've got that isn't finished, and I'd like to hand it over clean."
+"You and your girlfriend," Diane says. "Next weekend, at the lake. I'll put you two in the lake room."
 
-=== THE WHOLE CHAPTER, FOR CONTEXT ===
-# Chapter 1
+She says it to Natalie, in the voice of someone offering a second helping of soup. Then she waits, with her glasses swinging on their cord and both hands folded over her purse.
 
-The guest list is one sheet of paper, folded in thirds, and the folds have gone soft from my thumb.
+Nobody moves.
 
-I'm standing at the far end of the mezzanine rail with it in my hand. Below me the ballroom is filling up with dark suits and white name tags. My black heels came out of the bottom desk drawer at five o'clock, and they've been complaining ever since.
+I have about four seconds, and I spend them the way I would in a conference room.
 
-"You're early," Mr. Ward says.
+The first option is to correct her. I would say that Ms. Abrams works for me and that there has been a misunderstanding. Garrett is twelve feet away with one arm in his overcoat, and he would hear every word. By Saturday he would be telling George that Miles Ward was offered a warm evening and turned it down in a hotel lobby.
 
-He's beside me without a sound, the way he always is. Charcoal suit, white shirt, dark tie. He looks at the room instead of at me.
+That is exactly the picture he painted upstairs. I would be handing him the frame.
 
-"I'm on time," I say. "You're early. The Bauers won't be here for another twenty minutes."
+The second option is to stay quiet, and quiet is a yes. That has a cost I can't price yet. I am deciding to let people I want to win believe something that isn't true.
 
-"Then I'm early." He holds out a hand for the list, and I give it to him, and he reads it in about four seconds. "Who do I avoid?"
+I note the cost, and I note that I don't have time to study it.
 
-"Three people."
+I rest my hand against Natalie's back, over the gray wool, as lightly as I can. She holds perfectly still. Through the coat I feel her stop breathing for one count and then start again.
 
-"Only three?"
+"We'd like that," I say.
 
-"It's a short list because I like you." I tap the sheet. "Howard Pell sells storage software, and he'll tell you about the cloud until you pretend to see someone. Dean Ashby from Dunmore Foods thinks you owe him a lunch."
+Natalie turns her head toward Diane. "Miles keeps a very full calendar," she says. "I keep it for him. I'll make sure Friday is empty."
 
-"Do I?"
+*Miles.*
 
-"You do. It's been on your calendar twice, and you moved it twice."
+In three years she has not said my name once. She has gone around it with *you* and *he* and *the office*, and she has done it so smoothly that I never noticed the detour until now. Now it's out in the lobby, a little too level, and not quite how I'd imagined it.
 
-"Who's the third?"
+I feel it land somewhere I haven't been paying attention to.
 
-"The third doesn't need a name tag." I nod toward the stairs. "Blue pocket square, behind the pillar, laughing with the hotel's catering manager."
+"Friday the twenty-fifth," Diane says, and she looks delighted. "Come when you can get away. We eat late on Fridays, and George won't be back from the plant before eight."
 
-Mr. Ward doesn't turn his head. He doesn't have to. His jaw does what it always does when Garrett Sloane is in a building.
+"Back from where?" George has finally arrived, with his coat over one arm and a toothpick he must have taken from the bar. "What'd I miss?"
 
-"He knows I'm here," he says.
+"I've asked Miles and Natalie to the lake."
 
-"He knew before you did. He's been standing in that spot for ten minutes so you'd have to walk past him."
+George looks at her, then at me, and then at my hand, which I haven't moved. He takes his time about it. Nobody hurries George.
 
-"Then we won't walk past him."
+"Huh," he says. "Pack boots. Those dock boards get slippery."
 
-"We'll use the other stairs," I say. "I already checked. They come out by the side door, and only the waiters use them."
+That's all. Diane squeezes Natalie's arm above the elbow and walks George toward the revolving door, and I hear her say, quite clearly, "Don't say *huh* to people, George."
 
-He gives me one short nod, which from him is a whole paragraph of thanks. Then he looks back down at the ballroom, and I look at it too, because it's easier than looking at him while I say the next part.
+Garrett takes his time with the last button of his coat. He passes us on the way out, and he slows by exactly one step.
 
-"I signed the promotion papers yesterday," I say. "Thirty days left on your desk. The Bauer file is the biggest thing I've got that isn't finished, and I'd like to hand it over clean."
+"Well," he says. "That's lovely. Get home safe, kid."
 
-I've been planning how to say that for a day and a half. It still comes out sounding like a memo.
+He looks at my hand when he says it. Then he looks at Natalie, and his smile doesn't change at all, and the door turns him out into the rain.
 
-He's quiet for a second. Downstairs a waiter drops a tray of glasses, and a hundred people turn around and then pretend they didn't.
+I take my hand away as soon as the glass stops moving.
 
-"Congratulations, Ms. Abrams," he says.
+"The garage is this way," I say.
 
-That's all. No second sentence. It's the first time he's said it out loud, and I find I've been waiting for it more than I'd have admitted.
+"I know where it is," Natalie says. She stays where she is for a moment. She is looking at the spot where Garrett stood.
 
-"Thank you, Mr. Ward," I say, and I fold the conversation up and put it away like the list.
-
----
-
-The Bauers come up the staircase at seven-fifteen, and George is the only man in the room wearing a navy blazer that looks older than the hotel. Diane is half a step behind him, with reading glasses swinging from a cord at her collar.
-
-"Mr. Bauer," Mr. Ward says. "Mrs. Bauer. Thank you for coming into the city."
-
-"Wasn't going to," George says. "She made me."
-
-"I made him a sandwich for the drive," Diane says. "He ate it before Syracuse."
-
-"It was a good sandwich."
-
-"It was a sandwich, George."
-
-"She also made me wear the blazer," George says to Mr. Ward. "Says it's the only one that doesn't smell like the plant."
-
-"It smells like the plant," Diane says. "It just smells like it more quietly."
-
-I like her right away. Where most people at a reception look at the room, Diane looks at the people.
-
-Her eyes land on Mr. Ward, and they stay there a moment longer than I'd like.
-
-"And you must be Ms. Abrams," she says to me. "George says you're the one who answers the phone."
-
-"I'm the one who answers the phone," I agree. "And the email. And whatever comes through the door."
-
-"She's the reason I'm not on hold," George says. "Since March I've been calling that firm. Never once on hold."
-
-"That's because I'm very rude to the other callers, Mr. Bauer."
-
-George makes a sound that isn't quite a laugh. His wife smiles into her glass.
-
-I make sure they have drinks. I get George a ginger ale and Diane a white wine, and I point out the food table to George, who looks at the tiny crab cakes as if they've insulted his family.
-
-When I turn around, Diane is still watching Mr. Ward. He's not doing anything. He's standing with his hands at his sides, listening to George explain what's wrong with the Syracuse bypass. But she's watching him the way I watch a client who's said something that doesn't add up.
-
-I don't know what she's adding. I decide it isn't my problem.
+"Then we'll walk there."
 
 ---
 
-The bar is set up against the back wall of the mezzanine, and the bartender looks like he'd rather be anywhere else. I'm waiting on a sparkling water when a hand lands on the counter beside mine.
+The Audi smells faintly of cold leather and rain.
 
-"Ms. Abrams," says Howard Pell. "I was hoping I'd catch you."
+I take the ramp out of the garage and turn east, then south onto the FDR. The river is on my left, black and wide, with the lights on the far shore stretched into long wet lines. The wipers keep a slow count of their own.
 
-I don't say anything, because there's nothing polite to say. He's a round man with a small mustache and a name tag on a lanyard, and he's holding a card in each hand like he's about to deal me out.
+Natalie sits with her bag on her lap and her heels flat on the floor mat, and she looks out the windshield. She has not said a word since the hotel.
 
-"I wanted to follow up on the document storage. We talked in the spring."
+I don't fill the silence. I have never been good at it, and in three years she has never seemed to want me to be. I know this drive without thinking. After a late closing I take her home most nights, by the same route, and I know which ramp floods when it rains like this.
 
-"We talked for about forty seconds in the spring."
+We pass the Thirty-fourth Street exit. Then Houston. At the Brooklyn Battery tunnel she finally speaks.
 
-"And you were so interested."
+"You told two people I'm your girlfriend."
 
-"I was holding a tray of coffee, Mr. Pell. I was interested in the table."
+"Diane told us she thought you were. I declined to correct her."
 
-He laughs too long. He talks for a while after that about how the cloud is basically a very large filing cabinet that never gets full, and how our firm is sitting on years of paper that could be searchable by lunchtime. I nod at the right places. I've done this at four hundred events, and I can nod and count the exits at the same time.
+"That's a lawyer's answer."
 
-He's moved on to a second card when a voice behind me says, "Ms. Abrams."
+"It's also what happened."
 
-I turn. Mr. Ward is standing a few feet away with a drink in one hand, with the face of someone who has just remembered an errand.
+"It's what happened, and it's still a lawyer's answer." She turns in her seat, just enough that I can see her profile at the edge of my eye. "I'm not angry, Mr. Ward. I want to hear why. Say it plainly, without the lobby voice."
 
-"I need the page from the Tolliver schedule," he says. "The one with the plant visit dates. Do you have it on you?"
+The tunnel swallows the car. Orange light slides over the dashboard in even strips.
 
-I don't. It's in my bag, which is in the coat check, and I know he knows that.
+"Garrett was close enough to hear everything," I say. "If I'd corrected her, the Bauers would have watched me refuse a woman in front of him. He'd have said it was proof that I'm what he claimed upstairs, and George would have remembered it every time my name came up."
 
-"It's downstairs," I say.
+"And Diane?"
 
-"Then walk with me while we find it."
+"Diane had already decided. She'd have been embarrassed in front of her husband, and she is the one person in that family who looks at people properly. I don't want her thinking I hurt her pride to protect mine."
 
-"Excuse me, Mr. Pell," I say. "Work."
+Natalie nods slowly. She has her pen out of her bag, and she turns it over once in her fingers.
 
-"Of course," Pell says. "Of course. Take my card."
+"That's the strategy," she says. "Is there a part that isn't?"
 
-I take both cards. Mr. Ward walks beside me, not close, toward the quiet end of the mezzanine, and neither of us says anything until the bar is behind us.
+It's a fair question, and I take the whole tunnel to answer it.
 
-"There's no schedule page," I say.
+"Yes," I say. "I didn't stop to think. The sums came afterward. I had my hand at your back before I'd finished the first one."
 
-"No."
+She lets that sit. The tunnel ends and the dark opens up, and rain starts to speckle the windshield again.
 
-"You've been watching that bar for five minutes."
+"I ran the same numbers," she says finally. "While you were holding my elbow."
 
-"Four," he says. "I was giving you the chance to get out of it yourself."
+"I wasn't holding your elbow."
 
-"I had it handled."
+"You were doing something near it." She almost smiles. "Anyway. If you'd said no, Garrett has a story for George by Monday. If you said yes and we keep it going, he has nothing. All he can say now is that you've got somebody at home. That's the opposite of his story."
 
-"I know you did." He slides his glass to the edge of its napkin. "He was about to ask for your personal number."
+"It holds."
 
-"He was about to ask for a coffee," I say. "Which is worse, but only a little."
+"It holds," she agrees. "For now. It holds until somebody asks a question we don't have an answer to."
 
-He doesn't answer that. He does the thing with the corner of his mouth, the one that isn't a smile, and I put the two cards in my jacket pocket.
+"Then we need answers."
 
-It's an old habit, this. Three years of him stepping into a conversation from the side, keeping his voice flat, and walking me out of it like I'd asked him to. I've never said thank you, and he's never expected me to. I file it under nothing, where it has always been.
+"We need rules first." She looks straight ahead through the glass. "I'm not doing this by improvising, Mr. Ward. Neither are you, whatever people think."
 
-When I look back at the bar, Diane Bauer is two steps away with her wine glass held at her chest. She's looking at us. She doesn't look away when I catch her at it. She only tilts her head, very slightly, like someone reading the small print.
+"Fair." I take the ramp onto the Gowanus. The expressway runs low and gray between the warehouses, and on the right the harbor lights go by. "Draft it, then."
 
-I file that under nothing too. It doesn't stay filed.
+"You draft it. You're better at it."
+
+"I'm faster at it. You're better."
+
+She lets that go, which is a courtesy. I think it through the way I'd write any clause, and I say it out loud, a line at a time.
+
+"One. We don't lie beyond what's needed. If Diane asks something we can answer truthfully, we answer truthfully."
+
+"Two," she says. "Nothing false in writing. Not an email, not a card, not a signature. If it has to be written down, it's either true or it isn't written."
+
+"Agreed. Three. It ends quietly after signing. No announcement and no scene. We stop, and the Bauers think what they like."
+
+"Four." She turns the pen again. "Either of us can walk away whenever we want. Nobody has to explain, and nobody argues."
+
+"Any time," I say. "That's the term I'd have asked for."
+
+"I know. That's why I said it first."
+
+I don't smile. It's close. The wipers cross the glass twice.
+
+"There's a fifth," Natalie says. "We tell Ellen. Tomorrow morning, before anyone else knows, before Becker, before the partners, before somebody tells her at lunch."
+
+I had been working toward the same line, from the opposite direction. I'd planned to bring it up at the curb, as a courtesy.
+
+"She'll want to know whose idea it was," I say.
+
+"Then she'll find out it was yours."
+
+"It was Diane's."
+
+"It was Diane's invitation," Natalie says. "It was your hand." She says it without any heat, the way she'd read me a flight time. "I wrote the terms, though. So she can have that part too."
+
+"She'll have both."
+
+"Good." Her shoulders come down a quarter inch, which is the only sign she has been holding them up. "Then we're all right."
+
+I do not tell her that I'm not sure we are. It wouldn't help, and it's a thing I would have to take back.
 
 ---
 
-George is standing by the window rail with his ginger ale when Garrett Sloane finds him.
+Seventy-eighth Street is quiet when I turn onto it. The rain has gone fine and steady, the kind that doesn't fall so much as hang. Third Avenue is one block behind us, and a bus slides past at the end of the street.
 
-I know it's Garrett before I see him, because the air near George changes. Garrett walks into a conversation the way weather walks into a town. He's tan in September, with a pocket square the exact blue of his eyes.
+Her building is two stories of dark brick wedged between its neighbors, with steps up to the front and a gate at the side that leads to her own entrance. The landlord's television throws blue light across the curtains downstairs. Upstairs, nothing is lit.
 
-"George Bauer," he says, with both hands out. "At last. I've been calling you for a month and your secretary says you're at the plant, and I say, of course he's at the plant, the man's built like the plant."
+I pull up to the curb and put the car in park. Natalie doesn't reach for the handle.
 
-"I don't have a secretary," George says. "I have Judy."
+"Eight o'clock," she says. "I'll email Ellen's assistant tonight. She owes me for the printer."
 
-"Judy is a treasure. I told her so." Garrett turns to Diane, who's standing at George's shoulder. "Mrs. Bauer, you look like someone who runs everything and lets the husband take the credit."
+"What printer?"
 
-"I let him take the blame," Diane says. "It's less work."
+"The one on thirty-three. You don't want to know."
 
-Garrett laughs, and it's a good laugh, warm and easy, and I hate that it works on people. Then he lets it fade and turns to Mr. Ward, who is standing a foot to my left with a face that could be carved on a coin.
+"I don't," I agree.
 
-"Kid," Garrett says.
+"I'll ask for the small room, not hers. Fewer windows." She stops. "Do you want me to bring anything? A summary, a timeline?"
 
-"Garrett," Mr. Ward says.
+"Bring the guest list."
 
-"Look at him. Five years out on his own, and he still stands like I'm about to hand him a file." Garrett turns back to George. "I trained him, you know. Hired him straight out of school. Best young mind I ever saw. I'd tell him more often, but he'd only bill me for it."
+"The guest list is a sheet of paper that says Howard Pell is on it."
 
-"Mr. Sloane," I say, "Mr. Bauer was on his way to the crab cakes."
+"It's also the record that you were there," I say. "Ellen will want to know that it started in public."
 
-"Of course, dear."
+Natalie looks at me for a moment. It's a short look, but it isn't the one she gives me across a table. She seems to be adding something up and isn't sure of the total.
 
-I let the "dear" go by. I'm keeping count.
+"Good night, Mr. Ward," she says.
 
-"Now, George, I won't keep you from the crab cakes," Garrett goes on, and he stays exactly where he is. "I'll just say what I'd say over coffee. My client will pay you more money up front than anyone else will. A good deal more, and it all lands the day you sign. You can fix the roof, you can buy the boat, you can sit on that porch and not answer a single phone."
+"Good night, Ms. Abrams."
 
-"I like my phone," George says.
+She gets out, and the door shuts with a heavy, expensive sound that I have always liked and never mentioned. Then she goes up the path under the rain with her coat collar turned up. She goes up the side stairs and unlocks the door and disappears, and a few seconds later the window at the top comes on, yellow and small.
 
-"Nobody likes it, they just need it." Garrett smiles. "Now, Miles will offer you something different. He'll offer you promises. Fine, careful promises, in writing, probably with footnotes, and every one of them a good one. I wrote half the language he's going to use. But I'll say this as a friend. Promises are lovely. You can't pay a mortgage with a promise."
+I wait until it has been lit for a full minute. I have done this for three years. I have never told her.
 
-"I don't have a mortgage," George says.
+Then I sit with the engine running and the wipers off, and the drops build up on the windshield until the light upstairs breaks into a dozen smaller ones.
 
-"Then you can't pay a hospital bill with one."
+I make a list. It's an old habit and not an entirely healthy one, because the list is not about the Bauer file.
 
-That one lands. I see it land on George, who looks at his ginger ale. Mr. Ward keeps his eyes on the rail.
+She takes her left earring off during any call that runs past ten minutes, and she sets it on the blotter, and she forgets it there. Twice I've watched her go home wearing only the right one. When a client lies to her, she stops writing, caps her pen, and uncaps it once. She does not know she does it. I've watched three men go from confident to nervous in the time it took.
 
-Then Garrett turns to the Bauers with his hands open, and his voice softens into something that sounds like honesty, and I know what's coming a full second before it does.
+I have never said any of this to her. I have not known where it would go.
 
-"I'll tell you what worries me," he says. "I've known this man a long time. He's brilliant. He's loyal. And he's the coldest man I've ever worked with. A cold man, George. Nobody home. Drive past his building at midnight and there's one light on at the top. That's him, with the files. That's who you'd be handing sixty years to."
+Tonight she said my name, and I have been behaving normally for the last forty minutes, and I'm not sure how.
 
-Nobody says anything. Somewhere down in the ballroom a glass chimes, and someone laughs at nothing.
+I think about what I told her in the car, and what I didn't. I said I hadn't stopped to think. That is true, and it is the part I'd have preferred to leave out. The sums did come afterward. But there is a second thing under it, smaller and harder, and I make myself look at it.
 
-Mr. Ward is standing very still. I've seen that stillness before, in a room full of lawyers who thought they were winning. He doesn't answer. He's decided, I think, that an answer would only prove the point.
+If Garrett had not been in that lobby, I might still not have corrected Diane.
 
-So I answer.
+I would not have wanted to. For about three seconds, with Diane's glasses swinging and Natalie's coat under my palm, part of me had stood there and thought: *let it stand.*
 
-"With respect, Mr. Sloane," I say, in my politest phone voice, "he returns every call within the hour. Yours too. I've watched him do it at eleven at night."
+That is not strategy. I have no category for it.
 
-Garrett turns to me with his eyebrows up.
+The light upstairs goes out.
 
-"He's not cold," I say. "He's bad at small talk. You'd know. You taught him."
+I put the car in gear. At eight o'clock tomorrow I'll sit across from Ellen Kerrigan and say out loud what I did tonight, in plain words, with Natalie beside me. It is the first meeting of my career that I would like to be shorter than it will be.
 
-For a second nothing happens. Then George Bauer makes a sound through his nose, short and loud, like a horse being surprised by a carrot, and he puts his glass down on the rail so he doesn't spill it.
+I check the dashboard clock. It's ten-forty. If I leave now, I can be asleep by half past eleven. I know I won't be.
 
-"She's got you, Sloane," he says.
+I pull away from the curb and go back toward the river.
 
-"She has a gift," Garrett says easily. He's still smiling. It's a very good smile. Under it, something narrow watches me for a long moment, as if he's only now noticed I'm in the room.
 
-I step back half a pace and square my shoulders. I've said it, and now I'll stand there.
 
-Mr. Ward looks at me.
-
-It lasts about a second longer than it should. It isn't the look he gives me across a conference table when I've fixed something he hasn't noticed yet. It's slower than that. He looks at me as if he's trying to read a line he's seen a thousand times and found a word in it he hadn't seen before.
-
-Then it's gone, and he turns to George. "Mr. Bauer, I'd be glad to walk you through what Tolliver is ready to sign, whenever you like. The plant stays open. The people stay on."
-
-"Is that a promise?" George says.
-
-"It's a document. I'll send it Monday."
-
-"Good," George says. "I like documents. They don't have pocket squares."
-
-Diane laughs. Garrett laughs a beat late, which I enjoy more than I should.
-
----
-
-By nine o'clock the room has thinned out, and my heels have gone from complaining to open revolt.
-
-The coat check is down in the lobby, tucked behind a low gate, with an attendant who has the sleepy patience of someone paid by the hour. I'm still working out how to get across the lobby without limping when I see Mr. Ward at the counter, and I stop at the bottom step.
-
-He's already got my coat.
-
-It's the gray wool one, folded over his forearm. He checked both our coats at six o'clock on one ticket, and he's been carrying that ticket in his breast pocket all night, and I never once saw him take it out.
-
-"I can get that," I say.
-
-"I know."
-
-He doesn't hand it to me. He shakes it out and holds it open at the shoulders, collar up, with his eyes on the wall behind me. He's done it for three years, and neither of us has ever mentioned it.
-
-I turn around and put my arms in the sleeves. The wool settles across my shoulders. He lets go the moment it's on, which he always does.
-
-"Thank you, Mr. Ward."
-
-"The car's in the garage," he says. "I'll take you home."
-
-"I can take the train."
-
-"It's past nine, it's raining, and you live in Bay Ridge." He glances at my shoes. "And you can't walk."
-
-"I'm walking fine."
-
-"You're walking as if there's a piano strapped to one foot."
-
-"One piano," I say. "That's generous."
-
-"The other foot has an organ. It has a lot of pedals."
-
-"It's a very small organ."
-
-"It was loud on the mezzanine stairs. Two waiters looked up."
-
-"They were admiring the shoes."
-
-"They were checking for a fire," he says. "Sit down in the car. I'll put the heat on."
-
-I open my mouth to say something dry about the heat, and I stop.
-
-Diane Bauer is crossing the lobby toward us.
-
-She has her coat on and her purse under her arm, and she isn't hurrying. She's looking at his hands, which have just let go of my collar.
-
-Behind her, near the foot of the stairs, Garrett Sloane is putting on his overcoat one arm at a time. He's twelve feet away, and he is very obviously not listening.
-
-Mr. Ward has gone still again. I feel it more than I see it.
-
-Diane stops in front of us. She lets her reading glasses drop on their chain, and she smiles at the two of us the way you'd smile at a house you'd already decided to buy.
-
-"Oh, good," she says. "I'm glad I caught you both."
-
-And she opens her mouth.
+=== YOUR LAST ANSWER COULD NOT BE USED ===
+Chapter 2 is 2003 words; it must be between 2100 and 3900. Cover everything the outline asks for, at the right length.
+Fix exactly this, and answer in full again.

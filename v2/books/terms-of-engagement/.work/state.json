@@ -3,9 +3,10 @@
  "tries": {},
  "queue": [
   {
-   "step": "rewrite",
+   "step": "lintfix",
    "key": "2",
-   "notes": "Her notes say the dialogue reads robotic. Miles's four-second decision (from \"I have about four seconds\" through \"I don't have time to study it\", plus the name paragraph) is a wall of interior thought. Cut it to three short lines: Garrett's there; a correction proves his story; yes. In the car, the numbered terms read like a contract read aloud. Let one or two terms come out as interruptions or half-sentences (she cuts him off on four, or he says \"and\" instead of \"Three\"). The curb list (\"I make a list\" through \"no category for it\") should be 4 or 5 short paragraphs at most."
+   "lint": "- [HARD BAN: pen_fidget] Line 223: \"caps her pen\"\n- [COPIED FROM BIBLE] \"ten minutes and leaves it on the\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM BIBLE] \"she stops writing caps her pen and uncaps it once\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"past ten minutes and leaves it on\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"her she stops writing caps her pen and uncaps it\": these words are lifted from the bible. Rewrite the line in the narrator's own words.",
+   "attempt": 1
   },
   {
    "step": "rewrite",
