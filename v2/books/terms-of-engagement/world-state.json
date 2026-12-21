@@ -14,6 +14,15 @@
   ],
   "Natalie's house, 78th Street": [
    "Narrow brick two-family with a front stoop and a side door down a short concrete path; landlord's TV flickers behind the first-floor curtain; her second-floor window lights yellow when she gets in (Ch.2)"
+  ],
+  "Ellen Kerrigan's office": [
+   "Thirty-second floor; very clean desk; one window behind her desk showing gray sky over Third Avenue; two chairs across from the desk; the 8 a.m. meeting was moved there from the small room by Ellen's assistant (Ch.3)"
+  ],
+  "Miles's corner office": [
+   "Small round table by the east window where Natalie sits to work after hours; desk lamp; windows black at night (Ch.3)"
+  ],
+  "34th-floor pantry": [
+   "Coffee pot sits since lunch and smells burnt by seven on Fridays; Natalie usually dumps it (Ch.3)"
   ]
  },
  "OBJECT": {
@@ -25,13 +34,26 @@
   ],
   "Guest list": [
    "One folded sheet Natalie carries; Miles reads it in seconds (Ch.1)",
-   "Miles tells her to bring it to Ellen as the record that the cover started in public (Ch.2)"
+   "Miles tells her to bring it to Ellen as the record that the cover started in public (Ch.2)",
+   "Ellen read it twice and handed it back to Natalie to keep; one sheet, Howard Pell on it (Ch.3)"
   ],
   "Howard Pell's two cards": [
    "Natalie took both cards from the vendor and put them in her jacket pocket (Ch.1)"
   ],
   "Natalie's pen": [
    "She turns it over and caps and uncaps it in the car when she is about to say something that isn't a joke (Ch.2)"
+  ],
+  "Billing changeover file": [
+   "Forty-one pages, subject line \"SHADOW THIS,\" sent from Ellen's office to Natalie at 10:40 Fri Sept 18; line 40 on page 19 is the re-send setting, switched on for the hospital group account (Ch.3)"
+  ],
+  "Natalie's legal pad": [
+   "Kept in her bottom desk drawer on top of the black heels; first page headed \"Operations,\" with the line, account, date and the word \"handled\" written in blue ink (Ch.3)"
+  ],
+  "Handover binder": [
+   "Three-ring binder with tab dividers (Calendar, Clients who call twice, third tab in progress); started Fri Sept 18 evening; for her replacement from Mon Oct 19 (Ch.3)"
+  ],
+  "Miles's reply to Diane": [
+   "Draft sent at four on Sept 18 after Natalie struck \"Natalie and I have wanted to see the lake together for some time\" and changed \"Natalie is delighted to come\" to \"Natalie is looking forward to it\"; mentions boots and that Natalie eats fish (Ch.3)"
   ]
  },
  "CHARACTER": {
@@ -55,16 +77,31 @@
   ],
   "Dean Ashby": [
    "Dunmore Foods; believes Miles owes him a lunch moved twice on the calendar (Ch.1)"
+  ],
+  "Ellen Kerrigan": [
+   "Silver cuff taps the desk; asks one question and waits; three conditions given; will judge Natalie on the work alone from Oct 19; tea untouched (Ch.3)"
+  ],
+  "Tom Reyes": [
+   "Billing changeover project lead; told Natalie the re-send setting was \"handled\" and promised to find out who is on it and email her (Ch.3)"
+  ],
+  "Natalie": [
+   "Starts the binder and her Operations legal-pad notes the same day; the pen cap habit when about to say something serious; says Miles's first name stiffly in private (Ch.3)"
+  ],
+  "Miles": [
+   "Says \"Natalie\" carefully in private; practiced her name \"in the shower\" (said by accident); knows her coffee: black, not before nine, never from the pantry pot; nearly smiles twice (Ch.3)"
   ]
  },
  "KNOWS": {
   "Natalie": [
    "Garrett has been waiting near the stairs to make Miles walk past him (Ch.1)",
-   "Miles admitted he didn't stop to think before saying yes; they agreed the cover holds against Garrett (Ch.2)"
+   "Miles admitted he didn't stop to think before saying yes; they agreed the cover holds against Garrett (Ch.2)",
+   "Ellen's three conditions: nothing false in writing or the client file; Natalie on Bauer only as the Bauers' trusted contact through signing, no drafting or arguing terms; if it lands on the firm it lands on the two of them (Ch.3)",
+   "The re-send setting for the hospital group account is on, and Tom Reyes told her it was handled (Ch.3)"
   ],
   "Miles": [
    "Natalie checked the back stairs behind the coat check and planned to avoid Garrett (Ch.1)",
-   "Natalie ran the same math and agrees it holds (Ch.2)"
+   "Natalie ran the same math and agrees it holds (Ch.2)",
+   "Natalie checked his calendar at noon and found nothing on it for two Saturdays (Ch.3)"
   ],
   "Diane Bauer": [
    "Has seen Miles steer Natalie from the bar and hold her coat open; has drawn her own conclusion (Ch.1)",
@@ -73,6 +110,9 @@
   "George Bauer": [
    "Garrett's pitch: more money up front, all of it the day he signs; Tolliver will put the plant staying open and the people staying on in writing, delivered Monday (Ch.1)",
    "Believes the same; invited them to the lake (Ch.2)"
+  ],
+  "Ellen Kerrigan": [
+   "The cover and its five terms, told by Miles and Natalie at 8 a.m. Fri Sept 18; she knows the guest list (Ch.3)"
   ]
  },
  "THREAD": {
@@ -92,13 +132,25 @@
    "open: (1) no lie beyond what's needed, (2) nothing false in writing, (3) quiet end after signing, (4) either can call it off at any time, no reason, (5) tell Ellen first thing before anyone else; Natalie wrote the terms, the hand at her back was Miles's (Ch.2)"
   ],
   "Tell Ellen": [
-   "open: 8 a.m. Fri Sept 18, small room, Natalie booking it; Miles will bring the guest list (Ch.2)"
+   "closed (Ch.3)"
   ],
   "Miles's private noticing": [
    "open: he keeps a list of her habits (earring on the blotter during long calls, pen capped and uncapped once when a client lies) and has never said it aloud (Ch.2)"
   ],
   "Lake weekend": [
    "open: Fri Sept 25 to Sun Sept 27, the lake room at the Bauers'; the vetting begins (Ch.2)"
+  ],
+  "Operations billing line": [
+   "open: Natalie's note on line 40 sits in the legal pad; changeover goes live Mon Oct 5; Tom Reyes never named who is on it (Ch.3)"
+  ],
+  "Handover binder": [
+   "open: on her desk; third tab in progress; replacement starts Oct 19 (Ch.3)"
+  ],
+  "Private first names": [
+   "open: rehearsal only, in private; Ms. Abrams and Mr. Ward in front of anyone else (Ch.3)"
+  ],
+  "Saturday working session": [
+   "open: Sat Sept 19, 10 a.m., 34th-floor conference room, not anywhere personal; Miles to bring a list of what he thinks Diane will ask (Ch.3)"
   ]
  }
 }
