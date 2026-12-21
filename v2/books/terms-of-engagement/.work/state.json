@@ -3,9 +3,10 @@
  "tries": {},
  "queue": [
   {
-   "step": "rewrite",
+   "step": "lintfix",
    "key": "3",
-   "notes": "The chapter opens with three paragraphs of narration before anyone speaks. Start on Ellen's question and fold the setup into one or two lines. The billing section (\"It's the plan for the billing changeover\" through the legal-pad note) is mostly narration. Move the explanation into the call with Tom, cut the list of people who said \"handled\" to one line, and keep the note itself. Across all three chapters, rough up the dialogue: more contractions, clipped replies, people answering the part of the question they want to, and fewer lines that are complete, tidy sentences."
+   "lint": "- [NEAR-COPY OF WORLD STATE] \"setting's on for the hospital group\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"drawer on top of the shoes\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
+   "attempt": 1
   }
  ],
  "leftover": {},
