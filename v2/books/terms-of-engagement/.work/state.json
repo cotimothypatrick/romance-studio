@@ -1,8 +1,28 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "rewrite",
+   "key": "1",
+   "notes": "Bring dialogue up to 50 to 65 percent and cut the long narration blocks to 1 to 3 sentences: the Bauers' entrance description, \"I like her right away\u2026\", Garrett's entrance, the coat paragraph, and Diane crossing the lobby. Keep one physical detail per character and let the rest come out in talk. At the coat check, add three or four quick lines of back-and-forth between Natalie and Miles (the piano joke can run longer) before Diane arrives, instead of interior narration."
+  },
+  {
+   "step": "rewrite",
+   "key": "2",
+   "notes": "Her notes say the dialogue reads robotic. Miles's four-second decision (from \"I have about four seconds\" through \"I don't have time to study it\", plus the name paragraph) is a wall of interior thought. Cut it to three short lines: Garrett's there; a correction proves his story; yes. In the car, the numbered terms read like a contract read aloud. Let one or two terms come out as interruptions or half-sentences (she cuts him off on four, or he says \"and\" instead of \"Three\"). The curb list (\"I make a list\" through \"no category for it\") should be 4 or 5 short paragraphs at most."
+  },
+  {
+   "step": "rewrite",
+   "key": "3",
+   "notes": "The chapter opens with three paragraphs of narration before anyone speaks. Start on Ellen's question and fold the setup into one or two lines. The billing section (\"It's the plan for the billing changeover\" through the legal-pad note) is mostly narration. Move the explanation into the call with Tom, cut the list of people who said \"handled\" to one line, and keep the note itself. Across all three chapters, rough up the dialogue: more contractions, clipped replies, people answering the part of the question they want to, and fewer lines that are complete, tidy sentences."
+  }
+ ],
  "leftover": {},
- "read": [],
+ "read": [
+  "1",
+  "2",
+  "3"
+ ],
  "reread": []
 }
