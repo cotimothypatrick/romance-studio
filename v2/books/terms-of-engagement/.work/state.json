@@ -1,8 +1,18 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "rewrite",
+   "key": "2",
+   "notes": "The ending in the car (from \"I find that I am listing things.\" to \"I don't know where to put that.\") is seven paragraphs of reflection with no dialogue, the kind of narration wall the reader asked to cut. Trim it to four or five short lines. Keep the earring, the capped pen (as fixed above), the plain admission that part of him didn't want to correct Diane, and \"She said 'Miles' once tonight.\" Cut the \"accumulated, the way minutes do\" and \"measurement that won't come out right\" images."
+  }
+ ],
  "leftover": {},
- "read": [],
+ "read": [
+  "1",
+  "2",
+  "3"
+ ],
  "reread": []
 }
