@@ -3,12 +3,6 @@
  "tries": {},
  "queue": [
   {
-   "step": "lintfix",
-   "key": "1",
-   "lint": "- [NEAR-COPY OF BIBLE] \"thirty days left on your desk\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"thirty days left on your desk\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF STORY FILE] \"thirty days left on your desk\": these words are lifted from the story file. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF OUTLINE] \"thirty days left on your desk\": these words are lifted from the outline. Rewrite the line in the narrator's own words.",
-   "attempt": 1
-  },
-  {
    "step": "rewrite",
    "key": "2",
    "notes": "Her notes say the dialogue reads robotic. Miles's four-second decision (from \"I have about four seconds\" through \"I don't have time to study it\", plus the name paragraph) is a wall of interior thought. Cut it to three short lines: Garrett's there; a correction proves his story; yes. In the car, the numbered terms read like a contract read aloud. Let one or two terms come out as interruptions or half-sentences (she cuts him off on four, or he says \"and\" instead of \"Three\"). The curb list (\"I make a list\" through \"no category for it\") should be 4 or 5 short paragraphs at most."

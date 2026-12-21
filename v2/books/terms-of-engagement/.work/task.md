@@ -1,30 +1,24 @@
-Revise this chapter following the editor's notes. Change only what the notes ask for; keep every other line as it is.
+The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
 
-Return only:
-<chapter>
-(the full revised chapter)
-</chapter>
+Answer with one block per fix, and nothing else:
 
-=== EDITOR'S NOTES ===
-Bring dialogue up to 50 to 65 percent and cut the long narration blocks to 1 to 3 sentences: the Bauers' entrance description, "I like her right away…", Garrett's entrance, the coat paragraph, and Diane crossing the lobby. Keep one physical detail per character and let the rest come out in talk. At the coat check, add three or four quick lines of back-and-forth between Natalie and Miles (the piano joke can run longer) before Diane arrives, instead of interior narration.
+<fix>
+<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
+<new>the replacement</new>
+</fix>
 
-=== THIS CHAPTER'S OUTLINE ===
-## Chapter 1
-- POV: Natalie
-- When/where: Thu Sept 17, evening; Midtown hotel ballroom mezzanine, industry reception
-- Relationship: rung 1 (ceiling only; no staged closeness yet): for the first time she covers for him personally, still in office register, and he notices
-- Cause: her promotion to Operations Manager signed yesterday (Wed Sept 16); thirty days left on his desk, so Bauer is the biggest open file she must carry to a clean handover
-- Scenes:
-  1. Mezzanine, early / Natalie at the edge with the guest list, Miles in "Mr. Ward" mode / dry work banter about who to avoid; she names the promotion once, he says "Congratulations, Ms. Abrams" and nothing else / George and Diane arrive; Natalie clocks Diane watching people instead of the room
-  2. Bar / a vendor bore corners Natalie; Miles cuts in with a file question and steers her off, old habit / she files it as nothing; Diane, two steps away, does not
-  3. By George / Garrett arrives warm and polished, Marlowe's more-money-up-front pitch with a hook; "kid", "cold man, nobody at home" in front of the Bauers / Natalie answers before Miles can, blunt and level, a work-register line that makes George snort / Miles's glance at her, a beat longer than office
-  4. Coat check by the stairs / Miles already has her coat, held open, the way he has for three years / Diane crosses toward them looking at his hands, not his face; Garrett within earshot / end on Diane opening her mouth
-- Changes: Garrett has made Miles's private life a talking point in front of the sellers; Diane has seen the courtesies and drawn her own conclusion
-- Threads: C1 set up (two buyers, Garrett's pressure); Operations subplot not yet
-- Reader learns: Natalie's deadpan, the thirty-day clock, Tolliver keeps the plant / Marlowe pays more up front, in plain words
-- New facts: she keeps her black heels in the bottom desk drawer and changed into them for the reception; Garrett calls Miles "kid" in company
+If a flag is wrong (for example a name the story needs), skip it.
 
-=== CHAPTER ===
+=== CHECK OUTPUT ===
+- [NEAR-COPY OF BIBLE] "thirty days left on your desk": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF WORLD STATE] "thirty days left on your desk": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF STORY FILE] "thirty days left on your desk": these words are lifted from the story file. Rewrite the line in the narrator's own words.
+- [NEAR-COPY OF OUTLINE] "thirty days left on your desk": these words are lifted from the outline. Rewrite the line in the narrator's own words.
+
+=== THE FLAGGED LINES (line number: text) ===
+41: "I signed the promotion papers yesterday," I say. "Thirty days left on your desk. The Bauer file is the biggest thing I've got that isn't finished, and I'd like to hand it over clean."
+
+=== THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 1
 
 The guest list is one sheet of paper, folded in thirds, and the folds have gone soft from my thumb.
@@ -79,9 +73,7 @@ That's all. No second sentence. It's the first time he's said it out loud, and I
 
 ---
 
-The Bauers come up the staircase at seven-fifteen, and George is the only man in the room wearing a navy blazer that looks older than the hotel.
-
-He's seventy-one, broad through the shoulders, with a white crew cut and pale blue eyes that look at everything as if it's a part he's been asked to approve. His wife is half a step behind him. Diane Bauer has a neat silver bob and a gray cardigan under her good coat, and her reading glasses swing from a cord at her collar.
+The Bauers come up the staircase at seven-fifteen, and George is the only man in the room wearing a navy blazer that looks older than the hotel. Diane is half a step behind him, with reading glasses swinging from a cord at her collar.
 
 "Mr. Bauer," Mr. Ward says. "Mrs. Bauer. Thank you for coming into the city."
 
@@ -93,7 +85,11 @@ He's seventy-one, broad through the shoulders, with a white crew cut and pale bl
 
 "It was a sandwich, George."
 
-I like her right away, and I'm not sure why until I watch her for a minute. Most people at a reception look at the room: the lights, the crowd, who's talking to whom. Diane looks at the people. She watches one face, then another, with the kind of attention you'd give to a pot you didn't want to boil over.
+"She also made me wear the blazer," George says to Mr. Ward. "Says it's the only one that doesn't smell like the plant."
+
+"It smells like the plant," Diane says. "It just smells like it more quietly."
+
+I like her right away. Where most people at a reception look at the room, Diane looks at the people.
 
 Her eyes land on Mr. Ward, and they stay there a moment longer than I'd like.
 
@@ -175,7 +171,7 @@ I file that under nothing too. It doesn't stay filed.
 
 George is standing by the window rail with his ginger ale when Garrett Sloane finds him.
 
-I know it's Garrett before I see him, because the air near George changes. Garrett walks into a conversation the way weather walks into a town. He's fifty-eight, tan in September, silver hair swept back, a heavy watch he lets you see, and a pocket square the exact blue of his eyes.
+I know it's Garrett before I see him, because the air near George changes. Garrett walks into a conversation the way weather walks into a town. He's tan in September, with a pocket square the exact blue of his eyes.
 
 "George Bauer," he says, with both hands out. "At last. I've been calling you for a month and your secretary says you're at the plant, and I say, of course he's at the plant, the man's built like the plant."
 
@@ -263,7 +259,7 @@ It's the gray wool one, folded over his forearm. He checked both our coats at si
 
 "I know."
 
-He doesn't hand it to me. He shakes it out and holds it open at the shoulders, collar up, sleeves hanging, with his eyes on the wall behind me. It's how he's done it for three years. Every late closing, every winter dinner, every client party that's run past eleven. I don't think either of us has ever mentioned it. It would be like mentioning that he holds the elevator door.
+He doesn't hand it to me. He shakes it out and holds it open at the shoulders, collar up, with his eyes on the wall behind me. He's done it for three years, and neither of us has ever mentioned it.
 
 I turn around and put my arms in the sleeves. The wool settles across my shoulders. He lets go the moment it's on, which he always does.
 
@@ -279,19 +275,29 @@ I turn around and put my arms in the sleeves. The wool settles across my shoulde
 
 "You're walking as if there's a piano strapped to one foot."
 
-I don't have an answer for that, because it's accurate. I open my mouth to say something dry about the piano, and I stop.
+"One piano," I say. "That's generous."
+
+"The other foot has an organ. It has a lot of pedals."
+
+"It's a very small organ."
+
+"It was loud on the mezzanine stairs. Two waiters looked up."
+
+"They were admiring the shoes."
+
+"They were checking for a fire," he says. "Sit down in the car. I'll put the heat on."
+
+I open my mouth to say something dry about the heat, and I stop.
 
 Diane Bauer is crossing the lobby toward us.
 
-She's got her coat on, and her purse tucked under her arm, and George is a long way behind her, loudly saying goodbye to a man by the elevators. She isn't hurrying. She comes straight across the carpet at an unhurried walk, as if she planned the route an hour ago.
+She has her coat on and her purse under her arm, and she isn't hurrying. She's looking at his hands, which have just let go of my collar.
 
-She isn't looking at Mr. Ward's face. She's looking at his hands, which have just let go of my collar. She looks at them for a long second, and then at me, and then back at his hands.
-
-Behind her, near the foot of the stairs, there's a flash of blue. Garrett Sloane is putting on his overcoat, one arm at a time, without any hurry at all. He's twelve feet away. He's very obviously not listening.
+Behind her, near the foot of the stairs, Garrett Sloane is putting on his overcoat one arm at a time. He's twelve feet away, and he is very obviously not listening.
 
 Mr. Ward has gone still again. I feel it more than I see it.
 
-Diane stops in front of us. She takes off her reading glasses and lets them drop on their chain, and she smiles at the two of us the way you'd smile at a house you'd already decided to buy.
+Diane stops in front of us. She lets her reading glasses drop on their chain, and she smiles at the two of us the way you'd smile at a house you'd already decided to buy.
 
 "Oh, good," she says. "I'm glad I caught you both."
 
