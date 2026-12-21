@@ -51,6 +51,7 @@ STEP = {  # prompt name -> step folder
 RULES = os.path.join(V2, "5-drafting", "RULES.md")
 READER = os.path.join(TOOLS, "reader-profile.md")
 STYLE = os.path.join(TOOLS, "style-guide.md")
+VOICE_SAMPLES = os.path.join(TOOLS, "voice-samples.md")
 LOCKED = [READER, STYLE]   # T's files: no script, helper or thread changes them without T's yes
 LOCKFILE = os.path.join(TOOLS, "locked.sha256")
 SETUP = [("bible", "bible.md", 300), ("voices", "voices.md", 150), ("ladder", "ladder.md", 150)]
@@ -535,6 +536,7 @@ def spec_sources(slug, key):
         "world state": rd(facts_path(slug), ""),
         "story file": repeats.strip_quotes(rd(bf(slug, "story.md"), "")),
         "outline": repeats.strip_quotes(outline_block(slug, key) or ""),
+        "voice samples": rd(VOICE_SAMPLES, ""),
     }
 
 
@@ -625,6 +627,20 @@ def apply_line_fixes(text, ans, fails):
 STABLE_PLAIN = "You are a careful novelist and story editor. Follow the task exactly."
 
 
+def voice_model():
+    """What her favourite books sound like (real scenes) plus the dialogue-and-voice part of her style guide,
+    so the drafter writes natural conversation instead of rule-shaped conversation."""
+    guide = rd(STYLE, "")
+    keep = []
+    for line in guide.splitlines():
+        if re.match(r"^- \*\*(Voice & Register|Sentence Rhythm & Momentum)", line):
+            keep.append(line)
+    m = re.search(r"(?ms)^### Everyday Banter & Friction\n(.*?)(?=^### )", guide)
+    if m:
+        keep.append("Everyday banter:\n" + m.group(1).strip())
+    return rd(VOICE_SAMPLES, "") + "\n\n## From her style guide\n" + "\n".join(keep)
+
+
 def stable_packet(slug):
     """Identical for every chapter, in a fixed order, with no chapter number or date, so the
     helper's first read is the same every time and can be served from cache."""
@@ -633,6 +649,7 @@ def stable_packet(slug):
         "You are drafting a romance novel, one chapter per task. Follow the rules exactly.",
         f"=== BOOK SETTINGS ===\nTitle: {cfg['title']}. {settings_line(cfg)}",
         "=== RULES ===\n" + rd(RULES),
+        "=== VOICE MODEL ===\n" + voice_model(),
         "=== BIBLE ===\n" + rd(bf(slug, "bible.md")),
         "=== VOICE CARDS ===\n" + rd(bf(slug, "voices.md")),
         "=== STORY FILE ===\n" + rd(bf(slug, "story.md")),
