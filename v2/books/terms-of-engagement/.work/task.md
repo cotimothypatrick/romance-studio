@@ -10,48 +10,15 @@ Answer with one block per fix, and nothing else:
 If a flag is wrong (for example a name the story needs), skip it.
 
 === CHECK OUTPUT ===
-- [SPECIAL: clock_opener] Opening uses an exact clock time: "At eight o'clock" (use weekday + part of day).
-- [HARD BAN: radiator_noise] Line 89: "radiator"
-- [HARD BAN: pen_fidget] Line 181: "cap on my pen"
-- [HARD BAN: locked_drawer_notebook] Line 91: "bottom drawer"
-- [HARD BAN: not_x_y] Line 207: "Not his apartment. I"
-- [HARD BAN: quarter_turn] Line 21: "quarter turn"
-- [HARD BAN: handled] Line 79: "It's handled"
-- [CHAPTER CAP EXCEEDED: dialogue_crutches] Found 2 (max 1/ch) -> L37: ""Understood.", L115: ""Understood."
-- [COPIED FROM BIBLE] "only as the bauers trusted contact": these words are lifted from the bible. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "only as the bauers trusted contact": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "lands it lands on the firm": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "told handled deshawn fri 9 18": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "natalie has talked of little else all week": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "except the people who already know": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM STORY FILE] "only as the bauers trusted contact": these words are lifted from the story file. Rewrite the line in the narrator's own words.
-- [COPIED FROM OUTLINE] "only as the bauers trusted contact": these words are lifted from the outline. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "a glass bowl of peppermints on her desk": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "setting that re sends past invoices when": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "the small table by the window the": these words are lifted from the world state. Rewrite the line in the narrator's own words.
 - [NEAR-COPY OF WORLD STATE] "stays mr ward and ms abrams": these words are lifted from the world state. Rewrite the line in the narrator's own words.
 
 === THE FLAGGED LINES (line number: text) ===
-3: Ellen Kerrigan keeps a glass bowl of peppermints on her desk, and in three years I have never seen anyone take one. At eight o'clock sharp, Miles and I sit in the two chairs facing it.
-21: "Good. I'd have noticed." She turns one of the peppermints a quarter turn in the bowl without picking it up. "I have one question. Whose idea was it?"
-35: "I know. That's why I'm not changing it." She looks at me. "Natalie, you stay on Bauer only as the Bauers' trusted contact, and only through the signing. Think of it as a handover to the client. You're not on the legal team, and you don't join it again."
-37: "Understood."
-39: "And if this lands, it lands on the firm. That means it lands on the two of you first, and I'll be standing right behind you, not in front. Is that clear?"
-71: On page twenty-three, there's a line that stops me. One account has a setting that re-sends past invoices when its old records are moved over. It's the hospital group, the big regional one that belongs to Mr. Halloran's practice. It's the biggest client on the page.
-79: "Oh. That one." He sounds relaxed, a man with a dozen of these a day. "It's handled."
-89: I thank him and hang up. I'm not worried. I'm something quieter than worried, which is that I've heard that word before. "Handled" is what my landlord says about the radiator every September. By October, it's clanking.
-91: I take my own legal pad out of the bottom drawer, next to the black heels. It's a plain yellow one, not firm paper. On the first page, I write the date, the account, the page number, and the setting. Then I write, Told handled, Deshawn, Fri 9/18.
-105: "'Natalie has talked of little else all week,'" I read out loud.
-115: "Understood." He doesn't argue. He looks at the line instead of at me.
-145: I bring a blank three-ring binder and a pack of tab dividers into Miles's office. He asked me to work in here tonight, after the calls from London finished. He's at the desk, and I take the small table by the window.
-181: I put the cap on my pen. It's the only thing in reach, and it's something to do with my hands.
-197: "And in front of anyone else at the firm, it stays Mr. Ward and Ms. Abrams, the way it's always been. Except the people who already know."
-207: Not his apartment. I know that before I finish thinking it. Not mine either, and not a restaurant with a candle on the table.
+197: "And in front of anyone else at the firm, it stays Mr. Ward and Ms. Abrams, the way it's always been. Ellen is the one exception."
 
 === THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 3
 
-Ellen Kerrigan keeps a glass bowl of peppermints on her desk, and in three years I have never seen anyone take one. At eight o'clock sharp, Miles and I sit in the two chairs facing it.
+Ellen Kerrigan keeps a bowl of peppermints by her phone, and in three years I have never seen anyone take one. On Friday morning, Miles and I sit in the two chairs facing it.
 
 He's in charcoal. I'm in the dark sheath I wore yesterday, because I didn't sleep enough to think about a second outfit. Neither of us has said a word since the elevator.
 
@@ -69,7 +36,7 @@ I add the car ride. I tell her about the rules and the fact that they were mine.
 
 "No," I say. "We agreed on the way over. No spin."
 
-"Good. I'd have noticed." She turns one of the peppermints a quarter turn in the bowl without picking it up. "I have one question. Whose idea was it?"
+"Good. I'd have noticed." She rolls one of the peppermints against the side of the bowl without picking it up. "I have one question. Whose idea was it?"
 
 "Mine," Miles says. "I said yes, and I didn't correct her."
 
@@ -83,11 +50,11 @@ I add the car ride. I tell her about the rules and the fact that they were mine.
 
 "That's already our second rule," I say.
 
-"I know. That's why I'm not changing it." She looks at me. "Natalie, you stay on Bauer only as the Bauers' trusted contact, and only through the signing. Think of it as a handover to the client. You're not on the legal team, and you don't join it again."
+"I know. That's why I'm not changing it." She looks at me. "Natalie, you stay on Bauer as the person the Bauers already trust, and only until the sale is signed. Think of it as handing the client over. You're not on the legal team, and you don't join it again."
 
 "Understood."
 
-"And if this lands, it lands on the firm. That means it lands on the two of you first, and I'll be standing right behind you, not in front. Is that clear?"
+"And if this goes wrong, the firm pays for it. You two pay first, and I'll be standing right behind you, not in front. Is that clear?"
 
 "Yes," Miles says.
 
@@ -119,7 +86,7 @@ I'm glad to have it. After the last hour, I'd have been glad of a phone book.
 
 The first twenty pages are what I expected. Old records move to the new system on Friday the second, and the new system goes live on Monday, October fifth. There are charts for the schedule and a list of who needs training.
 
-On page twenty-three, there's a line that stops me. One account has a setting that re-sends past invoices when its old records are moved over. It's the hospital group, the big regional one that belongs to Mr. Halloran's practice. It's the biggest client on the page.
+On page twenty-three, there's a line that stops me. One account is set to mail out its old invoices a second time when its records are moved. It's the hospital group, the big regional one that belongs to Mr. Halloran's practice. It's the biggest client on the page.
 
 I read the line three times. Then I pick up the phone and dial Deshawn's extension.
 
@@ -127,7 +94,7 @@ I read the line three times. Then I pick up the phone and dial Deshawn's extensi
 
 "Natalie Abrams, upstairs. I'm reading the changeover plan Ellen's office sent me. Page twenty-three, the hospital group account. Does the move re-send their old bills?"
 
-"Oh. That one." He sounds relaxed, a man with a dozen of these a day. "It's handled."
+"Oh. That one." He sounds relaxed, a man with a dozen of these a day. "It's being taken care of."
 
 "Handled how?"
 
@@ -137,9 +104,9 @@ I read the line three times. Then I pick up the phone and dial Deshawn's extensi
 
 "One of the vendor's people. Don't worry about it. It's on the list."
 
-I thank him and hang up. I'm not worried. I'm something quieter than worried, which is that I've heard that word before. "Handled" is what my landlord says about the radiator every September. By October, it's clanking.
+I thank him and hang up. I'm not worried. I'm something quieter than worried, which is that I've heard that phrase before. "Taken care of" is what my landlord says about the front-hall light every September. By October, I'm climbing the stairs in the dark.
 
-I take my own legal pad out of the bottom drawer, next to the black heels. It's a plain yellow one, not firm paper. On the first page, I write the date, the account, the page number, and the setting. Then I write, Told handled, Deshawn, Fri 9/18.
+I take my own legal pad out of the cabinet under my desk, next to the black heels. It's a plain yellow one, not firm paper. On the first page, I write the date, the account, the page number, and the setting. Then I write what Deshawn said to me and when he said it: Friday, September 18, just before lunch.
 
 I draw a box around it. This pad goes with me to thirty-one. Nobody else will read it, and that's the point.
 
@@ -153,7 +120,7 @@ At twenty to twelve, the glass door behind me opens. Miles doesn't come out so m
 
 I read it. It's short, and it's polite. The first lines thank Diane for the directions and confirm that we'll arrive Friday evening. Then there's one sentence I stop on.
 
-"'Natalie has talked of little else all week,'" I read out loud.
+"'Natalie has been looking forward to the lake all week,'" I read out loud.
 
 "It's warm."
 
@@ -163,7 +130,7 @@ I read it. It's short, and it's polite. The first lines thank Diane for the dire
 
 "Nearly isn't a word that Ellen allows in writing." I pick up my pen and draw one clean line through the sentence. "I've talked about a lot of things all week. The lake was never on the list."
 
-"Understood." He doesn't argue. He looks at the line instead of at me.
+"All right." He doesn't argue. He looks at the line instead of at me.
 
 I keep reading. At the bottom, there's another sentence. "Natalie sends her warm thanks."
 
@@ -193,7 +160,7 @@ I look at the line I drew through his sentence. It's very neat, which means I dr
 
 By seven, the thirty-fourth floor has emptied out. The pantry has started to smell of burnt coffee, which means the cleaners haven't come yet. A vacuum starts up somewhere to the south, then stops.
 
-I bring a blank three-ring binder and a pack of tab dividers into Miles's office. He asked me to work in here tonight, after the calls from London finished. He's at the desk, and I take the small table by the window.
+I bring a blank three-ring binder and a pack of tab dividers into Miles's office. He asked me to work in here tonight, after the calls from London finished. He's at the desk, and I take the low table beside the bookcase.
 
 The binder is for my replacement. Nobody has hired one yet, and I'm already writing for her. It's something I'd want in her place, three years of the unwritten rules of this desk, so the first week doesn't cost her what mine cost me.
 
@@ -229,7 +196,7 @@ He looks at me across the office. He doesn't smile, but something around his eye
 
 "Natalie," he says. It's better. It's still a test.
 
-I put the cap on my pen. It's the only thing in reach, and it's something to do with my hands.
+I tap the tab dividers into a neat stack. It's the only thing in reach, and it's something to do with my hands.
 
 "Miles," I say.
 
@@ -245,7 +212,7 @@ It comes out as stiff as his did. I hear it land in the room, and neither of us 
 
 "Only as rehearsal."
 
-"And in front of anyone else at the firm, it stays Mr. Ward and Ms. Abrams, the way it's always been. Except the people who already know."
+"And in front of anyone else at the firm, it stays Mr. Ward and Ms. Abrams, the way it's always been. Ellen is the one exception."
 
 "Agreed." He turns his chair a few degrees toward me. "Then there's one more thing, and I'd rather ask it now. Diane will ask us questions. About how we met, what we do on weekends, what we like. We won't be able to answer them well from where we are."
 
@@ -255,7 +222,7 @@ It comes out as stiff as his did. I hear it land in the room, and neither of us 
 
 I should say it's a bad idea. Instead, I'm already looking for a place where it can happen.
 
-Not his apartment. I know that before I finish thinking it. Not mine either, and not a restaurant with a candle on the table.
+His apartment is out. I know that before I finish thinking it. So is mine, and so is a restaurant with a candle on the table.
 
 "Tomorrow," I say. "Saturday. Ten o'clock, in the big conference room down the hall. Bring something to write on."
 
