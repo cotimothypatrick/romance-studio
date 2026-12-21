@@ -1,46 +1,58 @@
-The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
+Write chapter 2 of the novel. Narrator: Miles. About 3000 words.
 
-Answer with one block per fix, and nothing else:
+Write only what this chapter's outline asks for, in its order, at its ladder rung. The next chapter's outline is there so you end in the right place; do not write any of it. The previous chapter is canon: pick up where its people, places and moods left off. The world state below is canon too: when a place, object or person reappears, stay consistent with what is recorded there, but do not describe it again. Mention at most one detail, in new words.
 
-<fix>
-<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
-<new>the replacement</new>
-</fix>
+Return exactly three blocks and nothing else:
 
-If a flag is wrong (for example a name the story needs), skip it.
+<title>a short title for this chapter, 2 to 5 words, spoiler-free</title>
+<chapter>
+(the chapter text, starting with a heading line "# Chapter 2", scenes separated by a line containing only ---)
+</chapter>
+<facts>
+One line per concrete detail this chapter introduced or changed, in this exact form (KIND | name | detail). Write "none" if there are none.
+LOCATION | <place> | <physical detail: layout, floor, furniture, what a window faces, a sound>
+OBJECT | <object> | <what it is, where it is now, who has it>
+CHARACTER | <person> | <current state: where they live or are staying, injuries, what they now feel or want, a look detail>
+KNOWS | <person> | <a fact they have now learned, and how>
+THREAD | <short name> | open: <what is unresolved>   (or)   closed
+</facts>
 
-=== CHECK OUTPUT ===
-- [HARD BAN: pearls] Line 57: "pearl"
-- [HARD BAN: pen_fidget] Line 35: "cap my pen"
-- [HARD BAN: locked_drawer_notebook] Line 15: "bottom drawer"
-- [HARD BAN: work_smudge] Line 257: "ink smudge on the left thumb"
-- [HARD BAN: straighten_collar_tie] Line 73: "straightens his tie"
-- [COPIED FROM WORLD STATE] "a coffee ring on page two": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "returns george's calls within the hour": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "ink smudge on the left thumb": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [COPIED FROM WORLD STATE] "that writes on the tolliver paper": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "smells like carpet cleaner and warm shrimp my": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "black heels live in the bottom drawer of my desk": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF WORLD STATE] "railing silver hair swept back tan in": these words are lifted from the world state. Rewrite the line in the narrator's own words.
-- [NEAR-COPY OF STORY FILE] "kept his calendar for three years": these words are lifted from the story file. Rewrite the line in the narrator's own words.
+The title is shown above the chapter on her reading page, before she reads it. Take it from something in the chapter's first scene: a place, an object, a time, a phrase someone says. It must not give away anything that happens later in the chapter (a reveal, a kiss, a fight, a decision, the ending). No character names, no colon, no quotation marks.
 
-=== THE FLAGGED LINES (line number: text) ===
-3: The guest list has a coffee ring on page two, and the ring sits right on George Bauer's name.
-13: We're standing at the edge of the mezzanine, where the marble railing looks down on the ballroom. Below us a few hundred people in dark suits are circling the bar like pigeons at a bread truck. The room smells like carpet cleaner and warm shrimp.
-15: My feet already hurt. The black heels live in the bottom drawer of my desk, and I put them on in the elevator, standing on one leg like a flamingo. Nobody saw. That's the only reason I'll forgive them.
-35: I cap my pen. Then I say the thing I've been carrying around since yesterday, because the guest list is done and there's nobody else around to hear it.
-55: I know exactly how easy that is. I've kept his calendar for three years. But the elevator opens just then, and I'm saved from saying so.
-57: George Bauer steps out first, in the one navy blazer he owns for town. He's a broad man with a white crew cut, and he walks like the floor owes him money. His wife Diane comes out behind him, in a gray cardigan with pearl studs, her glasses swinging from a chain.
-73: He straightens his tie and walks over. I stay half a step behind and to the left, where I've stood at every one of these for three years. It's the spot where I can pass him a page without anyone seeing me do it.
-163: He's standing with George and Diane and Mr. Ward near the railing. Silver hair swept back, tan in September, a suit that cost more than my first year of rent. He has a pocket square the color of cream, and he's holding it out to the room like a flag.
-203: "Mr. Ward returns George's calls within the hour," I say. "Every time. I know because I keep the log."
-257: I put my arm into the sleeve. The coat settles on my shoulders without a wrinkle, and he lets go at exactly the moment I don't need him. He steps back. His hands drop to his sides, and I notice them for no good reason. They're long, steady, and clean, with no ring and a faint ink smudge on the left thumb.
-265: "It's the only one that writes on the Tolliver paper."
+=== WORLD STATE (recorded from earlier chapters) ===
+# World state (rebuilt by the script after every chapter; do not edit by hand)
 
-=== THE WHOLE CHAPTER, FOR CONTEXT ===
+## Places
+- **Hotel ballroom mezzanine:** Marble railing overlooking the ballroom below; potted palm near the railing; long lit-glass bar; smells of carpet cleaner and warm shrimp; ventilation hum; coat check by the stairs, staffed by a young woman with a ponytail (Ch.1)
+
+## Objects
+- **Guest list:** Natalie's printed list with a coffee ring on page two over George Bauer's name; she carries it and a pen (Ch.1)
+- **Miles's blue pen:** Leaks; leaves an ink smudge on the left thumb; it is the only pen that writes on the Tolliver paper (Ch.1)
+- **Natalie's black heels:** Kept in the bottom drawer of her desk; she changed into them in the elevator before the reception and her feet already hurt (Ch.1)
+- **Natalie's gray wool coat:** Collected at the coat check by Miles, who holds it open for her as he has for three years (Ch.1)
+
+## People: current state
+- **Diane Bauer:** Gray cardigan, pearl studs, glasses on a chain; watches people rather than the room; looks at Miles's hands at the coat check and is about to speak to them (Ch.1)
+- **Garrett Sloane:** Silver hair swept back, tan, cream pocket square; pitched Marlowe's bigger money up front to the Bauers; called Miles "kid" and "a cold man" with "nobody at home" in front of George and Diane; waiting near the elevators for his coat, listening (Ch.1)
+- **George Bauer:** Navy blazer; laughed out loud (a truck-starting sound) at Natalie's line; counted that Marlowe's last email took nine days (Ch.1)
+- **Miles Ward:** Called her "Ms. Abrams"; congratulated her on the promotion in one line; rescued her from Roy Hadley with a false request for a page; goes still when hurt; ink smudge on left thumb (Ch.1)
+- **Natalie Abrams:** Promotion to Operations Manager signed Wed Sept 16; thirty days left on Miles's desk; wearing black heels; answered Garrett publicly for Miles using her message log; calls Miles "Mr. Ward" (Ch.1)
+- **Roy Hadley:** Vendor selling same-day court transcripts, tan, gin and tonic, boat talk; Miles steered Natalie away from him (Ch.1)
+
+## Who knows what
+- **Garrett Sloane:** Natalie keeps a call log for Miles and will answer back for him (Ch.1)
+- **George and Diane Bauer:** Miles returns George's calls within the hour and Marlowe's last email took nine days, per Natalie's log; Garrett called Miles a cold man with nobody at home (Ch.1)
+- **Natalie:** Garrett has publicly said Miles has nobody at home; Diane read the moment at the bar (Ch.1)
+
+## Open threads
+- **Bauer file (C1 set up):** open: Tolliver keeps the plant running and Marlowe pays more up front; George is choosing between the two; Natalie wants the file clean before her last day on Miles's desk (Ch.1)
+- **Diane's conclusion:** open: Diane saw the coat and the bar rescue and is about to speak at the coat check, with Garrett within earshot (Ch.1)
+
+
+=== PREVIOUS CHAPTER (full text) ===
 # Chapter 1
 
-The guest list has a coffee ring on page two, and the ring sits right on George Bauer's name.
+Somebody's mug has left a brown circle on page two of the guest list, right across George Bauer's name.
 
 I turn the page so the stain faces the wall. Then I turn it back, because Mr. Ward likes to see everything I've got, even the damage.
 
@@ -50,9 +62,9 @@ I turn the page so the stain faces the wall. Then I turn it back, because Mr. Wa
 
 He looks at the page and then at me. He doesn't smile. In three years I've seen him smile at a client maybe six times, and every one of those was on purpose.
 
-We're standing at the edge of the mezzanine, where the marble railing looks down on the ballroom. Below us a few hundred people in dark suits are circling the bar like pigeons at a bread truck. The room smells like carpet cleaner and warm shrimp.
+We're standing at the edge of the mezzanine, where the marble railing looks down on the ballroom. Below us a few hundred people in dark suits are circling the bar like pigeons at a bread truck. The room smells of lemon polish and cocktail sauce.
 
-My feet already hurt. The black heels live in the bottom drawer of my desk, and I put them on in the elevator, standing on one leg like a flamingo. Nobody saw. That's the only reason I'll forgive them.
+My feet already hurt. I wore flats all day and put my good black heels on in the elevator, standing on one leg like a flamingo. Nobody saw. That's the only reason I'll forgive them.
 
 "Who do I avoid?" Mr. Ward asks.
 
@@ -72,7 +84,7 @@ I run my pen down the list. "Two people from Marlowe, both nice, both wearing th
 
 Mr. Ward almost says something. I watch him decide it isn't worth the air. He adjusts his cuff instead, which is what he does when he's amused and has nowhere to put it.
 
-I cap my pen. Then I say the thing I've been carrying around since yesterday, because the guest list is done and there's nobody else around to hear it.
+I set my pen down on the list. Then I say the thing I've been carrying around since yesterday, because the guest list is done and there's nobody else around to hear it.
 
 "It's signed, by the way. Operations Manager, as of yesterday afternoon. I've got thirty days on your desk, and then it's somebody else's problem."
 
@@ -92,9 +104,9 @@ I mean it to sound as flat as his. It comes out a little warmer than I planned, 
 
 "I'll make it as easy as I can."
 
-I know exactly how easy that is. I've kept his calendar for three years. But the elevator opens just then, and I'm saved from saying so.
+I know exactly how easy that is. I've planned his days for longer than anyone at this party has known him. But the elevator opens just then, and I'm saved from saying so.
 
-George Bauer steps out first, in the one navy blazer he owns for town. He's a broad man with a white crew cut, and he walks like the floor owes him money. His wife Diane comes out behind him, in a gray cardigan with pearl studs, her glasses swinging from a chain.
+George Bauer steps out first, in the one navy blazer he owns for town. He's a broad man with a white crew cut, and he walks like the floor owes him money. His wife Diane comes out behind him, in a gray cardigan and small white earrings, her glasses swinging from a chain.
 
 George scans the room once and looks unimpressed. Diane doesn't scan the room at all.
 
@@ -110,7 +122,7 @@ She watches the people in it. A man laughs too loudly at the bar, and her eyes g
 
 "I know."
 
-He straightens his tie and walks over. I stay half a step behind and to the left, where I've stood at every one of these for three years. It's the spot where I can pass him a page without anyone seeing me do it.
+He buttons his jacket and walks over. I stay half a step behind and to the left, where I've stood at every one of these for three years. It's the spot where I can pass him a page without anyone seeing me do it.
 
 ---
 
@@ -200,7 +212,7 @@ By the time I get back, Garrett Sloane has arrived.
 
 I know before I see him, because the room has changed shape around one spot. People lean toward it. There's a laugh with a hook in it, the kind that's meant to pull you in and then ask for something.
 
-He's standing with George and Diane and Mr. Ward near the railing. Silver hair swept back, tan in September, a suit that cost more than my first year of rent. He has a pocket square the color of cream, and he's holding it out to the room like a flag.
+He's standing with George and Diane and Mr. Ward near the railing. His hair is silver and combed straight back, he looks like he just got home from somewhere warm, and his suit cost more than my first year of rent. He has a pocket square the color of cream, and he's holding it out to the room like a flag.
 
 "George. Diane." He says their names like he's tasted them first. "I'm so glad you came. I told Marlowe's people, I said, if George Bauer isn't at this party, the party doesn't count."
 
@@ -240,7 +252,7 @@ He's about to answer. I can see him building the sentence, the careful one with 
 
 I get there first.
 
-"Mr. Ward returns George's calls within the hour," I say. "Every time. I know because I keep the log."
+"Mr. Ward calls George back inside an hour," I say. "Every time. I know because I keep the log."
 
 Garrett turns, eyebrows up, amused. "I'm sorry?"
 
@@ -294,7 +306,7 @@ I used to think it was just manners. Then I thought it was habit. Lately I don't
 
 "It's in the garage. It will wait."
 
-I put my arm into the sleeve. The coat settles on my shoulders without a wrinkle, and he lets go at exactly the moment I don't need him. He steps back. His hands drop to his sides, and I notice them for no good reason. They're long, steady, and clean, with no ring and a faint ink smudge on the left thumb.
+I put my arm into the sleeve. The coat settles on my shoulders without a wrinkle, and he lets go at exactly the moment I don't need him. He steps back. His hands drop to his sides, and I notice them for no good reason. They're long, steady, and clean, with no ring and a thin blue stain down the side of the left thumb.
 
 "You've got ink on you," I say.
 
@@ -302,7 +314,7 @@ I put my arm into the sleeve. The coat settles on my shoulders without a wrinkle
 
 "It's the blue pen. I told you not to take the blue one. It leaks."
 
-"It's the only one that writes on the Tolliver paper."
+"It's the only one that works on those glossy Tolliver pages."
 
 "It writes on everything. It just doesn't stop."
 
@@ -331,3 +343,33 @@ She stops two feet from us. Behind her, near the elevators, I catch a flash of s
 Diane looks at Mr. Ward's hands. Then she looks at me, for a long, quiet moment, in the way you'd look at a house you were thinking of buying.
 
 She takes a small breath, and she opens her mouth.
+
+
+=== NEXT CHAPTER'S OUTLINE ===
+## Chapter 3
+- POV: Natalie
+- When/where: Fri Sept 18, 8 a.m. Ellen's office; the day at her desk outside his glass door; after hours in his corner office
+- Relationship: rung 2: they face Ellen's warning side by side as equals, and trade first names in private, stiff and deliberate
+- Cause: her term in the car (Ch. 2): tell Ellen before anyone else
+- Scenes:
+  1. Ellen's office / they lay it out together, no spin; Ellen's one question, whose idea; he says his, she says the terms were hers / the warning: nothing false in writing or in the client file; Natalie stays on Bauer only as the Bauers' trusted contact through signing, a client handover; if it lands on the firm, it lands on them / Ellen adds that the Operations job starts Oct 19 and she'll judge it on the work alone
+  2. Her desk / because Ellen has just tied her new job to the work, Ellen's office sends the billing-system changeover file for her to shadow; she flags one odd line (a setting that would re-send past bills on the hospital group account) and is told it's handled / "handled" is what people say right before it isn't, so she writes the line, the account and the date on the first page of her own legal-pad notes for Operations / because Ellen's rule now binds every word they send, Miles brings her his draft reply to Diane's weekend email; she cuts the one sentence that implies more than is true; dry banter over a single deleted adjective
+  3. His office, after seven, floor empty / she starts the handover binder for her replacement, separate from her own notes / he says "Natalie" like he's testing a clause; she answers "Miles," just as stiff; they agree private first names as rehearsal / turn: he proposes a working session to learn each other before Diane asks; she sets it in the 34th-floor conference room, Saturday at ten, not anywhere personal
+- Changes: the firm's top knows and has set limits; her new boss is watching; they have a private register; her own note on the billing line exists
+- Threads: Operations subplot begins (Ellen, the billing changeover, her legal-pad notes, the handover binder); the billing note pays off when Ch. 17 opens with her finding it
+- New facts: the billing-system changeover goes live Mon Oct 5; her Operations notes are a legal pad she takes with her to 31; the handover binder is started Sept 18 and sits on her desk
+
+=== THIS CHAPTER'S OUTLINE ===
+## Chapter 2
+- POV: Miles
+- When/where: Thu Sept 17, late evening; the mezzanine, then his Audi from the garage to 78th Street, Bay Ridge
+- Relationship: rung 1: staged closeness for the first time (first names in public, his hand at her back), then a car ride where they negotiate the cover still as Mr. Ward and Ms. Abrams
+- Cause: Garrett's "nobody at home" jab in Ch. 1 and Diane seeing him hold Natalie's coat
+- Scenes:
+  1. Coat check / Diane, looking at Natalie, invites them plainly as a couple: "You and your girlfriend, next weekend. I'll put you two in the lake room." Garrett listening / Miles's fast math: there is now something to correct, and a correction here proves Garrett's picture of him to the sellers / hand at her back, "We'd like that"; Natalie says "Miles" for the audience, and he feels it land
+  2. Audi, FDR and the Gowanus / long silence; she opens with the blunt line / he gives the reason plainly and admits it wasn't all strategy, he didn't stop to think; she runs the same math and agrees it holds / terms drafted like a clause: no lie beyond what's needed, nothing false in writing, quiet end after signing, either can call it off; her addition: tell Ellen first thing, before anyone else knows
+  3. Curb on 78th Street / she sets 8 a.m. with Ellen and goes up the side door / alone in the car, he lists in his head what he's noticed and has never said (earring, pen), and admits part of him didn't want to correct Diane
+- Changes: the cover exists; they have joint terms and a plan to tell the firm; Garrett has watched it start
+- Threads: C1 starts (the lake weekend is the vetting)
+- Reader learns: he has driven her home after late events for three years; his self-honesty and his reasons
+- New facts: Diane's words were "You and your girlfriend… I'll put you two in the lake room"; lake weekend is Fri Sept 25–Sun Sept 27; either of them can end the cover; nothing false in writing is their rule before it is Ellen's; "no lie beyond what's needed" is the term later tested in Ch. 16

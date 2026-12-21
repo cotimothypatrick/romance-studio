@@ -1,7 +1,14 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "lintfix",
+   "key": "2",
+   "lint": "- [HARD BAN: pen_fidget] Line 243: \"caps her pen\"\n- [CHAPTER CAP EXCEEDED: says_nothing] Found 2 (max 1/ch) -> L63: \"says nothing\", L129: \"says nothing\"\n- [COPIED FROM BIBLE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"home after every late event for three years\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"can stop it any day for any reason\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"eight my office both of you\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"ends after the bauers sign quietly\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"us can stop it any day\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"two family houses with their stoops\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"flickering behind the ground floor curtain of\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"waits eight my office both of\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
+   "attempt": 1
+  }
+ ],
  "leftover": {},
  "read": [],
  "reread": []
