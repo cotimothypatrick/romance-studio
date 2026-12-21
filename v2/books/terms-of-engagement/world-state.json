@@ -8,6 +8,12 @@
   ],
   "Natalie's street, 78th Street": [
    "One streetlight; two-family houses with swept stoops; her landlord's TV flickers blue behind the ground-floor curtain; her side door is up a narrow driveway; the light in her front window upstairs went on at 11:37 p.m. (Ch.2) (Ch.2)"
+  ],
+  "Ellen Kerrigan's office": [
+   "Glass bowl of peppermints on the desk that nobody takes from; two chairs facing the desk; Ellen turns a mint a quarter turn when thinking (Ch.3)"
+  ],
+  "34th floor, evening": [
+   "Floor empty by seven; burnt-coffee smell from the pantry; a vacuum running to the south; Natalie works at a small table by the window in Miles's office (Ch.3)"
   ]
  },
  "OBJECT": {
@@ -28,6 +34,18 @@
   ],
   "Ellen's reply": [
    "Natalie's text to Ellen Kerrigan around 11:35 p.m. Thu Sept 17 got the answer \"Eight. My office. Both of you.\" in under a minute (Ch.2) (Ch.2)"
+  ],
+  "Billing changeover folder": [
+   "Manila folder with a yellow tab from Ellen's office, delivered Fri Sept 18 to Natalie's desk; old records move Fri Oct 2, system goes live Mon Oct 5; page 23 shows a setting on the hospital group account that re-sends past invoices (Ch.3)"
+  ],
+  "Natalie's legal pad": [
+   "Plain yellow pad kept in her bottom desk drawer by the heels; first page notes the date, hospital group account, page 23, the setting, \"Told handled, Deshawn, Fri 9/18\"; goes with her to the 31st floor (Ch.3)"
+  ],
+  "Handover binder": [
+   "Blank three-ring binder with tab dividers (Calls, Calendar) started Fri Sept 18 evening in Miles's office; separate from her legal pad; sits on her desk (Ch.3)"
+  ],
+  "Miles's reply to Diane": [
+   "Draft cut by Natalie: she struck \"Natalie has talked of little else all week\" and the word \"warm\" before \"thanks\"; the sent version says \"thanks\" (Ch.3)"
   ]
  },
  "CHARACTER": {
@@ -48,12 +66,22 @@
   ],
   "Roy Hadley": [
    "Vendor selling same-day court transcripts, tan, gin and tonic, boat talk; Miles steered Natalie away from him (Ch.1)"
+  ],
+  "Deshawn Pruitt": [
+   "Billing systems manager, extension on the firm phone; told Natalie the re-send setting was \"handled\" and that a vendor person would turn it off before the move (Ch.3)"
+  ],
+  "Mr. Halloran": [
+   "Senior partner whose practice owns the regional hospital group account (Ch.3)"
+  ],
+  "Natalie and Miles": [
+   "Use \"Natalie\" and \"Miles\" in private as stiff rehearsal; stay \"Mr. Ward\" and \"Ms. Abrams\" in front of anyone at the firm except the people who already know (Ch.3)"
   ]
  },
  "KNOWS": {
   "Natalie": [
    "Garrett has publicly said Miles has nobody at home; Diane read the moment at the bar (Ch.1)",
-   "Miles admitted in the car that he did not stop to think before saying yes, and that it was not all strategy (Ch.2) (Ch.2)"
+   "Miles admitted in the car that he did not stop to think before saying yes, and that it was not all strategy (Ch.2) (Ch.2)",
+   "The hospital group account has a setting that would re-send past bills; told \"handled\" by Deshawn (Ch.3)"
   ],
   "George and Diane Bauer": [
    "Miles returns George's calls within the hour and Marlowe's last email took nine days, per Natalie's log; Garrett called Miles a cold man with nobody at home (Ch.1)"
@@ -65,7 +93,11 @@
    "Believes Miles and Natalie are a couple; invited them to the lake house Fri Sept 25 to Sun Sept 27 (Ch.2) (Ch.2)"
   ],
   "Ellen Kerrigan": [
-   "Natalie texted that something came up at the reception and asked for fifteen minutes at 8 a.m. Fri Sept 18 with both of them; Ellen agreed without asking why (Ch.2) (Ch.2)"
+   "Natalie texted that something came up at the reception and asked for fifteen minutes at 8 a.m. Fri Sept 18 with both of them; Ellen agreed without asking why (Ch.2) (Ch.2)",
+   "Told by Natalie and Miles on Fri Sept 18 at 8 a.m. the whole story of the cover, including the rules; set limits: nothing false in writing or in the client file; Natalie stays on Bauer only as the Bauers' trusted contact through signing; if it lands, it lands on the firm; Operations starts Oct 19 and is judged on the work alone (Ch.3)"
+  ],
+  "Miles": [
+   "Natalie will answer private first names as rehearsal only; she asked for the working session in the 34th-floor conference room Saturday at 10 (Ch.3)"
   ]
  },
  "THREAD": {
@@ -80,6 +112,15 @@
   ],
   "Lake weekend": [
    "open: Fri Sept 25 to Sun Sept 27 at the Bauer lake house; Diane said \"the lake room\" and \"you two\" (Ch.2) (Ch.2)"
+  ],
+  "Hospital group billing setting": [
+   "open: Natalie flagged it, was told handled, wrote it on her own pad; changeover goes live Mon Oct 5 (Ch.3)"
+  ],
+  "Saturday working session": [
+   "open: Sat Sept 19, 10 a.m., 34th-floor conference room, walnut table, to learn each other before Diane asks (Ch.3)"
+  ],
+  "Handover binder": [
+   "open: started for her replacement; Natalie told Miles not to read it until it's done (Ch.3)"
   ]
  }
 }
