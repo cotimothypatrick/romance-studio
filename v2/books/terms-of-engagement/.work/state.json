@@ -1,7 +1,14 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "lintfix",
+   "key": "2",
+   "lint": "- [HARD BAN: pen_fidget] Line 109: \"caps the pen\"\n- [HARD BAN: pen_fidget] Line 189: \"caps her pen\"\n- [CHAPTER CAP EXCEEDED: says_nothing] Found 2 (max 1/ch) -> L15: \"say nothing\", L95: \"doesn't say anything\"\n- [CHAPTER CAP EXCEEDED: doesnt_move] Found 2 (max 1/ch) -> L19: \"doesn't move\", L53: \"doesn't move\"\n- [COPIED FROM BIBLE] \"she stops writing caps her pen and uncaps it\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"isn't that nice good night kid\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"call it off at any time no reason\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"narrow brick two family with a\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"a side door down a short concrete path\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"caps the pen and uncaps it\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"put my hand at the small\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"says bring boots the dock's slick that's\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"side door down a short concrete path there\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"flickering behind the first floor curtain the second floor\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
+   "attempt": 1
+  }
+ ],
  "leftover": {},
  "read": [],
  "reread": []
