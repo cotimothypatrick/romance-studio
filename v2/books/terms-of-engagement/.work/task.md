@@ -1,29 +1,22 @@
-Revise this chapter following the editor's notes. Change only what the notes ask for; keep every other line as it is.
+The chapter below failed an automatic prose check. Fix only the flagged lines: replace each flagged phrase with something plain and specific in the narrator's own voice. The script applies your fixes itself and refuses any fix outside the flagged lines, so do not touch anything else.
 
-Return only:
-<chapter>
-(the full revised chapter)
-</chapter>
+Answer with one block per fix, and nothing else:
 
-=== EDITOR'S NOTES ===
-The ending in the car (from "I find that I am listing things." to "I don't know where to put that.") is seven paragraphs of reflection with no dialogue, the kind of narration wall the reader asked to cut. Trim it to four or five short lines. Keep the earring, the capped pen (as fixed above), the plain admission that part of him didn't want to correct Diane, and "She said 'Miles' once tonight." Cut the "accumulated, the way minutes do" and "measurement that won't come out right" images.
+<fix>
+<old>exact text copied from one flagged line (a phrase or a sentence, never more than one line)</old>
+<new>the replacement</new>
+</fix>
 
-=== THIS CHAPTER'S OUTLINE ===
-## Chapter 2
-- POV: Miles
-- When/where: Thu Sept 17, late evening; the mezzanine, then his Audi from the garage to 78th Street, Bay Ridge
-- Relationship: rung 1: staged closeness for the first time (first names in public, his hand at her back), then a car ride where they negotiate the cover still as Mr. Ward and Ms. Abrams
-- Cause: Garrett's "nobody at home" jab in Ch. 1 and Diane seeing him hold Natalie's coat
-- Scenes:
-  1. Coat check / Diane, looking at Natalie, invites them plainly as a couple: "You and your girlfriend, next weekend. I'll put you two in the lake room." Garrett listening / Miles's fast math: there is now something to correct, and a correction here proves Garrett's picture of him to the sellers / hand at her back, "We'd like that"; Natalie says "Miles" for the audience, and he feels it land
-  2. Audi, FDR and the Gowanus / long silence; she opens with the blunt line / he gives the reason plainly and admits it wasn't all strategy, he didn't stop to think; she runs the same math and agrees it holds / terms drafted like a clause: no lie beyond what's needed, nothing false in writing, quiet end after signing, either can call it off; her addition: tell Ellen first thing, before anyone else knows
-  3. Curb on 78th Street / she sets 8 a.m. with Ellen and goes up the side door / alone in the car, he lists in his head what he's noticed and has never said (earring, pen), and admits part of him didn't want to correct Diane
-- Changes: the cover exists; they have joint terms and a plan to tell the firm; Garrett has watched it start
-- Threads: C1 starts (the lake weekend is the vetting)
-- Reader learns: he has driven her home after late events for three years; his self-honesty and his reasons
-- New facts: Diane's words were "You and your girlfriend… I'll put you two in the lake room"; lake weekend is Fri Sept 25–Sun Sept 27; either of them can end the cover; nothing false in writing is their rule before it is Ellen's; "no lie beyond what's needed" is the term later tested in Ch. 16
+If a flag is wrong (for example a name the story needs), skip it.
 
-=== CHAPTER ===
+=== CHECK OUTPUT ===
+- [COPIED FROM BIBLE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the bible. Rewrite the line in the narrator's own words.
+- [COPIED FROM WORLD STATE] "you and your girlfriend next weekend i'll put you two in": these words are lifted from the world state. Rewrite the line in the narrator's own words.
+
+=== THE FLAGGED LINES (line number: text) ===
+13: "You and your girlfriend, next weekend. I'll put you two in the lake room."
+
+=== THE WHOLE CHAPTER, FOR CONTEXT ===
 # Chapter 2
 
 The coat check girl snaps a rubber band around a stack of stubs. Near the stairs, it is the loudest sound in the building.
@@ -266,15 +259,9 @@ It comes on in the front window upstairs at 11:37. A shadow crosses the glass on
 
 The engine idles. Down the block, a bus sighs at the corner and pulls off.
 
-I find that I am listing things. I know which earring she takes off first on a long call: the left, the one on the phone side. She lays it on the blotter and turns it until the hoop lies flat. I know that when a client lies, she stops writing, caps her pen, and uncaps it once, as if giving him one chance to take it back.
+I find that I am listing things. The left earring, laid on the blotter and turned until the hoop lies flat. The pen she caps, then uncaps once, when a client lies. I have never said either aloud.
 
-None of this is information I went looking for. It accumulated, the way minutes do. I have not said any of it aloud, and tonight I came very close to needing to.
-
-Diane said girlfriend, and I did the math afterward. The math is most of why I said yes.
-
-It is not all of it. Part of me did not want to correct her.
-
-I look at that fact once, without decoration, the way I'd look at a measurement that won't come out right. It does not change the terms. Nothing in the car has changed.
+Diane said girlfriend, and I did the math afterward. It is not the whole reason I said yes. Part of me did not want to correct her.
 
 She said "Miles" once tonight. I don't know where to put that.
 

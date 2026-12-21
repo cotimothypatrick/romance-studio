@@ -1,14 +1,7 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "lintfix",
-   "key": "2",
-   "lint": "- [COPIED FROM BIBLE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"you and your girlfriend next weekend i'll put you two in\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
-   "attempt": 1
-  }
- ],
+ "queue": [],
  "leftover": {},
  "read": [
   "1",
