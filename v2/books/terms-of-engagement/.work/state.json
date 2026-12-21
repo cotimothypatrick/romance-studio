@@ -3,12 +3,6 @@
  "tries": {},
  "queue": [
   {
-   "step": "lintfix",
-   "key": "2",
-   "lint": "- [HARD BAN: pen_fidget] Line 223: \"caps her pen\"\n- [COPIED FROM BIBLE] \"ten minutes and leaves it on the\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [COPIED FROM BIBLE] \"she stops writing caps her pen and uncaps it once\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"past ten minutes and leaves it on\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"her she stops writing caps her pen and uncaps it\": these words are lifted from the bible. Rewrite the line in the narrator's own words.",
-   "attempt": 1
-  },
-  {
    "step": "rewrite",
    "key": "3",
    "notes": "The chapter opens with three paragraphs of narration before anyone speaks. Start on Ellen's question and fold the setup into one or two lines. The billing section (\"It's the plan for the billing changeover\" through the legal-pad note) is mostly narration. Move the explanation into the call with Tom, cut the list of people who said \"handled\" to one line, and keep the note itself. Across all three chapters, rough up the dialogue: more contractions, clipped replies, people answering the part of the question they want to, and fewer lines that are complete, tidy sentences."
