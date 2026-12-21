@@ -1,6 +1,11 @@
 {
- "job": null,
- "tries": {},
+ "job": {
+  "step": "draft",
+  "key": "1"
+ },
+ "tries": {
+  "draft:1:0": 1
+ },
  "queue": [],
  "leftover": {},
  "read": [],

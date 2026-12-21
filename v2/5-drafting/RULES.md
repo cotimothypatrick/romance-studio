@@ -44,3 +44,6 @@ One reader, on her phone, often half-focused. She loves grounded competence, a d
 - Sentences average about 10 to 12 words and connect to each other. Do not string together runs of very short sentences or fragments.
 - Open every scene on one concrete detail that is easy to picture. Give business or work background in a line or two, never a paragraph.
 - Write every conversation so it sounds like real people talking naturally, never robotic or unnatural.
+- Use everyday words and contractions in dialogue ("I'd", "don't", "that's"), the way people really talk. The leads can be dry and a little formal, but they never speak in tidy, complete explanations of their own reasoning or in negotiation language ("that's a term", "it's one of several") unless one of them is joking.
+- Let people react to what was just said before they answer: a laugh, an interruption, a half-finished thought, a change of subject, a tease. Not every question gets a direct answer, and not every line needs a reply that fits it exactly.
+- Keep speech tags short and varied. Often use no tag at all and a small physical beat instead, so the lines don't read like call-and-response.
