@@ -3,9 +3,10 @@
  "tries": {},
  "queue": [
   {
-   "step": "rewrite",
+   "step": "lintfix",
    "key": "1",
-   "notes": "Bring dialogue up to 50 to 65 percent and cut the long narration blocks to 1 to 3 sentences: the Bauers' entrance description, \"I like her right away\u2026\", Garrett's entrance, the coat paragraph, and Diane crossing the lobby. Keep one physical detail per character and let the rest come out in talk. At the coat check, add three or four quick lines of back-and-forth between Natalie and Miles (the piano joke can run longer) before Diane arrives, instead of interior narration."
+   "lint": "- [NEAR-COPY OF BIBLE] \"thirty days left on your desk\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"thirty days left on your desk\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF STORY FILE] \"thirty days left on your desk\": these words are lifted from the story file. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF OUTLINE] \"thirty days left on your desk\": these words are lifted from the outline. Rewrite the line in the narrator's own words.",
+   "attempt": 1
   },
   {
    "step": "rewrite",
