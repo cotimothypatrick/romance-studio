@@ -1,14 +1,7 @@
 {
  "job": null,
  "tries": {},
- "queue": [
-  {
-   "step": "lintfix",
-   "key": "1",
-   "lint": "- [HARD BAN: pearls] Line 57: \"pearl\"\n- [HARD BAN: pen_fidget] Line 35: \"cap my pen\"\n- [HARD BAN: locked_drawer_notebook] Line 15: \"bottom drawer\"\n- [HARD BAN: work_smudge] Line 257: \"ink smudge on the left thumb\"\n- [HARD BAN: straighten_collar_tie] Line 73: \"straightens his tie\"\n- [COPIED FROM WORLD STATE] \"a coffee ring on page two\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"returns george's calls within the hour\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"ink smudge on the left thumb\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"that writes on the tolliver paper\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"smells like carpet cleaner and warm shrimp my\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"black heels live in the bottom drawer of my desk\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"railing silver hair swept back tan in\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF STORY FILE] \"kept his calendar for three years\": these words are lifted from the story file. Rewrite the line in the narrator's own words.",
-   "attempt": 1
-  }
- ],
+ "queue": [],
  "leftover": {},
  "read": [],
  "reread": []
