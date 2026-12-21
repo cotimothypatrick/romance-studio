@@ -1,7 +1,14 @@
 {
  "job": null,
  "tries": {},
- "queue": [],
+ "queue": [
+  {
+   "step": "lintfix",
+   "key": "1",
+   "lint": "- [HARD BAN: quarter_turn] Line 135: \"quarter turn\"\n- [CHAPTER CAP EXCEEDED: doesnt_move] Found 2 (max 1/ch) -> L175: \"doesn't move\", L185: \"doesn't move\"\n- [CHAPTER CAP EXCEEDED: like_a_man] Found 2 (max 1/ch) -> L109: \"like a man\", L253: \"like a woman\"\n- [COPIED FROM WORLD STATE] \"at the bottom of the main stairs\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM WORLD STATE] \"half door with a wooden counter and an attendant in a vest\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [COPIED FROM STORY FILE] \"what tolliver will put in writing\": these words are lifted from the story file. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF BIBLE] \"and reading glasses on a chain against\": these words are lifted from the bible. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"they're behind the coat check and nobody\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"and reading glasses on a chain against\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"long white counter at the back\": these words are lifted from the world state. Rewrite the line in the narrator's own words.\n- [NEAR-COPY OF WORLD STATE] \"the bottom of the main stairs a little half door with a wooden counter and ...\": these words are lifted from the world state. Rewrite the line in the narrator's own words.",
+   "attempt": 1
+  }
+ ],
  "leftover": {},
  "read": [],
  "reread": []
